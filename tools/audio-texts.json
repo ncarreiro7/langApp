@@ -5923,6 +5923,3894 @@
  },
  {
   "lang": "fr",
+  "id": "23szdy6smxx",
+  "text": "bonjour",
+  "say": "bonjour"
+ },
+ {
+  "lang": "fr",
+  "id": "erd02d3sxo",
+  "text": "au revoir",
+  "say": "au revoir"
+ },
+ {
+  "lang": "fr",
+  "id": "22qt4gsrlcj",
+  "text": "enchanté",
+  "say": "enchanté"
+ },
+ {
+  "lang": "fr",
+  "id": "11aa2wrliwh",
+  "text": "à tantôt",
+  "say": "à tantôt"
+ },
+ {
+  "lang": "fr",
+  "id": "iah58c13z3",
+  "text": "à bientôt",
+  "say": "à bientôt"
+ },
+ {
+  "lang": "fr",
+  "id": "1mj57yjuuiz",
+  "text": "s'il vous plaît",
+  "say": "s'il vous plaît"
+ },
+ {
+  "lang": "fr",
+  "id": "2ety56ufu5q",
+  "text": "merci",
+  "say": "merci"
+ },
+ {
+  "lang": "fr",
+  "id": "hr5d4letok",
+  "text": "Bonjour, je m'appelle Sofia.",
+  "say": "Bonjour, je m'appelle Sofia."
+ },
+ {
+  "lang": "fr",
+  "id": "1mmbilbxerf",
+  "text": "Je viens de Porto.",
+  "say": "Je viens de Porto."
+ },
+ {
+  "lang": "fr",
+  "id": "1via3jdb3oa",
+  "text": "Merci beaucoup, madame.",
+  "say": "Merci beaucoup, madame."
+ },
+ {
+  "lang": "fr",
+  "id": "27xehi2pycq",
+  "text": "Au revoir, bonne soirée !",
+  "say": "Au revoir, bonne soirée !"
+ },
+ {
+  "lang": "fr",
+  "id": "1xr0r2y0x7d",
+  "text": "Enchanté, je suis Pedro.",
+  "say": "Enchanté, je suis Pedro."
+ },
+ {
+  "lang": "fr",
+  "id": "a5ov895ueo",
+  "text": "Au revoir et à tantôt !",
+  "say": "Au revoir et à tantôt !"
+ },
+ {
+  "lang": "fr",
+  "id": "wpk0ggmr16",
+  "text": "Enchantée, je m'appelle Léa.",
+  "say": "Enchantée, je m'appelle Léa."
+ },
+ {
+  "lang": "fr",
+  "id": "2dkz9tuhj4z",
+  "text": "Il est vingt heures. Bonsoir, madame !",
+  "say": "Il est vingt heures. Bonsoir, madame !"
+ },
+ {
+  "lang": "fr",
+  "id": "1exgqnlg5ey",
+  "text": "Ce matin, Ana commence un nouveau travail à Namur. Elle dit : Bonjour, je m'appelle Ana. Je suis portugaise et j'habite à Namur. Un collègue répond : Enchanté, moi, c'est Thomas. Je viens de Liège. À midi, Thomas demande : Ça va, Ana ? Ça va bien, merci ! Le soir, Ana dit : Au revoir, Thomas, à demain !",
+  "say": "Ce matin, Ana commence un nouveau travail à Namur. Elle dit : Bonjour, je m'appelle Ana. Je suis portugaise et j'habite à Namur. Un collègue répond : Enchanté, moi, c'est Thomas. Je viens de Liège. À midi, Thomas demande : Ça va, Ana ? Ça va bien, merci ! Le soir, Ana dit : Au revoir, Thomas, à demain !"
+ },
+ {
+  "lang": "fr",
+  "id": "bjsymfdda6",
+  "text": "Bonjour, madame !",
+  "say": "Bonjour, madame !"
+ },
+ {
+  "lang": "fr",
+  "id": "1r00bwkp7nm",
+  "text": "Bonsoir, monsieur !",
+  "say": "Bonsoir, monsieur !"
+ },
+ {
+  "lang": "fr",
+  "id": "2fq2ja4yeam",
+  "text": "Au revoir, bonne journée !",
+  "say": "Au revoir, bonne journée !"
+ },
+ {
+  "lang": "fr",
+  "id": "jlpenl8z8h",
+  "text": "À tantôt !",
+  "say": "À tantôt !"
+ },
+ {
+  "lang": "fr",
+  "id": "rwn6w1bgft",
+  "text": "À bientôt !",
+  "say": "À bientôt !"
+ },
+ {
+  "lang": "fr",
+  "id": "1b6m7dx61la",
+  "text": "À demain !",
+  "say": "À demain !"
+ },
+ {
+  "lang": "fr",
+  "id": "qgl8scsxmv",
+  "text": "Je m'appelle Pedro.",
+  "say": "Je m'appelle Pedro."
+ },
+ {
+  "lang": "fr",
+  "id": "omp3s8eznp",
+  "text": "Enchanté !",
+  "say": "Enchanté !"
+ },
+ {
+  "lang": "fr",
+  "id": "1xybmm549iy",
+  "text": "Merci beaucoup !",
+  "say": "Merci beaucoup !"
+ },
+ {
+  "lang": "fr",
+  "id": "pe3gmqiskc",
+  "text": "De rien.",
+  "say": "De rien."
+ },
+ {
+  "lang": "fr",
+  "id": "1yf86do9d8v",
+  "text": "Je m'appelle Sofia.",
+  "say": "Je m'appelle Sofia."
+ },
+ {
+  "lang": "fr",
+  "id": "bhqn6hz2yl",
+  "text": "Je viens de Lisbonne.",
+  "say": "Je viens de Lisbonne."
+ },
+ {
+  "lang": "fr",
+  "id": "1k1slco9hqv",
+  "text": "Comment allez-vous ? Très bien, merci.",
+  "say": "Comment allez-vous ? Très bien, merci."
+ },
+ {
+  "lang": "fr",
+  "id": "17ak79m94gh",
+  "text": "Ça va ? Ça va, et toi ?",
+  "say": "Ça va ? Ça va, et toi ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1waemc2eeas",
+  "text": "Bonne journée !",
+  "say": "Bonne journée !"
+ },
+ {
+  "lang": "fr",
+  "id": "1dmjxkj6dpb",
+  "text": "Bonne soirée !",
+  "say": "Bonne soirée !"
+ },
+ {
+  "lang": "fr",
+  "id": "13hadcpw7v1",
+  "text": "Bon week-end !",
+  "say": "Bon week-end !"
+ },
+ {
+  "lang": "fr",
+  "id": "8u3m1c0re0",
+  "text": "Enchanté, je m'appelle Marc.",
+  "say": "Enchanté, je m'appelle Marc."
+ },
+ {
+  "lang": "fr",
+  "id": "t6okexxup",
+  "text": "Bonsoir, madame !",
+  "say": "Bonsoir, madame !"
+ },
+ {
+  "lang": "fr",
+  "id": "qqypj7i0kl",
+  "text": "Bonne nuit, les enfants !",
+  "say": "Bonne nuit, les enfants !"
+ },
+ {
+  "lang": "fr",
+  "id": "2fpxupqauzr",
+  "text": "Salut, Marie ! Ça va ?",
+  "say": "Salut, Marie ! Ça va ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1r0nuy22nic",
+  "text": "Bonjour, monsieur.",
+  "say": "Bonjour, monsieur."
+ },
+ {
+  "lang": "fr",
+  "id": "enyy264fg8",
+  "text": "Un café, s'il vous plaît.",
+  "say": "Un café, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "1zhyqanebfy",
+  "text": "Votre café, s'il vous plaît.",
+  "say": "Votre café, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "dxz26tu3y7",
+  "text": "Bonne nuit !",
+  "say": "Bonne nuit !"
+ },
+ {
+  "lang": "fr",
+  "id": "lk6mgljgtc",
+  "text": "Bonsoir, madame.",
+  "say": "Bonsoir, madame."
+ },
+ {
+  "lang": "fr",
+  "id": "cjiwtwv8zp",
+  "text": "Au revoir et à demain !",
+  "say": "Au revoir et à demain !"
+ },
+ {
+  "lang": "fr",
+  "id": "ys5dd50o0g",
+  "text": "Il est français, elle est française.",
+  "say": "Il est français, elle est française."
+ },
+ {
+  "lang": "fr",
+  "id": "txmo14dw7o",
+  "text": "J'habite à Liège.",
+  "say": "J'habite à Liège."
+ },
+ {
+  "lang": "fr",
+  "id": "1g7687c40kw",
+  "text": "Merci, madame. Avec plaisir !",
+  "say": "Merci, madame. Avec plaisir !"
+ },
+ {
+  "lang": "fr",
+  "id": "eswprgoaa1",
+  "text": "tu / vous",
+  "say": "tu, vous"
+ },
+ {
+  "lang": "fr",
+  "id": "2a51k4cxlkk",
+  "text": "ton / votre",
+  "say": "ton, votre"
+ },
+ {
+  "lang": "fr",
+  "id": "ozyramyj2u",
+  "text": "s'il te plaît / s'il vous plaît",
+  "say": "s'il te plaît, s'il vous plaît"
+ },
+ {
+  "lang": "fr",
+  "id": "17otoyokm9v",
+  "text": "excuse-moi / excusez-moi",
+  "say": "excuse-moi, excusez-moi"
+ },
+ {
+  "lang": "fr",
+  "id": "2a38er5jn5r",
+  "text": "tu peux / vous pouvez",
+  "say": "tu peux, vous pouvez"
+ },
+ {
+  "lang": "fr",
+  "id": "aacdba6u02",
+  "text": "tutoyer",
+  "say": "tutoyer"
+ },
+ {
+  "lang": "fr",
+  "id": "1dvtapgey2k",
+  "text": "vouvoyer",
+  "say": "vouvoyer"
+ },
+ {
+  "lang": "fr",
+  "id": "10vrzrutzub",
+  "text": "Tu parles français ?",
+  "say": "Tu parles français ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1p0nfr4z86m",
+  "text": "Vous parlez français, madame ?",
+  "say": "Vous parlez français, madame ?"
+ },
+ {
+  "lang": "fr",
+  "id": "22biggwb03g",
+  "text": "C'est ton GSM ?",
+  "say": "C'est ton GSM ?"
+ },
+ {
+  "lang": "fr",
+  "id": "ik7u892ojp",
+  "text": "C'est votre GSM, monsieur ?",
+  "say": "C'est votre GSM, monsieur ?"
+ },
+ {
+  "lang": "fr",
+  "id": "k0jytz8bke",
+  "text": "Excuse-moi, tu as l'heure ?",
+  "say": "Excuse-moi, tu as l'heure ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1qa65ans9us",
+  "text": "Excusez-moi, vous avez l'heure ?",
+  "say": "Excusez-moi, vous avez l'heure ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1qj7x9indai",
+  "text": "On peut se tutoyer ?",
+  "say": "On peut se tutoyer ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1pwbpf64v8p",
+  "text": "Tu habites où ?",
+  "say": "Tu habites où ?"
+ },
+ {
+  "lang": "fr",
+  "id": "eurzalcaqg",
+  "text": "Madame, vous parlez anglais ?",
+  "say": "Madame, vous parlez anglais ?"
+ },
+ {
+  "lang": "fr",
+  "id": "iat0jaznyv",
+  "text": "Salut Léa, tu vas bien ?",
+  "say": "Salut Léa, tu vas bien ?"
+ },
+ {
+  "lang": "fr",
+  "id": "gyj92afr95",
+  "text": "Monsieur, c'est votre GSM ?",
+  "say": "Monsieur, c'est votre GSM ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1hpihuv5e0a",
+  "text": "Salut !",
+  "say": "Salut !"
+ },
+ {
+  "lang": "fr",
+  "id": "22mwb00v10h",
+  "text": "Bonjour, madame.",
+  "say": "Bonjour, madame."
+ },
+ {
+  "lang": "fr",
+  "id": "14144vgjucb",
+  "text": "Vous habitez où ?",
+  "say": "Vous habitez où ?"
+ },
+ {
+  "lang": "fr",
+  "id": "12md8p7ek9r",
+  "text": "Tu peux répéter ?",
+  "say": "Tu peux répéter ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1axw8ai5h2t",
+  "text": "C'est votre GSM ?",
+  "say": "C'est votre GSM ?"
+ },
+ {
+  "lang": "fr",
+  "id": "29q5twrg44i",
+  "text": "Aide-moi, s'il te plaît.",
+  "say": "Aide-moi, s'il te plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "21tgr0n8y4x",
+  "text": "Aidez-moi, s'il vous plaît.",
+  "say": "Aidez-moi, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "10fr9gnyt13",
+  "text": "Ana travaille dans un bureau à Bruxelles. Le premier jour, elle dit à son chef : Bonjour, monsieur, vous allez bien ? Il répond : Très bien, merci. Ici, on se tutoie. Moi, c'est Marc. Ana est contente. Elle demande à sa collègue Julie : Tu habites où ? Julie répond : J'habite à Louvain-la-Neuve, et toi ?",
+  "say": "Ana travaille dans un bureau à Bruxelles. Le premier jour, elle dit à son chef : Bonjour, monsieur, vous allez bien ? Il répond : Très bien, merci. Ici, on se tutoie. Moi, c'est Marc. Ana est contente. Elle demande à sa collègue Julie : Tu habites où ? Julie répond : J'habite à Louvain-la-Neuve, et toi ?"
+ },
+ {
+  "lang": "fr",
+  "id": "2ede8uicu11",
+  "text": "Tu viens ce soir ?",
+  "say": "Tu viens ce soir ?"
+ },
+ {
+  "lang": "fr",
+  "id": "kinfhp7qjt",
+  "text": "Salut Marie, tu vas bien ?",
+  "say": "Salut Marie, tu vas bien ?"
+ },
+ {
+  "lang": "fr",
+  "id": "t3n5hyzt4g",
+  "text": "Vous désirez, madame ?",
+  "say": "Vous désirez, madame ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1g5b9t1wfzc",
+  "text": "Vous avez un rendez-vous ?",
+  "say": "Vous avez un rendez-vous ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1luxpwbivmp",
+  "text": "Les enfants, vous avez faim ?",
+  "say": "Les enfants, vous avez faim ?"
+ },
+ {
+  "lang": "fr",
+  "id": "16pkvlzu028",
+  "text": "Paul et toi, vous venez ?",
+  "say": "Paul et toi, vous venez ?"
+ },
+ {
+  "lang": "fr",
+  "id": "2cyptgtpb4s",
+  "text": "Tu es belge ?",
+  "say": "Tu es belge ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1gfzjf3vh9b",
+  "text": "C'est ton livre ?",
+  "say": "C'est ton livre ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1okpdx67xig",
+  "text": "C'est votre livre ?",
+  "say": "C'est votre livre ?"
+ },
+ {
+  "lang": "fr",
+  "id": "3mgoq8jrwb",
+  "text": "Ce sont tes enfants ?",
+  "say": "Ce sont tes enfants ?"
+ },
+ {
+  "lang": "fr",
+  "id": "13o4tc43nv9",
+  "text": "Ce sont vos enfants ?",
+  "say": "Ce sont vos enfants ?"
+ },
+ {
+  "lang": "fr",
+  "id": "29zt4573lam",
+  "text": "S'il te plaît. S'il vous plaît.",
+  "say": "S'il te plaît. S'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "1now1641nns",
+  "text": "Comment tu t'appelles ? Comment vous appelez-vous ?",
+  "say": "Comment tu t'appelles ? Comment vous appelez-vous ?"
+ },
+ {
+  "lang": "fr",
+  "id": "2dq7b0w2jzs",
+  "text": "Salut ! Bonjour !",
+  "say": "Salut ! Bonjour !"
+ },
+ {
+  "lang": "fr",
+  "id": "1qoypnoqgnb",
+  "text": "Marc et Léa, vous venez ?",
+  "say": "Marc et Léa, vous venez ?"
+ },
+ {
+  "lang": "fr",
+  "id": "cv0x72btll",
+  "text": "Vous avez votre carte ?",
+  "say": "Vous avez votre carte ?"
+ },
+ {
+  "lang": "fr",
+  "id": "aaq2ofh1sd",
+  "text": "Bonjour madame, vous allez bien ?",
+  "say": "Bonjour madame, vous allez bien ?"
+ },
+ {
+  "lang": "fr",
+  "id": "10c3hsai5o3",
+  "text": "Vous parlez anglais ?",
+  "say": "Vous parlez anglais ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1e92muekbdx",
+  "text": "Vous désirez autre chose ?",
+  "say": "Vous désirez autre chose ?"
+ },
+ {
+  "lang": "fr",
+  "id": "s6mfv4x0pa",
+  "text": "Vous avez faim, les enfants ?",
+  "say": "Vous avez faim, les enfants ?"
+ },
+ {
+  "lang": "fr",
+  "id": "oy6ruh3bcl",
+  "text": "Tu as un frère ?",
+  "say": "Tu as un frère ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1eftk9yidxj",
+  "text": "Votre nom, s'il vous plaît ?",
+  "say": "Votre nom, s'il vous plaît ?"
+ },
+ {
+  "lang": "fr",
+  "id": "192q5et1f6r",
+  "text": "Ta sœur habite ici ?",
+  "say": "Ta sœur habite ici ?"
+ },
+ {
+  "lang": "fr",
+  "id": "fjfbatsyg",
+  "text": "On se tutoie ?",
+  "say": "On se tutoie ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1xtkx680g8u",
+  "text": "Au bureau, on se tutoie.",
+  "say": "Au bureau, on se tutoie."
+ },
+ {
+  "lang": "fr",
+  "id": "21ghzdjevi3",
+  "text": "le prénom",
+  "say": "le prénom"
+ },
+ {
+  "lang": "fr",
+  "id": "a2gbnqf2k3",
+  "text": "épeler",
+  "say": "épeler"
+ },
+ {
+  "lang": "fr",
+  "id": "12hox7oup2x",
+  "text": "la majuscule",
+  "say": "la majuscule"
+ },
+ {
+  "lang": "fr",
+  "id": "zldyrdnz9u",
+  "text": "la minuscule",
+  "say": "la minuscule"
+ },
+ {
+  "lang": "fr",
+  "id": "wt91fszjld",
+  "text": "l'arobase",
+  "say": "l'arobase"
+ },
+ {
+  "lang": "fr",
+  "id": "1l4nwzdzqhb",
+  "text": "le nom de famille",
+  "say": "le nom de famille"
+ },
+ {
+  "lang": "fr",
+  "id": "ydejx6kcdg",
+  "text": "Comment ça s'écrit ?",
+  "say": "Comment ça s'écrit ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1wr43lzhs8v",
+  "text": "Vous pouvez épeler, s'il vous plaît ?",
+  "say": "Vous pouvez épeler, s'il vous plaît ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1o3wvecrwe5",
+  "text": "Ça s'écrit avec deux l.",
+  "say": "Ça s'écrit avec deux l."
+ },
+ {
+  "lang": "fr",
+  "id": "2dfy5su5gkr",
+  "text": "C'est un e accent aigu.",
+  "say": "C'est un e accent aigu."
+ },
+ {
+  "lang": "fr",
+  "id": "1m0zuvje4p0",
+  "text": "Mon nom de famille, c'est Silva.",
+  "say": "Mon nom de famille, c'est Silva."
+ },
+ {
+  "lang": "fr",
+  "id": "233bkgz0t9r",
+  "text": "Le nom en majuscules, s'il vous plaît.",
+  "say": "Le nom en majuscules, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "130ro592kt4",
+  "text": "Vous pouvez répéter la lettre ?",
+  "say": "Vous pouvez répéter la lettre ?"
+ },
+ {
+  "lang": "fr",
+  "id": "bplgogk15d",
+  "text": "Ça s'écrit avec un c cédille.",
+  "say": "Ça s'écrit avec un c cédille."
+ },
+ {
+  "lang": "fr",
+  "id": "1eiyp5iss5r",
+  "text": "Mon adresse, c'est ana arobase gmail point com.",
+  "say": "Mon adresse, c'est ana arobase gmail point com."
+ },
+ {
+  "lang": "fr",
+  "id": "16pzgscesdt",
+  "text": "Waterloo s'écrit avec un double vé.",
+  "say": "Waterloo s'écrit avec un double vé."
+ },
+ {
+  "lang": "fr",
+  "id": "1qdpe713d8j",
+  "text": "Pedro est à la commune de Namur. L'employée demande : Votre nom de famille, s'il vous plaît ? Pereira. Vous pouvez épeler ? P, E, R, E, I, R, A. L'employée écrit le nom en majuscules. Puis elle demande son adresse mail. Pedro dit : pedro point pereira arobase gmail point com.",
+  "say": "Pedro est à la commune de Namur. L'employée demande : Votre nom de famille, s'il vous plaît ? Pereira. Vous pouvez épeler ? P, E, R, E, I, R, A. L'employée écrit le nom en majuscules. Puis elle demande son adresse mail. Pedro dit : pedro point pereira arobase gmail point com."
+ },
+ {
+  "lang": "fr",
+  "id": "uabj4dzx1r",
+  "text": "C'est ana point silva arobase gmail point com.",
+  "say": "C'est ana point silva arobase gmail point com."
+ },
+ {
+  "lang": "fr",
+  "id": "1532j53hkdf",
+  "text": "Isabelle, avec deux l.",
+  "say": "Isabelle, avec deux l."
+ },
+ {
+  "lang": "fr",
+  "id": "1gdi64ylwif",
+  "text": "Avec un e accent aigu.",
+  "say": "Avec un e accent aigu."
+ },
+ {
+  "lang": "fr",
+  "id": "1wsnrhdrdq0",
+  "text": "e accent aigu.",
+  "say": "e accent aigu."
+ },
+ {
+  "lang": "fr",
+  "id": "q5m34sks07",
+  "text": "c cédille.",
+  "say": "c cédille."
+ },
+ {
+  "lang": "fr",
+  "id": "27zkwk94n2e",
+  "text": "deux l.",
+  "say": "deux l."
+ },
+ {
+  "lang": "fr",
+  "id": "28jzhczqdn5",
+  "text": "S majuscule.",
+  "say": "S majuscule."
+ },
+ {
+  "lang": "fr",
+  "id": "20ao3spmp29",
+  "text": "Ana A, N, A.",
+  "say": "Ana A, N, A."
+ },
+ {
+  "lang": "fr",
+  "id": "1e1yu2ynncx",
+  "text": "Léa L, E accent aigu, A.",
+  "say": "Léa L, E accent aigu, A."
+ },
+ {
+  "lang": "fr",
+  "id": "ci56untd4y",
+  "text": "Gand G comme Georges.",
+  "say": "Gand G comme Georges."
+ },
+ {
+  "lang": "fr",
+  "id": "28eg7m9meoj",
+  "text": "marc point dupont arobase proximus point be.",
+  "say": "marc point dupont arobase proximus point be."
+ },
+ {
+  "lang": "fr",
+  "id": "x9657ldvpe",
+  "text": "léa tiret bas martin arobase gmail point com.",
+  "say": "léa tiret bas martin arobase gmail point com."
+ },
+ {
+  "lang": "fr",
+  "id": "2a4bw09uz4n",
+  "text": "Ça s'écrit avec un i, pas avec un e.",
+  "say": "Ça s'écrit avec un i, pas avec un e."
+ },
+ {
+  "lang": "fr",
+  "id": "2axrfoc0j67",
+  "text": "G comme Gand, J comme Jean.",
+  "say": "G comme Gand, J comme Jean."
+ },
+ {
+  "lang": "fr",
+  "id": "dbc4c5su2",
+  "text": "Waterloo, avec un double vé.",
+  "say": "Waterloo, avec un double vé."
+ },
+ {
+  "lang": "fr",
+  "id": "23c7yfeuwse",
+  "text": "Yves, avec un i grec.",
+  "say": "Yves, avec un i grec."
+ },
+ {
+  "lang": "fr",
+  "id": "1c8s3a2ijdb",
+  "text": "Ça s'écrit avec un é.",
+  "say": "Ça s'écrit avec un é."
+ },
+ {
+  "lang": "fr",
+  "id": "19rv3leuk5n",
+  "text": "Français s'écrit avec un c cédille.",
+  "say": "Français s'écrit avec un c cédille."
+ },
+ {
+  "lang": "fr",
+  "id": "elf23br239",
+  "text": "Ça s'écrit avec deux s.",
+  "say": "Ça s'écrit avec deux s."
+ },
+ {
+  "lang": "fr",
+  "id": "2cpzar2558r",
+  "text": "Votre nom, ça s'écrit comment ?",
+  "say": "Votre nom, ça s'écrit comment ?"
+ },
+ {
+  "lang": "fr",
+  "id": "17z4xeh3c7r",
+  "text": "Noël s'écrit avec un e tréma.",
+  "say": "Noël s'écrit avec un e tréma."
+ },
+ {
+  "lang": "fr",
+  "id": "2fnfisqdcoj",
+  "text": "C'est jean tiret bas dupont arobase gmail point com.",
+  "say": "C'est jean tiret bas dupont arobase gmail point com."
+ },
+ {
+  "lang": "fr",
+  "id": "121by9vbb7w",
+  "text": "beau",
+  "say": "beau"
+ },
+ {
+  "lang": "fr",
+  "id": "5hle9z9agy",
+  "text": "laid",
+  "say": "laid"
+ },
+ {
+  "lang": "fr",
+  "id": "190ox0chgxp",
+  "text": "bon",
+  "say": "bon"
+ },
+ {
+  "lang": "fr",
+  "id": "frs1fs66wy",
+  "text": "mauvais",
+  "say": "mauvais"
+ },
+ {
+  "lang": "fr",
+  "id": "1k5at7cmi0n",
+  "text": "nouveau",
+  "say": "nouveau"
+ },
+ {
+  "lang": "fr",
+  "id": "ml7jclyuv1",
+  "text": "vieux",
+  "say": "vieux"
+ },
+ {
+  "lang": "fr",
+  "id": "ynzaczhpcq",
+  "text": "blanc",
+  "say": "blanc"
+ },
+ {
+  "lang": "fr",
+  "id": "tudtr039v1",
+  "text": "noir",
+  "say": "noir"
+ },
+ {
+  "lang": "fr",
+  "id": "1gq1kj3rpm",
+  "text": "J'ai une voiture blanche.",
+  "say": "J'ai une voiture blanche."
+ },
+ {
+  "lang": "fr",
+  "id": "mi2ymf15jt",
+  "text": "C'est un bon restaurant.",
+  "say": "C'est un bon restaurant."
+ },
+ {
+  "lang": "fr",
+  "id": "gbatlf0bi1",
+  "text": "Ma sœur a une nouvelle voiture.",
+  "say": "Ma sœur a une nouvelle voiture."
+ },
+ {
+  "lang": "fr",
+  "id": "8xt1lwwryi",
+  "text": "C'est un vieil hôtel.",
+  "say": "C'est un vieil hôtel."
+ },
+ {
+  "lang": "fr",
+  "id": "1000ri692ms",
+  "text": "Les chaussures sont noires.",
+  "say": "Les chaussures sont noires."
+ },
+ {
+  "lang": "fr",
+  "id": "120hu9efui7",
+  "text": "Bruges est une belle ville.",
+  "say": "Bruges est une belle ville."
+ },
+ {
+  "lang": "fr",
+  "id": "8hj1smbm0r",
+  "text": "La maison est petite et blanche.",
+  "say": "La maison est petite et blanche."
+ },
+ {
+  "lang": "fr",
+  "id": "f13qnxn65k",
+  "text": "J'ai un nouveau vélo noir.",
+  "say": "J'ai un nouveau vélo noir."
+ },
+ {
+  "lang": "fr",
+  "id": "1j52uqefe8b",
+  "text": "C'est un bel appartement.",
+  "say": "C'est un bel appartement."
+ },
+ {
+  "lang": "fr",
+  "id": "1fe2c641lsa",
+  "text": "Ma sœur est très sportive.",
+  "say": "Ma sœur est très sportive."
+ },
+ {
+  "lang": "fr",
+  "id": "1z5x4j829yj",
+  "text": "Lucas a un nouvel appartement à Namur. L'appartement est petit, mais il est très beau. Les murs sont blancs et la cuisine est moderne. Dans le salon, il y a une vieille table en bois et un grand canapé bleu. Lucas aime beaucoup sa nouvelle rue : elle est calme et jolie. Il est très content.",
+  "say": "Lucas a un nouvel appartement à Namur. L'appartement est petit, mais il est très beau. Les murs sont blancs et la cuisine est moderne. Dans le salon, il y a une vieille table en bois et un grand canapé bleu. Lucas aime beaucoup sa nouvelle rue : elle est calme et jolie. Il est très content."
+ },
+ {
+  "lang": "fr",
+  "id": "25ug6jaggru",
+  "text": "La maison est petite.",
+  "say": "La maison est petite."
+ },
+ {
+  "lang": "fr",
+  "id": "2azqyal820j",
+  "text": "C'est une bière belge.",
+  "say": "C'est une bière belge."
+ },
+ {
+  "lang": "fr",
+  "id": "1el84ypb0hp",
+  "text": "J'aime le fromage français.",
+  "say": "J'aime le fromage français."
+ },
+ {
+  "lang": "fr",
+  "id": "2cwfu8nmp8h",
+  "text": "Le sac est noir.",
+  "say": "Le sac est noir."
+ },
+ {
+  "lang": "fr",
+  "id": "13vqzq7o55b",
+  "text": "La table est noire.",
+  "say": "La table est noire."
+ },
+ {
+  "lang": "fr",
+  "id": "2c4m0pphfg1",
+  "text": "Les sacs sont noirs.",
+  "say": "Les sacs sont noirs."
+ },
+ {
+  "lang": "fr",
+  "id": "1e4lce8n7h3",
+  "text": "Les tables sont noires.",
+  "say": "Les tables sont noires."
+ },
+ {
+  "lang": "fr",
+  "id": "21ms94j60ze",
+  "text": "une voiture rouge.",
+  "say": "une voiture rouge."
+ },
+ {
+  "lang": "fr",
+  "id": "gd8wnfiyxf",
+  "text": "un fromage belge.",
+  "say": "un fromage belge."
+ },
+ {
+  "lang": "fr",
+  "id": "18czj2hcfeb",
+  "text": "un livre intéressant.",
+  "say": "un livre intéressant."
+ },
+ {
+  "lang": "fr",
+  "id": "3nx6bpa2ds",
+  "text": "un bon restaurant.",
+  "say": "un bon restaurant."
+ },
+ {
+  "lang": "fr",
+  "id": "yliush2q2o",
+  "text": "une petite maison.",
+  "say": "une petite maison."
+ },
+ {
+  "lang": "fr",
+  "id": "1jv4oonbm2w",
+  "text": "un nouveau GSM.",
+  "say": "un nouveau GSM."
+ },
+ {
+  "lang": "fr",
+  "id": "16fmmq702rc",
+  "text": "Mon sac est rouge.",
+  "say": "Mon sac est rouge."
+ },
+ {
+  "lang": "fr",
+  "id": "fzkomlbmck",
+  "text": "Ma voiture est rouge.",
+  "say": "Ma voiture est rouge."
+ },
+ {
+  "lang": "fr",
+  "id": "19qccxyksc9",
+  "text": "Le jardin est petit.",
+  "say": "Le jardin est petit."
+ },
+ {
+  "lang": "fr",
+  "id": "2a2jiz2vstx",
+  "text": "La cuisine est petite.",
+  "say": "La cuisine est petite."
+ },
+ {
+  "lang": "fr",
+  "id": "ffynvml87l",
+  "text": "C'est une belle ville.",
+  "say": "C'est une belle ville."
+ },
+ {
+  "lang": "fr",
+  "id": "cx721csarr",
+  "text": "J'ai des chaussures marron.",
+  "say": "J'ai des chaussures marron."
+ },
+ {
+  "lang": "fr",
+  "id": "1imd260hv4v",
+  "text": "Les maisons sont blanches.",
+  "say": "Les maisons sont blanches."
+ },
+ {
+  "lang": "fr",
+  "id": "hcljdjz4e4",
+  "text": "C'est un petit restaurant italien.",
+  "say": "C'est un petit restaurant italien."
+ },
+ {
+  "lang": "fr",
+  "id": "7z015n0zxy",
+  "text": "Mon sac est noir.",
+  "say": "Mon sac est noir."
+ },
+ {
+  "lang": "fr",
+  "id": "1r2u0wabc3q",
+  "text": "Mes chaussures sont noires.",
+  "say": "Mes chaussures sont noires."
+ },
+ {
+  "lang": "fr",
+  "id": "eotsm5k8p6",
+  "text": "Mon frère est jeune.",
+  "say": "Mon frère est jeune."
+ },
+ {
+  "lang": "fr",
+  "id": "fkut0rt4yr",
+  "text": "Ma sœur est jeune.",
+  "say": "Ma sœur est jeune."
+ },
+ {
+  "lang": "fr",
+  "id": "bpv0k6d1cp",
+  "text": "Elle est heureuse.",
+  "say": "Elle est heureuse."
+ },
+ {
+  "lang": "fr",
+  "id": "1uv5hnwwrzp",
+  "text": "Mes chats sont gris.",
+  "say": "Mes chats sont gris."
+ },
+ {
+  "lang": "fr",
+  "id": "14n0xnk3ec7",
+  "text": "J'ai un nouvel ordinateur.",
+  "say": "J'ai un nouvel ordinateur."
+ },
+ {
+  "lang": "fr",
+  "id": "1y6v23gq9fa",
+  "text": "les cheveux",
+  "say": "les cheveux"
+ },
+ {
+  "lang": "fr",
+  "id": "ggdrso9miy",
+  "text": "les lunettes",
+  "say": "les lunettes"
+ },
+ {
+  "lang": "fr",
+  "id": "1f17k9vp37u",
+  "text": "la barbe",
+  "say": "la barbe"
+ },
+ {
+  "lang": "fr",
+  "id": "213640u8wk",
+  "text": "gentil",
+  "say": "gentil"
+ },
+ {
+  "lang": "fr",
+  "id": "oalla2v787",
+  "text": "méchant",
+  "say": "méchant"
+ },
+ {
+  "lang": "fr",
+  "id": "2dki3jfbd7d",
+  "text": "drôle",
+  "say": "drôle"
+ },
+ {
+  "lang": "fr",
+  "id": "1nqbqn10yz1",
+  "text": "sérieux",
+  "say": "sérieux"
+ },
+ {
+  "lang": "fr",
+  "id": "1qj7d8ut655",
+  "text": "Il est comment, le nouveau collègue ?",
+  "say": "Il est comment, le nouveau collègue ?"
+ },
+ {
+  "lang": "fr",
+  "id": "10bmsk6l8eq",
+  "text": "Il est grand et il a les cheveux courts.",
+  "say": "Il est grand et il a les cheveux courts."
+ },
+ {
+  "lang": "fr",
+  "id": "v60irskes3",
+  "text": "Elle a les yeux bleus et elle porte des lunettes.",
+  "say": "Elle a les yeux bleus et elle porte des lunettes."
+ },
+ {
+  "lang": "fr",
+  "id": "tngwy7jm7h",
+  "text": "Mon chef a une barbe.",
+  "say": "Mon chef a une barbe."
+ },
+ {
+  "lang": "fr",
+  "id": "1n580ocklbs",
+  "text": "Ma collègue est gentille, mais un peu timide.",
+  "say": "Ma collègue est gentille, mais un peu timide."
+ },
+ {
+  "lang": "fr",
+  "id": "1ho51xaepr0",
+  "text": "Il a l'air sérieux, mais il est très drôle.",
+  "say": "Il a l'air sérieux, mais il est très drôle."
+ },
+ {
+  "lang": "fr",
+  "id": "1iwzv3ty5d5",
+  "text": "Elle a les cheveux blonds.",
+  "say": "Elle a les cheveux blonds."
+ },
+ {
+  "lang": "fr",
+  "id": "1azdyaneqd",
+  "text": "Il est grand et très sympa.",
+  "say": "Il est grand et très sympa."
+ },
+ {
+  "lang": "fr",
+  "id": "1za4psdxy4s",
+  "text": "Elle a les cheveux bruns.",
+  "say": "Elle a les cheveux bruns."
+ },
+ {
+  "lang": "fr",
+  "id": "aa10lwfhw",
+  "text": "Ma collègue est très gentille.",
+  "say": "Ma collègue est très gentille."
+ },
+ {
+  "lang": "fr",
+  "id": "23egsnb8krn",
+  "text": "Il porte des lunettes.",
+  "say": "Il porte des lunettes."
+ },
+ {
+  "lang": "fr",
+  "id": "2f8crwu9wgf",
+  "text": "Aujourd'hui, Inès commence un nouveau travail à Liège. Sa collègue Julie présente l'équipe. Le chef, c'est Marc : il est grand, il a une barbe et il porte des lunettes. Il a l'air sérieux, mais il est très drôle. Et voilà Sarah : elle a les cheveux courts et les yeux verts. Elle est un peu timide, mais très gentille. Inès est contente : l'équipe est sympa.",
+  "say": "Aujourd'hui, Inès commence un nouveau travail à Liège. Sa collègue Julie présente l'équipe. Le chef, c'est Marc : il est grand, il a une barbe et il porte des lunettes. Il a l'air sérieux, mais il est très drôle. Et voilà Sarah : elle a les cheveux courts et les yeux verts. Elle est un peu timide, mais très gentille. Inès est contente : l'équipe est sympa."
+ },
+ {
+  "lang": "fr",
+  "id": "1udpej6wtqt",
+  "text": "Il est grand et mince.",
+  "say": "Il est grand et mince."
+ },
+ {
+  "lang": "fr",
+  "id": "vntz6zooq",
+  "text": "Elle a les cheveux courts.",
+  "say": "Elle a les cheveux courts."
+ },
+ {
+  "lang": "fr",
+  "id": "y9w6irtega",
+  "text": "Mon collègue est très drôle.",
+  "say": "Mon collègue est très drôle."
+ },
+ {
+  "lang": "fr",
+  "id": "2fzeo50zera",
+  "text": "La nouvelle directrice est sympa.",
+  "say": "La nouvelle directrice est sympa."
+ },
+ {
+  "lang": "fr",
+  "id": "4rukz4v3u0",
+  "text": "Il est comment, ton chef ?",
+  "say": "Il est comment, ton chef ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1wy27qoj59b",
+  "text": "Elle ressemble à qui ?",
+  "say": "Elle ressemble à qui ?"
+ },
+ {
+  "lang": "fr",
+  "id": "fincspgih5",
+  "text": "Il a l'air sérieux.",
+  "say": "Il a l'air sérieux."
+ },
+ {
+  "lang": "fr",
+  "id": "pze4eqfblc",
+  "text": "Il est grand.",
+  "say": "Il est grand."
+ },
+ {
+  "lang": "fr",
+  "id": "191v4f86yab",
+  "text": "Elle est grande.",
+  "say": "Elle est grande."
+ },
+ {
+  "lang": "fr",
+  "id": "2e2otps66ax",
+  "text": "Elles sont timides.",
+  "say": "Elles sont timides."
+ },
+ {
+  "lang": "fr",
+  "id": "1xwrivh5341",
+  "text": "Il a les cheveux courts.",
+  "say": "Il a les cheveux courts."
+ },
+ {
+  "lang": "fr",
+  "id": "29y48q5qt7j",
+  "text": "Tu as les cheveux blonds.",
+  "say": "Tu as les cheveux blonds."
+ },
+ {
+  "lang": "fr",
+  "id": "1w2b1phq3jl",
+  "text": "Elle porte des lunettes.",
+  "say": "Elle porte des lunettes."
+ },
+ {
+  "lang": "fr",
+  "id": "15wue36uopt",
+  "text": "Il a une barbe.",
+  "say": "Il a une barbe."
+ },
+ {
+  "lang": "fr",
+  "id": "a7dn060za0",
+  "text": "Il a les cheveux bruns.",
+  "say": "Il a les cheveux bruns."
+ },
+ {
+  "lang": "fr",
+  "id": "x9qlsvfi67",
+  "text": "Elle a les yeux marron.",
+  "say": "Elle a les yeux marron."
+ },
+ {
+  "lang": "fr",
+  "id": "1bmgvalu8pq",
+  "text": "Ma collègue est gentille.",
+  "say": "Ma collègue est gentille."
+ },
+ {
+  "lang": "fr",
+  "id": "13mf35omb3c",
+  "text": "Il est sympa, elle est sympa.",
+  "say": "Il est sympa, elle est sympa."
+ },
+ {
+  "lang": "fr",
+  "id": "2ggj48dvgzk",
+  "text": "Mon frère est petit.",
+  "say": "Mon frère est petit."
+ },
+ {
+  "lang": "fr",
+  "id": "1modcnnv4nr",
+  "text": "Elle a les cheveux longs.",
+  "say": "Elle a les cheveux longs."
+ },
+ {
+  "lang": "fr",
+  "id": "18pan9hakvu",
+  "text": "Il est très gentil.",
+  "say": "Il est très gentil."
+ },
+ {
+  "lang": "fr",
+  "id": "1ce5muieqmd",
+  "text": "Elle est petite et mince.",
+  "say": "Elle est petite et mince."
+ },
+ {
+  "lang": "fr",
+  "id": "qsipuaz2wl",
+  "text": "Il a les cheveux noirs et les yeux verts.",
+  "say": "Il a les cheveux noirs et les yeux verts."
+ },
+ {
+  "lang": "fr",
+  "id": "xalx07m3rc",
+  "text": "Mon chef porte des lunettes.",
+  "say": "Mon chef porte des lunettes."
+ },
+ {
+  "lang": "fr",
+  "id": "11wsus7ac46",
+  "text": "Ma collègue est bavarde.",
+  "say": "Ma collègue est bavarde."
+ },
+ {
+  "lang": "fr",
+  "id": "1g3gjydn9hb",
+  "text": "Mes collègues sont sympas.",
+  "say": "Mes collègues sont sympas."
+ },
+ {
+  "lang": "fr",
+  "id": "1jkyktxqgcw",
+  "text": "Elle a l'air sérieuse.",
+  "say": "Elle a l'air sérieuse."
+ },
+ {
+  "lang": "fr",
+  "id": "1enkna1uvpy",
+  "text": "Elle ressemble à sa mère.",
+  "say": "Elle ressemble à sa mère."
+ },
+ {
+  "lang": "fr",
+  "id": "1h7lbo46bh9",
+  "text": "adorer",
+  "say": "adorer"
+ },
+ {
+  "lang": "fr",
+  "id": "t1496whdpa",
+  "text": "préférer",
+  "say": "préférer"
+ },
+ {
+  "lang": "fr",
+  "id": "11kz4cvow8a",
+  "text": "aimer bien",
+  "say": "aimer bien"
+ },
+ {
+  "lang": "fr",
+  "id": "27gy3noe83h",
+  "text": "moi aussi",
+  "say": "moi aussi"
+ },
+ {
+  "lang": "fr",
+  "id": "1wjic6z5sal",
+  "text": "moi non plus",
+  "say": "moi non plus"
+ },
+ {
+  "lang": "fr",
+  "id": "r4h5o3p3v1",
+  "text": "le temps libre",
+  "say": "le temps libre"
+ },
+ {
+  "lang": "fr",
+  "id": "1sjxe2pvmw4",
+  "text": "J'adore le cinéma.",
+  "say": "J'adore le cinéma."
+ },
+ {
+  "lang": "fr",
+  "id": "1hrwe77c07c",
+  "text": "Tu aimes lire ?",
+  "say": "Tu aimes lire ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1hcc3rpf3iy",
+  "text": "Je préfère le thé.",
+  "say": "Je préfère le thé."
+ },
+ {
+  "lang": "fr",
+  "id": "t9djzdmiud",
+  "text": "Nous préférons rester à la maison.",
+  "say": "Nous préférons rester à la maison."
+ },
+ {
+  "lang": "fr",
+  "id": "15xo9usdudj",
+  "text": "J'aime bien mes collègues.",
+  "say": "J'aime bien mes collègues."
+ },
+ {
+  "lang": "fr",
+  "id": "16whswem6s1",
+  "text": "Tu viens avec moi ?",
+  "say": "Tu viens avec moi ?"
+ },
+ {
+  "lang": "fr",
+  "id": "hiybv1smi4",
+  "text": "J'adore la musique, et toi ?",
+  "say": "J'adore la musique, et toi ?"
+ },
+ {
+  "lang": "fr",
+  "id": "24qgxfxgs23",
+  "text": "Je n'aime pas le froid.",
+  "say": "Je n'aime pas le froid."
+ },
+ {
+  "lang": "fr",
+  "id": "1munyj8znzu",
+  "text": "Nous préférons le thé.",
+  "say": "Nous préférons le thé."
+ },
+ {
+  "lang": "fr",
+  "id": "1nai32o2p50",
+  "text": "J'aime bien le sport. — Moi aussi !",
+  "say": "J'aime bien le sport. — Moi aussi !"
+ },
+ {
+  "lang": "fr",
+  "id": "10pzb8cpzzu",
+  "text": "Moi aussi.",
+  "say": "Moi aussi."
+ },
+ {
+  "lang": "fr",
+  "id": "263ejk2xuou",
+  "text": "Et toi ?",
+  "say": "Et toi ?"
+ },
+ {
+  "lang": "fr",
+  "id": "285qyyx0tsz",
+  "text": "C'est pour lui.",
+  "say": "C'est pour lui."
+ },
+ {
+  "lang": "fr",
+  "id": "10zf9ck7cnt",
+  "text": "Je pars sans elle.",
+  "say": "Je pars sans elle."
+ },
+ {
+  "lang": "fr",
+  "id": "21p0nt0gh5e",
+  "text": "Tu viens avec nous ?",
+  "say": "Tu viens avec nous ?"
+ },
+ {
+  "lang": "fr",
+  "id": "28oweez3zfb",
+  "text": "Et vous ?",
+  "say": "Et vous ?"
+ },
+ {
+  "lang": "fr",
+  "id": "2164fkzfhz1",
+  "text": "On mange chez eux.",
+  "say": "On mange chez eux."
+ },
+ {
+  "lang": "fr",
+  "id": "z8alx1n42q",
+  "text": "Je joue avec elles.",
+  "say": "Je joue avec elles."
+ },
+ {
+  "lang": "fr",
+  "id": "s2xnjseyrk",
+  "text": "J'aime le sport.",
+  "say": "J'aime le sport."
+ },
+ {
+  "lang": "fr",
+  "id": "1vkome61pu6",
+  "text": "Moi, non.",
+  "say": "Moi, non."
+ },
+ {
+  "lang": "fr",
+  "id": "hpp0e860hg",
+  "text": "Je n'aime pas le sport.",
+  "say": "Je n'aime pas le sport."
+ },
+ {
+  "lang": "fr",
+  "id": "2egjjsdfga9",
+  "text": "Moi non plus.",
+  "say": "Moi non plus."
+ },
+ {
+  "lang": "fr",
+  "id": "19jbnzti8zc",
+  "text": "Moi, si.",
+  "say": "Moi, si."
+ },
+ {
+  "lang": "fr",
+  "id": "8u976d593o",
+  "text": "Paulo et Inge sont collègues à Bruxelles. Le lundi, ils parlent du week-end. Paulo adore le sport : le samedi, il joue au foot avec des amis. Inge n'aime pas le sport ; elle préfère lire ou aller au cinéma. Tu aimes le cinéma, toi ? demande Inge. Oui, moi aussi ! répond Paulo. Alors, samedi soir, ils vont au cinéma ensemble.",
+  "say": "Paulo et Inge sont collègues à Bruxelles. Le lundi, ils parlent du week-end. Paulo adore le sport : le samedi, il joue au foot avec des amis. Inge n'aime pas le sport ; elle préfère lire ou aller au cinéma. Tu aimes le cinéma, toi ? demande Inge. Oui, moi aussi ! répond Paulo. Alors, samedi soir, ils vont au cinéma ensemble."
+ },
+ {
+  "lang": "fr",
+  "id": "6vshink5qt",
+  "text": "J'aime le foot. — Moi aussi !",
+  "say": "J'aime le foot. — Moi aussi !"
+ },
+ {
+  "lang": "fr",
+  "id": "2ednt8djngz",
+  "text": "Je n'aime pas le froid. — Moi non plus.",
+  "say": "Je n'aime pas le froid. — Moi non plus."
+ },
+ {
+  "lang": "fr",
+  "id": "12p1byekfqr",
+  "text": "Tu adores la musique.",
+  "say": "Tu adores la musique."
+ },
+ {
+  "lang": "fr",
+  "id": "2g23fwb200y",
+  "text": "Elle déteste le sport.",
+  "say": "Elle déteste le sport."
+ },
+ {
+  "lang": "fr",
+  "id": "2bulcrc9t8x",
+  "text": "Nous aimons les films.",
+  "say": "Nous aimons les films."
+ },
+ {
+  "lang": "fr",
+  "id": "birhizksj1",
+  "text": "Il préfère marcher.",
+  "say": "Il préfère marcher."
+ },
+ {
+  "lang": "fr",
+  "id": "1qsqiuye7gl",
+  "text": "Vous adorez danser ?",
+  "say": "Vous adorez danser ?"
+ },
+ {
+  "lang": "fr",
+  "id": "z8nhcmjohw",
+  "text": "J'aime le jazz. Moi aussi.",
+  "say": "J'aime le jazz. Moi aussi."
+ },
+ {
+  "lang": "fr",
+  "id": "1hootqz05ht",
+  "text": "Je n'aime pas le froid. Moi non plus.",
+  "say": "Je n'aime pas le froid. Moi non plus."
+ },
+ {
+  "lang": "fr",
+  "id": "zfxlk5hnm",
+  "text": "J'adore Bruxelles, et toi ? Moi, je préfère Gand.",
+  "say": "J'adore Bruxelles, et toi ? Moi, je préfère Gand."
+ },
+ {
+  "lang": "fr",
+  "id": "665u1u2jeq",
+  "text": "J'aime le chocolat.",
+  "say": "J'aime le chocolat."
+ },
+ {
+  "lang": "fr",
+  "id": "27qkktmd7ci",
+  "text": "J'aime Paul.",
+  "say": "J'aime Paul."
+ },
+ {
+  "lang": "fr",
+  "id": "2ddd9n1pmzb",
+  "text": "J'aime bien Paul.",
+  "say": "J'aime bien Paul."
+ },
+ {
+  "lang": "fr",
+  "id": "1w4l668lq43",
+  "text": "Je préfère le café.",
+  "say": "Je préfère le café."
+ },
+ {
+  "lang": "fr",
+  "id": "1be6xe3xn1n",
+  "text": "Moi aussi !",
+  "say": "Moi aussi !"
+ },
+ {
+  "lang": "fr",
+  "id": "1231aka2ccp",
+  "text": "Je déteste le froid.",
+  "say": "Je déteste le froid."
+ },
+ {
+  "lang": "fr",
+  "id": "uv85q6zmei",
+  "text": "J'aime bien cuisiner le week-end.",
+  "say": "J'aime bien cuisiner le week-end."
+ },
+ {
+  "lang": "fr",
+  "id": "13hhifkihls",
+  "text": "Je n'aime pas le café.",
+  "say": "Je n'aime pas le café."
+ },
+ {
+  "lang": "fr",
+  "id": "ecau33y62u",
+  "text": "Ils préfèrent le vélo.",
+  "say": "Ils préfèrent le vélo."
+ },
+ {
+  "lang": "fr",
+  "id": "21czpqznkb5",
+  "text": "Moi, je préfère le thé.",
+  "say": "Moi, je préfère le thé."
+ },
+ {
+  "lang": "fr",
+  "id": "2ftkvtil5o5",
+  "text": "On mange chez toi ?",
+  "say": "On mange chez toi ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1oprbe43kn1",
+  "text": "il y a",
+  "say": "il y a"
+ },
+ {
+  "lang": "fr",
+  "id": "18kkp0q60w5",
+  "text": "il n'y a pas de",
+  "say": "il n'y a pas de"
+ },
+ {
+  "lang": "fr",
+  "id": "1n2hz6ga0sc",
+  "text": "la chambre",
+  "say": "la chambre"
+ },
+ {
+  "lang": "fr",
+  "id": "7g3r6fagbc",
+  "text": "la salle de bain",
+  "say": "la salle de bain"
+ },
+ {
+  "lang": "fr",
+  "id": "27voo2kdqgk",
+  "text": "le salon",
+  "say": "le salon"
+ },
+ {
+  "lang": "fr",
+  "id": "10ytwkoheru",
+  "text": "le jardin",
+  "say": "le jardin"
+ },
+ {
+  "lang": "fr",
+  "id": "yyclkgb4cg",
+  "text": "le kot",
+  "say": "le kot"
+ },
+ {
+  "lang": "fr",
+  "id": "1xy3ctbp20i",
+  "text": "Il y a deux chambres et une salle de bain.",
+  "say": "Il y a deux chambres et une salle de bain."
+ },
+ {
+  "lang": "fr",
+  "id": "ip76vwx30m",
+  "text": "Est-ce qu'il y a un jardin ?",
+  "say": "Est-ce qu'il y a un jardin ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1z37kwwe6q8",
+  "text": "Il n'y a pas d'ascenseur.",
+  "say": "Il n'y a pas d'ascenseur."
+ },
+ {
+  "lang": "fr",
+  "id": "e01sygmpsd",
+  "text": "Combien de chambres il y a ?",
+  "say": "Combien de chambres il y a ?"
+ },
+ {
+  "lang": "fr",
+  "id": "coudcm90gm",
+  "text": "La cuisine est au rez-de-chaussée.",
+  "say": "La cuisine est au rez-de-chaussée."
+ },
+ {
+  "lang": "fr",
+  "id": "1i6d5xq5u2j",
+  "text": "Mon kot est petit mais calme.",
+  "say": "Mon kot est petit mais calme."
+ },
+ {
+  "lang": "fr",
+  "id": "p62czxz6ol",
+  "text": "Il y a un salon et une cuisine.",
+  "say": "Il y a un salon et une cuisine."
+ },
+ {
+  "lang": "fr",
+  "id": "1na07805m40",
+  "text": "Il n'y a pas de jardin.",
+  "say": "Il n'y a pas de jardin."
+ },
+ {
+  "lang": "fr",
+  "id": "18wl62i7bfz",
+  "text": "Il y a trois chambres.",
+  "say": "Il y a trois chambres."
+ },
+ {
+  "lang": "fr",
+  "id": "ait5x7sxo2",
+  "text": "Il n'y a pas de balcon.",
+  "say": "Il n'y a pas de balcon."
+ },
+ {
+  "lang": "fr",
+  "id": "1q8x2r7va1t",
+  "text": "Il y a un jardin.",
+  "say": "Il y a un jardin."
+ },
+ {
+  "lang": "fr",
+  "id": "1dbeb3td6no",
+  "text": "Est-ce qu'il y a… ?",
+  "say": "Est-ce qu'il y a ?"
+ },
+ {
+  "lang": "fr",
+  "id": "13urvgx62hb",
+  "text": "Est-ce qu'il y a un ascenseur ?",
+  "say": "Est-ce qu'il y a un ascenseur ?"
+ },
+ {
+  "lang": "fr",
+  "id": "2e1frf2j5b3",
+  "text": "Combien de… il y a ?",
+  "say": "Combien de il y a ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1p9n4tst524",
+  "text": "La chambre est grande.",
+  "say": "La chambre est grande."
+ },
+ {
+  "lang": "fr",
+  "id": "1eyb9423ke",
+  "text": "La salle de bain est à l'étage.",
+  "say": "La salle de bain est à l'étage."
+ },
+ {
+  "lang": "fr",
+  "id": "v7455g0r42",
+  "text": "Le salon est très clair.",
+  "say": "Le salon est très clair."
+ },
+ {
+  "lang": "fr",
+  "id": "1mbhx7vczaz",
+  "text": "Les toilettes sont en bas.",
+  "say": "Les toilettes sont en bas."
+ },
+ {
+  "lang": "fr",
+  "id": "zeol5ysi3g",
+  "text": "Le jardin est derrière la maison.",
+  "say": "Le jardin est derrière la maison."
+ },
+ {
+  "lang": "fr",
+  "id": "1a30m4k3l0g",
+  "text": "Lucas cherche un appartement à Liège. Il visite un appartement avec Madame Dubois. Au rez-de-chaussée, il y a un grand salon et une cuisine. À l'étage, il y a deux chambres et une salle de bain. Il n'y a pas de jardin, mais il y a un petit balcon. Le loyer est de six cent septante euros par mois. Lucas est content : c'est calme et près de la gare.",
+  "say": "Lucas cherche un appartement à Liège. Il visite un appartement avec Madame Dubois. Au rez-de-chaussée, il y a un grand salon et une cuisine. À l'étage, il y a deux chambres et une salle de bain. Il n'y a pas de jardin, mais il y a un petit balcon. Le loyer est de six cent septante euros par mois. Lucas est content : c'est calme et près de la gare."
+ },
+ {
+  "lang": "fr",
+  "id": "1i4b97nd074",
+  "text": "Il y a deux chambres.",
+  "say": "Il y a deux chambres."
+ },
+ {
+  "lang": "fr",
+  "id": "281g1a1dsv7",
+  "text": "Il y a un grand jardin.",
+  "say": "Il y a un grand jardin."
+ },
+ {
+  "lang": "fr",
+  "id": "253w3qdqgml",
+  "text": "Il y a un ascenseur ?",
+  "say": "Il y a un ascenseur ?"
+ },
+ {
+  "lang": "fr",
+  "id": "19odlkxltpa",
+  "text": "Est-ce qu'il y a un balcon ?",
+  "say": "Est-ce qu'il y a un balcon ?"
+ },
+ {
+  "lang": "fr",
+  "id": "29yx5169krk",
+  "text": "Il y a une cuisine.",
+  "say": "Il y a une cuisine."
+ },
+ {
+  "lang": "fr",
+  "id": "e5zbav2kaz",
+  "text": "Il y a des placards.",
+  "say": "Il y a des placards."
+ },
+ {
+  "lang": "fr",
+  "id": "qikdb4grds",
+  "text": "Il n'y a pas de chaises.",
+  "say": "Il n'y a pas de chaises."
+ },
+ {
+  "lang": "fr",
+  "id": "1w3qnbachkn",
+  "text": "Il y a un balcon ?",
+  "say": "Il y a un balcon ?"
+ },
+ {
+  "lang": "fr",
+  "id": "2bf64yo864g",
+  "text": "Est-ce qu'il y a une cave ?",
+  "say": "Est-ce qu'il y a une cave ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1r1cc7wzlnm",
+  "text": "Il y a une porte à droite. C'est la salle de bain.",
+  "say": "Il y a une porte à droite. C'est la salle de bain."
+ },
+ {
+  "lang": "fr",
+  "id": "16lsqsscj3o",
+  "text": "C'est très calme.",
+  "say": "C'est très calme."
+ },
+ {
+  "lang": "fr",
+  "id": "16o7uurxzml",
+  "text": "Mon fils a un kot à Louvain-la-Neuve.",
+  "say": "Mon fils a un kot à Louvain-la-Neuve."
+ },
+ {
+  "lang": "fr",
+  "id": "1z7tf02t7l8",
+  "text": "J'habite ici depuis deux ans.",
+  "say": "J'habite ici depuis deux ans."
+ },
+ {
+  "lang": "fr",
+  "id": "1uzuefu5atu",
+  "text": "Je suis arrivé il y a deux ans.",
+  "say": "Je suis arrivé il y a deux ans."
+ },
+ {
+  "lang": "fr",
+  "id": "1atpids7rm2",
+  "text": "Il y a une salle de bain et deux chambres.",
+  "say": "Il y a une salle de bain et deux chambres."
+ },
+ {
+  "lang": "fr",
+  "id": "1k25pdibamh",
+  "text": "Il y a un salon.",
+  "say": "Il y a un salon."
+ },
+ {
+  "lang": "fr",
+  "id": "i0j3n5vlpb",
+  "text": "Il y a trois fenêtres.",
+  "say": "Il y a trois fenêtres."
+ },
+ {
+  "lang": "fr",
+  "id": "u3duwb6ybm",
+  "text": "Il y a une chambre à gauche. C'est la chambre de Tom.",
+  "say": "Il y a une chambre à gauche. C'est la chambre de Tom."
+ },
+ {
+  "lang": "fr",
+  "id": "l473zxnlbq",
+  "text": "Les chambres sont à l'étage.",
+  "say": "Les chambres sont à l'étage."
+ },
+ {
+  "lang": "fr",
+  "id": "1ssaeyt7pyj",
+  "text": "devant",
+  "say": "devant"
+ },
+ {
+  "lang": "fr",
+  "id": "m4svcrmxbw",
+  "text": "derrière",
+  "say": "derrière"
+ },
+ {
+  "lang": "fr",
+  "id": "ebxkmsja1p",
+  "text": "à côté de",
+  "say": "à côté de"
+ },
+ {
+  "lang": "fr",
+  "id": "265qic4xq7x",
+  "text": "en face de",
+  "say": "en face de"
+ },
+ {
+  "lang": "fr",
+  "id": "263rx5yu5pd",
+  "text": "le canapé",
+  "say": "le canapé"
+ },
+ {
+  "lang": "fr",
+  "id": "1sxtl8rc4ie",
+  "text": "l'armoire",
+  "say": "l'armoire"
+ },
+ {
+  "lang": "fr",
+  "id": "11je6n04t3x",
+  "text": "Le chat est sous le lit.",
+  "say": "Le chat est sous le lit."
+ },
+ {
+  "lang": "fr",
+  "id": "1uov1yym09x",
+  "text": "Mes clés sont sur la table.",
+  "say": "Mes clés sont sur la table."
+ },
+ {
+  "lang": "fr",
+  "id": "k2phwawm7t",
+  "text": "La lampe est à côté du canapé.",
+  "say": "La lampe est à côté du canapé."
+ },
+ {
+  "lang": "fr",
+  "id": "1n0u3i32lfc",
+  "text": "Le livre est dans l'armoire.",
+  "say": "Le livre est dans l'armoire."
+ },
+ {
+  "lang": "fr",
+  "id": "cx06gl3q6r",
+  "text": "Où sont mes chaussures ?",
+  "say": "Où sont mes chaussures ?"
+ },
+ {
+  "lang": "fr",
+  "id": "2685abxzb4o",
+  "text": "La chaise est à côté du lit.",
+  "say": "La chaise est à côté du lit."
+ },
+ {
+  "lang": "fr",
+  "id": "1jab3ao0xk7",
+  "text": "J'habite près des magasins.",
+  "say": "J'habite près des magasins."
+ },
+ {
+  "lang": "fr",
+  "id": "25hbjunbu3s",
+  "text": "Le livre est sur la table.",
+  "say": "Le livre est sur la table."
+ },
+ {
+  "lang": "fr",
+  "id": "21b2nc1ctph",
+  "text": "Le lait est dans le frigo.",
+  "say": "Le lait est dans le frigo."
+ },
+ {
+  "lang": "fr",
+  "id": "10xz6icn6qu",
+  "text": "La chaise est entre la table et l'armoire.",
+  "say": "La chaise est entre la table et l'armoire."
+ },
+ {
+  "lang": "fr",
+  "id": "22gt0ke0a5p",
+  "text": "La lampe est au-dessus de la table.",
+  "say": "La lampe est au-dessus de la table."
+ },
+ {
+  "lang": "fr",
+  "id": "1i79qcz28mr",
+  "text": "Emma cherche ses clés dans son appartement à Namur. Elles ne sont pas sur la table de la cuisine. Elles ne sont pas dans son sac. Son ami Hugo regarde sous le canapé et derrière l'armoire. Rien ! Enfin, Emma trouve les clés à côté du lit, sous un livre.",
+  "say": "Emma cherche ses clés dans son appartement à Namur. Elles ne sont pas sur la table de la cuisine. Elles ne sont pas dans son sac. Son ami Hugo regarde sous le canapé et derrière l'armoire. Rien ! Enfin, Emma trouve les clés à côté du lit, sous un livre."
+ },
+ {
+  "lang": "fr",
+  "id": "ya5i077q35",
+  "text": "La banque est entre la poste et le café.",
+  "say": "La banque est entre la poste et le café."
+ },
+ {
+  "lang": "fr",
+  "id": "24tl6kk1tnx",
+  "text": "Où sont mes clés ? – Dans ton sac.",
+  "say": "Où sont mes clés ? – Dans ton sac."
+ },
+ {
+  "lang": "fr",
+  "id": "2a7kcd8befy",
+  "text": "Les chaussures sont sous le lit.",
+  "say": "Les chaussures sont sous le lit."
+ },
+ {
+  "lang": "fr",
+  "id": "4w0hqzhspz",
+  "text": "La lampe est derrière le canapé.",
+  "say": "La lampe est derrière le canapé."
+ },
+ {
+  "lang": "fr",
+  "id": "1tgqhtszn7c",
+  "text": "Le café est en face de la gare.",
+  "say": "Le café est en face de la gare."
+ },
+ {
+  "lang": "fr",
+  "id": "ic0ebaxh9u",
+  "text": "La table est près des fenêtres.",
+  "say": "La table est près des fenêtres."
+ },
+ {
+  "lang": "fr",
+  "id": "1cpvfya9lgb",
+  "text": "Où est mon GSM ?",
+  "say": "Où est mon GSM ?"
+ },
+ {
+  "lang": "fr",
+  "id": "121ujh8th4z",
+  "text": "Où sont les clés ?",
+  "say": "Où sont les clés ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1n8vogq9zmb",
+  "text": "Le chat est à côté du canapé.",
+  "say": "Le chat est à côté du canapé."
+ },
+ {
+  "lang": "fr",
+  "id": "1gqlhczvj06",
+  "text": "La banque est en face de la poste.",
+  "say": "La banque est en face de la poste."
+ },
+ {
+  "lang": "fr",
+  "id": "6gulklb439",
+  "text": "Le GSM est à côté de l'ordinateur.",
+  "say": "Le GSM est à côté de l'ordinateur."
+ },
+ {
+  "lang": "fr",
+  "id": "2eabjy6o0tv",
+  "text": "Le vase est sur la table.",
+  "say": "Le vase est sur la table."
+ },
+ {
+  "lang": "fr",
+  "id": "6td2swp9pm",
+  "text": "La gare est près du centre.",
+  "say": "La gare est près du centre."
+ },
+ {
+  "lang": "fr",
+  "id": "11qntal92nv",
+  "text": "Les clés sont sur la table.",
+  "say": "Les clés sont sur la table."
+ },
+ {
+  "lang": "fr",
+  "id": "18gkedoixou",
+  "text": "Les clés sont dans le sac.",
+  "say": "Les clés sont dans le sac."
+ },
+ {
+  "lang": "fr",
+  "id": "277ocjsr1fg",
+  "text": "Le bus s'arrête devant l'école.",
+  "say": "Le bus s'arrête devant l'école."
+ },
+ {
+  "lang": "fr",
+  "id": "1xf8cp3f6sq",
+  "text": "Le parc est en face de l'école.",
+  "say": "Le parc est en face de l'école."
+ },
+ {
+  "lang": "fr",
+  "id": "1w5yj9fnbu8",
+  "text": "Le GSM est sur le lit.",
+  "say": "Le GSM est sur le lit."
+ },
+ {
+  "lang": "fr",
+  "id": "1l0jppse6vv",
+  "text": "Le sac est sous la chaise.",
+  "say": "Le sac est sous la chaise."
+ },
+ {
+  "lang": "fr",
+  "id": "tz1nk3iwex",
+  "text": "Le lit est à côté de la fenêtre.",
+  "say": "Le lit est à côté de la fenêtre."
+ },
+ {
+  "lang": "fr",
+  "id": "1nxj4atwxs2",
+  "text": "La gare est loin de la plage.",
+  "say": "La gare est loin de la plage."
+ },
+ {
+  "lang": "fr",
+  "id": "1wa043qsr17",
+  "text": "J'habite en face des magasins.",
+  "say": "J'habite en face des magasins."
+ },
+ {
+  "lang": "fr",
+  "id": "jkdwvx6g09",
+  "text": "Où sont mes chaussures ? – Sous le lit.",
+  "say": "Où sont mes chaussures ? – Sous le lit."
+ },
+ {
+  "lang": "fr",
+  "id": "1cxrjc8ccdt",
+  "text": "il fait beau",
+  "say": "il fait beau"
+ },
+ {
+  "lang": "fr",
+  "id": "1h55g82eb9t",
+  "text": "il fait mauvais",
+  "say": "il fait mauvais"
+ },
+ {
+  "lang": "fr",
+  "id": "m86dskbbs5",
+  "text": "il y a du vent",
+  "say": "il y a du vent"
+ },
+ {
+  "lang": "fr",
+  "id": "22gq5u1i4ta",
+  "text": "il neige",
+  "say": "il neige"
+ },
+ {
+  "lang": "fr",
+  "id": "23dqdamfzi5",
+  "text": "l'été",
+  "say": "l'été"
+ },
+ {
+  "lang": "fr",
+  "id": "1o0esnzxgqs",
+  "text": "l'hiver",
+  "say": "l'hiver"
+ },
+ {
+  "lang": "fr",
+  "id": "wm6ypinnb0",
+  "text": "Quel temps fait-il aujourd'hui ?",
+  "say": "Quel temps fait-il aujourd'hui ?"
+ },
+ {
+  "lang": "fr",
+  "id": "9fi8e9ewfr",
+  "text": "Il fait beau et il y a du soleil.",
+  "say": "Il fait beau et il y a du soleil."
+ },
+ {
+  "lang": "fr",
+  "id": "8lafczl20x",
+  "text": "Il pleut, prends un parapluie.",
+  "say": "Il pleut, prends un parapluie."
+ },
+ {
+  "lang": "fr",
+  "id": "27hgo1mv5zh",
+  "text": "En hiver, il neige parfois.",
+  "say": "En hiver, il neige parfois."
+ },
+ {
+  "lang": "fr",
+  "id": "fhptfih9ox",
+  "text": "Au printemps, il fait doux.",
+  "say": "Au printemps, il fait doux."
+ },
+ {
+  "lang": "fr",
+  "id": "1dpziy89w74",
+  "text": "Il y a du vent à la mer.",
+  "say": "Il y a du vent à la mer."
+ },
+ {
+  "lang": "fr",
+  "id": "qmb13eutnr",
+  "text": "Il fait mauvais aujourd'hui.",
+  "say": "Il fait mauvais aujourd'hui."
+ },
+ {
+  "lang": "fr",
+  "id": "15kd1ivsh2c",
+  "text": "En été, il fait chaud.",
+  "say": "En été, il fait chaud."
+ },
+ {
+  "lang": "fr",
+  "id": "k7loafofmk",
+  "text": "Il fait beau aujourd'hui.",
+  "say": "Il fait beau aujourd'hui."
+ },
+ {
+  "lang": "fr",
+  "id": "2kndor5zyp",
+  "text": "Il y a du vent.",
+  "say": "Il y a du vent."
+ },
+ {
+  "lang": "fr",
+  "id": "1jpzu1xzixx",
+  "text": "Il pleut.",
+  "say": "Il pleut."
+ },
+ {
+  "lang": "fr",
+  "id": "1vygcq4lyoe",
+  "text": "C'est lundi matin à Bruxelles. Il drache et il fait gris. Au bureau, Julie dit à son collègue Marc : Quel temps ! Marc regarde la météo sur son GSM : Demain, il y a du soleil, mais il fait encore froid. Julie aime l'été, quand il fait chaud. Marc préfère l'hiver : il aime la neige.",
+  "say": "C'est lundi matin à Bruxelles. Il drache et il fait gris. Au bureau, Julie dit à son collègue Marc : Quel temps ! Marc regarde la météo sur son GSM : Demain, il y a du soleil, mais il fait encore froid. Julie aime l'été, quand il fait chaud. Marc préfère l'hiver : il aime la neige."
+ },
+ {
+  "lang": "fr",
+  "id": "rry5i79l42",
+  "text": "Il fait beau aujourd'hui !",
+  "say": "Il fait beau aujourd'hui !"
+ },
+ {
+  "lang": "fr",
+  "id": "11pkt92h4cj",
+  "text": "Encore de la pluie !",
+  "say": "Encore de la pluie !"
+ },
+ {
+  "lang": "fr",
+  "id": "7sk07kcf8i",
+  "text": "Quel temps fait-il ?",
+  "say": "Quel temps fait-il ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1u7s22iro1x",
+  "text": "Tu as vu la météo ?",
+  "say": "Tu as vu la météo ?"
+ },
+ {
+  "lang": "fr",
+  "id": "21o2friats8",
+  "text": "En automne, il y a beaucoup de vent.",
+  "say": "En automne, il y a beaucoup de vent."
+ },
+ {
+  "lang": "fr",
+  "id": "1ganobk0ys7",
+  "text": "Il fait mauvais.",
+  "say": "Il fait mauvais."
+ },
+ {
+  "lang": "fr",
+  "id": "9wi0gv2swx",
+  "text": "Il fait chaud.",
+  "say": "Il fait chaud."
+ },
+ {
+  "lang": "fr",
+  "id": "1210up2t3ht",
+  "text": "Il fait gris.",
+  "say": "Il fait gris."
+ },
+ {
+  "lang": "fr",
+  "id": "5295jiwt4e",
+  "text": "Il y a du soleil.",
+  "say": "Il y a du soleil."
+ },
+ {
+  "lang": "fr",
+  "id": "1kd5s36fvr6",
+  "text": "Il y a des nuages.",
+  "say": "Il y a des nuages."
+ },
+ {
+  "lang": "fr",
+  "id": "244blqdungn",
+  "text": "Il neige.",
+  "say": "Il neige."
+ },
+ {
+  "lang": "fr",
+  "id": "qzgt0h4vra",
+  "text": "Il drache.",
+  "say": "Il drache."
+ },
+ {
+  "lang": "fr",
+  "id": "24rqlvbd60b",
+  "text": "Au printemps, il pleut souvent.",
+  "say": "Au printemps, il pleut souvent."
+ },
+ {
+  "lang": "fr",
+  "id": "19zryot34rc",
+  "text": "En hiver, il fait froid.",
+  "say": "En hiver, il fait froid."
+ },
+ {
+  "lang": "fr",
+  "id": "o59uref9e7",
+  "text": "Prends un parapluie, il drache !",
+  "say": "Prends un parapluie, il drache !"
+ },
+ {
+  "lang": "fr",
+  "id": "13mcmy71dre",
+  "text": "La météo annonce de la pluie.",
+  "say": "La météo annonce de la pluie."
+ },
+ {
+  "lang": "fr",
+  "id": "2521wk40zre",
+  "text": "Il fait froid ce matin.",
+  "say": "Il fait froid ce matin."
+ },
+ {
+  "lang": "fr",
+  "id": "96rdzl1xs",
+  "text": "En été, on va à la plage.",
+  "say": "En été, on va à la plage."
+ },
+ {
+  "lang": "fr",
+  "id": "1dnvgjs7i5y",
+  "text": "Il drache depuis ce matin.",
+  "say": "Il drache depuis ce matin."
+ },
+ {
+  "lang": "fr",
+  "id": "26q2j2f6t75",
+  "text": "Quel temps fait-il à Bruxelles ?",
+  "say": "Quel temps fait-il à Bruxelles ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1p0g791oe6",
+  "text": "Il fait gris aujourd'hui.",
+  "say": "Il fait gris aujourd'hui."
+ },
+ {
+  "lang": "fr",
+  "id": "2d4pmudvbu4",
+  "text": "Il fait doux ce soir.",
+  "say": "Il fait doux ce soir."
+ },
+ {
+  "lang": "fr",
+  "id": "1gfogubyp82",
+  "text": "Il y a du soleil mais il y a du vent.",
+  "say": "Il y a du soleil mais il y a du vent."
+ },
+ {
+  "lang": "fr",
+  "id": "1xybxxtlbn9",
+  "text": "Il pleut depuis ce matin.",
+  "say": "Il pleut depuis ce matin."
+ },
+ {
+  "lang": "fr",
+  "id": "26edgyzpdmy",
+  "text": "finir",
+  "say": "finir"
+ },
+ {
+  "lang": "fr",
+  "id": "1ttqvxm3gul",
+  "text": "commencer",
+  "say": "commencer"
+ },
+ {
+  "lang": "fr",
+  "id": "1jvz3a1lka2",
+  "text": "choisir",
+  "say": "choisir"
+ },
+ {
+  "lang": "fr",
+  "id": "1dz6op2zkq5",
+  "text": "réussir",
+  "say": "réussir"
+ },
+ {
+  "lang": "fr",
+  "id": "ocjfwnubss",
+  "text": "rater",
+  "say": "rater"
+ },
+ {
+  "lang": "fr",
+  "id": "1ul31f5whfv",
+  "text": "réfléchir",
+  "say": "réfléchir"
+ },
+ {
+  "lang": "fr",
+  "id": "1ceq5jdxsm3",
+  "text": "l'examen",
+  "say": "l'examen"
+ },
+ {
+  "lang": "fr",
+  "id": "15a4m7f3hyp",
+  "text": "Je finis à cinq heures.",
+  "say": "Je finis à cinq heures."
+ },
+ {
+  "lang": "fr",
+  "id": "kx0ba5hori",
+  "text": "Tu choisis quel gâteau ?",
+  "say": "Tu choisis quel gâteau ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1wx5kmymk19",
+  "text": "Il réussit toujours ses examens.",
+  "say": "Il réussit toujours ses examens."
+ },
+ {
+  "lang": "fr",
+  "id": "1u6zzhojvsr",
+  "text": "Nous finissons le projet demain.",
+  "say": "Nous finissons le projet demain."
+ },
+ {
+  "lang": "fr",
+  "id": "wtui2fbyg",
+  "text": "Vous choisissez le plat du jour ?",
+  "say": "Vous choisissez le plat du jour ?"
+ },
+ {
+  "lang": "fr",
+  "id": "22sdfmgj5hp",
+  "text": "Ils finissent tard le vendredi.",
+  "say": "Ils finissent tard le vendredi."
+ },
+ {
+  "lang": "fr",
+  "id": "1q4fwqn98dh",
+  "text": "Je finis mon travail à six heures.",
+  "say": "Je finis mon travail à six heures."
+ },
+ {
+  "lang": "fr",
+  "id": "1evj1fkn4rh",
+  "text": "Vous finissez à quelle heure ?",
+  "say": "Vous finissez à quelle heure ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1kqmvnn9e3e",
+  "text": "Nous finissons à six heures.",
+  "say": "Nous finissons à six heures."
+ },
+ {
+  "lang": "fr",
+  "id": "d9s7i3er99",
+  "text": "Elle réussit toujours ses examens.",
+  "say": "Elle réussit toujours ses examens."
+ },
+ {
+  "lang": "fr",
+  "id": "5qyz0vbtiy",
+  "text": "Vous avez choisi ?",
+  "say": "Vous avez choisi ?"
+ },
+ {
+  "lang": "fr",
+  "id": "253eairng3h",
+  "text": "Inès travaille dans une banque à Namur. Elle finit à cinq heures. Après le travail, elle fait les courses au supermarché. Elle choisit des légumes et du fromage. Le soir, elle réfléchit à son examen de néerlandais. Elle veut réussir !",
+  "say": "Inès travaille dans une banque à Namur. Elle finit à cinq heures. Après le travail, elle fait les courses au supermarché. Elle choisit des légumes et du fromage. Le soir, elle réfléchit à son examen de néerlandais. Elle veut réussir !"
+ },
+ {
+  "lang": "fr",
+  "id": "paeybmnrwl",
+  "text": "Le cours finit à midi.",
+  "say": "Le cours finit à midi."
+ },
+ {
+  "lang": "fr",
+  "id": "f8nvmkhfdf",
+  "text": "Nous choisissons le plat du jour.",
+  "say": "Nous choisissons le plat du jour."
+ },
+ {
+  "lang": "fr",
+  "id": "2dzuq9tsux9",
+  "text": "Tu choisis le vin ?",
+  "say": "Tu choisis le vin ?"
+ },
+ {
+  "lang": "fr",
+  "id": "172trgz3b4",
+  "text": "Il finit son travail.",
+  "say": "Il finit son travail."
+ },
+ {
+  "lang": "fr",
+  "id": "27aqxo8drzw",
+  "text": "Nous finissons le projet.",
+  "say": "Nous finissons le projet."
+ },
+ {
+  "lang": "fr",
+  "id": "1c0akwkwlji",
+  "text": "Vous choisissez une table ?",
+  "say": "Vous choisissez une table ?"
+ },
+ {
+  "lang": "fr",
+  "id": "29x18zaxena",
+  "text": "Ils réussissent l'examen.",
+  "say": "Ils réussissent l'examen."
+ },
+ {
+  "lang": "fr",
+  "id": "bnxtyh7h0c",
+  "text": "Je finis tard.",
+  "say": "Je finis tard."
+ },
+ {
+  "lang": "fr",
+  "id": "8h4xwgx9oe",
+  "text": "Il finit tard.",
+  "say": "Il finit tard."
+ },
+ {
+  "lang": "fr",
+  "id": "2bgowrmxpz6",
+  "text": "Nous partons à huit heures.",
+  "say": "Nous partons à huit heures."
+ },
+ {
+  "lang": "fr",
+  "id": "2c6nsflgjk0",
+  "text": "Je finis de manger.",
+  "say": "Je finis de manger."
+ },
+ {
+  "lang": "fr",
+  "id": "11savtu7n5t",
+  "text": "Il réussit à trouver un appartement.",
+  "say": "Il réussit à trouver un appartement."
+ },
+ {
+  "lang": "fr",
+  "id": "1k8tv63uw5s",
+  "text": "J'ai réussi mon examen !",
+  "say": "J'ai réussi mon examen !"
+ },
+ {
+  "lang": "fr",
+  "id": "xzioh9t69g",
+  "text": "Ils finissent à six heures.",
+  "say": "Ils finissent à six heures."
+ },
+ {
+  "lang": "fr",
+  "id": "tn8apejt6g",
+  "text": "Tu finis quand ?",
+  "say": "Tu finis quand ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1eertcdcmc4",
+  "text": "Elle choisit un livre.",
+  "say": "Elle choisit un livre."
+ },
+ {
+  "lang": "fr",
+  "id": "27iher7tkzg",
+  "text": "Elles choisissent un livre.",
+  "say": "Elles choisissent un livre."
+ },
+ {
+  "lang": "fr",
+  "id": "u8b1rsmtsc",
+  "text": "J'ai fini mon travail.",
+  "say": "J'ai fini mon travail."
+ },
+ {
+  "lang": "fr",
+  "id": "1s3xt5n35c0",
+  "text": "Je réfléchis.",
+  "say": "Je réfléchis."
+ },
+ {
+  "lang": "fr",
+  "id": "27rp6vpcpi2",
+  "text": "Nous remplissons le formulaire.",
+  "say": "Nous remplissons le formulaire."
+ },
+ {
+  "lang": "fr",
+  "id": "y5gsm2j3w2",
+  "text": "perdre",
+  "say": "perdre"
+ },
+ {
+  "lang": "fr",
+  "id": "1ep64lbns7u",
+  "text": "descendre",
+  "say": "descendre"
+ },
+ {
+  "lang": "fr",
+  "id": "weblaq5hsz",
+  "text": "monter",
+  "say": "monter"
+ },
+ {
+  "lang": "fr",
+  "id": "b82afsoini",
+  "text": "la file",
+  "say": "la file"
+ },
+ {
+  "lang": "fr",
+  "id": "2bf7wesb50q",
+  "text": "la monnaie",
+  "say": "la monnaie"
+ },
+ {
+  "lang": "fr",
+  "id": "1mgwrvba9mm",
+  "text": "J'attends le bus.",
+  "say": "J'attends le bus."
+ },
+ {
+  "lang": "fr",
+  "id": "1syi8zvpmyo",
+  "text": "Il attend dans la file.",
+  "say": "Il attend dans la file."
+ },
+ {
+  "lang": "fr",
+  "id": "1a62yezsn8z",
+  "text": "Vous vendez du pain ?",
+  "say": "Vous vendez du pain ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1f846u23u7n",
+  "text": "Tu entends la musique ?",
+  "say": "Tu entends la musique ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1ucwrlvjo4y",
+  "text": "Nous descendons au prochain arrêt.",
+  "say": "Nous descendons au prochain arrêt."
+ },
+ {
+  "lang": "fr",
+  "id": "1zgtoqvoxg3",
+  "text": "Ils perdent toujours leurs clés.",
+  "say": "Ils perdent toujours leurs clés."
+ },
+ {
+  "lang": "fr",
+  "id": "kq6642cpdk",
+  "text": "Nous attendons le tram.",
+  "say": "Nous attendons le tram."
+ },
+ {
+  "lang": "fr",
+  "id": "fggnjea9br",
+  "text": "Elle vend son vélo.",
+  "say": "Elle vend son vélo."
+ },
+ {
+  "lang": "fr",
+  "id": "cjznwhz6sq",
+  "text": "Il attend le bus.",
+  "say": "Il attend le bus."
+ },
+ {
+  "lang": "fr",
+  "id": "1827f9u49qr",
+  "text": "Vous descendez ici ?",
+  "say": "Vous descendez ici ?"
+ },
+ {
+  "lang": "fr",
+  "id": "rnfh21oeli",
+  "text": "J'ai perdu mes clés.",
+  "say": "J'ai perdu mes clés."
+ },
+ {
+  "lang": "fr",
+  "id": "vfim1lrml7",
+  "text": "Samedi matin, Lucas fait les courses à Liège. À la boulangerie, il attend dans la file. Il entend une dame qui parle portugais. La vendeuse lui rend la monnaie. Ensuite, Lucas attend le bus pendant vingt minutes. Il descend à la gare.",
+  "say": "Samedi matin, Lucas fait les courses à Liège. À la boulangerie, il attend dans la file. Il entend une dame qui parle portugais. La vendeuse lui rend la monnaie. Ensuite, Lucas attend le bus pendant vingt minutes. Il descend à la gare."
+ },
+ {
+  "lang": "fr",
+  "id": "9pqli5bvvz",
+  "text": "Nous attendons dans la file.",
+  "say": "Nous attendons dans la file."
+ },
+ {
+  "lang": "fr",
+  "id": "7ywhb51378",
+  "text": "Ce magasin vend du pain.",
+  "say": "Ce magasin vend du pain."
+ },
+ {
+  "lang": "fr",
+  "id": "1ftm7bg3gor",
+  "text": "Vous vendez des timbres ?",
+  "say": "Vous vendez des timbres ?"
+ },
+ {
+  "lang": "fr",
+  "id": "v95e3czi63",
+  "text": "Tu entends ?",
+  "say": "Tu entends ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1orio476knc",
+  "text": "Je descends ici.",
+  "say": "Je descends ici."
+ },
+ {
+  "lang": "fr",
+  "id": "ush7teqi6o",
+  "text": "J' attends le tram.",
+  "say": "J' attends le tram."
+ },
+ {
+  "lang": "fr",
+  "id": "zlbu3ldzd5",
+  "text": "Tu vends ton vélo ?",
+  "say": "Tu vends ton vélo ?"
+ },
+ {
+  "lang": "fr",
+  "id": "pfrgogt2ba",
+  "text": "Elle attend dans la file.",
+  "say": "Elle attend dans la file."
+ },
+ {
+  "lang": "fr",
+  "id": "19l8v91xt06",
+  "text": "Nous attendons le bus.",
+  "say": "Nous attendons le bus."
+ },
+ {
+  "lang": "fr",
+  "id": "1bseltwz3st",
+  "text": "Ils répondent au téléphone.",
+  "say": "Ils répondent au téléphone."
+ },
+ {
+  "lang": "fr",
+  "id": "8qi7wvzsht",
+  "text": "Elle attend.",
+  "say": "Elle attend."
+ },
+ {
+  "lang": "fr",
+  "id": "10vlwa9qjd9",
+  "text": "Elles attendent.",
+  "say": "Elles attendent."
+ },
+ {
+  "lang": "fr",
+  "id": "se5egalhf5",
+  "text": "J'attends le train.",
+  "say": "J'attends le train."
+ },
+ {
+  "lang": "fr",
+  "id": "9pk8ahmj9m",
+  "text": "Nous prenons le bus.",
+  "say": "Nous prenons le bus."
+ },
+ {
+  "lang": "fr",
+  "id": "pzpx3b0qiu",
+  "text": "Nous attendons Marie.",
+  "say": "Nous attendons Marie."
+ },
+ {
+  "lang": "fr",
+  "id": "cd9zvt6a9j",
+  "text": "Je n'entends pas.",
+  "say": "Je n'entends pas."
+ },
+ {
+  "lang": "fr",
+  "id": "2alganpu5im",
+  "text": "Je descends du tram.",
+  "say": "Je descends du tram."
+ },
+ {
+  "lang": "fr",
+  "id": "ncicstayx",
+  "text": "Ils attendent le bus.",
+  "say": "Ils attendent le bus."
+ },
+ {
+  "lang": "fr",
+  "id": "1v2yy8u165v",
+  "text": "On attend ici ?",
+  "say": "On attend ici ?"
+ },
+ {
+  "lang": "fr",
+  "id": "a7lp89vk0a",
+  "text": "Il vend des fruits.",
+  "say": "Il vend des fruits."
+ },
+ {
+  "lang": "fr",
+  "id": "1okdjwpxrmo",
+  "text": "Ils vendent des fruits.",
+  "say": "Ils vendent des fruits."
+ },
+ {
+  "lang": "fr",
+  "id": "217jg5r70dd",
+  "text": "Je perds toujours mes clés.",
+  "say": "Je perds toujours mes clés."
+ },
+ {
+  "lang": "fr",
+  "id": "1nssah1blg9",
+  "text": "Elle répond à la question.",
+  "say": "Elle répond à la question."
+ },
+ {
+  "lang": "fr",
+  "id": "9lx7x7wr1m",
+  "text": "J'ai attendu vingt minutes.",
+  "say": "J'ai attendu vingt minutes."
+ },
+ {
+  "lang": "fr",
+  "id": "9b73j2tj8b",
+  "text": "Elle est descendue à la gare.",
+  "say": "Elle est descendue à la gare."
+ },
+ {
+  "lang": "fr",
+  "id": "1nl5sdnkxq3",
+  "text": "dormir",
+  "say": "dormir"
+ },
+ {
+  "lang": "fr",
+  "id": "1tjbtvdhg6l",
+  "text": "la nuit",
+  "say": "la nuit"
+ },
+ {
+  "lang": "fr",
+  "id": "elpdzz47s7",
+  "text": "le jour",
+  "say": "le jour"
+ },
+ {
+  "lang": "fr",
+  "id": "2hiri0yhpj",
+  "text": "arriver",
+  "say": "arriver"
+ },
+ {
+  "lang": "fr",
+  "id": "1rsmlo522cp",
+  "text": "la soirée",
+  "say": "la soirée"
+ },
+ {
+  "lang": "fr",
+  "id": "56xtuh86o8",
+  "text": "le cinéma",
+  "say": "le cinéma"
+ },
+ {
+  "lang": "fr",
+  "id": "17gpnkjgetm",
+  "text": "la poubelle",
+  "say": "la poubelle"
+ },
+ {
+  "lang": "fr",
+  "id": "2xcyeyc5is",
+  "text": "Je pars à huit heures.",
+  "say": "Je pars à huit heures."
+ },
+ {
+  "lang": "fr",
+  "id": "1lwjg9g1yvq",
+  "text": "Tu sors ce soir ?",
+  "say": "Tu sors ce soir ?"
+ },
+ {
+  "lang": "fr",
+  "id": "c3zj52u7y4",
+  "text": "Le samedi, il dort tard.",
+  "say": "Le samedi, il dort tard."
+ },
+ {
+  "lang": "fr",
+  "id": "27z4a5xph83",
+  "text": "Nous partons en vacances demain.",
+  "say": "Nous partons en vacances demain."
+ },
+ {
+  "lang": "fr",
+  "id": "15uzj33rev1",
+  "text": "Vous sortez la poubelle ?",
+  "say": "Vous sortez la poubelle ?"
+ },
+ {
+  "lang": "fr",
+  "id": "lesqoggmcu",
+  "text": "Les enfants dorment.",
+  "say": "Les enfants dorment."
+ },
+ {
+  "lang": "fr",
+  "id": "13s96h2jb9w",
+  "text": "Elles sortent avec des amis.",
+  "say": "Elles sortent avec des amis."
+ },
+ {
+  "lang": "fr",
+  "id": "2k00wbhkly",
+  "text": "Le train part à six heures.",
+  "say": "Le train part à six heures."
+ },
+ {
+  "lang": "fr",
+  "id": "1jwk8ko576c",
+  "text": "Je dors bien.",
+  "say": "Je dors bien."
+ },
+ {
+  "lang": "fr",
+  "id": "1u41g3wevwz",
+  "text": "Nous partons demain matin.",
+  "say": "Nous partons demain matin."
+ },
+ {
+  "lang": "fr",
+  "id": "14gf0ru6clh",
+  "text": "Elle est sortie avec des amis.",
+  "say": "Elle est sortie avec des amis."
+ },
+ {
+  "lang": "fr",
+  "id": "2f6yqqpcmxv",
+  "text": "Le vendredi soir, Ana et Bram sortent souvent à Gand. Ils vont au cinéma ou ils prennent un verre avec des amis. Ils partent de la maison vers huit heures. Ils rentrent tard, vers une heure du matin. Le samedi, ils dorment jusqu'à dix heures. Le dimanche soir, Bram sort la poubelle.",
+  "say": "Le vendredi soir, Ana et Bram sortent souvent à Gand. Ils vont au cinéma ou ils prennent un verre avec des amis. Ils partent de la maison vers huit heures. Ils rentrent tard, vers une heure du matin. Le samedi, ils dorment jusqu'à dix heures. Le dimanche soir, Bram sort la poubelle."
+ },
+ {
+  "lang": "fr",
+  "id": "wyk1aow03",
+  "text": "Il sort la poubelle.",
+  "say": "Il sort la poubelle."
+ },
+ {
+  "lang": "fr",
+  "id": "1ytf4iyrkwo",
+  "text": "Le samedi, je dors tard.",
+  "say": "Le samedi, je dors tard."
+ },
+ {
+  "lang": "fr",
+  "id": "1yq67e7u7cy",
+  "text": "Il dort beaucoup.",
+  "say": "Il dort beaucoup."
+ },
+ {
+  "lang": "fr",
+  "id": "18tgunay56g",
+  "text": "Nous partons demain.",
+  "say": "Nous partons demain."
+ },
+ {
+  "lang": "fr",
+  "id": "21vkmuyghik",
+  "text": "Vous sortez samedi ?",
+  "say": "Vous sortez samedi ?"
+ },
+ {
+  "lang": "fr",
+  "id": "2elmtejsop9",
+  "text": "Ils dorment chez nous.",
+  "say": "Ils dorment chez nous."
+ },
+ {
+  "lang": "fr",
+  "id": "485qj7avl3",
+  "text": "Je suis parti tôt.",
+  "say": "Je suis parti tôt."
+ },
+ {
+  "lang": "fr",
+  "id": "1bxsswueugp",
+  "text": "Elle est sortie hier soir.",
+  "say": "Elle est sortie hier soir."
+ },
+ {
+  "lang": "fr",
+  "id": "18aratso31k",
+  "text": "Nous avons dormi dix heures.",
+  "say": "Nous avons dormi dix heures."
+ },
+ {
+  "lang": "fr",
+  "id": "4wlwkk8vqu",
+  "text": "Elle est partie à six heures.",
+  "say": "Elle est partie à six heures."
+ },
+ {
+  "lang": "fr",
+  "id": "1ru6krs6r2u",
+  "text": "J'ai sorti la poubelle.",
+  "say": "J'ai sorti la poubelle."
+ },
+ {
+  "lang": "fr",
+  "id": "mar015m7yq",
+  "text": "Je suis sorti avec des amis.",
+  "say": "Je suis sorti avec des amis."
+ },
+ {
+  "lang": "fr",
+  "id": "1k93tlp4nq8",
+  "text": "Je pars du bureau à cinq heures.",
+  "say": "Je pars du bureau à cinq heures."
+ },
+ {
+  "lang": "fr",
+  "id": "dquiwb9tqv",
+  "text": "Nous partons à la mer.",
+  "say": "Nous partons à la mer."
+ },
+ {
+  "lang": "fr",
+  "id": "spf09w37l9",
+  "text": "Nous partons en vacances.",
+  "say": "Nous partons en vacances."
+ },
+ {
+  "lang": "fr",
+  "id": "1i68sfwvdub",
+  "text": "Nous sortons ce soir.",
+  "say": "Nous sortons ce soir."
+ },
+ {
+  "lang": "fr",
+  "id": "24m8shfzwhf",
+  "text": "Ils sont partis hier.",
+  "say": "Ils sont partis hier."
+ },
+ {
+  "lang": "fr",
+  "id": "1h0iqechgsa",
+  "text": "Je pars demain.",
+  "say": "Je pars demain."
+ },
+ {
+  "lang": "fr",
+  "id": "1ad236vb46e",
+  "text": "Elle sort ce soir.",
+  "say": "Elle sort ce soir."
+ },
+ {
+  "lang": "fr",
+  "id": "2dlfruqybe7",
+  "text": "Vous partez quand ?",
+  "say": "Vous partez quand ?"
+ },
+ {
+  "lang": "fr",
+  "id": "hoi1cs2l7p",
+  "text": "Ils dorment chez des amis.",
+  "say": "Ils dorment chez des amis."
+ },
+ {
+  "lang": "fr",
+  "id": "2aovl5teula",
+  "text": "Nous sommes sortis samedi.",
+  "say": "Nous sommes sortis samedi."
+ },
+ {
+  "lang": "fr",
+  "id": "bx9yhs78rw",
+  "text": "J'ai bien dormi.",
+  "say": "J'ai bien dormi."
+ },
+ {
+  "lang": "fr",
+  "id": "29h5ceacvph",
+  "text": "Tu sors le chien ?",
+  "say": "Tu sors le chien ?"
+ },
+ {
+  "lang": "fr",
+  "id": "56cmpy36u6",
+  "text": "regarder",
+  "say": "regarder"
+ },
+ {
+  "lang": "fr",
+  "id": "1qbbicx7bkb",
+  "text": "revoir",
+  "say": "revoir"
+ },
+ {
+  "lang": "fr",
+  "id": "5nhbqqzni3",
+  "text": "rencontrer",
+  "say": "rencontrer"
+ },
+ {
+  "lang": "fr",
+  "id": "vz6yy3rfzu",
+  "text": "la télé",
+  "say": "la télé"
+ },
+ {
+  "lang": "fr",
+  "id": "1dbh2rbpefg",
+  "text": "le film",
+  "say": "le film"
+ },
+ {
+  "lang": "fr",
+  "id": "2cdelt8ca9f",
+  "text": "la photo",
+  "say": "la photo"
+ },
+ {
+  "lang": "fr",
+  "id": "24vh085azxb",
+  "text": "Je vois mes amis ce soir.",
+  "say": "Je vois mes amis ce soir."
+ },
+ {
+  "lang": "fr",
+  "id": "115octr6r59",
+  "text": "Tu vois le bus ?",
+  "say": "Tu vois le bus ?"
+ },
+ {
+  "lang": "fr",
+  "id": "29s3i2pwm3n",
+  "text": "On se voit demain ?",
+  "say": "On se voit demain ?"
+ },
+ {
+  "lang": "fr",
+  "id": "sq0jaqv689",
+  "text": "Nous voyons un film ce soir.",
+  "say": "Nous voyons un film ce soir."
+ },
+ {
+  "lang": "fr",
+  "id": "rt2upfdqz7",
+  "text": "Vous voyez la gare ?",
+  "say": "Vous voyez la gare ?"
+ },
+ {
+  "lang": "fr",
+  "id": "cu6m90d5wi",
+  "text": "Ils regardent la télé.",
+  "say": "Ils regardent la télé."
+ },
+ {
+  "lang": "fr",
+  "id": "1h0ntt9v1fy",
+  "text": "J'ai vu Marc hier.",
+  "say": "J'ai vu Marc hier."
+ },
+ {
+  "lang": "fr",
+  "id": "1f5mg5gc4m8",
+  "text": "Elles voient leurs amis samedi.",
+  "say": "Elles voient leurs amis samedi."
+ },
+ {
+  "lang": "fr",
+  "id": "20wz9vgotrl",
+  "text": "Nous voyons Léa ce soir.",
+  "say": "Nous voyons Léa ce soir."
+ },
+ {
+  "lang": "fr",
+  "id": "sjrkpd4oj7",
+  "text": "Ils voient la mer.",
+  "say": "Ils voient la mer."
+ },
+ {
+  "lang": "fr",
+  "id": "dlvyd2q2cz",
+  "text": "Tu as vu le film ?",
+  "say": "Tu as vu le film ?"
+ },
+ {
+  "lang": "fr",
+  "id": "27mjrvw9b6u",
+  "text": "Sara habite à Bruxelles depuis un an. Ce soir, elle voit ses amis Tom et Lien. Ils voient un film au cinéma, place De Brouckère. Après, ils prennent une bière dans un café. Tom montre des photos de ses vacances. À minuit, Sara dit : Au revoir ! On se voit samedi ?",
+  "say": "Sara habite à Bruxelles depuis un an. Ce soir, elle voit ses amis Tom et Lien. Ils voient un film au cinéma, place De Brouckère. Après, ils prennent une bière dans un café. Tom montre des photos de ses vacances. À minuit, Sara dit : Au revoir ! On se voit samedi ?"
+ },
+ {
+  "lang": "fr",
+  "id": "i0ybwg9c36",
+  "text": "Je vois la gare.",
+  "say": "Je vois la gare."
+ },
+ {
+  "lang": "fr",
+  "id": "hm0ro0gygm",
+  "text": "Tu vois Marc ce soir ?",
+  "say": "Tu vois Marc ce soir ?"
+ },
+ {
+  "lang": "fr",
+  "id": "s1bj4m728",
+  "text": "On se voit à huit heures.",
+  "say": "On se voit à huit heures."
+ },
+ {
+  "lang": "fr",
+  "id": "2bsq7wukhtl",
+  "text": "Ah, je vois !",
+  "say": "Ah, je vois !"
+ },
+ {
+  "lang": "fr",
+  "id": "2100ey1gzdx",
+  "text": "Je vois la mer.",
+  "say": "Je vois la mer."
+ },
+ {
+  "lang": "fr",
+  "id": "k1c4blx4dk",
+  "text": "Elle voit ses amis.",
+  "say": "Elle voit ses amis."
+ },
+ {
+  "lang": "fr",
+  "id": "wfxf88cj51",
+  "text": "Nous voyons un film.",
+  "say": "Nous voyons un film."
+ },
+ {
+  "lang": "fr",
+  "id": "4bhrot5ane",
+  "text": "Ils voient leurs amis.",
+  "say": "Ils voient leurs amis."
+ },
+ {
+  "lang": "fr",
+  "id": "a0075cusy7",
+  "text": "Je regarde la télé.",
+  "say": "Je regarde la télé."
+ },
+ {
+  "lang": "fr",
+  "id": "ctu811avf4",
+  "text": "Regarde ! Tu vois le chat ?",
+  "say": "Regarde ! Tu vois le chat ?"
+ },
+ {
+  "lang": "fr",
+  "id": "12miq6913ek",
+  "text": "Je revois Léa samedi.",
+  "say": "Je revois Léa samedi."
+ },
+ {
+  "lang": "fr",
+  "id": "14hm3cfh08j",
+  "text": "Au revoir, à demain !",
+  "say": "Au revoir, à demain !"
+ },
+ {
+  "lang": "fr",
+  "id": "12hzkkfr0oz",
+  "text": "Ah, je vois.",
+  "say": "Ah, je vois."
+ },
+ {
+  "lang": "fr",
+  "id": "cja4sz6cst",
+  "text": "On se voit samedi ?",
+  "say": "On se voit samedi ?"
+ },
+ {
+  "lang": "fr",
+  "id": "15i0np0l51p",
+  "text": "Le soir, nous regardons la télé.",
+  "say": "Le soir, nous regardons la télé."
+ },
+ {
+  "lang": "fr",
+  "id": "1fad0kr05ms",
+  "text": "Nous voyons Marc demain.",
+  "say": "Nous voyons Marc demain."
+ },
+ {
+  "lang": "fr",
+  "id": "1mbmxuocjmf",
+  "text": "Vous voyez ?",
+  "say": "Vous voyez ?"
+ },
+ {
+  "lang": "fr",
+  "id": "xnw12hvfq5",
+  "text": "Vous avez vu le film ?",
+  "say": "Vous avez vu le film ?"
+ },
+ {
+  "lang": "fr",
+  "id": "2fbqk3l2w19",
+  "text": "Ils regardent le match.",
+  "say": "Ils regardent le match."
+ },
+ {
+  "lang": "fr",
+  "id": "v7jnww9ird",
+  "text": "relire",
+  "say": "relire"
+ },
+ {
+  "lang": "fr",
+  "id": "188u83obbdp",
+  "text": "le roman",
+  "say": "le roman"
+ },
+ {
+  "lang": "fr",
+  "id": "pwcqyjgc6o",
+  "text": "l'article",
+  "say": "l'article"
+ },
+ {
+  "lang": "fr",
+  "id": "bdr7qd5nxk",
+  "text": "la page",
+  "say": "la page"
+ },
+ {
+  "lang": "fr",
+  "id": "2epqvkwws22",
+  "text": "la bibliothèque",
+  "say": "la bibliothèque"
+ },
+ {
+  "lang": "fr",
+  "id": "qt5izu0cv2",
+  "text": "à voix haute",
+  "say": "à voix haute"
+ },
+ {
+  "lang": "fr",
+  "id": "1733u7nnbov",
+  "text": "à voix basse",
+  "say": "à voix basse"
+ },
+ {
+  "lang": "fr",
+  "id": "24g1pvqmqpi",
+  "text": "Je lis un roman.",
+  "say": "Je lis un roman."
+ },
+ {
+  "lang": "fr",
+  "id": "wguhta669x",
+  "text": "Tu lis le journal ?",
+  "say": "Tu lis le journal ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1ye8h7jusox",
+  "text": "Il lit un article sur Bruxelles.",
+  "say": "Il lit un article sur Bruxelles."
+ },
+ {
+  "lang": "fr",
+  "id": "1l14m2ransu",
+  "text": "Nous lisons à la bibliothèque.",
+  "say": "Nous lisons à la bibliothèque."
+ },
+ {
+  "lang": "fr",
+  "id": "1ffbjm0qw0n",
+  "text": "Vous lisez à voix haute ?",
+  "say": "Vous lisez à voix haute ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1tiuhvznmtq",
+  "text": "Elles lisent les infos sur leur GSM.",
+  "say": "Elles lisent les infos sur leur GSM."
+ },
+ {
+  "lang": "fr",
+  "id": "14up9o61fz8",
+  "text": "J'ai lu la page dix.",
+  "say": "J'ai lu la page dix."
+ },
+ {
+  "lang": "fr",
+  "id": "r6kq2sjcaj",
+  "text": "Les enfants lisent un livre.",
+  "say": "Les enfants lisent un livre."
+ },
+ {
+  "lang": "fr",
+  "id": "lyms9qsyw2",
+  "text": "Vous lisez le journal ?",
+  "say": "Vous lisez le journal ?"
+ },
+ {
+  "lang": "fr",
+  "id": "16a9z0407z7",
+  "text": "Il lit un roman.",
+  "say": "Il lit un roman."
+ },
+ {
+  "lang": "fr",
+  "id": "7t7urvhoi1",
+  "text": "J'ai lu l'article.",
+  "say": "J'ai lu l'article."
+ },
+ {
+  "lang": "fr",
+  "id": "iv0iamw3d5",
+  "text": "Chaque matin, Pedro lit les infos sur son GSM dans le train pour Charleroi. Le samedi, il va à la bibliothèque avec sa fille Lara. Lara a sept ans et elle lit très bien. Elle lit à voix haute pour son papa. Pedro lit un roman belge en français. C'est difficile, alors il relit souvent les pages.",
+  "say": "Chaque matin, Pedro lit les infos sur son GSM dans le train pour Charleroi. Le samedi, il va à la bibliothèque avec sa fille Lara. Lara a sept ans et elle lit très bien. Elle lit à voix haute pour son papa. Pedro lit un roman belge en français. C'est difficile, alors il relit souvent les pages."
+ },
+ {
+  "lang": "fr",
+  "id": "1qgudnprykg",
+  "text": "Je lis un livre.",
+  "say": "Je lis un livre."
+ },
+ {
+  "lang": "fr",
+  "id": "287b80q423j",
+  "text": "Il lit le journal le matin.",
+  "say": "Il lit le journal le matin."
+ },
+ {
+  "lang": "fr",
+  "id": "1qk8dp65dso",
+  "text": "Tu lis beaucoup ?",
+  "say": "Tu lis beaucoup ?"
+ },
+ {
+  "lang": "fr",
+  "id": "185wj5g40my",
+  "text": "Je lis les infos sur mon GSM.",
+  "say": "Je lis les infos sur mon GSM."
+ },
+ {
+  "lang": "fr",
+  "id": "1ts1b4d4tjf",
+  "text": "Je relis la lettre.",
+  "say": "Je relis la lettre."
+ },
+ {
+  "lang": "fr",
+  "id": "1qvkpwpy01v",
+  "text": "Elle lit un article.",
+  "say": "Elle lit un article."
+ },
+ {
+  "lang": "fr",
+  "id": "xucf79ywf4",
+  "text": "Nous lisons le journal.",
+  "say": "Nous lisons le journal."
+ },
+ {
+  "lang": "fr",
+  "id": "c1glngrlef",
+  "text": "Vous lisez le français ?",
+  "say": "Vous lisez le français ?"
+ },
+ {
+  "lang": "fr",
+  "id": "g9rca5z4wk",
+  "text": "Ils lisent à la bibliothèque.",
+  "say": "Ils lisent à la bibliothèque."
+ },
+ {
+  "lang": "fr",
+  "id": "1airlwb3v5n",
+  "text": "Vous dites bonjour.",
+  "say": "Vous dites bonjour."
+ },
+ {
+  "lang": "fr",
+  "id": "4usszvhvb3",
+  "text": "Il lit le soir.",
+  "say": "Il lit le soir."
+ },
+ {
+  "lang": "fr",
+  "id": "21qm5rcmokw",
+  "text": "J'ai lu ce livre.",
+  "say": "J'ai lu ce livre."
+ },
+ {
+  "lang": "fr",
+  "id": "4ni380ito",
+  "text": "Tu as lu l'article ?",
+  "say": "Tu as lu l'article ?"
+ },
+ {
+  "lang": "fr",
+  "id": "wswby2afv3",
+  "text": "Je relis la page.",
+  "say": "Je relis la page."
+ },
+ {
+  "lang": "fr",
+  "id": "1nq603krf7f",
+  "text": "Je lis à voix haute.",
+  "say": "Je lis à voix haute."
+ },
+ {
+  "lang": "fr",
+  "id": "hzjpfln3qc",
+  "text": "Vous lisez beaucoup ?",
+  "say": "Vous lisez beaucoup ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1zabnk7ypuq",
+  "text": "Elle a lu le livre en deux jours.",
+  "say": "Elle a lu le livre en deux jours."
+ },
+ {
+  "lang": "fr",
+  "id": "1fp4qoy49o",
+  "text": "Il relit son mail.",
+  "say": "Il relit son mail."
+ },
+ {
+  "lang": "fr",
+  "id": "20jkj6hr2af",
+  "text": "décrire",
+  "say": "décrire"
+ },
+ {
+  "lang": "fr",
+  "id": "wx87pi19rg",
+  "text": "la lettre",
+  "say": "la lettre"
+ },
+ {
+  "lang": "fr",
+  "id": "ihfv2lgx4d",
+  "text": "le message",
+  "say": "le message"
+ },
+ {
+  "lang": "fr",
+  "id": "2150fxiuqah",
+  "text": "le bic",
+  "say": "le bic"
+ },
+ {
+  "lang": "fr",
+  "id": "100x4wnixlw",
+  "text": "la question",
+  "say": "la question"
+ },
+ {
+  "lang": "fr",
+  "id": "13eg0dzcbzo",
+  "text": "la réponse",
+  "say": "la réponse"
+ },
+ {
+  "lang": "fr",
+  "id": "1x6tikvnibw",
+  "text": "J'écris un message à Paul.",
+  "say": "J'écris un message à Paul."
+ },
+ {
+  "lang": "fr",
+  "id": "cg4o0gl42f",
+  "text": "Tu écris en français ?",
+  "say": "Tu écris en français ?"
+ },
+ {
+  "lang": "fr",
+  "id": "rjlzqfcdhe",
+  "text": "Elle écrit une lettre à sa grand-mère.",
+  "say": "Elle écrit une lettre à sa grand-mère."
+ },
+ {
+  "lang": "fr",
+  "id": "ouk27vdjr6",
+  "text": "Nous écrivons la réponse ensemble.",
+  "say": "Nous écrivons la réponse ensemble."
+ },
+ {
+  "lang": "fr",
+  "id": "29d1cm0nkcv",
+  "text": "Vous écrivez votre adresse ici.",
+  "say": "Vous écrivez votre adresse ici."
+ },
+ {
+  "lang": "fr",
+  "id": "2a2w36r4mg5",
+  "text": "Ils écrivent beaucoup de mails.",
+  "say": "Ils écrivent beaucoup de mails."
+ },
+ {
+  "lang": "fr",
+  "id": "23b688f3imb",
+  "text": "J'écris à mon frère.",
+  "say": "J'écris à mon frère."
+ },
+ {
+  "lang": "fr",
+  "id": "ye43xa7s92",
+  "text": "Nous écrivons en français.",
+  "say": "Nous écrivons en français."
+ },
+ {
+  "lang": "fr",
+  "id": "17vp3emuqu3",
+  "text": "Nous écrivons une lettre.",
+  "say": "Nous écrivons une lettre."
+ },
+ {
+  "lang": "fr",
+  "id": "1bvey64947i",
+  "text": "Il écrit un message.",
+  "say": "Il écrit un message."
+ },
+ {
+  "lang": "fr",
+  "id": "23n3z99p2un",
+  "text": "Tu as écrit à Paul ?",
+  "say": "Tu as écrit à Paul ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1xar6al5plr",
+  "text": "Mariana habite à Mons depuis deux mois. Ce matin, elle remplit un formulaire à la commune. Elle écrit son nom et son adresse avec un bic. Ensuite, elle écrit un mail à son propriétaire : le chauffage ne marche pas. Le soir, elle écrit une longue lettre à sa grand-mère au Portugal. Elle décrit sa nouvelle ville.",
+  "say": "Mariana habite à Mons depuis deux mois. Ce matin, elle remplit un formulaire à la commune. Elle écrit son nom et son adresse avec un bic. Ensuite, elle écrit un mail à son propriétaire : le chauffage ne marche pas. Le soir, elle écrit une longue lettre à sa grand-mère au Portugal. Elle décrit sa nouvelle ville."
+ },
+ {
+  "lang": "fr",
+  "id": "z7strc53vs",
+  "text": "Elle écrit une lettre.",
+  "say": "Elle écrit une lettre."
+ },
+ {
+  "lang": "fr",
+  "id": "1fn2uw3rwns",
+  "text": "Écrivez votre nom ici, s'il vous plaît.",
+  "say": "Écrivez votre nom ici, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "1zerp4upzro",
+  "text": "Il décrit son appartement.",
+  "say": "Il décrit son appartement."
+ },
+ {
+  "lang": "fr",
+  "id": "1n3jm5ihk0e",
+  "text": "J' écris un message.",
+  "say": "J' écris un message."
+ },
+ {
+  "lang": "fr",
+  "id": "nclrt5ozb0",
+  "text": "Tu écris à ta mère ?",
+  "say": "Tu écris à ta mère ?"
+ },
+ {
+  "lang": "fr",
+  "id": "5hi6et1mww",
+  "text": "Il écrit une lettre.",
+  "say": "Il écrit une lettre."
+ },
+ {
+  "lang": "fr",
+  "id": "lzep2hxrks",
+  "text": "Vous écrivez votre nom.",
+  "say": "Vous écrivez votre nom."
+ },
+ {
+  "lang": "fr",
+  "id": "aepvmvzj3o",
+  "text": "Elles écrivent des cartes postales.",
+  "say": "Elles écrivent des cartes postales."
+ },
+ {
+  "lang": "fr",
+  "id": "1psg195817p",
+  "text": "J' écris à mon frère.",
+  "say": "J' écris à mon frère."
+ },
+ {
+  "lang": "fr",
+  "id": "rklqp2oplu",
+  "text": "Nous écrivons au propriétaire.",
+  "say": "Nous écrivons au propriétaire."
+ },
+ {
+  "lang": "fr",
+  "id": "4s37pudfdm",
+  "text": "J'écris un mail.",
+  "say": "J'écris un mail."
+ },
+ {
+  "lang": "fr",
+  "id": "sgmg0bg6iw",
+  "text": "Nous écrivons.",
+  "say": "Nous écrivons."
+ },
+ {
+  "lang": "fr",
+  "id": "tggfymksje",
+  "text": "J'ai écrit à Paul.",
+  "say": "J'ai écrit à Paul."
+ },
+ {
+  "lang": "fr",
+  "id": "1jaxq1tjc8k",
+  "text": "Elle décrit son nouveau travail.",
+  "say": "Elle décrit son nouveau travail."
+ },
+ {
+  "lang": "fr",
+  "id": "ib957xevhb",
+  "text": "Nous décrivons la maison.",
+  "say": "Nous décrivons la maison."
+ },
+ {
+  "lang": "fr",
+  "id": "1gn2wr7fa4",
+  "text": "J'écris à ma mère.",
+  "say": "J'écris à ma mère."
+ },
+ {
+  "lang": "fr",
+  "id": "1oi47kwznct",
+  "text": "Tu as un bic ?",
+  "say": "Tu as un bic ?"
+ },
+ {
+  "lang": "fr",
+  "id": "2a73x4frwof",
+  "text": "Il décrit la ville.",
+  "say": "Il décrit la ville."
+ },
+ {
+  "lang": "fr",
+  "id": "dx3qk5wil2",
+  "text": "J'écris un message.",
+  "say": "J'écris un message."
+ },
+ {
+  "lang": "fr",
+  "id": "oy8hynek7p",
+  "text": "Vous écrivez en français ?",
+  "say": "Vous écrivez en français ?"
+ },
+ {
+  "lang": "fr",
+  "id": "u2f2mejeq5",
+  "text": "Elle écrit à son propriétaire.",
+  "say": "Elle écrit à son propriétaire."
+ },
+ {
+  "lang": "fr",
+  "id": "3xcy959o31",
+  "text": "J'ai écrit un mail au bureau.",
+  "say": "J'ai écrit un mail au bureau."
+ },
+ {
+  "lang": "fr",
   "id": "nvuq6mjwh6",
   "text": "Après les vacances, je suis reposé.",
   "say": "Après les vacances, je suis reposé."
@@ -5998,12 +9886,6 @@
   "id": "249pnet97ow",
   "text": "Elle enseigne les maths dans une école.",
   "say": "Elle enseigne les maths dans une école."
- },
- {
-  "lang": "fr",
-  "id": "1i68sfwvdub",
-  "text": "Nous sortons ce soir.",
-  "say": "Nous sortons ce soir."
  },
  {
   "lang": "fr",
@@ -6172,12 +10054,6 @@
   "id": "25dx6496oew",
   "text": "Ces chaussures sont trop petites.",
   "say": "Ces chaussures sont trop petites."
- },
- {
-  "lang": "fr",
-  "id": "1mmbilbxerf",
-  "text": "Je viens de Porto.",
-  "say": "Je viens de Porto."
  },
  {
   "lang": "fr",
@@ -6382,6 +10258,606 @@
   "id": "1ectu5sofmh",
   "text": "Tu vois Marie ? Oui, je la vois.",
   "say": "Tu vois Marie ? Oui, je la vois."
+ },
+ {
+  "lang": "fr",
+  "id": "hz2iyi2j89",
+  "text": "Bonjour, je suis votre nouvelle voisine.",
+  "say": "Bonjour, je suis votre nouvelle voisine."
+ },
+ {
+  "lang": "fr",
+  "id": "1hbbk9eolsc",
+  "text": "Au revoir, madame, et merci !",
+  "say": "Au revoir, madame, et merci !"
+ },
+ {
+  "lang": "fr",
+  "id": "29mf6zi9aco",
+  "text": "Enchanté, moi, c'est Paul.",
+  "say": "Enchanté, moi, c'est Paul."
+ },
+ {
+  "lang": "fr",
+  "id": "oihdkl3g47",
+  "text": "Je vais au marché, à tantôt !",
+  "say": "Je vais au marché, à tantôt !"
+ },
+ {
+  "lang": "fr",
+  "id": "8bds8t8jma",
+  "text": "Merci pour la soirée, à bientôt !",
+  "say": "Merci pour la soirée, à bientôt !"
+ },
+ {
+  "lang": "fr",
+  "id": "2aci5txi4zq",
+  "text": "Merci pour le café !",
+  "say": "Merci pour le café !"
+ },
+ {
+  "lang": "fr",
+  "id": "9jlhxlfrcl",
+  "text": "Tu as faim, Léa ?",
+  "say": "Tu as faim, Léa ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1ar12x5d5bv",
+  "text": "Vous avez faim, monsieur ?",
+  "say": "Vous avez faim, monsieur ?"
+ },
+ {
+  "lang": "fr",
+  "id": "201ymiqa5va",
+  "text": "C'est ton vélo ?",
+  "say": "C'est ton vélo ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1xq7ksgdkhq",
+  "text": "C'est votre vélo, madame ?",
+  "say": "C'est votre vélo, madame ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1bqosu00z7y",
+  "text": "Passe-moi le sel, s'il te plaît.",
+  "say": "Passe-moi le sel, s'il te plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "bavzl6mte3",
+  "text": "Excuse-moi, je suis en retard.",
+  "say": "Excuse-moi, je suis en retard."
+ },
+ {
+  "lang": "fr",
+  "id": "gcjesbws64",
+  "text": "Excusez-moi, où est la gare ?",
+  "say": "Excusez-moi, où est la gare ?"
+ },
+ {
+  "lang": "fr",
+  "id": "bot12s2lry",
+  "text": "Vous pouvez m'aider, s'il vous plaît ?",
+  "say": "Vous pouvez m'aider, s'il vous plaît ?"
+ },
+ {
+  "lang": "fr",
+  "id": "2lykyb0aa7",
+  "text": "Je tutoie mes collègues.",
+  "say": "Je tutoie mes collègues."
+ },
+ {
+  "lang": "fr",
+  "id": "di958x5rrt",
+  "text": "Je vouvoie mon médecin.",
+  "say": "Je vouvoie mon médecin."
+ },
+ {
+  "lang": "fr",
+  "id": "1368v55auw5",
+  "text": "Mon prénom, c'est Ana, avec un seul n.",
+  "say": "Mon prénom, c'est Ana, avec un seul n."
+ },
+ {
+  "lang": "fr",
+  "id": "1c5hu2e59sa",
+  "text": "Je peux épeler mon nom.",
+  "say": "Je peux épeler mon nom."
+ },
+ {
+  "lang": "fr",
+  "id": "27vrdjcfr5u",
+  "text": "Bruxelles commence par une majuscule.",
+  "say": "Bruxelles commence par une majuscule."
+ },
+ {
+  "lang": "fr",
+  "id": "1o7eh8n5n0z",
+  "text": "Une adresse mail s'écrit en minuscules.",
+  "say": "Une adresse mail s'écrit en minuscules."
+ },
+ {
+  "lang": "fr",
+  "id": "qnvev9fn5y",
+  "text": "Je ne trouve pas l'arobase sur le clavier.",
+  "say": "Je ne trouve pas l'arobase sur le clavier."
+ },
+ {
+  "lang": "fr",
+  "id": "cigf5b8jaw",
+  "text": "Quel est votre nom de famille ?",
+  "say": "Quel est votre nom de famille ?"
+ },
+ {
+  "lang": "fr",
+  "id": "9xj6s1gws2",
+  "text": "C'est un beau jardin.",
+  "say": "C'est un beau jardin."
+ },
+ {
+  "lang": "fr",
+  "id": "12mcxuxcnqn",
+  "text": "Ce bâtiment est laid.",
+  "say": "Ce bâtiment est laid."
+ },
+ {
+  "lang": "fr",
+  "id": "1rxj7hu8ivj",
+  "text": "Ce pain est très bon.",
+  "say": "Ce pain est très bon."
+ },
+ {
+  "lang": "fr",
+  "id": "1zpcjfgnwfu",
+  "text": "Ce café est mauvais.",
+  "say": "Ce café est mauvais."
+ },
+ {
+  "lang": "fr",
+  "id": "1kk0bxjfifz",
+  "text": "J'ai un nouveau vélo.",
+  "say": "J'ai un nouveau vélo."
+ },
+ {
+  "lang": "fr",
+  "id": "2e8lr6w9jdc",
+  "text": "Mon vélo est très vieux.",
+  "say": "Mon vélo est très vieux."
+ },
+ {
+  "lang": "fr",
+  "id": "o3mr8pu08",
+  "text": "Je voudrais un verre de vin blanc.",
+  "say": "Je voudrais un verre de vin blanc."
+ },
+ {
+  "lang": "fr",
+  "id": "1u0olv5xwyk",
+  "text": "Je ne trouve pas mes lunettes.",
+  "say": "Je ne trouve pas mes lunettes."
+ },
+ {
+  "lang": "fr",
+  "id": "25w502gq12e",
+  "text": "Mon père a une barbe grise.",
+  "say": "Mon père a une barbe grise."
+ },
+ {
+  "lang": "fr",
+  "id": "1uccl3wq9o0",
+  "text": "Le voisin est très gentil.",
+  "say": "Le voisin est très gentil."
+ },
+ {
+  "lang": "fr",
+  "id": "geb94yau62",
+  "text": "Le chien n'est pas méchant.",
+  "say": "Le chien n'est pas méchant."
+ },
+ {
+  "lang": "fr",
+  "id": "aucrulyizh",
+  "text": "Ce film est très drôle.",
+  "say": "Ce film est très drôle."
+ },
+ {
+  "lang": "fr",
+  "id": "19znsdals0y",
+  "text": "Mon chef est très sérieux.",
+  "say": "Mon chef est très sérieux."
+ },
+ {
+  "lang": "fr",
+  "id": "m9k53s6fly",
+  "text": "Les enfants adorent la plage.",
+  "say": "Les enfants adorent la plage."
+ },
+ {
+  "lang": "fr",
+  "id": "11o3sq7b4ra",
+  "text": "Tu préfères le thé ou le café ?",
+  "say": "Tu préfères le thé ou le café ?"
+ },
+ {
+  "lang": "fr",
+  "id": "215kkbo8c8p",
+  "text": "J'aime bien ce quartier.",
+  "say": "J'aime bien ce quartier."
+ },
+ {
+  "lang": "fr",
+  "id": "e9br4ehuwi",
+  "text": "J'ai faim. — Moi aussi.",
+  "say": "J'ai faim. — Moi aussi."
+ },
+ {
+  "lang": "fr",
+  "id": "qmz21udr47",
+  "text": "Je ne comprends pas. — Moi non plus.",
+  "say": "Je ne comprends pas. — Moi non plus."
+ },
+ {
+  "lang": "fr",
+  "id": "57vf0ic7jw",
+  "text": "Qu'est-ce que tu fais pendant ton temps libre ?",
+  "say": "Qu'est-ce que tu fais pendant ton temps libre ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1n5kpgfmxbp",
+  "text": "Il y a un supermarché dans ma rue.",
+  "say": "Il y a un supermarché dans ma rue."
+ },
+ {
+  "lang": "fr",
+  "id": "1ekz5iwhrjc",
+  "text": "Il n'y a pas de pain ce matin.",
+  "say": "Il n'y a pas de pain ce matin."
+ },
+ {
+  "lang": "fr",
+  "id": "18c71stzznf",
+  "text": "La chambre des enfants est à l'étage.",
+  "say": "La chambre des enfants est à l'étage."
+ },
+ {
+  "lang": "fr",
+  "id": "qxf906tj3m",
+  "text": "La salle de bain est à côté de la chambre.",
+  "say": "La salle de bain est à côté de la chambre."
+ },
+ {
+  "lang": "fr",
+  "id": "lwo7o840pe",
+  "text": "On regarde la télé dans le salon.",
+  "say": "On regarde la télé dans le salon."
+ },
+ {
+  "lang": "fr",
+  "id": "luwmgqs0ub",
+  "text": "Les enfants jouent dans le jardin.",
+  "say": "Les enfants jouent dans le jardin."
+ },
+ {
+  "lang": "fr",
+  "id": "2dm2a38b17q",
+  "text": "Le kot coûte trois cents euros par mois.",
+  "say": "Le kot coûte trois cents euros par mois."
+ },
+ {
+  "lang": "fr",
+  "id": "1hp0iwj0pxr",
+  "text": "Je t'attends devant la gare.",
+  "say": "Je t'attends devant la gare."
+ },
+ {
+  "lang": "fr",
+  "id": "6hl434ss76",
+  "text": "Le parking est derrière le magasin.",
+  "say": "Le parking est derrière le magasin."
+ },
+ {
+  "lang": "fr",
+  "id": "29om8wnk8mx",
+  "text": "J'habite à côté de la poste.",
+  "say": "J'habite à côté de la poste."
+ },
+ {
+  "lang": "fr",
+  "id": "e1bvtzgvgw",
+  "text": "Il y a un café en face de l'école.",
+  "say": "Il y a un café en face de l'école."
+ },
+ {
+  "lang": "fr",
+  "id": "2f1r206q72m",
+  "text": "Le chien dort sur le canapé.",
+  "say": "Le chien dort sur le canapé."
+ },
+ {
+  "lang": "fr",
+  "id": "6mzei1ea4y",
+  "text": "Mes vêtements sont dans l'armoire.",
+  "say": "Mes vêtements sont dans l'armoire."
+ },
+ {
+  "lang": "fr",
+  "id": "11k32mt7g8j",
+  "text": "Il fait beau, on va au parc ?",
+  "say": "Il fait beau, on va au parc ?"
+ },
+ {
+  "lang": "fr",
+  "id": "17e88750sp5",
+  "text": "Il fait mauvais, je reste à la maison.",
+  "say": "Il fait mauvais, je reste à la maison."
+ },
+ {
+  "lang": "fr",
+  "id": "durbu57jgy",
+  "text": "Ferme la fenêtre, il y a du vent.",
+  "say": "Ferme la fenêtre, il y a du vent."
+ },
+ {
+  "lang": "fr",
+  "id": "2dsht9bse2l",
+  "text": "Il neige dans les Ardennes.",
+  "say": "Il neige dans les Ardennes."
+ },
+ {
+  "lang": "fr",
+  "id": "1wfqkvcu1hn",
+  "text": "L'été est ma saison préférée.",
+  "say": "L'été est ma saison préférée."
+ },
+ {
+  "lang": "fr",
+  "id": "jjg79yyey8",
+  "text": "L'hiver est long en Belgique.",
+  "say": "L'hiver est long en Belgique."
+ },
+ {
+  "lang": "fr",
+  "id": "15autcbc85b",
+  "text": "Le film finit à dix heures.",
+  "say": "Le film finit à dix heures."
+ },
+ {
+  "lang": "fr",
+  "id": "29rta5cumes",
+  "text": "Le cours commence à neuf heures.",
+  "say": "Le cours commence à neuf heures."
+ },
+ {
+  "lang": "fr",
+  "id": "1w4go8c0ryd",
+  "text": "Elle choisit une robe rouge.",
+  "say": "Elle choisit une robe rouge."
+ },
+ {
+  "lang": "fr",
+  "id": "2cmwgz06y10",
+  "text": "Bonne chance ! Tu vas réussir.",
+  "say": "Bonne chance ! Tu vas réussir."
+ },
+ {
+  "lang": "fr",
+  "id": "1xmqq2gfpoh",
+  "text": "Il a raté son examen.",
+  "say": "Il a raté son examen."
+ },
+ {
+  "lang": "fr",
+  "id": "1hcw4ak1pcq",
+  "text": "Je réfléchis et je te réponds demain.",
+  "say": "Je réfléchis et je te réponds demain."
+ },
+ {
+  "lang": "fr",
+  "id": "279p86pl8yc",
+  "text": "L'examen est lundi matin.",
+  "say": "L'examen est lundi matin."
+ },
+ {
+  "lang": "fr",
+  "id": "1f3r9vra5hs",
+  "text": "J'achète du pain à la boulangerie.",
+  "say": "J'achète du pain à la boulangerie."
+ },
+ {
+  "lang": "fr",
+  "id": "i1e7f77ydp",
+  "text": "J'ai perdu mon GSM.",
+  "say": "J'ai perdu mon GSM."
+ },
+ {
+  "lang": "fr",
+  "id": "prhyldh8rr",
+  "text": "Les enfants descendent l'escalier.",
+  "say": "Les enfants descendent l'escalier."
+ },
+ {
+  "lang": "fr",
+  "id": "atnvublsl3",
+  "text": "Nous montons au troisième étage.",
+  "say": "Nous montons au troisième étage."
+ },
+ {
+  "lang": "fr",
+  "id": "1qbxojldvr4",
+  "text": "Il y a une longue file à la caisse.",
+  "say": "Il y a une longue file à la caisse."
+ },
+ {
+  "lang": "fr",
+  "id": "1xbmtyaf2lr",
+  "text": "Vous avez la monnaie de cinquante euros ?",
+  "say": "Vous avez la monnaie de cinquante euros ?"
+ },
+ {
+  "lang": "fr",
+  "id": "24q82aezvjr",
+  "text": "Je dors huit heures par nuit.",
+  "say": "Je dors huit heures par nuit."
+ },
+ {
+  "lang": "fr",
+  "id": "bviid3xnsx",
+  "text": "Bonne nuit, à demain !",
+  "say": "Bonne nuit, à demain !"
+ },
+ {
+  "lang": "fr",
+  "id": "1e7w832faws",
+  "text": "Je travaille le jour et je dors la nuit.",
+  "say": "Je travaille le jour et je dors la nuit."
+ },
+ {
+  "lang": "fr",
+  "id": "1a224mx3mjm",
+  "text": "Le train arrive à neuf heures.",
+  "say": "Le train arrive à neuf heures."
+ },
+ {
+  "lang": "fr",
+  "id": "fus613qwds",
+  "text": "Le bus part dans cinq minutes.",
+  "say": "Le bus part dans cinq minutes."
+ },
+ {
+  "lang": "fr",
+  "id": "126ch7pdfo9",
+  "text": "Nous passons la soirée chez Paul.",
+  "say": "Nous passons la soirée chez Paul."
+ },
+ {
+  "lang": "fr",
+  "id": "anv1o8dbki",
+  "text": "On va au cinéma samedi ?",
+  "say": "On va au cinéma samedi ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1rrfoq56f81",
+  "text": "La poubelle est pleine.",
+  "say": "La poubelle est pleine."
+ },
+ {
+  "lang": "fr",
+  "id": "25ow83cds2i",
+  "text": "Regarde, il neige !",
+  "say": "Regarde, il neige !"
+ },
+ {
+  "lang": "fr",
+  "id": "12rp0ch50as",
+  "text": "J'espère te revoir bientôt.",
+  "say": "J'espère te revoir bientôt."
+ },
+ {
+  "lang": "fr",
+  "id": "20l2gkli81r",
+  "text": "J'ai rencontré Léa au travail.",
+  "say": "J'ai rencontré Léa au travail."
+ },
+ {
+  "lang": "fr",
+  "id": "1gj9huagaro",
+  "text": "Il n'y a rien à la télé ce soir.",
+  "say": "Il n'y a rien à la télé ce soir."
+ },
+ {
+  "lang": "fr",
+  "id": "1pyxuveaamh",
+  "text": "Le film est très bon.",
+  "say": "Le film est très bon."
+ },
+ {
+  "lang": "fr",
+  "id": "h4uox9nz7q",
+  "text": "Tu peux prendre une photo ?",
+  "say": "Tu peux prendre une photo ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1blf8estdfi",
+  "text": "Relis ton mail avant de l'envoyer.",
+  "say": "Relis ton mail avant de l'envoyer."
+ },
+ {
+  "lang": "fr",
+  "id": "1aijwno1kgs",
+  "text": "C'est un roman policier.",
+  "say": "C'est un roman policier."
+ },
+ {
+  "lang": "fr",
+  "id": "1ipkuo9xq7g",
+  "text": "Cet article parle de Liège.",
+  "say": "Cet article parle de Liège."
+ },
+ {
+  "lang": "fr",
+  "id": "p7nyleg5cx",
+  "text": "Ouvrez le livre à la page vingt.",
+  "say": "Ouvrez le livre à la page vingt."
+ },
+ {
+  "lang": "fr",
+  "id": "3nr44gzkdg",
+  "text": "La bibliothèque ferme à six heures.",
+  "say": "La bibliothèque ferme à six heures."
+ },
+ {
+  "lang": "fr",
+  "id": "9qsua61s04",
+  "text": "Le professeur lit le texte à voix haute.",
+  "say": "Le professeur lit le texte à voix haute."
+ },
+ {
+  "lang": "fr",
+  "id": "4zhwv5mrpg",
+  "text": "Au cinéma, on parle à voix basse.",
+  "say": "Au cinéma, on parle à voix basse."
+ },
+ {
+  "lang": "fr",
+  "id": "27wjhgoclqv",
+  "text": "Pouvez-vous décrire votre sac ?",
+  "say": "Pouvez-vous décrire votre sac ?"
+ },
+ {
+  "lang": "fr",
+  "id": "jj6l2qzm56",
+  "text": "J'ai reçu une lettre de la banque.",
+  "say": "J'ai reçu une lettre de la banque."
+ },
+ {
+  "lang": "fr",
+  "id": "18ifr6xlizn",
+  "text": "Laisse-moi un message.",
+  "say": "Laisse-moi un message."
+ },
+ {
+  "lang": "fr",
+  "id": "d65ty9gp8x",
+  "text": "Je n'ai pas de bic.",
+  "say": "Je n'ai pas de bic."
+ },
+ {
+  "lang": "fr",
+  "id": "6iyka87jco",
+  "text": "J'ai une question.",
+  "say": "J'ai une question."
+ },
+ {
+  "lang": "fr",
+  "id": "2dzjf6ax6ac",
+  "text": "Merci pour ta réponse.",
+  "say": "Merci pour ta réponse."
  },
  {
   "lang": "fr",
@@ -12553,6 +17029,2406 @@
  },
  {
   "lang": "nl",
+  "id": "j91k8c2u9m",
+  "text": "goeiedag",
+  "say": "goeiedag"
+ },
+ {
+  "lang": "nl",
+  "id": "vjvaapqfxw",
+  "text": "tot ziens",
+  "say": "tot ziens"
+ },
+ {
+  "lang": "nl",
+  "id": "1y2l3oj34nf",
+  "text": "aangenaam",
+  "say": "aangenaam"
+ },
+ {
+  "lang": "nl",
+  "id": "1azujqwyy4h",
+  "text": "tot straks",
+  "say": "tot straks"
+ },
+ {
+  "lang": "nl",
+  "id": "b7rq41nqv7",
+  "text": "dank u",
+  "say": "dank u"
+ },
+ {
+  "lang": "nl",
+  "id": "14wfcsglc1r",
+  "text": "alstublieft",
+  "say": "alstublieft"
+ },
+ {
+  "lang": "nl",
+  "id": "1j42mmbp05c",
+  "text": "Goeiedag, ik heet Sofia.",
+  "say": "Goeiedag, ik heet Sofia."
+ },
+ {
+  "lang": "nl",
+  "id": "12j1iic3amd",
+  "text": "Ik kom uit Porto.",
+  "say": "Ik kom uit Porto."
+ },
+ {
+  "lang": "nl",
+  "id": "1ns2szbvgt4",
+  "text": "Hoe gaat het met u?",
+  "say": "Hoe gaat het met u?"
+ },
+ {
+  "lang": "nl",
+  "id": "1wqhoh9vyec",
+  "text": "Dank u wel, mevrouw.",
+  "say": "Dank u wel, mevrouw."
+ },
+ {
+  "lang": "nl",
+  "id": "9typhebn7n",
+  "text": "Tot ziens, nog een fijne avond!",
+  "say": "Tot ziens, nog een fijne avond!"
+ },
+ {
+  "lang": "nl",
+  "id": "y5h5pn201n",
+  "text": "Aangenaam, ik ben Pedro.",
+  "say": "Aangenaam, ik ben Pedro."
+ },
+ {
+  "lang": "nl",
+  "id": "18jm42x9wzv",
+  "text": "Dag en tot straks!",
+  "say": "Dag en tot straks!"
+ },
+ {
+  "lang": "nl",
+  "id": "4m1f3em0g9",
+  "text": "Ik heet Pedro.",
+  "say": "Ik heet Pedro."
+ },
+ {
+  "lang": "nl",
+  "id": "jgonxj0gfm",
+  "text": "Ik woon in Antwerpen.",
+  "say": "Ik woon in Antwerpen."
+ },
+ {
+  "lang": "nl",
+  "id": "7706x79grv",
+  "text": "Ana komt uit Portugal en woont nu in Leuven. Vandaag is haar eerste dag op het werk. Ze zegt: 'Goeiedag, ik heet Ana.' Haar collega antwoordt: 'Aangenaam, ik ben Bram. Ik kom uit Brugge.' 's Middags vraagt Bram: 'Hoe gaat het, Ana?' 'Goed, merci!' 's Avonds zegt Ana: 'Dag Bram, tot morgen!'",
+  "say": "Ana komt uit Portugal en woont nu in Leuven. Vandaag is haar eerste dag op het werk. Ze zegt: 'Goeiedag, ik heet Ana.' Haar collega antwoordt: 'Aangenaam, ik ben Bram. Ik kom uit Brugge.' 's Middags vraagt Bram: 'Hoe gaat het, Ana?' 'Goed, merci!' 's Avonds zegt Ana: 'Dag Bram, tot morgen!'"
+ },
+ {
+  "lang": "nl",
+  "id": "23xmepvp4em",
+  "text": "Goeiemorgen, mevrouw!",
+  "say": "Goeiemorgen, mevrouw!"
+ },
+ {
+  "lang": "nl",
+  "id": "1xkybuzks4x",
+  "text": "Goeienavond, meneer!",
+  "say": "Goeienavond, meneer!"
+ },
+ {
+  "lang": "nl",
+  "id": "wlh4ryyq4l",
+  "text": "Dag! Tot morgen!",
+  "say": "Dag! Tot morgen!"
+ },
+ {
+  "lang": "nl",
+  "id": "1x5tk4itlq2",
+  "text": "Tot straks!",
+  "say": "Tot straks!"
+ },
+ {
+  "lang": "nl",
+  "id": "piix0saph1",
+  "text": "Aangenaam, ik ben Sofie.",
+  "say": "Aangenaam, ik ben Sofie."
+ },
+ {
+  "lang": "nl",
+  "id": "1meqhe1cqn6",
+  "text": "Dank u wel!",
+  "say": "Dank u wel!"
+ },
+ {
+  "lang": "nl",
+  "id": "2dl6io5whjt",
+  "text": "Graag gedaan.",
+  "say": "Graag gedaan."
+ },
+ {
+  "lang": "nl",
+  "id": "2e5941djtqa",
+  "text": "Hoe gaat het met u? Goed, dank u.",
+  "say": "Hoe gaat het met u? Goed, dank u."
+ },
+ {
+  "lang": "nl",
+  "id": "2bd9egfvlr8",
+  "text": "Hoe gaat het? Goed, en met jou?",
+  "say": "Hoe gaat het? Goed, en met jou?"
+ },
+ {
+  "lang": "nl",
+  "id": "tdk5a3gs8h",
+  "text": "Nog een fijne dag!",
+  "say": "Nog een fijne dag!"
+ },
+ {
+  "lang": "nl",
+  "id": "1yeptag4x9r",
+  "text": "Nog een fijne avond!",
+  "say": "Nog een fijne avond!"
+ },
+ {
+  "lang": "nl",
+  "id": "j7dpkcr0n4",
+  "text": "Goed weekend!",
+  "say": "Goed weekend!"
+ },
+ {
+  "lang": "nl",
+  "id": "bgxb71xhv7",
+  "text": "Dag Tom!",
+  "say": "Dag Tom!"
+ },
+ {
+  "lang": "nl",
+  "id": "ijaf3ufee2",
+  "text": "Dag mevrouw, tot ziens!",
+  "say": "Dag mevrouw, tot ziens!"
+ },
+ {
+  "lang": "nl",
+  "id": "vk0m77lwe",
+  "text": "Een koffie, alstublieft.",
+  "say": "Een koffie, alstublieft."
+ },
+ {
+  "lang": "nl",
+  "id": "hr6ueiii08",
+  "text": "Alstublieft, uw koffie.",
+  "say": "Alstublieft, uw koffie."
+ },
+ {
+  "lang": "nl",
+  "id": "1pskum38iyn",
+  "text": "Merci, tot straks!",
+  "say": "Merci, tot straks!"
+ },
+ {
+  "lang": "nl",
+  "id": "29yku74qxre",
+  "text": "Salut, tot morgen!",
+  "say": "Salut, tot morgen!"
+ },
+ {
+  "lang": "nl",
+  "id": "hgqy275gsm",
+  "text": "Goedemorgen, meneer Peeters.",
+  "say": "Goedemorgen, meneer Peeters."
+ },
+ {
+  "lang": "nl",
+  "id": "1yevx16u98q",
+  "text": "Slaapwel!",
+  "say": "Slaapwel!"
+ },
+ {
+  "lang": "nl",
+  "id": "fvacarppcu",
+  "text": "Hallo, hoe gaat het?",
+  "say": "Hallo, hoe gaat het?"
+ },
+ {
+  "lang": "nl",
+  "id": "jy0mt1ju4w",
+  "text": "Tot ziens, nog een fijne dag!",
+  "say": "Tot ziens, nog een fijne dag!"
+ },
+ {
+  "lang": "nl",
+  "id": "9kdf0zx4hy",
+  "text": "Ik ben Lucas.",
+  "say": "Ik ben Lucas."
+ },
+ {
+  "lang": "nl",
+  "id": "13m1vp5qqm6",
+  "text": "Hij is Belg.",
+  "say": "Hij is Belg."
+ },
+ {
+  "lang": "nl",
+  "id": "10ynddijc55",
+  "text": "Merci! Graag gedaan.",
+  "say": "Merci! Graag gedaan."
+ },
+ {
+  "lang": "nl",
+  "id": "2f0oz9sw8wm",
+  "text": "jij / u",
+  "say": "jij, u"
+ },
+ {
+  "lang": "nl",
+  "id": "1wipe8vtif0",
+  "text": "jouw / uw",
+  "say": "jouw, uw"
+ },
+ {
+  "lang": "nl",
+  "id": "1rnl2x0r8rw",
+  "text": "alsjeblieft / alstublieft",
+  "say": "alsjeblieft, alstublieft"
+ },
+ {
+  "lang": "nl",
+  "id": "1p1afj08qg9",
+  "text": "dank je / dank u",
+  "say": "dank je, dank u"
+ },
+ {
+  "lang": "nl",
+  "id": "1t1vauskt2j",
+  "text": "kun je / kunt u",
+  "say": "kun je, kunt u"
+ },
+ {
+  "lang": "nl",
+  "id": "2373vmsqf3a",
+  "text": "zeg maar jij",
+  "say": "zeg maar jij"
+ },
+ {
+  "lang": "nl",
+  "id": "1hvjk0p8vjo",
+  "text": "Spreek je Frans?",
+  "say": "Spreek je Frans?"
+ },
+ {
+  "lang": "nl",
+  "id": "1hzi55vqokv",
+  "text": "Spreekt u Frans?",
+  "say": "Spreekt u Frans?"
+ },
+ {
+  "lang": "nl",
+  "id": "rjyb3dcd6a",
+  "text": "Waar woon je?",
+  "say": "Waar woon je?"
+ },
+ {
+  "lang": "nl",
+  "id": "ywke33m2k7",
+  "text": "Waar woont u, mevrouw?",
+  "say": "Waar woont u, mevrouw?"
+ },
+ {
+  "lang": "nl",
+  "id": "ouaxweynif",
+  "text": "Is dit jouw gsm?",
+  "say": "Is dit jouw gsm?"
+ },
+ {
+  "lang": "nl",
+  "id": "5h5gh8vqiu",
+  "text": "Is dit uw gsm, meneer?",
+  "say": "Is dit uw gsm, meneer?"
+ },
+ {
+  "lang": "nl",
+  "id": "us1t2z5bgy",
+  "text": "Kun je me helpen?",
+  "say": "Kun je me helpen?"
+ },
+ {
+  "lang": "nl",
+  "id": "kanz438nmj",
+  "text": "Kunt u me helpen?",
+  "say": "Kunt u me helpen?"
+ },
+ {
+  "lang": "nl",
+  "id": "1im09xefzz4",
+  "text": "Zeg maar jij.",
+  "say": "Zeg maar jij."
+ },
+ {
+  "lang": "nl",
+  "id": "nlwxacvin5",
+  "text": "Hebt u tijd?",
+  "say": "Hebt u tijd?"
+ },
+ {
+  "lang": "nl",
+  "id": "19eg9ltakpn",
+  "text": "Mevrouw, woont u hier?",
+  "say": "Mevrouw, woont u hier?"
+ },
+ {
+  "lang": "nl",
+  "id": "2180z37zyqg",
+  "text": "Hebt u uw paspoort?",
+  "say": "Hebt u uw paspoort?"
+ },
+ {
+  "lang": "nl",
+  "id": "3n13w9015q",
+  "text": "Tom, wil je koffie?",
+  "say": "Tom, wil je koffie?"
+ },
+ {
+  "lang": "nl",
+  "id": "7mby70izsi",
+  "text": "Goeiedag, mevrouw.",
+  "say": "Goeiedag, mevrouw."
+ },
+ {
+  "lang": "nl",
+  "id": "2jagpfak4b",
+  "text": "Hoe heet u?",
+  "say": "Hoe heet u?"
+ },
+ {
+  "lang": "nl",
+  "id": "nzi88k5e94",
+  "text": "Waar woont u?",
+  "say": "Waar woont u?"
+ },
+ {
+  "lang": "nl",
+  "id": "1n4dxg35vwv",
+  "text": "Heb je tijd?",
+  "say": "Heb je tijd?"
+ },
+ {
+  "lang": "nl",
+  "id": "jxu7ofjjul",
+  "text": "Is dit uw gsm?",
+  "say": "Is dit uw gsm?"
+ },
+ {
+  "lang": "nl",
+  "id": "m2lieknj5t",
+  "text": "Dank je wel!",
+  "say": "Dank je wel!"
+ },
+ {
+  "lang": "nl",
+  "id": "2fxi7jd8kd9",
+  "text": "Lucas komt uit Porto en woont in Antwerpen. 's Ochtends gaat hij naar de bakker. De bakker zegt: 'Goeiedag, meneer. Wat wenst u?' Lucas antwoordt: 'Een brood, alstublieft.' Daarna gaat hij naar het werk. Zijn collega Lies zegt: 'Hallo Lucas! Heb je goesting in een koffie?'",
+  "say": "Lucas komt uit Porto en woont in Antwerpen. 's Ochtends gaat hij naar de bakker. De bakker zegt: 'Goeiedag, meneer. Wat wenst u?' Lucas antwoordt: 'Een brood, alstublieft.' Daarna gaat hij naar het werk. Zijn collega Lies zegt: 'Hallo Lucas! Heb je goesting in een koffie?'"
+ },
+ {
+  "lang": "nl",
+  "id": "ttbtecsit1",
+  "text": "Wat wenst u?",
+  "say": "Wat wenst u?"
+ },
+ {
+  "lang": "nl",
+  "id": "1q5cect53y4",
+  "text": "Kom je vanavond?",
+  "say": "Kom je vanavond?"
+ },
+ {
+  "lang": "nl",
+  "id": "shhignjgil",
+  "text": "Heb jij een broer?",
+  "say": "Heb jij een broer?"
+ },
+ {
+  "lang": "nl",
+  "id": "190i0hv2lnr",
+  "text": "Oma, wilt u koffie?",
+  "say": "Oma, wilt u koffie?"
+ },
+ {
+  "lang": "nl",
+  "id": "1pq75qvkbr2",
+  "text": "Komen jullie mee?",
+  "say": "Komen jullie mee?"
+ },
+ {
+  "lang": "nl",
+  "id": "smhen1u68l",
+  "text": "Wat is uw adres?",
+  "say": "Wat is uw adres?"
+ },
+ {
+  "lang": "nl",
+  "id": "24w3nkkxfqb",
+  "text": "Wat is je adres?",
+  "say": "Wat is je adres?"
+ },
+ {
+  "lang": "nl",
+  "id": "10qwu0c055f",
+  "text": "Alsjeblieft. Alstublieft.",
+  "say": "Alsjeblieft. Alstublieft."
+ },
+ {
+  "lang": "nl",
+  "id": "ln386ae0ol",
+  "text": "Dank je. Dank u.",
+  "say": "Dank je. Dank u."
+ },
+ {
+  "lang": "nl",
+  "id": "2d867rny7hu",
+  "text": "Hoe gaat het met jou? Hoe gaat het met u?",
+  "say": "Hoe gaat het met jou? Hoe gaat het met u?"
+ },
+ {
+  "lang": "nl",
+  "id": "tlsd7mnvi8",
+  "text": "Zeg maar jij, hoor!",
+  "say": "Zeg maar jij, hoor!"
+ },
+ {
+  "lang": "nl",
+  "id": "1wfchh0zyzx",
+  "text": "Ge hebt gelijk.",
+  "say": "Ge hebt gelijk."
+ },
+ {
+  "lang": "nl",
+  "id": "gzxd2nvkhs",
+  "text": "Waar woont gij?",
+  "say": "Waar woont gij?"
+ },
+ {
+  "lang": "nl",
+  "id": "2f7fmfb4c5s",
+  "text": "Woont u in Brussel?",
+  "say": "Woont u in Brussel?"
+ },
+ {
+  "lang": "nl",
+  "id": "2cy8pbapi0v",
+  "text": "Mevrouw, hebt u een momentje?",
+  "say": "Mevrouw, hebt u een momentje?"
+ },
+ {
+  "lang": "nl",
+  "id": "1tlhasycr7u",
+  "text": "Hebben jullie honger?",
+  "say": "Hebben jullie honger?"
+ },
+ {
+  "lang": "nl",
+  "id": "vsbmievm4c",
+  "text": "Jij bent mijn beste vriend.",
+  "say": "Jij bent mijn beste vriend."
+ },
+ {
+  "lang": "nl",
+  "id": "vnyz8csyh1",
+  "text": "U spreekt goed Nederlands.",
+  "say": "U spreekt goed Nederlands."
+ },
+ {
+  "lang": "nl",
+  "id": "1kh4h2xrdfx",
+  "text": "Spreek je Engels?",
+  "say": "Spreek je Engels?"
+ },
+ {
+  "lang": "nl",
+  "id": "aum4zd780t",
+  "text": "Uw naam, alstublieft?",
+  "say": "Uw naam, alstublieft?"
+ },
+ {
+  "lang": "nl",
+  "id": "lu22jyjgo9",
+  "text": "Is dat je auto?",
+  "say": "Is dat je auto?"
+ },
+ {
+  "lang": "nl",
+  "id": "20km1f4ufmq",
+  "text": "Dank je, Tom!",
+  "say": "Dank je, Tom!"
+ },
+ {
+  "lang": "nl",
+  "id": "2cblrue0j7o",
+  "text": "Mag ik jij zeggen?",
+  "say": "Mag ik jij zeggen?"
+ },
+ {
+  "lang": "nl",
+  "id": "ujqngv9ghy",
+  "text": "de letter",
+  "say": "de letter"
+ },
+ {
+  "lang": "nl",
+  "id": "jjo9jg5kz",
+  "text": "spellen",
+  "say": "spellen"
+ },
+ {
+  "lang": "nl",
+  "id": "r27lem7120",
+  "text": "de hoofdletter",
+  "say": "de hoofdletter"
+ },
+ {
+  "lang": "nl",
+  "id": "142lam2ajgl",
+  "text": "de kleine letter",
+  "say": "de kleine letter"
+ },
+ {
+  "lang": "nl",
+  "id": "2g74uc828ja",
+  "text": "het apenstaartje",
+  "say": "het apenstaartje"
+ },
+ {
+  "lang": "nl",
+  "id": "1xu5rc2qj9b",
+  "text": "de achternaam",
+  "say": "de achternaam"
+ },
+ {
+  "lang": "nl",
+  "id": "19w46ri5rwn",
+  "text": "Hoe schrijf je dat?",
+  "say": "Hoe schrijf je dat?"
+ },
+ {
+  "lang": "nl",
+  "id": "ltixi6ql41",
+  "text": "Kunt u dat spellen, alstublieft?",
+  "say": "Kunt u dat spellen, alstublieft?"
+ },
+ {
+  "lang": "nl",
+  "id": "1y9pvm0vpf6",
+  "text": "Dat schrijf je met twee l'en.",
+  "say": "Dat schrijf je met twee l'en."
+ },
+ {
+  "lang": "nl",
+  "id": "24wql7jbzki",
+  "text": "Mijn naam schrijf je met een lange ij.",
+  "say": "Mijn naam schrijf je met een lange ij."
+ },
+ {
+  "lang": "nl",
+  "id": "uv0r5pqi7v",
+  "text": "Mijn achternaam is Silva.",
+  "say": "Mijn achternaam is Silva."
+ },
+ {
+  "lang": "nl",
+  "id": "4ddrb5lfw6",
+  "text": "Uw naam in hoofdletters, alstublieft.",
+  "say": "Uw naam in hoofdletters, alstublieft."
+ },
+ {
+  "lang": "nl",
+  "id": "27op3b1sp5c",
+  "text": "Welke letter is dat?",
+  "say": "Welke letter is dat?"
+ },
+ {
+  "lang": "nl",
+  "id": "1ebfr15w2iu",
+  "text": "Mijn adres is ana apenstaartje telenet punt be.",
+  "say": "Mijn adres is ana apenstaartje telenet punt be."
+ },
+ {
+  "lang": "nl",
+  "id": "1n3qnthz664",
+  "text": "Pedro is op het gemeentehuis in Mechelen. De bediende vraagt zijn achternaam. Pedro zegt: 'Pereira.' 'Kunt u dat spellen, alstublieft?' 'P, E, R, E, I, R, A.' De bediende schrijft de naam in hoofdletters. Dan vraagt ze zijn mailadres. Pedro zegt: 'pedro punt pereira apenstaartje gmail punt com.'",
+  "say": "Pedro is op het gemeentehuis in Mechelen. De bediende vraagt zijn achternaam. Pedro zegt: 'Pereira.' 'Kunt u dat spellen, alstublieft?' 'P, E, R, E, I, R, A.' De bediende schrijft de naam in hoofdletters. Dan vraagt ze zijn mailadres. Pedro zegt: 'pedro punt pereira apenstaartje gmail punt com.'"
+ },
+ {
+  "lang": "nl",
+  "id": "15kbmlv5hjq",
+  "text": "Kunt u dat spellen?",
+  "say": "Kunt u dat spellen?"
+ },
+ {
+  "lang": "nl",
+  "id": "tdeh8pglki",
+  "text": "Mijn mailadres is ana punt silva apenstaartje gmail punt com.",
+  "say": "Mijn mailadres is ana punt silva apenstaartje gmail punt com."
+ },
+ {
+  "lang": "nl",
+  "id": "114zs2k3nki",
+  "text": "Met twee l'en.",
+  "say": "Met twee l'en."
+ },
+ {
+  "lang": "nl",
+  "id": "rc7p2trj79",
+  "text": "Met een hoofdletter.",
+  "say": "Met een hoofdletter."
+ },
+ {
+  "lang": "nl",
+  "id": "plz4cctc2j",
+  "text": "Met een dubbele o.",
+  "say": "Met een dubbele o."
+ },
+ {
+  "lang": "nl",
+  "id": "1a6xwzdjyir",
+  "text": "Met een hoofdletter P.",
+  "say": "Met een hoofdletter P."
+ },
+ {
+  "lang": "nl",
+  "id": "13elcajlvf1",
+  "text": "wijn met een lange ij.",
+  "say": "wijn met een lange ij."
+ },
+ {
+  "lang": "nl",
+  "id": "1de1atom8xh",
+  "text": "mei met een korte ei.",
+  "say": "mei met een korte ei."
+ },
+ {
+  "lang": "nl",
+  "id": "1f9k8fjs158",
+  "text": "jan punt peeters apenstaartje telenet punt be.",
+  "say": "jan punt peeters apenstaartje telenet punt be."
+ },
+ {
+  "lang": "nl",
+  "id": "27n2k5o9kh0",
+  "text": "lies liggend streepje maes apenstaartje gmail punt com.",
+  "say": "lies liggend streepje maes apenstaartje gmail punt com."
+ },
+ {
+  "lang": "nl",
+  "id": "s9gnzll66t",
+  "text": "Met een g, van Gent.",
+  "say": "Met een g, van Gent."
+ },
+ {
+  "lang": "nl",
+  "id": "17zdsmoh89q",
+  "text": "Met een h, van Hasselt.",
+  "say": "Met een h, van Hasselt."
+ },
+ {
+  "lang": "nl",
+  "id": "1szu222mhiy",
+  "text": "Met een v, van Vilvoorde.",
+  "say": "Met een v, van Vilvoorde."
+ },
+ {
+  "lang": "nl",
+  "id": "5gwe13ok9t",
+  "text": "Met een w, van Waregem.",
+  "say": "Met een w, van Waregem."
+ },
+ {
+  "lang": "nl",
+  "id": "4sw3hf6i44",
+  "text": "Hij komt uit IJsland.",
+  "say": "Hij komt uit IJsland."
+ },
+ {
+  "lang": "nl",
+  "id": "1jpqzzcgg3c",
+  "text": "Yves, met een i-grec.",
+  "say": "Yves, met een i-grec."
+ },
+ {
+  "lang": "nl",
+  "id": "gwvyq06zd1",
+  "text": "Goeiemorgen!",
+  "say": "Goeiemorgen!"
+ },
+ {
+  "lang": "nl",
+  "id": "nafqqjwplp",
+  "text": "Mijn adres is pedro apenstaartje gmail punt com.",
+  "say": "Mijn adres is pedro apenstaartje gmail punt com."
+ },
+ {
+  "lang": "nl",
+  "id": "jeg0350xyh",
+  "text": "Ik schrijf het met een lange ij.",
+  "say": "Ik schrijf het met een lange ij."
+ },
+ {
+  "lang": "nl",
+  "id": "qi1m63rh1g",
+  "text": "Hoe schrijft u uw naam?",
+  "say": "Hoe schrijft u uw naam?"
+ },
+ {
+  "lang": "nl",
+  "id": "1axj37zzzwr",
+  "text": "Mei schrijf je met een korte ei.",
+  "say": "Mei schrijf je met een korte ei."
+ },
+ {
+  "lang": "nl",
+  "id": "1edljrt46lh",
+  "text": "Peeters, met twee e's.",
+  "say": "Peeters, met twee e's."
+ },
+ {
+  "lang": "nl",
+  "id": "1rfyfuc8aeu",
+  "text": "Gent schrijf je met een hoofdletter.",
+  "say": "Gent schrijf je met een hoofdletter."
+ },
+ {
+  "lang": "nl",
+  "id": "1gzzd0brete",
+  "text": "Het is jan streepje peeters apenstaartje telenet punt be.",
+  "say": "Het is jan streepje peeters apenstaartje telenet punt be."
+ },
+ {
+  "lang": "nl",
+  "id": "8pu6mu05ba",
+  "text": "nieuw",
+  "say": "nieuw"
+ },
+ {
+  "lang": "nl",
+  "id": "1bnodh7hgvv",
+  "text": "oud",
+  "say": "oud"
+ },
+ {
+  "lang": "nl",
+  "id": "30tl1pcici",
+  "text": "mooi",
+  "say": "mooi"
+ },
+ {
+  "lang": "nl",
+  "id": "116bwc64q97",
+  "text": "lelijk",
+  "say": "lelijk"
+ },
+ {
+  "lang": "nl",
+  "id": "s8qy64sv09",
+  "text": "wit",
+  "say": "wit"
+ },
+ {
+  "lang": "nl",
+  "id": "1aif44hty7f",
+  "text": "zwart",
+  "say": "zwart"
+ },
+ {
+  "lang": "nl",
+  "id": "cduv1q7eda",
+  "text": "Ik heb een nieuwe fiets.",
+  "say": "Ik heb een nieuwe fiets."
+ },
+ {
+  "lang": "nl",
+  "id": "ljhewetjtt",
+  "text": "Ze wonen in een wit huis.",
+  "say": "Ze wonen in een wit huis."
+ },
+ {
+  "lang": "nl",
+  "id": "38tgext80",
+  "text": "De zwarte jas is te duur.",
+  "say": "De zwarte jas is te duur."
+ },
+ {
+  "lang": "nl",
+  "id": "6inn18ktor",
+  "text": "Mijn oude auto staat buiten.",
+  "say": "Mijn oude auto staat buiten."
+ },
+ {
+  "lang": "nl",
+  "id": "26b92zfqn5f",
+  "text": "Ik zoek een houten tafel.",
+  "say": "Ik zoek een houten tafel."
+ },
+ {
+  "lang": "nl",
+  "id": "17w6hxqfijl",
+  "text": "Dat is een mooi huis.",
+  "say": "Dat is een mooi huis."
+ },
+ {
+  "lang": "nl",
+  "id": "1jq9epsew4b",
+  "text": "De witte auto is nieuw.",
+  "say": "De witte auto is nieuw."
+ },
+ {
+  "lang": "nl",
+  "id": "hry4l686hr",
+  "text": "Ze hebben een mooi huis.",
+  "say": "Ze hebben een mooi huis."
+ },
+ {
+  "lang": "nl",
+  "id": "1avaptsm3si",
+  "text": "Ik koop een zwarte jas.",
+  "say": "Ik koop een zwarte jas."
+ },
+ {
+  "lang": "nl",
+  "id": "i2j5q9igoe",
+  "text": "Het witte huis is van mijn ouders.",
+  "say": "Het witte huis is van mijn ouders."
+ },
+ {
+  "lang": "nl",
+  "id": "uqp3xmri2",
+  "text": "Lies woont in Gent. Ze heeft een nieuw appartement in een oud gebouw. Het appartement is klein, maar heel mooi. De muren zijn wit en in de living staat een grote houten tafel. Lies heeft ook een nieuwe fiets: een rode. Ze fietst elke dag naar haar werk.",
+  "say": "Lies woont in Gent. Ze heeft een nieuw appartement in een oud gebouw. Het appartement is klein, maar heel mooi. De muren zijn wit en in de living staat een grote houten tafel. Lies heeft ook een nieuwe fiets: een rode. Ze fietst elke dag naar haar werk."
+ },
+ {
+  "lang": "nl",
+  "id": "1jlnnjushvr",
+  "text": "Mijn fiets is nieuw.",
+  "say": "Mijn fiets is nieuw."
+ },
+ {
+  "lang": "nl",
+  "id": "289eer8cgpg",
+  "text": "Ik zoek een zwarte jas.",
+  "say": "Ik zoek een zwarte jas."
+ },
+ {
+  "lang": "nl",
+  "id": "oeg9gq0t7t",
+  "text": "Dat is een mooi boek.",
+  "say": "Dat is een mooi boek."
+ },
+ {
+  "lang": "nl",
+  "id": "1v09ar76am4",
+  "text": "de grote auto.",
+  "say": "de grote auto."
+ },
+ {
+  "lang": "nl",
+  "id": "zr7uk4h1xf",
+  "text": "het grote huis.",
+  "say": "het grote huis."
+ },
+ {
+  "lang": "nl",
+  "id": "2es1hkctpco",
+  "text": "de grote huizen.",
+  "say": "de grote huizen."
+ },
+ {
+  "lang": "nl",
+  "id": "8klp9b9a36",
+  "text": "een nieuw boek.",
+  "say": "een nieuw boek."
+ },
+ {
+  "lang": "nl",
+  "id": "aw44kvhz63",
+  "text": "geen groot huis.",
+  "say": "geen groot huis."
+ },
+ {
+  "lang": "nl",
+  "id": "27omrhl0bwd",
+  "text": "een nieuwe fiets.",
+  "say": "een nieuwe fiets."
+ },
+ {
+  "lang": "nl",
+  "id": "29ae1xhcmxx",
+  "text": "groot de grote stad.",
+  "say": "groot de grote stad."
+ },
+ {
+  "lang": "nl",
+  "id": "1ai3lth0m7y",
+  "text": "wit de witte muur.",
+  "say": "wit de witte muur."
+ },
+ {
+  "lang": "nl",
+  "id": "10jxsdow6xi",
+  "text": "lief een lieve hond.",
+  "say": "lief een lieve hond."
+ },
+ {
+  "lang": "nl",
+  "id": "apun9xfnbf",
+  "text": "grijs een grijze jas.",
+  "say": "grijs een grijze jas."
+ },
+ {
+  "lang": "nl",
+  "id": "1h0bf576qfz",
+  "text": "Ze hebben een nieuw huis.",
+  "say": "Ze hebben een nieuw huis."
+ },
+ {
+  "lang": "nl",
+  "id": "2eakize694h",
+  "text": "Ons nieuwe huis is mooi.",
+  "say": "Ons nieuwe huis is mooi."
+ },
+ {
+  "lang": "nl",
+  "id": "rbj98m7hum",
+  "text": "De auto is nieuw.",
+  "say": "De auto is nieuw."
+ },
+ {
+  "lang": "nl",
+  "id": "iiorpmfula",
+  "text": "Ik heb een houten tafel.",
+  "say": "Ik heb een houten tafel."
+ },
+ {
+  "lang": "nl",
+  "id": "2bnerjc2maz",
+  "text": "De deur is open.",
+  "say": "De deur is open."
+ },
+ {
+  "lang": "nl",
+  "id": "27mpb8o7yp8",
+  "text": "De rode auto is van Tom.",
+  "say": "De rode auto is van Tom."
+ },
+ {
+  "lang": "nl",
+  "id": "1d62e166e08",
+  "text": "Ik heb een dikke jas.",
+  "say": "Ik heb een dikke jas."
+ },
+ {
+  "lang": "nl",
+  "id": "2bl3l5z0xmu",
+  "text": "De huizen zijn nieuw.",
+  "say": "De huizen zijn nieuw."
+ },
+ {
+  "lang": "nl",
+  "id": "j7i7uq0i14",
+  "text": "De fiets is oud.",
+  "say": "De fiets is oud."
+ },
+ {
+  "lang": "nl",
+  "id": "1fol40zeh51",
+  "text": "De oude fiets staat buiten.",
+  "say": "De oude fiets staat buiten."
+ },
+ {
+  "lang": "nl",
+  "id": "1koghh4idbd",
+  "text": "Ik koop nieuwe schoenen.",
+  "say": "Ik koop nieuwe schoenen."
+ },
+ {
+  "lang": "nl",
+  "id": "1fkdbtlw3op",
+  "text": "Mooi weer vandaag!",
+  "say": "Mooi weer vandaag!"
+ },
+ {
+  "lang": "nl",
+  "id": "2b3847shion",
+  "text": "Ze heeft een lieve kat.",
+  "say": "Ze heeft een lieve kat."
+ },
+ {
+  "lang": "nl",
+  "id": "1o3w6hjeyz7",
+  "text": "Ik zoek een houten stoel.",
+  "say": "Ik zoek een houten stoel."
+ },
+ {
+  "lang": "nl",
+  "id": "q2yuxrti4",
+  "text": "het haar",
+  "say": "het haar"
+ },
+ {
+  "lang": "nl",
+  "id": "81aogxcqxv",
+  "text": "de bril",
+  "say": "de bril"
+ },
+ {
+  "lang": "nl",
+  "id": "ppaifae00a",
+  "text": "de baard",
+  "say": "de baard"
+ },
+ {
+  "lang": "nl",
+  "id": "2dilin1q52k",
+  "text": "vriendelijk",
+  "say": "vriendelijk"
+ },
+ {
+  "lang": "nl",
+  "id": "1p34g4hh141",
+  "text": "onvriendelijk",
+  "say": "onvriendelijk"
+ },
+ {
+  "lang": "nl",
+  "id": "y3juzookky",
+  "text": "grappig",
+  "say": "grappig"
+ },
+ {
+  "lang": "nl",
+  "id": "1bur0g93r4s",
+  "text": "serieus",
+  "say": "serieus"
+ },
+ {
+  "lang": "nl",
+  "id": "47eh816q45",
+  "text": "Hoe ziet de nieuwe collega eruit?",
+  "say": "Hoe ziet de nieuwe collega eruit?"
+ },
+ {
+  "lang": "nl",
+  "id": "pepcmm7bov",
+  "text": "Hij is groot en hij heeft kort haar.",
+  "say": "Hij is groot en hij heeft kort haar."
+ },
+ {
+  "lang": "nl",
+  "id": "1ek0hmbfues",
+  "text": "Ze heeft blauwe ogen en ze draagt een bril.",
+  "say": "Ze heeft blauwe ogen en ze draagt een bril."
+ },
+ {
+  "lang": "nl",
+  "id": "136ihvg7w15",
+  "text": "Mijn baas heeft een baard.",
+  "say": "Mijn baas heeft een baard."
+ },
+ {
+  "lang": "nl",
+  "id": "2813w1mdljm",
+  "text": "Mijn collega is vriendelijk, maar een beetje verlegen.",
+  "say": "Mijn collega is vriendelijk, maar een beetje verlegen."
+ },
+ {
+  "lang": "nl",
+  "id": "1ktjs21yoh6",
+  "text": "Ze lijkt op haar moeder.",
+  "say": "Ze lijkt op haar moeder."
+ },
+ {
+  "lang": "nl",
+  "id": "1u4wxh6xwlf",
+  "text": "Ze heeft lang blond haar.",
+  "say": "Ze heeft lang blond haar."
+ },
+ {
+  "lang": "nl",
+  "id": "1i6t9vzp0ln",
+  "text": "Hij is heel grappig.",
+  "say": "Hij is heel grappig."
+ },
+ {
+  "lang": "nl",
+  "id": "r6k8a09sn0",
+  "text": "Ze heeft bruine ogen.",
+  "say": "Ze heeft bruine ogen."
+ },
+ {
+  "lang": "nl",
+  "id": "1bmov6eyobv",
+  "text": "Hij heeft kort haar.",
+  "say": "Hij heeft kort haar."
+ },
+ {
+  "lang": "nl",
+  "id": "yb1kgif71m",
+  "text": "Ze draagt een bril.",
+  "say": "Ze draagt een bril."
+ },
+ {
+  "lang": "nl",
+  "id": "1uzi2pd3y45",
+  "text": "Hij is vriendelijk.",
+  "say": "Hij is vriendelijk."
+ },
+ {
+  "lang": "nl",
+  "id": "22yvjii25wv",
+  "text": "Ze is grappig.",
+  "say": "Ze is grappig."
+ },
+ {
+  "lang": "nl",
+  "id": "1avtq80ddhy",
+  "text": "Hij is serieus.",
+  "say": "Hij is serieus."
+ },
+ {
+  "lang": "nl",
+  "id": "1igx1r1b9t4",
+  "text": "Ze is tof.",
+  "say": "Ze is tof."
+ },
+ {
+  "lang": "nl",
+  "id": "xbg6woc6m3",
+  "text": "Het kind is verlegen.",
+  "say": "Het kind is verlegen."
+ },
+ {
+  "lang": "nl",
+  "id": "qok71dw0zq",
+  "text": "Haar ogen zijn blauw.",
+  "say": "Haar ogen zijn blauw."
+ },
+ {
+  "lang": "nl",
+  "id": "16xxyusrt5g",
+  "text": "Zijn haar is kort.",
+  "say": "Zijn haar is kort."
+ },
+ {
+  "lang": "nl",
+  "id": "4hlx3zs42i",
+  "text": "Sara begint vandaag op een nieuw kantoor in Antwerpen. Haar collega Tom stelt het team voor. 'Dat is onze baas, Pieter: hij is groot, hij heeft een baard en hij draagt een bril. Hij ziet er serieus uit, maar hij is heel grappig. En dat is An: ze heeft lang zwart haar en groene ogen. Ze is een beetje verlegen, maar heel vriendelijk.' Sara vindt het team tof.",
+  "say": "Sara begint vandaag op een nieuw kantoor in Antwerpen. Haar collega Tom stelt het team voor. 'Dat is onze baas, Pieter: hij is groot, hij heeft een baard en hij draagt een bril. Hij ziet er serieus uit, maar hij is heel grappig. En dat is An: ze heeft lang zwart haar en groene ogen. Ze is een beetje verlegen, maar heel vriendelijk.' Sara vindt het team tof."
+ },
+ {
+  "lang": "nl",
+  "id": "nek4zobn4d",
+  "text": "Hij is groot en slank.",
+  "say": "Hij is groot en slank."
+ },
+ {
+  "lang": "nl",
+  "id": "l9umug8lc0",
+  "text": "Ze heeft kort haar.",
+  "say": "Ze heeft kort haar."
+ },
+ {
+  "lang": "nl",
+  "id": "15gu3qgoebv",
+  "text": "Mijn collega is heel grappig.",
+  "say": "Mijn collega is heel grappig."
+ },
+ {
+  "lang": "nl",
+  "id": "1aoowj7suwo",
+  "text": "De nieuwe baas is vriendelijk.",
+  "say": "De nieuwe baas is vriendelijk."
+ },
+ {
+  "lang": "nl",
+  "id": "1r9a8lb6ryl",
+  "text": "Hoe ziet hij eruit?",
+  "say": "Hoe ziet hij eruit?"
+ },
+ {
+  "lang": "nl",
+  "id": "gk6b25eoml",
+  "text": "Hoe is ze?",
+  "say": "Hoe is ze?"
+ },
+ {
+  "lang": "nl",
+  "id": "2c848uvd0xq",
+  "text": "Hij is groot.",
+  "say": "Hij is groot."
+ },
+ {
+  "lang": "nl",
+  "id": "1h3q5dbefa7",
+  "text": "Ze is slank.",
+  "say": "Ze is slank."
+ },
+ {
+  "lang": "nl",
+  "id": "fyiw5fzghl",
+  "text": "Mijn collega's zijn tof.",
+  "say": "Mijn collega's zijn tof."
+ },
+ {
+  "lang": "nl",
+  "id": "2f4ay8yhheq",
+  "text": "Ze heeft blauwe ogen.",
+  "say": "Ze heeft blauwe ogen."
+ },
+ {
+  "lang": "nl",
+  "id": "152yflhuw3s",
+  "text": "Ik heb bruine ogen.",
+  "say": "Ik heb bruine ogen."
+ },
+ {
+  "lang": "nl",
+  "id": "ot9zvzx214",
+  "text": "Hij heeft een baard.",
+  "say": "Hij heeft een baard."
+ },
+ {
+  "lang": "nl",
+  "id": "f3oyg5ybo0",
+  "text": "Ze heeft lang haar.",
+  "say": "Ze heeft lang haar."
+ },
+ {
+  "lang": "nl",
+  "id": "23ys1fzc6r7",
+  "text": "Mijn broer is lang.",
+  "say": "Mijn broer is lang."
+ },
+ {
+  "lang": "nl",
+  "id": "115wya9suud",
+  "text": "Mijn zus is klein.",
+  "say": "Mijn zus is klein."
+ },
+ {
+  "lang": "nl",
+  "id": "3wt5zezy97",
+  "text": "Hij draagt een bril.",
+  "say": "Hij draagt een bril."
+ },
+ {
+  "lang": "nl",
+  "id": "1cvhipjpg9w",
+  "text": "Het werk is plezant.",
+  "say": "Het werk is plezant."
+ },
+ {
+  "lang": "nl",
+  "id": "vkpousyiew",
+  "text": "Hij lijkt op zijn vader.",
+  "say": "Hij lijkt op zijn vader."
+ },
+ {
+  "lang": "nl",
+  "id": "iijtnuy396",
+  "text": "Ze is klein en slank.",
+  "say": "Ze is klein en slank."
+ },
+ {
+  "lang": "nl",
+  "id": "krpdbznim7",
+  "text": "Hij heeft zwart haar.",
+  "say": "Hij heeft zwart haar."
+ },
+ {
+  "lang": "nl",
+  "id": "1m12qce4w26",
+  "text": "Ze heeft groene ogen.",
+  "say": "Ze heeft groene ogen."
+ },
+ {
+  "lang": "nl",
+  "id": "tq9vaq6dft",
+  "text": "Mijn baas draagt een bril.",
+  "say": "Mijn baas draagt een bril."
+ },
+ {
+  "lang": "nl",
+  "id": "19leryjyeyh",
+  "text": "Hij is een beetje verlegen.",
+  "say": "Hij is een beetje verlegen."
+ },
+ {
+  "lang": "nl",
+  "id": "8eu1m25w33",
+  "text": "Ze is heel sympathiek.",
+  "say": "Ze is heel sympathiek."
+ },
+ {
+  "lang": "nl",
+  "id": "2fnk7diw0re",
+  "text": "Ze ziet er vriendelijk uit.",
+  "say": "Ze ziet er vriendelijk uit."
+ },
+ {
+  "lang": "nl",
+  "id": "28oa9rpf71e",
+  "text": "houden van",
+  "say": "houden van"
+ },
+ {
+  "lang": "nl",
+  "id": "i3u6n7nhgy",
+  "text": "een hekel hebben aan",
+  "say": "een hekel hebben aan"
+ },
+ {
+  "lang": "nl",
+  "id": "1x5rzhwcysr",
+  "text": "leuk vinden",
+  "say": "leuk vinden"
+ },
+ {
+  "lang": "nl",
+  "id": "2cgfap2bbid",
+  "text": "liever",
+  "say": "liever"
+ },
+ {
+  "lang": "nl",
+  "id": "amn358thz7",
+  "text": "het liefst",
+  "say": "het liefst"
+ },
+ {
+  "lang": "nl",
+  "id": "2gagjxsf3d",
+  "text": "ik ook",
+  "say": "ik ook"
+ },
+ {
+  "lang": "nl",
+  "id": "298d0pp6ouz",
+  "text": "ik ook niet",
+  "say": "ik ook niet"
+ },
+ {
+  "lang": "nl",
+  "id": "2csxds41p10",
+  "text": "Ik lees graag.",
+  "say": "Ik lees graag."
+ },
+ {
+  "lang": "nl",
+  "id": "1wh02tim656",
+  "text": "In het weekend fiets ik graag.",
+  "say": "In het weekend fiets ik graag."
+ },
+ {
+  "lang": "nl",
+  "id": "1fs8j4x6wl0",
+  "text": "Ik drink liever thee.",
+  "say": "Ik drink liever thee."
+ },
+ {
+  "lang": "nl",
+  "id": "9e1azs26b1",
+  "text": "Wat doe je het liefst?",
+  "say": "Wat doe je het liefst?"
+ },
+ {
+  "lang": "nl",
+  "id": "2eqz68om5aq",
+  "text": "Ik hou van muziek.",
+  "say": "Ik hou van muziek."
+ },
+ {
+  "lang": "nl",
+  "id": "1x6eklss7zq",
+  "text": "Ik vind die film leuk. En jij?",
+  "say": "Ik vind die film leuk. En jij?"
+ },
+ {
+  "lang": "nl",
+  "id": "r3kbg88kgm",
+  "text": "Ik zwem niet graag.",
+  "say": "Ik zwem niet graag."
+ },
+ {
+  "lang": "nl",
+  "id": "2duiba7z8xo",
+  "text": "Ze gaat graag wandelen.",
+  "say": "Ze gaat graag wandelen."
+ },
+ {
+  "lang": "nl",
+  "id": "97in8q6ege",
+  "text": "Ik hou niet van koffie. – Ik ook niet.",
+  "say": "Ik hou niet van koffie. – Ik ook niet."
+ },
+ {
+  "lang": "nl",
+  "id": "1u38j1bggcm",
+  "text": "Ik drink graag koffie.",
+  "say": "Ik drink graag koffie."
+ },
+ {
+  "lang": "nl",
+  "id": "1l7ow7ikh4u",
+  "text": "Ik drink het liefst water.",
+  "say": "Ik drink het liefst water."
+ },
+ {
+  "lang": "nl",
+  "id": "1q0hw21hzja",
+  "text": "Ik drink niet graag bier.",
+  "say": "Ik drink niet graag bier."
+ },
+ {
+  "lang": "nl",
+  "id": "x8ts8gsf37",
+  "text": "Ik vind die film leuk.",
+  "say": "Ik vind die film leuk."
+ },
+ {
+  "lang": "nl",
+  "id": "2c2zj695a2s",
+  "text": "Hij vindt frietjes lekker.",
+  "say": "Hij vindt frietjes lekker."
+ },
+ {
+  "lang": "nl",
+  "id": "20t4xuwa349",
+  "text": "Ik fiets graag. – Ik ook!",
+  "say": "Ik fiets graag. – Ik ook!"
+ },
+ {
+  "lang": "nl",
+  "id": "oijeu12cvo",
+  "text": "Ik rook niet. – Ik ook niet.",
+  "say": "Ik rook niet. – Ik ook niet."
+ },
+ {
+  "lang": "nl",
+  "id": "21mu6uww3i4",
+  "text": "Lotte en Jonas zijn collega's in Leuven. Op maandag praten ze over het weekend. Lotte sport graag: op zaterdag fietst ze met vrienden. Jonas sport niet graag. Hij leest liever, en het liefst kookt hij voor zijn vrienden. 'Ik hou van Italiaans eten,' zegt hij. 'Ik ook!' zegt Lotte.",
+  "say": "Lotte en Jonas zijn collega's in Leuven. Op maandag praten ze over het weekend. Lotte sport graag: op zaterdag fietst ze met vrienden. Jonas sport niet graag. Hij leest liever, en het liefst kookt hij voor zijn vrienden. 'Ik hou van Italiaans eten,' zegt hij. 'Ik ook!' zegt Lotte."
+ },
+ {
+  "lang": "nl",
+  "id": "18ekdaihyo4",
+  "text": "Ik fiets graag.",
+  "say": "Ik fiets graag."
+ },
+ {
+  "lang": "nl",
+  "id": "ohm7076q43",
+  "text": "Ze leest niet graag.",
+  "say": "Ze leest niet graag."
+ },
+ {
+  "lang": "nl",
+  "id": "24mj6gmue8o",
+  "text": "Ik zwem het liefst in de zee.",
+  "say": "Ik zwem het liefst in de zee."
+ },
+ {
+  "lang": "nl",
+  "id": "2k336u0x03",
+  "text": "Ik vind chocolade lekker.",
+  "say": "Ik vind chocolade lekker."
+ },
+ {
+  "lang": "nl",
+  "id": "5imtkbucnb",
+  "text": "Ik dans graag. – Ik ook!",
+  "say": "Ik dans graag. – Ik ook!"
+ },
+ {
+  "lang": "nl",
+  "id": "wxf7akl9ee",
+  "text": "Ik speel graag tennis.",
+  "say": "Ik speel graag tennis."
+ },
+ {
+  "lang": "nl",
+  "id": "381i89j2ol",
+  "text": "Ik speel liever voetbal.",
+  "say": "Ik speel liever voetbal."
+ },
+ {
+  "lang": "nl",
+  "id": "1cttacpce97",
+  "text": "Ik speel het liefst met mijn kinderen.",
+  "say": "Ik speel het liefst met mijn kinderen."
+ },
+ {
+  "lang": "nl",
+  "id": "j594awloqq",
+  "text": "'s Avonds kijk ik liever tv.",
+  "say": "'s Avonds kijk ik liever tv."
+ },
+ {
+  "lang": "nl",
+  "id": "6jgkflg5fo",
+  "text": "Op zondag kook ik het liefst.",
+  "say": "Op zondag kook ik het liefst."
+ },
+ {
+  "lang": "nl",
+  "id": "zvtvp63uau",
+  "text": "Ik ga graag zwemmen.",
+  "say": "Ik ga graag zwemmen."
+ },
+ {
+  "lang": "nl",
+  "id": "1mbyvgpnt29",
+  "text": "We gaan liever wandelen.",
+  "say": "We gaan liever wandelen."
+ },
+ {
+  "lang": "nl",
+  "id": "3np3e6h5st",
+  "text": "Ik wil liever thuisblijven.",
+  "say": "Ik wil liever thuisblijven."
+ },
+ {
+  "lang": "nl",
+  "id": "1k97jknmlpc",
+  "text": "Ik hou van jazz.",
+  "say": "Ik hou van jazz."
+ },
+ {
+  "lang": "nl",
+  "id": "27yzjfx0bz3",
+  "text": "Hou je van jazz?",
+  "say": "Hou je van jazz?"
+ },
+ {
+  "lang": "nl",
+  "id": "1k5j9z7cl4m",
+  "text": "Ik kook niet graag.",
+  "say": "Ik kook niet graag."
+ },
+ {
+  "lang": "nl",
+  "id": "1pd0f0mn0h6",
+  "text": "Ik drink liever water.",
+  "say": "Ik drink liever water."
+ },
+ {
+  "lang": "nl",
+  "id": "1qt92a2wzgb",
+  "text": "Ik kook graag.",
+  "say": "Ik kook graag."
+ },
+ {
+  "lang": "nl",
+  "id": "9k48skyhy6",
+  "text": "Hij werkt niet graag 's avonds.",
+  "say": "Hij werkt niet graag 's avonds."
+ },
+ {
+  "lang": "nl",
+  "id": "1cpvudca38m",
+  "text": "Ik wandel liever.",
+  "say": "Ik wandel liever."
+ },
+ {
+  "lang": "nl",
+  "id": "a1d58xwuf7",
+  "text": "Ik lees het liefst in bed.",
+  "say": "Ik lees het liefst in bed."
+ },
+ {
+  "lang": "nl",
+  "id": "hw22tz6qvr",
+  "text": "Ik hou van muziek. En jij?",
+  "say": "Ik hou van muziek. En jij?"
+ },
+ {
+  "lang": "nl",
+  "id": "29ox4gh5des",
+  "text": "er is / er zijn",
+  "say": "er is, er zijn"
+ },
+ {
+  "lang": "nl",
+  "id": "29f8m2y4fiv",
+  "text": "er is geen / er zijn geen",
+  "say": "er is geen, er zijn geen"
+ },
+ {
+  "lang": "nl",
+  "id": "5625wx5hgy",
+  "text": "de slaapkamer",
+  "say": "de slaapkamer"
+ },
+ {
+  "lang": "nl",
+  "id": "16dnqyfloik",
+  "text": "de badkamer",
+  "say": "de badkamer"
+ },
+ {
+  "lang": "nl",
+  "id": "jkbcfj20kn",
+  "text": "de living",
+  "say": "de living"
+ },
+ {
+  "lang": "nl",
+  "id": "tdda8x5fgi",
+  "text": "de tuin",
+  "say": "de tuin"
+ },
+ {
+  "lang": "nl",
+  "id": "1rl711zpy2v",
+  "text": "het kot",
+  "say": "het kot"
+ },
+ {
+  "lang": "nl",
+  "id": "o8pumbutl7",
+  "text": "Er zijn twee slaapkamers.",
+  "say": "Er zijn twee slaapkamers."
+ },
+ {
+  "lang": "nl",
+  "id": "cedlcu10j4",
+  "text": "Is er een tuin?",
+  "say": "Is er een tuin?"
+ },
+ {
+  "lang": "nl",
+  "id": "369m47qoat",
+  "text": "Er is geen lift.",
+  "say": "Er is geen lift."
+ },
+ {
+  "lang": "nl",
+  "id": "2bvvbzf17n1",
+  "text": "Hoeveel slaapkamers zijn er?",
+  "say": "Hoeveel slaapkamers zijn er?"
+ },
+ {
+  "lang": "nl",
+  "id": "1c3fa5ch29p",
+  "text": "De keuken is op het gelijkvloers.",
+  "say": "De keuken is op het gelijkvloers."
+ },
+ {
+  "lang": "nl",
+  "id": "mdbvxeku2d",
+  "text": "Mijn kot is klein maar rustig.",
+  "say": "Mijn kot is klein maar rustig."
+ },
+ {
+  "lang": "nl",
+  "id": "19e1r296ctf",
+  "text": "Er is een grote living.",
+  "say": "Er is een grote living."
+ },
+ {
+  "lang": "nl",
+  "id": "9t7p2l8o8k",
+  "text": "Er is geen tuin.",
+  "say": "Er is geen tuin."
+ },
+ {
+  "lang": "nl",
+  "id": "mj6b7m9uvj",
+  "text": "Er zijn drie slaapkamers.",
+  "say": "Er zijn drie slaapkamers."
+ },
+ {
+  "lang": "nl",
+  "id": "5hno8lceay",
+  "text": "Er is een tuin.",
+  "say": "Er is een tuin."
+ },
+ {
+  "lang": "nl",
+  "id": "1dkhxa9hc1",
+  "text": "Er zijn geen winkels.",
+  "say": "Er zijn geen winkels."
+ },
+ {
+  "lang": "nl",
+  "id": "f5pzzbe4cq",
+  "text": "Is er…?",
+  "say": "Is er ?"
+ },
+ {
+  "lang": "nl",
+  "id": "rn9orjpm4o",
+  "text": "Is er een balkon?",
+  "say": "Is er een balkon?"
+ },
+ {
+  "lang": "nl",
+  "id": "gh9j8qepxs",
+  "text": "Zijn er…?",
+  "say": "Zijn er ?"
+ },
+ {
+  "lang": "nl",
+  "id": "2as2shhpn5e",
+  "text": "Zijn er winkels in de buurt?",
+  "say": "Zijn er winkels in de buurt?"
+ },
+ {
+  "lang": "nl",
+  "id": "2d3pfyzzy59",
+  "text": "Hoeveel… zijn er?",
+  "say": "Hoeveel zijn er?"
+ },
+ {
+  "lang": "nl",
+  "id": "27l3e8w9euz",
+  "text": "De keuken is klein.",
+  "say": "De keuken is klein."
+ },
+ {
+  "lang": "nl",
+  "id": "29wsnq6kmgk",
+  "text": "De badkamer is boven.",
+  "say": "De badkamer is boven."
+ },
+ {
+  "lang": "nl",
+  "id": "wthb2pa895",
+  "text": "De slaapkamer is groot.",
+  "say": "De slaapkamer is groot."
+ },
+ {
+  "lang": "nl",
+  "id": "130yl0y3bj3",
+  "text": "De living is heel licht.",
+  "say": "De living is heel licht."
+ },
+ {
+  "lang": "nl",
+  "id": "168a42ctme9",
+  "text": "Het toilet is beneden.",
+  "say": "Het toilet is beneden."
+ },
+ {
+  "lang": "nl",
+  "id": "1ra3l29ug34",
+  "text": "De tuin is achter het huis.",
+  "say": "De tuin is achter het huis."
+ },
+ {
+  "lang": "nl",
+  "id": "27wmk53jnbm",
+  "text": "Lotte zoekt een appartement in Antwerpen. Ze bezoekt een appartement met meneer Peeters. Op het gelijkvloers is er een grote living met een open keuken. Boven zijn er twee slaapkamers en een badkamer. Er is geen tuin, maar er is een klein terras. De huur is zevenhonderd euro per maand. Lotte is blij: het appartement is rustig en dicht bij het station.",
+  "say": "Lotte zoekt een appartement in Antwerpen. Ze bezoekt een appartement met meneer Peeters. Op het gelijkvloers is er een grote living met een open keuken. Boven zijn er twee slaapkamers en een badkamer. Er is geen tuin, maar er is een klein terras. De huur is zevenhonderd euro per maand. Lotte is blij: het appartement is rustig en dicht bij het station."
+ },
+ {
+  "lang": "nl",
+  "id": "1he2nz6nouy",
+  "text": "Er is een grote tuin.",
+  "say": "Er is een grote tuin."
+ },
+ {
+  "lang": "nl",
+  "id": "80in47bzva",
+  "text": "Is er een lift?",
+  "say": "Is er een lift?"
+ },
+ {
+  "lang": "nl",
+  "id": "2feh4p76pff",
+  "text": "Er is geen balkon.",
+  "say": "Er is geen balkon."
+ },
+ {
+  "lang": "nl",
+  "id": "29bvaukgrdm",
+  "text": "Er zijn geen gordijnen.",
+  "say": "Er zijn geen gordijnen."
+ },
+ {
+  "lang": "nl",
+  "id": "24y9xtngnrf",
+  "text": "Er is een keuken.",
+  "say": "Er is een keuken."
+ },
+ {
+  "lang": "nl",
+  "id": "1t0wp80zl1l",
+  "text": "Er is een badkamer.",
+  "say": "Er is een badkamer."
+ },
+ {
+  "lang": "nl",
+  "id": "1e3p7t6eztv",
+  "text": "Zijn er winkels?",
+  "say": "Zijn er winkels?"
+ },
+ {
+  "lang": "nl",
+  "id": "26x5h29ehd2",
+  "text": "Er zijn twee badkamers.",
+  "say": "Er zijn twee badkamers."
+ },
+ {
+  "lang": "nl",
+  "id": "1d2o4u5rok5",
+  "text": "In de keuken is er een grote tafel.",
+  "say": "In de keuken is er een grote tafel."
+ },
+ {
+  "lang": "nl",
+  "id": "1r2ystc2r34",
+  "text": "In de keuken staat een grote tafel.",
+  "say": "In de keuken staat een grote tafel."
+ },
+ {
+  "lang": "nl",
+  "id": "5o5ja880j9",
+  "text": "De living is op het gelijkvloers.",
+  "say": "De living is op het gelijkvloers."
+ },
+ {
+  "lang": "nl",
+  "id": "1ve7bqc718h",
+  "text": "Mijn dochter heeft een kot in Gent.",
+  "say": "Mijn dochter heeft een kot in Gent."
+ },
+ {
+  "lang": "nl",
+  "id": "483sk8ehjf",
+  "text": "Er is een badkamer op de eerste verdieping.",
+  "say": "Er is een badkamer op de eerste verdieping."
+ },
+ {
+  "lang": "nl",
+  "id": "b66nsy0ion",
+  "text": "Hoeveel kamers zijn er?",
+  "say": "Hoeveel kamers zijn er?"
+ },
+ {
+  "lang": "nl",
+  "id": "2ghjeged2p",
+  "text": "In de tuin is er een boom.",
+  "say": "In de tuin is er een boom."
+ },
+ {
+  "lang": "nl",
+  "id": "8hv3o0rp29",
+  "text": "In de tuin staat een boom.",
+  "say": "In de tuin staat een boom."
+ },
+ {
+  "lang": "nl",
+  "id": "qv6akne7bs",
+  "text": "De slaapkamers zijn boven.",
+  "say": "De slaapkamers zijn boven."
+ },
+ {
+  "lang": "nl",
+  "id": "cl6jyzdi5j",
+  "text": "voor",
+  "say": "voor"
+ },
+ {
+  "lang": "nl",
+  "id": "1tz5mzehaoo",
+  "text": "achter",
+  "say": "achter"
+ },
+ {
+  "lang": "nl",
+  "id": "1e9obis17ol",
+  "text": "naast",
+  "say": "naast"
+ },
+ {
+  "lang": "nl",
+  "id": "yb7xslez5d",
+  "text": "tegenover",
+  "say": "tegenover"
+ },
+ {
+  "lang": "nl",
+  "id": "4jq5m7s1jm",
+  "text": "de zetel",
+  "say": "de zetel"
+ },
+ {
+  "lang": "nl",
+  "id": "krrh3prso7",
+  "text": "de kast",
+  "say": "de kast"
+ },
+ {
+  "lang": "nl",
+  "id": "fh3x8kj9f2",
+  "text": "De kat zit onder het bed.",
+  "say": "De kat zit onder het bed."
+ },
+ {
+  "lang": "nl",
+  "id": "2b8ebkmylh3",
+  "text": "Mijn sleutels liggen op tafel.",
+  "say": "Mijn sleutels liggen op tafel."
+ },
+ {
+  "lang": "nl",
+  "id": "ea8a6twmeq",
+  "text": "De lamp staat naast de zetel.",
+  "say": "De lamp staat naast de zetel."
+ },
+ {
+  "lang": "nl",
+  "id": "hoanz2a405",
+  "text": "Het boek ligt in de kast.",
+  "say": "Het boek ligt in de kast."
+ },
+ {
+  "lang": "nl",
+  "id": "ezfs3rn5an",
+  "text": "Waar zijn mijn schoenen?",
+  "say": "Waar zijn mijn schoenen?"
+ },
+ {
+  "lang": "nl",
+  "id": "1vq7lha0hvs",
+  "text": "Het boek ligt op tafel.",
+  "say": "Het boek ligt op tafel."
+ },
+ {
+  "lang": "nl",
+  "id": "23t4mzr5m9m",
+  "text": "De stoel staat tussen de tafel en de kast.",
+  "say": "De stoel staat tussen de tafel en de kast."
+ },
+ {
+  "lang": "nl",
+  "id": "2ea3i2gw2ib",
+  "text": "Het geld zit in mijn tas.",
+  "say": "Het geld zit in mijn tas."
+ },
+ {
+  "lang": "nl",
+  "id": "8kbx83zyj3",
+  "text": "De lamp hangt boven de tafel.",
+  "say": "De lamp hangt boven de tafel."
+ },
+ {
+  "lang": "nl",
+  "id": "s5lws0arfx",
+  "text": "Ik ben bij mijn moeder.",
+  "say": "Ik ben bij mijn moeder."
+ },
+ {
+  "lang": "nl",
+  "id": "zg4r24nh1f",
+  "text": "De fles staat op tafel.",
+  "say": "De fles staat op tafel."
+ },
+ {
+  "lang": "nl",
+  "id": "rld4p14t7f",
+  "text": "Mijn gsm ligt op het bed.",
+  "say": "Mijn gsm ligt op het bed."
+ },
+ {
+  "lang": "nl",
+  "id": "vggux9seaz",
+  "text": "De foto hangt aan de muur.",
+  "say": "De foto hangt aan de muur."
+ },
+ {
+  "lang": "nl",
+  "id": "1hpdffvbd9z",
+  "text": "Sara zoekt haar gsm in haar appartement in Leuven. Hij ligt niet op de keukentafel. Hij zit niet in haar tas. Haar vriend Tom kijkt onder de zetel en achter de kast. Niets! Dan hoort Sara haar gsm: hij ligt naast het bed, onder een boek.",
+  "say": "Sara zoekt haar gsm in haar appartement in Leuven. Hij ligt niet op de keukentafel. Hij zit niet in haar tas. Haar vriend Tom kijkt onder de zetel en achter de kast. Niets! Dan hoort Sara haar gsm: hij ligt naast het bed, onder een boek."
+ },
+ {
+  "lang": "nl",
+  "id": "rpq5wzp9cg",
+  "text": "De bank is tussen de post en het café.",
+  "say": "De bank is tussen de post en het café."
+ },
+ {
+  "lang": "nl",
+  "id": "lexbw1gc94",
+  "text": "Waar zijn mijn sleutels? – In je tas.",
+  "say": "Waar zijn mijn sleutels? – In je tas."
+ },
+ {
+  "lang": "nl",
+  "id": "ovbu6ryx0r",
+  "text": "De schoenen staan onder het bed.",
+  "say": "De schoenen staan onder het bed."
+ },
+ {
+  "lang": "nl",
+  "id": "1s63knx2nkl",
+  "text": "De fiets staat achter het huis.",
+  "say": "De fiets staat achter het huis."
+ },
+ {
+  "lang": "nl",
+  "id": "1bbs6h1ivv6",
+  "text": "Waar is mijn gsm?",
+  "say": "Waar is mijn gsm?"
+ },
+ {
+  "lang": "nl",
+  "id": "jve75h1b2",
+  "text": "Waar zijn de sleutels?",
+  "say": "Waar zijn de sleutels?"
+ },
+ {
+  "lang": "nl",
+  "id": "1aj7tq60fz",
+  "text": "Nu staat de fles op tafel.",
+  "say": "Nu staat de fles op tafel."
+ },
+ {
+  "lang": "nl",
+  "id": "1ebetu2aa7x",
+  "text": "Ik leg het boek op het bed.",
+  "say": "Ik leg het boek op het bed."
+ },
+ {
+  "lang": "nl",
+  "id": "1ua7wu50osi",
+  "text": "Nu ligt het boek op het bed.",
+  "say": "Nu ligt het boek op het bed."
+ },
+ {
+  "lang": "nl",
+  "id": "25lbi7dwcjj",
+  "text": "Het park is tegenover het huis.",
+  "say": "Het park is tegenover het huis."
+ },
+ {
+  "lang": "nl",
+  "id": "94dgzinrjv",
+  "text": "Het glas staat op tafel.",
+  "say": "Het glas staat op tafel."
+ },
+ {
+  "lang": "nl",
+  "id": "ge91w47omr",
+  "text": "De sleutels liggen op de kast.",
+  "say": "De sleutels liggen op de kast."
+ },
+ {
+  "lang": "nl",
+  "id": "1eab2kt9hk4",
+  "text": "De melk staat in de koelkast.",
+  "say": "De melk staat in de koelkast."
+ },
+ {
+  "lang": "nl",
+  "id": "29mwmajvlwx",
+  "text": "De stoel staat naast de kast.",
+  "say": "De stoel staat naast de kast."
+ },
+ {
+  "lang": "nl",
+  "id": "1ukor4h4hae",
+  "text": "De sleutels liggen op tafel.",
+  "say": "De sleutels liggen op tafel."
+ },
+ {
+  "lang": "nl",
+  "id": "1y7s8ov22aa",
+  "text": "De kat slaapt onder het bed.",
+  "say": "De kat slaapt onder het bed."
+ },
+ {
+  "lang": "nl",
+  "id": "28c7yns2gfu",
+  "text": "Ik woon tegenover de bakker.",
+  "say": "Ik woon tegenover de bakker."
+ },
+ {
+  "lang": "nl",
+  "id": "1y1ex97vjsz",
+  "text": "Het brood ligt in de kast.",
+  "say": "Het brood ligt in de kast."
+ },
+ {
+  "lang": "nl",
+  "id": "172334or5rz",
+  "text": "De kinderen zitten op de zetel.",
+  "say": "De kinderen zitten op de zetel."
+ },
+ {
+  "lang": "nl",
+  "id": "1jx86vqzlxh",
+  "text": "het is mooi weer",
+  "say": "het is mooi weer"
+ },
+ {
+  "lang": "nl",
+  "id": "2bs1b524udc",
+  "text": "het is slecht weer",
+  "say": "het is slecht weer"
+ },
+ {
+  "lang": "nl",
+  "id": "14zsyh4v647",
+  "text": "het waait",
+  "say": "het waait"
+ },
+ {
+  "lang": "nl",
+  "id": "11e9nqitw7h",
+  "text": "het sneeuwt",
+  "say": "het sneeuwt"
+ },
+ {
+  "lang": "nl",
+  "id": "6ops9jj8vk",
+  "text": "de zomer",
+  "say": "de zomer"
+ },
+ {
+  "lang": "nl",
+  "id": "16m5h3rfaf4",
+  "text": "de winter",
+  "say": "de winter"
+ },
+ {
+  "lang": "nl",
+  "id": "7b7hwplp0h",
+  "text": "Wat voor weer is het vandaag?",
+  "say": "Wat voor weer is het vandaag?"
+ },
+ {
+  "lang": "nl",
+  "id": "1n6xewhq5a8",
+  "text": "Het is mooi weer en de zon schijnt.",
+  "say": "Het is mooi weer en de zon schijnt."
+ },
+ {
+  "lang": "nl",
+  "id": "1urd7jqd6pq",
+  "text": "Het regent, neem een paraplu.",
+  "say": "Het regent, neem een paraplu."
+ },
+ {
+  "lang": "nl",
+  "id": "1vesrvbgyjw",
+  "text": "In de winter sneeuwt het soms.",
+  "say": "In de winter sneeuwt het soms."
+ },
+ {
+  "lang": "nl",
+  "id": "2aga2ugpuo6",
+  "text": "In de herfst waait het veel.",
+  "say": "In de herfst waait het veel."
+ },
+ {
+  "lang": "nl",
+  "id": "10je81jjucs",
+  "text": "Het is bewolkt aan zee.",
+  "say": "Het is bewolkt aan zee."
+ },
+ {
+  "lang": "nl",
+  "id": "gxae1pf3xq",
+  "text": "Het is slecht weer vandaag.",
+  "say": "Het is slecht weer vandaag."
+ },
+ {
+  "lang": "nl",
+  "id": "1mylck01dhl",
+  "text": "In de zomer is het warm.",
+  "say": "In de zomer is het warm."
+ },
+ {
+  "lang": "nl",
+  "id": "1ah58wg65ub",
+  "text": "Het regent.",
+  "say": "Het regent."
+ },
+ {
+  "lang": "nl",
+  "id": "1kzf21fq3pl",
+  "text": "Vandaag is het koud.",
+  "say": "Vandaag is het koud."
+ },
+ {
+  "lang": "nl",
+  "id": "1h4t9veyvqi",
+  "text": "In de herfst regent het vaak.",
+  "say": "In de herfst regent het vaak."
+ },
+ {
+  "lang": "nl",
+  "id": "1k55hi9zyu4",
+  "text": "Het is koud.",
+  "say": "Het is koud."
+ },
+ {
+  "lang": "nl",
+  "id": "xgxwcs5jcj",
+  "text": "Het is mooi weer.",
+  "say": "Het is mooi weer."
+ },
+ {
+  "lang": "nl",
+  "id": "1j576x64mot",
+  "text": "De zon schijnt.",
+  "say": "De zon schijnt."
+ },
+ {
+  "lang": "nl",
+  "id": "25886rwaoii",
+  "text": "Het is maandagochtend in Brussel. Het giet en het is grijs. Op kantoor zegt Jan tegen zijn collega An: 'Wat een weer!' An kijkt naar het weerbericht op haar gsm: 'Morgen schijnt de zon, maar het is nog koud.' Jan heeft de zomer graag, want dan is het warm. An heeft de winter liever: ze vindt sneeuw tof.",
+  "say": "Het is maandagochtend in Brussel. Het giet en het is grijs. Op kantoor zegt Jan tegen zijn collega An: 'Wat een weer!' An kijkt naar het weerbericht op haar gsm: 'Morgen schijnt de zon, maar het is nog koud.' Jan heeft de zomer graag, want dan is het warm. An heeft de winter liever: ze vindt sneeuw tof."
+ },
+ {
+  "lang": "nl",
+  "id": "lln8nwxkvs",
+  "text": "Het is mooi weer vandaag!",
+  "say": "Het is mooi weer vandaag!"
+ },
+ {
+  "lang": "nl",
+  "id": "d0fqjpk2dt",
+  "text": "Alweer regen!",
+  "say": "Alweer regen!"
+ },
+ {
+  "lang": "nl",
+  "id": "ld4jqtp9f6",
+  "text": "Wat voor weer is het?",
+  "say": "Wat voor weer is het?"
+ },
+ {
+  "lang": "nl",
+  "id": "22lbk906qoo",
+  "text": "Wat zegt het weerbericht?",
+  "say": "Wat zegt het weerbericht?"
+ },
+ {
+  "lang": "nl",
+  "id": "1pav6goxycr",
+  "text": "In de lente zijn er veel bloemen.",
+  "say": "In de lente zijn er veel bloemen."
+ },
+ {
+  "lang": "nl",
+  "id": "6n4f247noz",
+  "text": "Het sneeuwt.",
+  "say": "Het sneeuwt."
+ },
+ {
+  "lang": "nl",
+  "id": "10z8n3loiuz",
+  "text": "Het waait.",
+  "say": "Het waait."
+ },
+ {
+  "lang": "nl",
+  "id": "2ely3ui5nbm",
+  "text": "Het is warm.",
+  "say": "Het is warm."
+ },
+ {
+  "lang": "nl",
+  "id": "j537f37wds",
+  "text": "Het is bewolkt.",
+  "say": "Het is bewolkt."
+ },
+ {
+  "lang": "nl",
+  "id": "1jsmmkw7uag",
+  "text": "Vandaag regent het.",
+  "say": "Vandaag regent het."
+ },
+ {
+  "lang": "nl",
+  "id": "1yeda7ofw84",
+  "text": "In de winter is het koud.",
+  "say": "In de winter is het koud."
+ },
+ {
+  "lang": "nl",
+  "id": "1zq2scyetau",
+  "text": "In Brussel sneeuwt het.",
+  "say": "In Brussel sneeuwt het."
+ },
+ {
+  "lang": "nl",
+  "id": "26emsdnuy0g",
+  "text": "Het weer is slecht.",
+  "say": "Het weer is slecht."
+ },
+ {
+  "lang": "nl",
+  "id": "1gs2gctcn8s",
+  "text": "Het regent weer.",
+  "say": "Het regent weer."
+ },
+ {
+  "lang": "nl",
+  "id": "cp88qg5cwg",
+  "text": "De zon schijnt vandaag.",
+  "say": "De zon schijnt vandaag."
+ },
+ {
+  "lang": "nl",
+  "id": "2e2odahtd1r",
+  "text": "Neem een paraplu, het giet!",
+  "say": "Neem een paraplu, het giet!"
+ },
+ {
+  "lang": "nl",
+  "id": "1ako6f3w0ez",
+  "text": "Het is koud vandaag.",
+  "say": "Het is koud vandaag."
+ },
+ {
+  "lang": "nl",
+  "id": "16frwm5b838",
+  "text": "Het waait hard aan zee.",
+  "say": "Het waait hard aan zee."
+ },
+ {
+  "lang": "nl",
+  "id": "vdvuclhj1k",
+  "text": "Wat voor weer is het in Gent?",
+  "say": "Wat voor weer is het in Gent?"
+ },
+ {
+  "lang": "nl",
+  "id": "fk2avmuc3z",
+  "text": "Het sneeuwt in de Ardennen.",
+  "say": "Het sneeuwt in de Ardennen."
+ },
+ {
+  "lang": "nl",
+  "id": "ds4yemmzl4",
+  "text": "Het is bewolkt maar warm.",
+  "say": "Het is bewolkt maar warm."
+ },
+ {
+  "lang": "nl",
+  "id": "11cjqv9d1kx",
+  "text": "De zon schijnt en het is warm.",
+  "say": "De zon schijnt en het is warm."
+ },
+ {
+  "lang": "nl",
+  "id": "120p9fqtnw4",
+  "text": "Volgens het weerbericht regent het morgen.",
+  "say": "Volgens het weerbericht regent het morgen."
+ },
+ {
+  "lang": "nl",
   "id": "1hlzh9nthpx",
   "text": "Na de vakantie ben ik uitgerust.",
   "say": "Na de vakantie ben ik uitgerust."
@@ -12736,12 +19612,6 @@
   "id": "1q6ic5hlugr",
   "text": "Deze schoenen zijn te klein.",
   "say": "Deze schoenen zijn te klein."
- },
- {
-  "lang": "nl",
-  "id": "12j1iic3amd",
-  "text": "Ik kom uit Porto.",
-  "say": "Ik kom uit Porto."
  },
  {
   "lang": "nl",
@@ -12952,6 +19822,360 @@
   "id": "22z13w6bigs",
   "text": "Vroeger fietste ik vaak naar school.",
   "say": "Vroeger fietste ik vaak naar school."
+ },
+ {
+  "lang": "nl",
+  "id": "1hxg8bieb3o",
+  "text": "Goeiedag, ik ben de nieuwe buurvrouw.",
+  "say": "Goeiedag, ik ben de nieuwe buurvrouw."
+ },
+ {
+  "lang": "nl",
+  "id": "34dvdyft4n",
+  "text": "Tot ziens en bedankt!",
+  "say": "Tot ziens en bedankt!"
+ },
+ {
+  "lang": "nl",
+  "id": "1ysujs1h6pg",
+  "text": "Aangenaam, ik ben Lies.",
+  "say": "Aangenaam, ik ben Lies."
+ },
+ {
+  "lang": "nl",
+  "id": "1ajvo1y86v0",
+  "text": "Ik ga naar de bakker, tot straks!",
+  "say": "Ik ga naar de bakker, tot straks!"
+ },
+ {
+  "lang": "nl",
+  "id": "15tz8oipymp",
+  "text": "Dank u voor de hulp.",
+  "say": "Dank u voor de hulp."
+ },
+ {
+  "lang": "nl",
+  "id": "rwo9mh9ni",
+  "text": "Heb jij een fiets?",
+  "say": "Heb jij een fiets?"
+ },
+ {
+  "lang": "nl",
+  "id": "yp0w49hm1e",
+  "text": "Is dat jouw fiets?",
+  "say": "Is dat jouw fiets?"
+ },
+ {
+  "lang": "nl",
+  "id": "1s85zku7bio",
+  "text": "Mag ik uw naam?",
+  "say": "Mag ik uw naam?"
+ },
+ {
+  "lang": "nl",
+  "id": "1w7wi5o6b5c",
+  "text": "Geef me het zout, alsjeblieft.",
+  "say": "Geef me het zout, alsjeblieft."
+ },
+ {
+  "lang": "nl",
+  "id": "zxs9p4ts8t",
+  "text": "Kunt u dat herhalen, alstublieft?",
+  "say": "Kunt u dat herhalen, alstublieft?"
+ },
+ {
+  "lang": "nl",
+  "id": "m3wui02nih",
+  "text": "Dank je voor de koffie!",
+  "say": "Dank je voor de koffie!"
+ },
+ {
+  "lang": "nl",
+  "id": "1n1w508wr7n",
+  "text": "Dank u voor uw hulp, meneer.",
+  "say": "Dank u voor uw hulp, meneer."
+ },
+ {
+  "lang": "nl",
+  "id": "1q2d4pslji3",
+  "text": "Kun je het raam dichtdoen?",
+  "say": "Kun je het raam dichtdoen?"
+ },
+ {
+  "lang": "nl",
+  "id": "1fkvmrxy9wl",
+  "text": "Ik ben Tom. Zeg maar jij!",
+  "say": "Ik ben Tom. Zeg maar jij!"
+ },
+ {
+  "lang": "nl",
+  "id": "y9082wz0p2",
+  "text": "Wat is de eerste letter?",
+  "say": "Wat is de eerste letter?"
+ },
+ {
+  "lang": "nl",
+  "id": "vqgx2p4hup",
+  "text": "Ik kan mijn naam spellen.",
+  "say": "Ik kan mijn naam spellen."
+ },
+ {
+  "lang": "nl",
+  "id": "r8kv0iilpg",
+  "text": "Brussel begint met een hoofdletter.",
+  "say": "Brussel begint met een hoofdletter."
+ },
+ {
+  "lang": "nl",
+  "id": "capra8wago",
+  "text": "Een mailadres schrijf je met kleine letters.",
+  "say": "Een mailadres schrijf je met kleine letters."
+ },
+ {
+  "lang": "nl",
+  "id": "tdbgzht9a8",
+  "text": "Waar is het apenstaartje op dit toetsenbord?",
+  "say": "Waar is het apenstaartje op dit toetsenbord?"
+ },
+ {
+  "lang": "nl",
+  "id": "21kuqs1o0wi",
+  "text": "Mijn achternaam begint met een P.",
+  "say": "Mijn achternaam begint met een P."
+ },
+ {
+  "lang": "nl",
+  "id": "2ekgjchw1ok",
+  "text": "Mijn gsm is nieuw.",
+  "say": "Mijn gsm is nieuw."
+ },
+ {
+  "lang": "nl",
+  "id": "1dhbgs3dq0i",
+  "text": "Dit huis is heel oud.",
+  "say": "Dit huis is heel oud."
+ },
+ {
+  "lang": "nl",
+  "id": "lpt3ugllih",
+  "text": "Brugge is mooi.",
+  "say": "Brugge is mooi."
+ },
+ {
+  "lang": "nl",
+  "id": "1ktaovniu8s",
+  "text": "Dat gebouw is lelijk.",
+  "say": "Dat gebouw is lelijk."
+ },
+ {
+  "lang": "nl",
+  "id": "1eo5fmm8507",
+  "text": "De muur is wit.",
+  "say": "De muur is wit."
+ },
+ {
+  "lang": "nl",
+  "id": "25uqsa1m3cf",
+  "text": "Mijn jas is zwart.",
+  "say": "Mijn jas is zwart."
+ },
+ {
+  "lang": "nl",
+  "id": "o5edglq72q",
+  "text": "Het haar van mijn zus is heel lang.",
+  "say": "Het haar van mijn zus is heel lang."
+ },
+ {
+  "lang": "nl",
+  "id": "1oe03z02y7",
+  "text": "Waar is mijn bril?",
+  "say": "Waar is mijn bril?"
+ },
+ {
+  "lang": "nl",
+  "id": "t1x85pvc3v",
+  "text": "Mijn vader heeft een grijze baard.",
+  "say": "Mijn vader heeft een grijze baard."
+ },
+ {
+  "lang": "nl",
+  "id": "25hpxz81jqp",
+  "text": "De buren zijn heel vriendelijk.",
+  "say": "De buren zijn heel vriendelijk."
+ },
+ {
+  "lang": "nl",
+  "id": "1g06ftjlf42",
+  "text": "De man aan de kassa is onvriendelijk.",
+  "say": "De man aan de kassa is onvriendelijk."
+ },
+ {
+  "lang": "nl",
+  "id": "sbhjyndg7p",
+  "text": "Die film is heel grappig.",
+  "say": "Die film is heel grappig."
+ },
+ {
+  "lang": "nl",
+  "id": "zy9qu9ghha",
+  "text": "Mijn baas is heel serieus.",
+  "say": "Mijn baas is heel serieus."
+ },
+ {
+  "lang": "nl",
+  "id": "2gg923ae9q6",
+  "text": "Wij houden van de zee.",
+  "say": "Wij houden van de zee."
+ },
+ {
+  "lang": "nl",
+  "id": "1ag9iqoy0gx",
+  "text": "Ik heb een hekel aan regen.",
+  "say": "Ik heb een hekel aan regen."
+ },
+ {
+  "lang": "nl",
+  "id": "osvq4saq9t",
+  "text": "Vind je de film leuk?",
+  "say": "Vind je de film leuk?"
+ },
+ {
+  "lang": "nl",
+  "id": "1idc7zudc4a",
+  "text": "Ik neem liever de trein.",
+  "say": "Ik neem liever de trein."
+ },
+ {
+  "lang": "nl",
+  "id": "mhvjkvjv60",
+  "text": "Wat eet je het liefst?",
+  "say": "Wat eet je het liefst?"
+ },
+ {
+  "lang": "nl",
+  "id": "2dosifsoatt",
+  "text": "Ik heb honger. – Ik ook!",
+  "say": "Ik heb honger. – Ik ook!"
+ },
+ {
+  "lang": "nl",
+  "id": "12c9h40a9v2",
+  "text": "Ik begrijp het niet. – Ik ook niet.",
+  "say": "Ik begrijp het niet. – Ik ook niet."
+ },
+ {
+  "lang": "nl",
+  "id": "8ht7xgt3mx",
+  "text": "Er is een supermarkt in mijn straat.",
+  "say": "Er is een supermarkt in mijn straat."
+ },
+ {
+  "lang": "nl",
+  "id": "2g7qfhxfu4o",
+  "text": "Er zijn veel fietsen in Gent.",
+  "say": "Er zijn veel fietsen in Gent."
+ },
+ {
+  "lang": "nl",
+  "id": "2ggooh5cn2r",
+  "text": "Er is geen melk.",
+  "say": "Er is geen melk."
+ },
+ {
+  "lang": "nl",
+  "id": "2gkdl5bj8z0",
+  "text": "Er zijn geen bussen op zondag.",
+  "say": "Er zijn geen bussen op zondag."
+ },
+ {
+  "lang": "nl",
+  "id": "17xovmrev8g",
+  "text": "De slaapkamer van de kinderen is boven.",
+  "say": "De slaapkamer van de kinderen is boven."
+ },
+ {
+  "lang": "nl",
+  "id": "273myquzusu",
+  "text": "De badkamer is naast de slaapkamer.",
+  "say": "De badkamer is naast de slaapkamer."
+ },
+ {
+  "lang": "nl",
+  "id": "zp262ipeat",
+  "text": "We kijken tv in de living.",
+  "say": "We kijken tv in de living."
+ },
+ {
+  "lang": "nl",
+  "id": "wxs3md6ile",
+  "text": "Het kot kost driehonderd euro per maand.",
+  "say": "Het kot kost driehonderd euro per maand."
+ },
+ {
+  "lang": "nl",
+  "id": "1mq7dswvzrl",
+  "text": "Ik wacht op je voor het station.",
+  "say": "Ik wacht op je voor het station."
+ },
+ {
+  "lang": "nl",
+  "id": "488lnhxngf",
+  "text": "De parking is achter de winkel.",
+  "say": "De parking is achter de winkel."
+ },
+ {
+  "lang": "nl",
+  "id": "1yyo15dd0na",
+  "text": "Ik woon naast de post.",
+  "say": "Ik woon naast de post."
+ },
+ {
+  "lang": "nl",
+  "id": "1t406wxy23z",
+  "text": "Er is een café tegenover de school.",
+  "say": "Er is een café tegenover de school."
+ },
+ {
+  "lang": "nl",
+  "id": "tjr28i1t5o",
+  "text": "De hond slaapt op de zetel.",
+  "say": "De hond slaapt op de zetel."
+ },
+ {
+  "lang": "nl",
+  "id": "1x31k028gwx",
+  "text": "Mijn kleren hangen in de kast.",
+  "say": "Mijn kleren hangen in de kast."
+ },
+ {
+  "lang": "nl",
+  "id": "1godtmgmj6b",
+  "text": "Het is mooi weer, we gaan naar het park.",
+  "say": "Het is mooi weer, we gaan naar het park."
+ },
+ {
+  "lang": "nl",
+  "id": "2941gsij5f4",
+  "text": "Het is slecht weer, ik blijf thuis.",
+  "say": "Het is slecht weer, ik blijf thuis."
+ },
+ {
+  "lang": "nl",
+  "id": "s2t5w8tkhj",
+  "text": "Doe het raam dicht, het waait.",
+  "say": "Doe het raam dicht, het waait."
+ },
+ {
+  "lang": "nl",
+  "id": "175f5266kvm",
+  "text": "De zomer is mijn favoriete seizoen.",
+  "say": "De zomer is mijn favoriete seizoen."
+ },
+ {
+  "lang": "nl",
+  "id": "b6tqww8nfj",
+  "text": "De winter is lang in België.",
+  "say": "De winter is lang in België."
  },
  {
   "lang": "nl",

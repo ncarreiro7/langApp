@@ -13,8 +13,8 @@ for(const f of files){                       // one script per file, like the br
   try{ vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx, {filename: f}); }
   catch(e){ console.error(`${f} does not load: ${e.message}\n${(e.stack || '').split('\n').slice(0, 2).join('\n')}`); process.exit(1); }
 }
-const data = vm.runInContext('({LESSONS, OPP, WEX, SUBJ})', ctx);
-const {LESSONS, OPP, SUBJ} = data;
+const data = vm.runInContext('({LESSONS, OPP, WEX, SUBJ, PATH: typeof PATH === "undefined" ? null : PATH})', ctx);
+const {LESSONS, OPP, SUBJ, PATH} = data;
 const only = new Set(process.argv.slice(2));
 
 const isStr = x => typeof x === 'string' && x.trim() !== '';
@@ -93,6 +93,18 @@ for(const lang of ['fr', 'nl']){
     n('r', L.r && isStr(L.r.t) && isStr(L.r.en) && isStr(L.r.pt) && Array.isArray(L.r.q) && L.r.q.every(q => q.length === 4), 'reading needs t, en, pt and questions of 4 fields');
     (L.cs || []).forEach(t => { if(t.f.length !== SUBJ[lang].length) bad(L, `verb table ${t.v}: ${t.f.length} forms, needs ${SUBJ[lang].length}`); });
     [...(L.x || []), ...(L.b || [])].forEach(x => { if(BR.test(x[2] || '')) bad(L, `Brazilian Portuguese? "${x[2]}"`); });
+  }
+  // learning path: every lesson exactly once, one level per stage (must match lvl() in app.js)
+  if(PATH && PATH[lang]){
+    const OLD_A2 = new Set(['fr-passe','fr-futur','nl-scheidbaar','nl-perfectum']);
+    const lvl = L => L.lv || (OLD_A2.has(L.id) ? 'A2' : 'A1');
+    const byId = new Map(LESSONS[lang].map(L => [L.id, L])), seen = new Set();
+    PATH[lang].forEach(([en, pt, ids]) => {
+      ids.forEach(id => { if(!byId.has(id)) problems.push(`PATH.${lang} "${en}": no lesson ${id}`); if(seen.has(id)) problems.push(`PATH.${lang}: ${id} listed twice`); seen.add(id); });
+      const lv = new Set(ids.filter(id => byId.has(id)).map(id => lvl(byId.get(id))));
+      if(lv.size > 1) problems.push(`PATH.${lang} "${en}": mixes levels ${[...lv].join(' and ')}`);
+    });
+    LESSONS[lang].forEach(L => { if(!seen.has(L.id)) problems.push(`PATH.${lang}: ${L.id} is not in the learning path`); });
   }
   const words = new Set(LESSONS[lang].flatMap(L => L.v.map(v => v[0])));
   Object.keys(OPP[lang] || {}).forEach(k => { if(!words.has(k)) problems.push(`OPP.${lang}: "${k}" is not a vocabulary entry`); });

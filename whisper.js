@@ -1,7 +1,7 @@
 /* On-device speech-to-text for browsers whose own recogniser doesn't work (Brave, Opera, Firefox...).
    Runs OpenAI's Whisper inside the page with transformers.js, in a Web Worker so the screen stays responsive.
    The model downloads once from Hugging Face and the browser caches it; audio never leaves the device.
-   Same interface as webDictation() in app.js: onPartial / onFinal / onState, start({language}), stop().
+   Same interface as webDictation() in app.js: onPartial / onFinal / onState, start({language, prompt?}), stop().
    Extra states for the Speak button: 'loading' (with pct while the model downloads), 'transcribing', 'nospeech'. */
 const WHISPER_LIB = 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1/dist/transformers.min.js';
 /* small is clearly more accurate on short French and Dutch sentences; base is 3x lighter and faster for phones. */
@@ -46,8 +46,23 @@ function whisperEngine(post){
         }
         post({type:'ready'});
       } else if(data.type === 'run'){
-        const r = await asr(data.audio, {language: data.language, task: 'transcribe'});
-        post({type:'text', id: data.id, text: (r && r.text || '').trim()});
+        let text;
+        if(data.prompt){
+          /* Whisper's "previous text" prompt: <|startofprev|> context <|startoftranscript|> <|fr|> ... The words
+             the learner is expected to use steer it towards them ("belge", not "belles"). The pipeline has no
+             option for this, so generate directly and keep only the tokens after the prompt. */
+          const tk = asr.tokenizer, id = t => tk.model.tokens_to_ids.get(t);
+          const prev = tk.encode(' ' + data.prompt, {add_special_tokens: false}).slice(-180);
+          const ids = [id('<|startofprev|>'), ...prev, id('<|startoftranscript|>'), id(`<|${data.code}|>`), id('<|transcribe|>'), id('<|notimestamps|>')];
+          if(ids.some(x => x == null)) throw new Error('missing Whisper special tokens');
+          const {input_features} = await asr.processor(data.audio);
+          const out = await asr.model.generate({inputs: input_features, decoder_input_ids: ids, language: data.language, task: 'transcribe', max_new_tokens: 120});
+          text = tk.decode(out.tolist()[0].slice(ids.length).map(Number), {skip_special_tokens: true});
+        } else {
+          const r = await asr(data.audio, {language: data.language, task: 'transcribe'});
+          text = r && r.text || '';
+        }
+        post({type:'text', id: data.id, text: text.trim()});
       }
     }catch(e){ post({type:'error', id: data.id, message: String(e && e.message || e)}); }
   };
@@ -95,7 +110,7 @@ function whisperDictation(){
     return ready;
   }
 
-  function transcribe(audio, language){
+  function transcribe(audio, language, prompt){
     const id = ++runs;
     return new Promise((resolve, reject) => {
       const h = ({data}) => {
@@ -104,7 +119,7 @@ function whisperDictation(){
         data.type === 'text' ? resolve(data.text) : reject(new Error(data.message));
       };
       worker.addEventListener('message', h);
-      worker.postMessage({type:'run', id, audio, language: language === 'fr' ? 'french' : 'dutch'}, [audio.buffer]);
+      worker.postMessage({type:'run', id, audio, language: language === 'fr' ? 'french' : 'dutch', code: language === 'fr' ? 'fr' : 'nl', prompt: prompt || ''}, [audio.buffer]);
     });
   }
 
@@ -119,7 +134,9 @@ function whisperDictation(){
     kind: 'whisper', model: WHISPER_MODEL,
     onPartial: on('partial'), onFinal: on('final'), onState: on('state'),
     stop(){ if(rec && rec.state === 'recording') rec.stop(); return Promise.resolve(); },
-    start({language}){
+    /* prompt (optional): the sentence the learner is trying to say, given to Whisper as context. It tips unclear
+       sounds towards the expected words; a clearly different sentence is still written as it was said. */
+    start({language, prompt}){
       if(rec) return Promise.resolve();
       emit('state', {state:'starting'});
       load().catch(() => {});                       // download the model while the learner speaks
@@ -128,7 +145,8 @@ function whisperDictation(){
       try{ meter = new AudioContext(); }catch(e){}
       return md.getUserMedia({audio:{echoCancellation:true, noiseSuppression:true}}).then(stream => {
         const chunks = [], r = rec = new MediaRecorder(stream);
-        let heard = false, peak = 0, quietSince = 0, timer = null;
+        let heard = false, peak = 0, quietSince = 0, timer = null, metered = false;
+        const levels = [];
         const t0 = Date.now();
         if(meter && meter.state === 'running'){
           const an = meter.createAnalyser(); an.fftSize = 1024;
@@ -137,7 +155,7 @@ function whisperDictation(){
           timer = setInterval(() => {
             an.getFloatTimeDomainData(buf);
             const rms = Math.sqrt(buf.reduce((a, x) => a + x * x, 0) / buf.length), now = Date.now();
-            peak = Math.max(peak, rms);
+            peak = Math.max(peak, rms); levels.push(rms); metered = true;
             if(rms > 0.02){ heard = true; quietSince = 0; }
             else if(heard && !quietSince) quietSince = now;
             if((heard && quietSince && now - quietSince > 1600) || now - t0 > 20000 || (!heard && now - t0 > 8000)) r.state === 'recording' && r.stop();
@@ -154,7 +172,12 @@ function whisperDictation(){
             if(pct !== null) emit('state', {state:'loading', pct});
             await load();
             emit('state', {state:'transcribing'});
-            const text = (await transcribe(audio, language)).replace(/^[\s.…-]+|\s+$/g, '');
+            /* Given only background noise, a prompted Whisper writes the prompt itself, which would count as a
+               perfect answer. Use the prompt only when the voice clearly rose above the background (speech
+               measures about 10x or more, steady noise about 2x). */
+            const floor = levels.slice().sort((a, b) => a - b)[Math.floor(levels.length * .1)] || 0;
+            const voiced = !metered || (peak > 0.02 && peak > 4 * floor);
+            const text = (await transcribe(audio, language, voiced ? prompt : '')).replace(/^[\s.…-]+|\s+$/g, '');
             if(!text || WHISPER_JUNK.test(text)) emit('state', {state:'nospeech'});
             else emit('final', {text: ' ' + text});
           }catch(e){ console.warn('Samen speech:', e); emit('state', {state:'failed', message: String(e && e.message || e)}); }

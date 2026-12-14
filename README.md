@@ -1,10 +1,10 @@
-# Samen – Ensemble
+# Introduction to Languages
 
 A grammar-first language trainer for living in Belgium: **Belgian French** and **Flemish Dutch**, for a learner whose own language is Portuguese (or English). The goal is reading, writing and speaking with confidence at A1–A2, ready to start B1.
 
 ## What's inside
 
-- **64+ lessons** (French and Dutch), grouped by level and unit: irregular verbs (one verb per lesson), regular verbs, building blocks (numbers, time, articles, plurals, possessives, this/that), everyday topics (directions, food, needs) and grammar (questions, negation, past, future, conditionals, pronouns, Dutch word order and separable verbs).
+- **90 lessons** (French and Dutch), grouped by level and unit: first steps (greetings, formal and informal "you", the alphabet and spelling), irregular verbs (one verb per lesson), regular verbs, building blocks (numbers, time, articles, plurals, possessives, this/that, adjectives, prepositions of place), everyday topics (the home, describing people, likes, weather, directions, food, needs) and grammar (questions, negation, past, future, conditionals, pronouns, Dutch word order and separable verbs).
 - **Guided lesson flow**: 1 Introduction (what it is, when and how to use it, exceptions; a comparison with Portuguese in Portuguese mode) → 2 Rules (tables: Subject | Verb, with translations) → 3 Vocabulary (word cards, opposites in pairs, example sentences with audio) → 4 Examples → 5 Practice → final reading test.
 - **Randomised exercises** generated from each lesson: conjugation drills for every subject, gap-fills, correct-or-not sentences, matching, meaning ↔ word, opposites, build the sentence, write, listen and write, speak.
 - **Spaced review**: a mastered lesson comes back after 1, 3, 7, 16 and 35 days.
@@ -30,13 +30,19 @@ content/
   content-a2-nl.js    Dutch A2
   content-opposites.js opposites, keyed by vocabulary entry
   content-examples.js extra example sentences per word
+  content-firststeps.js greetings, tu/vous and jij/u, the alphabet (both languages)
+  content-describe.js adjectives, describing people, saying what you like (both languages)
+  content-home.js     il y a / er is and the home, prepositions of place, weather (both languages)
+  content-verbs-fr.js French ‑ir and ‑re verbs, partir/sortir/dormir, voir, lire, écrire
+                      (these four add their own OPP / WEX entries with Object.assign, so they load last)
+  content-path.js     the learning path: lesson order and stage headings per language
 ```
 
 Load order matters: `content-fr.js` first, `app.js` last (see `index.html`).
 
 ## Adding a lesson
 
-Push an object onto `LESSONS.fr` or `LESSONS.nl` in any content file (or a new one added to `index.html`):
+Push an object onto `LESSONS.fr` or `LESSONS.nl` in any content file (or a new one added to `index.html`), then add its id to the right stage in `content/content-path.js`, after the lessons it relies on (the check fails if a lesson is missing from the path):
 
 ```js
 { id, u /* unit */, lv /* "A2", optional */, t /* title */, m:[en,pt], s:[en,pt],

@@ -11,6 +11,9 @@ const shuffle = a => { a = a.slice(); for(let i=a.length-1;i>0;i--){const j=Math
 const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const dayKey = d => d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
 const DAY = 864e5, GAPS = [0, DAY, 3*DAY, 7*DAY, 16*DAY, 35*DAY];
+const ICON = d => '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="'+d+'"/></svg>';
+const BACK = ICON('M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z');            // Material arrow_back
+const CLOSE = ICON('M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z'); // Material close
 const SPK = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg>';
 
 let lang = store.get('samen3.lang','fr');
@@ -25,6 +28,29 @@ const ui = (en,pt) => trl==='pt' ? pt : en;
 const cell = c => typeof c==='string' ? esc(c) : esc(c[0]) + (tr(c) ? `<small>${esc(tr(c))}</small>` : '');
 const passMark = n => Math.ceil(n*2/3);
 const hasTTS = 'speechSynthesis' in window;
+/* Answer sounds: short tones made with Web Audio (no files, works offline). Off in Settings → samen3.sfx = false.
+   The context is unlocked on the first tap, since iOS only allows audio that starts from a user gesture. */
+let sfxOn = store.get('samen3.sfx', true), actx = null;
+const audioCtx = () => { const C = window.AudioContext || window.webkitAudioContext; if(!C) return null; if(!actx) actx = new C(); if(actx.state==='suspended') actx.resume(); return actx; };
+addEventListener('pointerdown', () => { if(sfxOn) audioCtx(); }, {once:true, capture:true});
+function tone(c, f, t, dur, vol, type='sine', f2){
+  const o = c.createOscillator(), g = c.createGain();
+  o.type = type; o.frequency.setValueAtTime(f, t);
+  if(f2) o.frequency.exponentialRampToValueAtTime(f2, t+dur);
+  g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t+.012); g.gain.exponentialRampToValueAtTime(0.0001, t+dur);
+  o.connect(g).connect(c.destination); o.start(t); o.stop(t+dur+.02);
+}
+const SFX = {
+  ok:   [[784,0,.22,.13],[1175,.09,.32,.13],[2350,.09,.18,.025]],          // G5 → D6, bright and short
+  bad:  [[330,0,.2,.12,'triangle',294],[247,.13,.3,.12,'triangle',220]],    // two soft low notes going down
+  tap:  [[1320,0,.09,.06]],                                                  // a pair matched
+  miss: [[220,0,.14,.08,'triangle',196]],                                    // a pair mismatched
+  done: [[523,0,.3,.1],[659,.1,.3,.1],[784,.2,.3,.1],[1047,.3,.6,.12]]        // C E G C: lesson passed
+};
+function sfx(name){
+  if(!sfxOn) return;
+  try{ const c = audioCtx(); if(!c) return; const t = c.currentTime + .01; SFX[name].forEach(([f,d,dur,vol,type,f2]) => tone(c, f, t+d, dur, vol, type, f2)); }catch(e){}
+}
 let DICT = null, SMP = null, TTS = null;
 const refreshTalk = () => document.querySelectorAll('.talkbtn').forEach(b => b.classList.toggle('hide', !SMP));
 const refreshMic = () => document.querySelectorAll('.micbtn').forEach(b => b.classList.toggle('hide', !DICT));
@@ -83,7 +109,9 @@ try{
   }
 }catch(e){}
 let unsubs = [];
-function bindMic(input, btn){
+/* prompt (optional): the sentence the learner is trying to say. Only the on-device recogniser (whisper.js) uses it,
+   as context, so it doesn't mishear a word it finds hard ("belge" as "belles"). */
+function bindMic(input, btn, prompt){
   if(!btn) return;
   let on = false, base = '', busy = false;
   /* 'loading' and 'transcribing' only come from the on-device recogniser (whisper.js). */
@@ -107,7 +135,7 @@ function bindMic(input, btn){
         label(state, pct);
       })
     ];
-    DICT.start({language: lang}).catch(e => {
+    DICT.start(DICT.kind === 'whisper' && prompt ? {language: lang, prompt} : {language: lang}).catch(e => {
       const c = (e && e.code) || String(e);
       if(c === 'not_granted'){ DICT = webDictation() || onDevice(); refreshMic(); }
       else if(c === 'mic_denied') toast(micDenied());
@@ -125,13 +153,25 @@ const micNote = () => !DICT ? kbHint() : DICT.kind === 'whisper' && store.get('s
 const micHTML = () => `<button type="button" class="micbtn ${DICT?'':'hide'}" id="mic">${ui('Speak','Falar')}</button>`;
 const kbHint = () => `<div class="hint">${ui(`No microphone button here? Tap the microphone on your phone's keyboard and speak. Add a ${lang==='fr'?'French':'Dutch'} keyboard in your phone settings so it understands ${langName()}.`,`Não vês o botão do microfone? Toca no microfone do teclado do telemóvel e fala. Adiciona um teclado em ${langName()} nas definições do telemóvel para ele perceber ${langName()}.`)}</div>`;
 const OLD_A2 = new Set(['fr-passe','fr-futur','nl-scheidbaar','nl-perfectum']);
-const UORD = ['Irregular verbs','Regular verbs','Building blocks','Everyday topics','Grammar','Dutch specials'];
-const UPT = {'Irregular verbs':'Verbos irregulares','Regular verbs':'Verbos regulares','Building blocks':'Bases da língua','Everyday topics':'Situações do dia a dia','Grammar':'Gramática','Dutch specials':'Particularidades do neerlandês'};
+const UORD = ['First steps','Irregular verbs','Regular verbs','Building blocks','Everyday topics','Grammar','Dutch specials'];
+const UPT = {'First steps':'Primeiros passos','Irregular verbs':'Verbos irregulares','Regular verbs':'Verbos regulares','Building blocks':'Bases da língua','Everyday topics':'Situações do dia a dia','Grammar':'Gramática','Dutch specials':'Particularidades do neerlandês'};
 const lvl = L => L.lv || (OLD_A2.has(L.id) ? 'A2' : 'A1');
-const unitLabel = L => lvl(L) + ' · ' + ui(L.u, UPT[L.u]||L.u);
+/* The learning path (content-path.js) sets the order and the stage headings. A lesson missing from it falls back to
+   its unit and goes after the path. */
+const PATHIX = {};
+const pathOf = L => {
+  if(typeof PATH==='undefined' || !PATH[lang]) return null;
+  if(!PATHIX[lang]){ const m = PATHIX[lang] = {}; let n = 0; PATH[lang].forEach((st, si) => st[2].forEach(id => m[id] = {n: n++, si, st})); }
+  return PATHIX[lang][L.id] || null;
+};
+const unitLabel = L => { const p = pathOf(L); return lvl(L) + ' · ' + (p ? (p.si+1) + '. ' + ui(p.st[0], p.st[1]) : ui(L.u, UPT[L.u]||L.u)); };
 const SORTED = {};
-const lessons = () => SORTED[lang] || (SORTED[lang] = LESSONS[lang].map((l,i)=>[l,i]).sort((a,b) =>
-  lvl(a[0]).localeCompare(lvl(b[0])) || UORD.indexOf(a[0].u)-UORD.indexOf(b[0].u) || a[1]-b[1]).map(x=>x[0]));
+const lessons = () => SORTED[lang] || (SORTED[lang] = LESSONS[lang].map((l,i)=>[l,i]).sort((a,b) => {
+  const pa = pathOf(a[0]), pb = pathOf(b[0]);
+  if(pa && pb) return pa.n - pb.n;
+  if(pa || pb) return pa ? -1 : 1;
+  return lvl(a[0]).localeCompare(lvl(b[0])) || UORD.indexOf(a[0].u)-UORD.indexOf(b[0].u) || a[1]-b[1];
+}).map(x=>x[0]));
 const langName = () => lang==='fr' ? ui('French','francês') : ui('Dutch','neerlandês');
 const P = id => prog[lang][id];
 const isDue = id => { const p = P(id); return p && p.pass && p.due <= Date.now(); };
@@ -345,7 +385,7 @@ function markDay(){ const k = dayKey(new Date()); if(!days.includes(k)){ days.pu
 function inDays(t){ const n = Math.max(1, Math.round((t-Date.now())/DAY)); return n===1 ? ui('tomorrow','amanhã') : ui('in '+n+' days','daqui a '+n+' dias'); }
 const bindSay = root => root.querySelectorAll('[data-say]').forEach(b => b.onclick = () => { document.querySelectorAll('.spk.playing').forEach(x => x.classList.remove('playing')); b.classList.add('playing'); Promise.resolve(say(b.dataset.say)).finally(() => b.classList.remove('playing')); });
 const spkBtn = t => `<button class="spk" data-say="${esc(t)}" aria-label="Listen">${SPK}</button>`;
-const topBar = (label, back) => `<div class="top"><button class="back" id="bk" aria-label="Back">‹</button><span class="ltag">${label}</span></div>`;
+const topBar = (label, back) => `<div class="top"><button class="back" id="bk" aria-label="Back">${BACK}</button><span class="ltag">${label}</span></div>`;
 
 /* ---------- HOME ---------- */
 function home(){
@@ -486,7 +526,7 @@ function vocabLib(){
 /* ---------- RULE SHEET (opened from feedback) ---------- */
 function ruleSheet(L){
   const ov = $('rs-ov');
-  ov.innerHTML = `<div class="sheet tall notes" role="dialog" aria-label="Rules"><div class="sh-top"><h2>${esc(L.t)}</h2><button class="back" id="rs-x" aria-label="Close">✕</button></div>
+  ov.innerHTML = `<div class="sheet tall notes" role="dialog" aria-label="Rules"><div class="sh-top"><h2>${esc(L.t)}</h2><button class="back" id="rs-x" aria-label="Close">${CLOSE}</button></div>
     <div class="mean">${esc(pick(L.m))}</div>${fullRulesHTML(L)}</div>`;
   ov.classList.remove('hide'); bindSay(ov);
   $('rs-x').onclick = () => ov.classList.add('hide');
@@ -599,7 +639,7 @@ function step(){
   const s = run.steps[run.i];
   const pct = Math.round(run.i/run.steps.length*100);
   app.innerHTML = `<div class="wrap">
-    <div class="ptop"><button class="back" id="quit" aria-label="Close">✕</button><div class="bar"><i style="width:${pct}%"></i></div><button class="rulebtn" id="rb">${ui('Rules','Regras')}</button></div>
+    <div class="ptop"><button class="back" id="quit" aria-label="Close">${CLOSE}</button><div class="bar"><i style="width:${pct}%"></i></div><button class="rulebtn" id="rb">${ui('Rules','Regras')}</button></div>
     <div id="stage"></div><div id="fb"></div></div>`;
   $('quit').onclick = home;
   $('rb').onclick = () => ruleSheet(s.L);
@@ -608,6 +648,7 @@ function step(){
 }
 function feedback(ok, html, extraSay){
   run.n++; if(ok) run.ok++;
+  sfx(ok ? 'ok' : 'bad');
   const s = run.steps[run.i], fb = $('fb');
   fb.className = 'fb ' + (ok?'good':'bad');
   fb.innerHTML = `<div class="msg">${ok?ui('Correct!','Certo!'):ui('Not quite','Não é bem assim')}</div>${html?`<div class="why">${html}</div>`:''}
@@ -656,9 +697,10 @@ function doMatch(s, el){
     if(sel.dataset.i === b.dataset.i){
       [sel,b].forEach(x => { x.classList.remove('sel'); x.classList.add('ok'); setTimeout(()=>{x.classList.remove('ok');x.classList.add('done')},350); });
       left--; sel = null;
+      if(left) sfx('tap');
       if(!left) setTimeout(() => feedback(miss<=1, (miss ? `${miss} ${ui('mismatch(es). The pairs:','erro(s). Os pares:')}` : ui('All pairs matched. The pairs:','Todos os pares certos:')) + `<div class="pairs">${v.map(x=>`<span><b>${esc(x[0])}</b> = ${esc(trOr(x))}</span>`).join('')}</div>`), 400);
     } else {
-      miss++; const a = sel; [a,b].forEach(x => x.classList.add('no'));
+      miss++; sfx('miss'); const a = sel; [a,b].forEach(x => x.classList.add('no'));
       setTimeout(()=>[a,b].forEach(x=>x.classList.remove('no','sel')),450); sel = null;
     }
   });
@@ -710,7 +752,7 @@ function typed(el, s, kind, prompt, sub, extra){
   const target = s.it[0];
   el.innerHTML = `<div class="kind">${kind}</div><div class="prompt">${prompt}</div><div class="sub">${sub}</div>${extra||''}
    <form id="wf"><input class="winp" id="win" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('Type here','Escreve aqui')}">
-   ${s.k==='write' ? `<div class="hintbox"><button type="button" id="hint">${ui('Show the words','Mostrar palavras')}</button><div id="hw" class="hw hide">${shuffle(target.split(' ').map(w => w.replace(/[.,!?;:]$/,''))).map(w=>`<span>${esc(w)}</span>`).join('')}</div></div>` : ''}
+   ${s.k==='write' ? `<div class="hintbox"><button type="button" id="hint">${ui('Show the words','Mostrar palavras')}</button><div id="hw" class="hw hide">${shuffle(target.split(' ').map(w => w.replace(/[.,!?;:]$/,'')).filter(Boolean)).map(w=>`<span>${esc(w)}</span>`).join('')}</div></div>` : ''}
    <div style="margin-top:14px"><button class="pri" id="chk">${ui('Check','Verificar')}</button></div></form>`;
   $('hint') && ($('hint').onclick = () => { $('hw').classList.remove('hide'); $('hint').classList.add('hide'); });
   $('wf').onsubmit = e => {
@@ -751,11 +793,11 @@ function doSay(s, el){
   el.innerHTML = `<div class="kind">${ui('Speak','Fala')}</div><div class="prompt">${esc(trOr(s.it))}</div>
    <div class="sub">${ui('Say this sentence out loud in ','Diz esta frase em voz alta em ')+langName()}.</div>
    <textarea class="winp" id="sv" rows="2" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('What you say appears here','O que disseres aparece aqui')}"></textarea>
-   <div class="hintbox"><button type="button" id="hint">${ui('Show the words','Mostrar palavras')}</button><div id="hw" class="hw hide">${shuffle(target.split(' ').map(w => w.replace(/[.,!?;:]$/,''))).map(w=>`<span>${esc(w)}</span>`).join('')}</div></div>
+   <div class="hintbox"><button type="button" id="hint">${ui('Show the words','Mostrar palavras')}</button><div id="hw" class="hw hide">${shuffle(target.split(' ').map(w => w.replace(/[.,!?;:]$/,'')).filter(Boolean)).map(w=>`<span>${esc(w)}</span>`).join('')}</div></div>
    <div class="row2" style="margin-top:10px">${micHTML()}<button type="button" id="hear">${ui('Hear a model first','Ouvir um modelo primeiro')}</button></div>
    ${micNote()}
    <div style="margin-top:14px;display:grid;gap:8px"><button class="pri" id="chk">${ui('Check my speaking','Verificar a minha fala')}</button><button id="skip">${ui("I can't speak right now",'Agora não posso falar')}</button></div>`;
-  bindMic($('sv'), $('mic'));
+  bindMic($('sv'), $('mic'), target);
   $('hint').onclick = () => { $('hw').classList.remove('hide'); $('hint').classList.add('hide'); };
   $('hear').onclick = () => say(target);
   $('skip').onclick = () => { if(!$('fb').innerHTML) next(); };
@@ -909,12 +951,38 @@ function doConjW(s, el){
       + fl(ui('Answer','Resposta'), `<b>${esc(withSubj(subjAt(s.i, right)[0], right))}</b>`) + tableHL(s.t, s.i), right);
   };
 }
+/* Reading texts written as one paragraph (« » in French and Portuguese, '…' in Dutch and English) are shown with
+   dialogue layout: narration stays a paragraph, each spoken line gets its own line with a dash, and a short speaker
+   tag right after the quote (« … » demande Inge / 'Ik ook!' zegt Lotte / «…», pergunta a Inge / 'Yes!' Paulo answers)
+   stays on that line. Only the display changes: audio still uses the original text. */
+function dialogueHTML(t, lg){
+  const re = /«\s*((?:[^«»]|«[^«»]*»)+?)\s*»|(^|[\s:(])'(?![st]\s)(\S[\s\S]*?[.?!,…])'(?=[\s.,;:!?)]|$)/g;
+  const out = [];
+  const narr = txt => {
+    txt = txt.trim(); if(!txt) return;
+    const prev = out[out.length-1];
+    if(prev && prev.d){
+      const k = txt.search(/[.!?…](\s|$)/), head = k < 0 ? txt : txt.slice(0, k+1);
+      if(/^[,;]/.test(head) || /^\p{Ll}/u.test(head) || /^(\S+\s){1,2}(says|asks|answers|replies|adds)[.!?]$/.test(head)){
+        prev.tag = head.replace(/^[,;]\s*/, ''); txt = txt.slice(head.length).trim();
+        if(!txt) return;
+      }
+    }
+    out.push({d:false, s:txt});
+  };
+  let last = 0, m;
+  while((m = re.exec(t))){ const pre = m[2] || ''; narr(t.slice(last, m.index + pre.length)); out.push({d:true, s:(m[1] || m[3]).trim()}); last = re.lastIndex; }
+  narr(t.slice(last));
+  if(!out.some(o => o.d)) return `<p>${esc(t)}</p>`;
+  const dash = lg === 'pt' ? '—' : '–';
+  return out.map(o => o.d ? `<p class="dl">${dash}\u00a0${esc(o.s)}${o.tag ? (lg === 'pt' ? ` ${dash} ` : ' ') + esc(o.tag) : ''}</p>` : `<p>${esc(o.s)}</p>`).join('');
+}
 function doRead(s, el){
   const r = s.it;
   el.innerHTML = `<div class="kind">${ui('Final test · reading','Teste final · leitura')}</div><div class="prompt">${ui('Read, then answer in a word or two','Lê e responde com uma ou duas palavras')}</div>
    <div class="sub">${ui(`Get ${passMark(r.q.length)} of ${r.q.length} right to master this lesson.`,`Acerta ${passMark(r.q.length)} de ${r.q.length} para dominar esta lição.`)}</div>
-   <div class="text">${esc(r.t)} <button class="spk" id="rs" aria-label="Listen" style="display:inline-grid;vertical-align:middle;margin-left:6px">${SPK}</button></div>
-   ${trl!=='off' ? `<button class="trbtn" id="trb">${ui('Show translation','Mostrar tradução')}</button><p class="trtext hide" id="trt">${esc(trl==='pt'?r.pt:r.en)}</p>` : ''}
+   <div class="text"><div class="thd"><span>${ui('Text','Texto')}</span><button class="spk" id="rs" aria-label="Listen">${SPK}</button></div>${dialogueHTML(r.t, lang)}</div>
+   ${trl!=='off' ? `<button class="trbtn" id="trb">${ui('Show translation','Mostrar tradução')}</button><div class="trtext text hide" id="trt">${dialogueHTML(trl==='pt'?r.pt:r.en, trl)}</div>` : ''}
    <form class="qs" id="qs">${r.q.map((q,i)=>`<div><label for="q${i}">${esc(q[0])}${trl!=='off'?`<small>${esc(trl==='pt'?q[2]:q[1])}</small>`:''}</label><input id="q${i}" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="r" id="r${i}"></div></div>`).join('')}
    <button class="pri" id="chk">${ui('Check answers','Verificar respostas')}</button></form>`;
   $('rs').onclick = () => say(r.t);
@@ -932,6 +1000,7 @@ function doRead(s, el){
     run.final = {got, n:r.q.length};
     $('chk').classList.add('hide');
     const pass = got >= passMark(r.q.length), fb = $('fb');
+    sfx(pass ? 'ok' : 'bad');
     if(!pass && $('trt')){ $('trt').classList.remove('hide'); }
     fb.className = 'fb ' + (pass?'good':'bad');
     fb.innerHTML = `<div class="msg">${got}/${r.q.length} ${ui('on the reading test','no teste de leitura')}</div>${pass?'':`<div class="why">${ui('The translation is now shown under the text: compare it with each question to see where the answer was.','A tradução aparece agora por baixo do texto: compara-a com cada pergunta para ver onde estava a resposta.')}</div>`}<div class="fbb"><button class="pri" id="cont">${ui('See result','Ver resultado')}</button></div>`;
@@ -948,7 +1017,8 @@ function result(){
     p.best = Math.max(p.best||0, f.got);
     if(pass){ p.pass = true; p.box = Math.max(p.box||0, 1); p.due = now + GAPS[p.box]; }
     prog[lang][L.id] = p; markDay();
-    app.innerHTML = `<div class="wrap res"><div class="badge" style="background:${pass?'var(--yel)':'var(--chip)'}">${pass?'✓':'↻'}</div>
+    if(pass) sfx('done');
+    app.innerHTML = `<div class="wrap res"><div class="badge${pass?' won':''}">${pass?'✓':'↻'}</div>
      <h1>${pass?ui('Lesson mastered','Lição dominada'):ui('Almost there','Quase lá')}</h1>
      <div class="scores"><div><b>${run.ok}/${run.n}</b><span>${ui('exercises','exercícios')}</span></div><div><b>${f.got}/${f.n}</b><span>${ui('reading test','teste de leitura')}</span></div></div>
      <p>${pass ? ui(`This lesson comes back for a short review ${inDays(p.due)}. Each good review pushes the next one further away.`,`Esta lição volta para uma revisão curta ${inDays(p.due)}. Cada boa revisão afasta a seguinte.`) : ui(`You need ${passMark(f.n)} of ${f.n} on the reading test. Re-read the rules, then try again.`,`Precisas de ${passMark(f.n)} em ${f.n} no teste de leitura. Relê as regras e tenta outra vez.`)}</p>
@@ -962,7 +1032,8 @@ function result(){
       p.due = now + GAPS[p.box]; });
     markDay();
     const soon = Math.min(...run.ls.map(L => prog[lang][L.id].due));
-    app.innerHTML = `<div class="wrap res"><div class="badge" style="background:${good?'var(--yel)':'var(--chip)'}">${good?'✓':'↻'}</div>
+    if(good) sfx('done');
+    app.innerHTML = `<div class="wrap res"><div class="badge${good?' won':''}">${good?'✓':'↻'}</div>
      <h1>${good?ui('Review done','Revisão feita'):ui('Keep at it','Continua')}</h1>
      <div class="scores"><div><b>${run.ok}/${run.n}</b><span>${ui('correct','certas')}</span></div><div><b>${run.ls.length}</b><span>${ui('lessons reviewed','lições revistas')}</span></div></div>
      <p>${good ? ui('Nice. Next review ','Muito bem. Próxima revisão ')+inDays(soon)+'.' : ui('These lessons come back ','Estas lições voltam ')+inDays(soon)+ui('. Re-reading their rules helps.','. Reler as regras ajuda.')}</p>
@@ -983,6 +1054,7 @@ $('l-fr').onclick = () => setLang('fr');
 $('l-nl').onclick = () => setLang('nl');
 $('home-btn').onclick = home;
 const drawTr = () => $('tr-choice').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.tr===trl));
+const drawSfx = () => $('sfx-choice').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', (b.dataset.sfx==='1')===sfxOn));
 function drawVoices(){
   const box = $('voice-choice'); if(!box) return;
   const cur = currentVoice(), opts = (clipSet(lang).size ? [{id:'clip', label: CLIP_VOICE[lang] + ' (' + ui('Belgian, recorded','belga, gravada') + ')', on: cur && cur.kind==='clip'}] : []).concat(devVoices().map(v => ({id:'device:'+v.name, label:v.name.replace(/^(Microsoft|Google) /,'')+' ('+v.lang+')', on: cur && cur.kind==='device' && cur.v.name===v.name})));
@@ -992,8 +1064,9 @@ function drawVoices(){
   box.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { voicePref[lang] = b.dataset.v; store.set('samen3.voice', voicePref); drawVoices(); say(lang==='fr' ? 'Bonjour, je suis votre voix.' : 'Goeiedag, ik ben je stem.'); });
   $('vtest') && ($('vtest').onclick = () => say(lang==='fr' ? 'Bonjour, je suis votre voix.' : 'Goeiedag, ik ben je stem.'));
 }
-$('gear').onclick = () => { drawTr(); drawVoices(); $('reset').textContent = ui('Reset progress for this language','Repor o progresso desta língua'); $('ov').classList.remove('hide'); };
+$('gear').onclick = () => { drawTr(); drawSfx(); drawVoices(); $('reset').textContent = ui('Reset progress for this language','Repor o progresso desta língua'); $('ov').classList.remove('hide'); };
 $('tr-choice').onclick = e => { const b = e.target.closest('button'); if(!b) return; trl = b.dataset.tr; store.set('samen3.tr', trl); drawTr(); };
+$('sfx-choice').onclick = e => { const b = e.target.closest('button'); if(!b) return; sfxOn = b.dataset.sfx==='1'; store.set('samen3.sfx', sfxOn); drawSfx(); sfx('ok'); };
 $('close-ov').onclick = () => { $('ov').classList.add('hide'); if(!app.querySelector('#stage')) home(); };
 $('ov').onclick = e => { if(e.target.id==='ov') $('close-ov').onclick(); };
 $('reset').onclick = () => {
