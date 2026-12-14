@@ -122,3 +122,37 @@ nl:{
  "denken":[["Ik denk dat het gaat regenen.","I think it's going to rain.","Acho que vai chover."]],
  "daarom":[["Ik ben ziek, daarom blijf ik thuis.","I'm ill, that's why I'm staying at home.","Estou doente, por isso fico em casa."]]
 }};
+
+// Examples for words whose only sentence used to come from a reading text (no per-sentence translation there).
+Object.assign(WEX.fr, {
+ "la semaine":[["Je travaille cinq jours par semaine.","I work five days a week.","Trabalho cinco dias por semana."]],
+ "le mois":[["Le loyer coûte huit cents euros par mois.","The rent is eight hundred euros a month.","A renda custa oitocentos euros por mês."]],
+ "la paire":[["J'achète une paire de chaussures.","I'm buying a pair of shoes.","Compro um par de sapatos."]],
+ "le gâteau":[["Les gâteaux de cette boulangerie sont délicieux.","The cakes from this bakery are delicious.","Os bolos desta padaria são deliciosos."]],
+ "le journal":[["Il y a trois journaux sur la table.","There are three newspapers on the table.","Há três jornais em cima da mesa."]],
+ "l'animal":[["Tu aimes les animaux ?","Do you like animals?","Gostas de animais?"]],
+ "le souper":[["Le souper est prêt !","Dinner is ready!","O jantar está pronto!"]],
+ "les légumes":[["Je mange des légumes tous les jours.","I eat vegetables every day.","Como legumes todos os dias."]],
+ "toujours":[["Il est toujours en retard.","He's always late.","Ele está sempre atrasado."]],
+ "tout le monde":[["Ici, tout le monde parle français.","Everyone speaks French here.","Aqui toda a gente fala francês."]],
+ "le mot":[["Je ne connais pas ce mot.","I don't know this word.","Não conheço esta palavra."]],
+ "la semaine prochaine":[["La semaine prochaine, je vais à Gand.","Next week I'm going to Ghent.","Na próxima semana vou a Gante."]],
+ "après":[["Après l'école, nous allions au parc.","After school we used to go to the park.","Depois da escola, íamos ao parque."]],
+ "souvent":[["Quand j'étais petit, je jouais souvent dehors.","When I was little, I often played outside.","Quando era pequeno, brincava muitas vezes lá fora."]],
+ "voir":[["Tu vois Marie ? Oui, je la vois.","Do you see Marie? Yes, I see her.","Vês a Marie? Sim, vejo-a."]]
+});
+Object.assign(WEX.nl, {
+ "binnen":[["Kom binnen!","Come in!","Entra!"],["Honden mogen niet binnen.","Dogs aren't allowed inside.","Os cães não podem entrar."]],
+ "de week":[["Ik werk vijf dagen per week.","I work five days a week.","Trabalho cinco dias por semana."]],
+ "de maand":[["De huur is achthonderd euro per maand.","The rent is eight hundred euros a month.","A renda é de oitocentos euros por mês."]],
+ "de vriend / vriendin":[["Dat is mijn vriend Tom.","That's my friend Tom.","Este é o meu amigo Tom."],["Mijn vriendin woont in Antwerpen.","My friend lives in Antwerp.","A minha amiga vive em Antuérpia."]],
+ "het paar":[["Ik koop een paar schoenen.","I'm buying a pair of shoes.","Compro um par de sapatos."]],
+ "het avondeten":[["Het avondeten is klaar!","Dinner is ready!","O jantar está pronto!"]],
+ "het huiswerk":[["De kinderen maken hun huiswerk.","The children are doing their homework.","As crianças estão a fazer os trabalhos de casa."]],
+ "altijd":[["Hij is altijd te laat.","He's always late.","Ele está sempre atrasado."]],
+ "alles":[["Ik begrijp niet alles.","I don't understand everything.","Não percebo tudo."]],
+ "net":[["Ik kom net thuis.","I've just got home.","Acabei de chegar a casa."]],
+ "druk":[["Het is druk in de winkel.","The shop is busy.","A loja está cheia de gente."]],
+ "vaak":[["Vroeger fietste ik vaak naar school.","I used to cycle to school a lot.","Antigamente ia muitas vezes de bicicleta para a escola."]],
+ "geven":[["Ik geef hem het boek.","I give him the book.","Dou-lhe o livro."]]
+});

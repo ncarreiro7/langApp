@@ -160,7 +160,7 @@ header .wrap{display:flex;align-items:center;gap:10px}
   <div class="choice" id="tr-choice">
     <button data-tr="pt">Português</button><button data-tr="en">English</button><button data-tr="off">Off</button>
   </div>
-  <p>Grammar notes are in English for now. Portuguese is European Portuguese.</p>
+  <p>Lesson notes follow this choice (Off shows them in English). Comparisons with Portuguese appear only with Português. Portuguese is European Portuguese.</p>
   <h3 id="voice-h">Voice</h3>
   <div class="vchoice" id="voice-choice"></div>
   <h3>Progress</h3>
@@ -178,6 +178,29 @@ header .wrap{display:flex;align-items:center;gap:10px}
 .keybox{background:var(--yel);color:#111;border:2px solid #111;border-radius:16px;padding:14px 16px}
 .keybox .kl{font-size:13px;font-weight:800;margin-bottom:4px}.keybox p{margin:0}
 .goals{padding-left:20px;margin:0;font-size:17px}.goals li{margin:6px 0}
+.watch,.cmp{border:2px solid var(--line);border-radius:16px;padding:12px 16px;margin-top:18px;background:var(--card)}
+.watch{border-left:8px solid var(--yel)}
+.cmp{border-style:dashed}
+.watch .kl,.cmp .kl{font-size:13px;font-weight:800;margin-bottom:4px;text-transform:uppercase;letter-spacing:.04em}
+.watch .goals{font-size:16px}.cmp p{margin:0}
+s.wrong{text-decoration-thickness:2px;opacity:.75}
+.ih{margin:26px 0 10px}
+.ilist{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.ilist>li{padding-left:16px;position:relative}
+.ilist>li::before{content:'';position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--yel)}
+.itx{font-size:17px;line-height:1.45}
+.tnote{font-size:14px;color:var(--soft);margin:8px 2px 0}
+.itbl{margin-top:10px}
+.itbl td{vertical-align:middle}.itbl .vf{font-size:16px}
+.itbl .spc{width:52px;padding:6px 8px 6px 0;text-align:right}
+.itbl.parts th{font-size:13px;padding:7px 10px;vertical-align:bottom}
+.itbl.parts td{vertical-align:top}.itbl.parts td.spc{vertical-align:middle}
+.itbl.parts .pc{width:1%;padding-right:10px}.itbl.parts{font-size:14px}.itbl.parts .vf{font-size:15px}.itbl.parts td small{font-size:12px}.itbl.parts td{padding-top:7px;padding-bottom:7px;overflow-wrap:normal;hyphens:none}
+.itbl.parts .pc{padding-right:8px}.itbl.parts td:first-child,.itbl.parts th:first-child{padding-left:9px}.itbl.parts th{font-size:12px;padding-top:6px;padding-bottom:6px}
+.ilist>li>.itbl.parts.wide{margin-left:-16px;width:calc(100% + 16px)}.itbl.parts.wide .vf{font-size:14px}.itbl.parts.wide td small{font-size:11px}.itbl.parts.wide th{font-size:11px}.itbl.parts.wide .pc{padding-right:6px}
+.itbl.parts .spc{width:40px;padding:4px 6px 4px 0}.itbl.parts .spk.sm{width:32px;min-height:32px}.itbl.parts .spk.sm svg{width:14px;height:14px}.itbl.parts td,.itbl.parts th{padding-left:10px}.itbl.parts td+td,.itbl.parts th+th{padding-left:0}
+.itbl tr.no s{font-size:16px}
+.watch .ilist,.cmp .ilist{margin-top:6px}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
 .vc,.vrow{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 12px;display:flex;gap:10px;align-items:center}
 .vc .t,.vrow .t{flex:1}.vc b,.vrow b{display:block;font-size:17px}.vc small,.vrow small{color:var(--soft);font-size:14px}
@@ -273,6 +296,8 @@ textarea.winp{resize:vertical;font:inherit;font-size:18px}
 <script src="content/content-a2-nl.js"></script>
 <script src="content/content-opposites.js"></script>
 <script src="content/content-examples.js"></script>
+<script src="audio/index.js"></script>
+<script src="whisper.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

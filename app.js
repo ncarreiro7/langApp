@@ -6,7 +6,7 @@ const store = {
   set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const md = s => esc(s).replace(/\*(.+?)\*/g,'<b>$1</b>');
+const md = s => esc(s).replace(/\*(.+?)\*/g,'<b>$1</b>').replace(/~(.+?)~/g,'<s class="wrong">$1</s>');   // *bold*, ~wrong form~
 const shuffle = a => { a = a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]} return a; };
 const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const dayKey = d => d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
@@ -28,9 +28,56 @@ const hasTTS = 'speechSynthesis' in window;
 let DICT = null, SMP = null, TTS = null;
 const refreshTalk = () => document.querySelectorAll('.talkbtn').forEach(b => b.classList.toggle('hide', !SMP));
 const refreshMic = () => document.querySelectorAll('.micbtn').forEach(b => b.classList.toggle('hide', !DICT));
+/* Speech-to-text outside Claude: the browser's own recogniser (Chrome, Edge, Safari), wrapped in the same
+   interface as Claude's dictation. Opera and Brave expose the API but it never works there, so they are skipped
+   and get whisperDictation() (whisper.js, on-device) instead, as does any browser without the API. */
+const onDevice = () => typeof whisperDictation === 'function' ? whisperDictation() : null;
+function webDictation(){
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if(!SR || /\bOPR\/|Opera/.test(navigator.userAgent) || navigator.brave) return null;
+  const subs = {partial:new Set(), final:new Set(), state:new Set()};
+  const emit = (k, v) => subs[k].forEach(f => { try{ f(v); }catch(e){} });
+  const on = k => f => { subs[k].add(f); return () => subs[k].delete(f); };
+  let rec = null;
+  return {
+    onPartial: on('partial'), onFinal: on('final'), onState: on('state'),
+    stop(){ try{ rec && rec.stop(); }catch(e){} return Promise.resolve(); },
+    start({language}){
+      return new Promise((resolve, reject) => {
+        try{ rec && rec.abort(); }catch(e){}
+        const r = rec = new SR(); let started = false;
+        r.lang = language === 'fr' ? 'fr-BE' : 'nl-BE';
+        r.interimResults = true; r.continuous = false; r.maxAlternatives = 1;
+        r.onstart = () => { started = true; emit('state', {state:'listening'}); resolve(); };
+        r.onresult = e => {
+          let interim = '';
+          for(let i = e.resultIndex; i < e.results.length; i++){
+            const t = e.results[i][0].transcript.trim();
+            if(e.results[i].isFinal) emit('final', {text:' ' + t}); else interim += ' ' + t;
+          }
+          if(interim) emit('partial', {text:interim});
+        };
+        r.onerror = e => {
+          /* 'network': the browser has the API but no speech service behind it (e.g. Vivaldi). Switch to on-device. */
+          const w = e.error === 'network' && onDevice();
+          if(w){ DICT = w; refreshMic(); toast(ui('Switched to on-device speech recognition. Tap Speak again.','Mudámos para o reconhecimento de voz no dispositivo. Toca em Falar outra vez.')); if(!started) reject({code:'stopped'}); return; }
+          const code = e.error === 'not-allowed' || e.error === 'service-not-allowed' ? 'mic_denied' : e.error === 'no-speech' || e.error === 'aborted' ? null : 'unavailable';
+          if(!started) reject({code: code || 'stopped'}); else if(code) toast(code === 'mic_denied' ? micDenied() : noRecog());
+        };
+        r.onend = () => { if(rec === r) rec = null; emit('state', {state:'idle'}); };
+        emit('state', {state:'starting'});
+        try{ r.start(); }catch(e){ reject({code:'unavailable'}); }
+      });
+    }
+  };
+}
+const micDenied = () => ui('Allow the microphone for this page in your browser settings, then try again.','Permite o microfone para esta página nas definições do navegador e tenta outra vez.');
+const noRecog = () => ui(`Speech recognition in ${langName()} isn't available here. Use the microphone on your phone's keyboard instead.`,`O reconhecimento de voz em ${langName()} não está disponível aqui. Usa o microfone do teclado do telemóvel.`);
+try{ DICT = webDictation() || onDevice(); }catch(e){ DICT = null; }
+if(DICT && DICT.kind === 'whisper' && !window.claude) whisperIsolate();
 try{
   if(window.claude && typeof window.claude.use === 'function'){
-    window.claude.use('dictation').then(d => { DICT = d; refreshMic(); }).catch(()=>{});
+    window.claude.use('dictation').then(d => { if(d){ DICT = d; refreshMic(); } }).catch(()=>{});
     window.claude.use('sample').then(f => { SMP = f; refreshTalk(); }).catch(()=>{});
     window.claude.use('tts').then(t => { TTS = t; if(!t) ttsState = 'none'; }).catch(() => { ttsState = 'none'; });
   }
@@ -38,27 +85,43 @@ try{
 let unsubs = [];
 function bindMic(input, btn){
   if(!btn) return;
-  let on = false, base = '';
-  const label = () => { btn.textContent = on ? ui('Stop','Parar') : ui('Speak','Falar'); btn.classList.toggle('live', on); };
+  let on = false, base = '', busy = false;
+  /* 'loading' and 'transcribing' only come from the on-device recogniser (whisper.js). */
+  const label = (st, pct) => {
+    btn.textContent = on ? ui('Stop','Parar') : st === 'loading' ? ui('Downloading','A transferir') + (pct != null ? ` ${pct}%` : '…') : st === 'transcribing' ? ui('Writing it down…','A transcrever…') : ui('Speak','Falar');
+    btn.classList.toggle('live', on); btn.disabled = busy;
+  };
   btn.onclick = () => {
-    if(!DICT) return;
+    if(!DICT || busy) return;
     if(on){ DICT.stop().catch(()=>{}); return; }
     unsubs.forEach(u => { try{ typeof u==='function' && u(); }catch(e){} });
     base = input.value.trim();
     unsubs = [
-      DICT.onPartial(({text}) => { input.value = base + text; }),
+      DICT.onPartial(({text}) => { input.value = (base + text).replace(/^\s+/,''); }),
       DICT.onFinal(({text}) => { base = (base + text).replace(/^\s+/,''); input.value = base; }),
-      DICT.onState(({state}) => { on = state === 'listening' || state === 'starting'; label(); })
+      DICT.onState(({state, pct}) => {
+        on = state === 'listening' || state === 'starting'; busy = state === 'loading' || state === 'transcribing';
+        if(state === 'transcribing' && DICT.model) store.set('samen3.asr', DICT.model.id);
+        if(state === 'nospeech') toast(ui("I didn't catch anything. Tap Speak and talk a little louder.",'Não percebi nada. Toca em Falar e fala um pouco mais alto.'));
+        if(state === 'failed') toast(ui('The speech model could not load. Check your internet connection and try again.','Não foi possível carregar o modelo de voz. Verifica a ligação à internet e tenta outra vez.'));
+        label(state, pct);
+      })
     ];
     DICT.start({language: lang}).catch(e => {
       const c = (e && e.code) || String(e);
-      if(c === 'not_granted'){ DICT = null; refreshMic(); }
-      else if(c === 'unavailable') toast(ui(`Speech recognition in ${langName()} isn't available here. Use the microphone on your phone's keyboard instead.`,`O reconhecimento de voz em ${langName()} não está disponível aqui. Usa o microfone do teclado do telemóvel.`));
+      if(c === 'not_granted'){ DICT = webDictation() || onDevice(); refreshMic(); }
+      else if(c === 'mic_denied') toast(micDenied());
+      else if(c === 'no_mic') toast(ui('No microphone found, or another app is using it.','Não foi encontrado nenhum microfone, ou outra aplicação está a usá-lo.'));
+      else if(c === 'unavailable') toast(noRecog());
       else if(c === 'rate_limited') toast(ui('The microphone is busy. Try again in a moment.','O microfone está ocupado. Tenta outra vez daqui a pouco.'));
     });
   };
   label();
 }
+/* Under the Speak button: the keyboard-microphone tip when there is no recogniser, or a one-time note before the
+   on-device model is first downloaded. */
+const micNote = () => !DICT ? kbHint() : DICT.kind === 'whisper' && store.get('samen3.asr') !== DICT.model.id
+  ? `<div class="hint">${ui(`Your speech is recognised on this device. The first time, a speech model (about ${DICT.model.mb} MB) downloads once; after that it works offline.`,`A tua fala é reconhecida neste dispositivo. Da primeira vez, é transferido um modelo de voz (cerca de ${DICT.model.mb} MB); depois funciona sem internet.`)}</div>` : '';
 const micHTML = () => `<button type="button" class="micbtn ${DICT?'':'hide'}" id="mic">${ui('Speak','Falar')}</button>`;
 const kbHint = () => `<div class="hint">${ui(`No microphone button here? Tap the microphone on your phone's keyboard and speak. Add a ${lang==='fr'?'French':'Dutch'} keyboard in your phone settings so it understands ${langName()}.`,`Não vês o botão do microfone? Toca no microfone do teclado do telemóvel e fala. Adiciona um teclado em ${langName()} nas definições do telemóvel para ele perceber ${langName()}.`)}</div>`;
 const OLD_A2 = new Set(['fr-passe','fr-futur','nl-scheidbaar','nl-perfectum']);
@@ -84,7 +147,6 @@ function corpus(){
     L.x.forEach(x => add(...x)); L.b.forEach(b => add(...b));
     L.f.forEach(f => add(f[0].replace('___', f[1][0]), f[2], f[3]));
     tables(L).forEach(t => t.r.forEach(r => r.forEach(c => { if(Array.isArray(c) && /[.?!]$/.test(c[0]) && c[0].includes(' ')) add(...c); })));
-    L.r.t.split(/(?<=[.!?»])\s+(?=[A-ZÀ-Ý«'])/).forEach(t => { if(t.split(' ').length > 3) add(t); });
   });
   return CORPUS[lang] = out;
 }
@@ -148,16 +210,44 @@ function vocabCards(list){
 }
 const tables = L => (L.tb ? (Array.isArray(L.tb) ? L.tb : [L.tb]) : []);
 
+/* French "je / j'": show the form that really goes with this verb (je suis, j'ai), never both */
+const elides = f => /^[aeiouyàâäéèêëîïôöûüœh]/i.test(String(f).split(' / ')[0].trim());
+const subjAt = (i, form) => { const s = SUBJ[lang][i]; return lang==='fr' && i===0 && form!=null ? [elides(form) ? "j'" : 'je', s[1], s[2]] : s; };
+const withSubj = (subj, form) => /'$/.test(subj) ? subj + form : subj + ' ' + form;
+const elisionNote = t => lang==='fr' && t.f[0] && elides(t.f[0][0]) ? `<p class="tnote">${md(ui("*Je* becomes *j'* before a vowel or a silent *h*: *j'ai*, *j'habite*. Before a consonant it stays *je*: *je suis*, *je parle*.","*Je* passa a *j'* antes de vogal ou de *h* mudo: *j'ai*, *j'habite*. Antes de consoante fica *je*: *je suis*, *je parle*."))}</p>` : '';
 function verbTable(t){
   return `<div class="vcap">${esc(t.v)} <small>· ${esc(trl==='pt'?t.pt:t.en)}</small></div>
   <table class="tbl"><thead><tr><th>${ui('Subject','Sujeito')}</th><th>${ui('Verb','Verbo')}</th></tr></thead>
-  <tbody>${t.f.map((f,i) => `<tr><td>${cell(SUBJ[lang][i])}</td><td><span class="vf">${esc(f[0])}</span>${tr(f)?`<small>${esc(tr(f))}</small>`:''}</td></tr>`).join('')}</tbody></table>`;
+  <tbody>${t.f.map((f,i) => `<tr><td>${cell(subjAt(i, f[0]))}</td><td><span class="vf">${esc(f[0])}</span>${tr(f)?`<small>${esc(tr(f))}</small>`:''}</td></tr>`).join('')}</tbody></table>${elisionNote(t)}`;
 }
 function genTable(t){
   return `<div class="scroll" style="margin-top:14px"><table class="tbl"><thead><tr>${t.h.map(h=>`<th>${esc(pick(h))}</th>`).join('')}</tr></thead>
   <tbody>${t.r.map(r=>`<tr>${r.map(c=>`<td>${cell(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
-const rulesHTML = (L, from=0) => L.i.slice(from).map(p => `<p>${md(pick(p))}</p>`).join('') + (L.cs||[]).map(verbTable).join('') + tables(L).map(genTable).join('');
+// New-format lessons (with L.g) write rules as items like the intro: [en, pt, examples?, cols?]; old ones as paragraphs.
+const rulesHTML = (L, from=0) => (L.g ? introItems(L.i) : L.i.slice(from).map(p => `<p>${md(pick(p))}</p>`).join('')) + (L.cs||[]).map(verbTable).join('') + tables(L).map(genTable).join('');
+/* lesson intro (L.g): what it is, when to use it, how it works, watch out; Portuguese comparison only in pt mode */
+// item = [en, pt, examples, cols?]; cmp item = [pt, examples].
+// example = [sentence, en, pt] | [sentence, false] (a wrong form).
+// With cols ([[en,pt], ...] column headings) each example is a row of parts: [[part, en, pt], ...], like the verb tables.
+const exSpk = t => `<td class="spc"><button class="spk sm" data-say="${esc(t)}" aria-label="Listen">${SPK}</button></td>`;
+const exTable = ex => `<table class="tbl itbl"><tbody>${ex.map(e => e[1] === false
+  ? `<tr class="no"><td><s class="wrong">${esc(e[0])}</s><small>${ui('wrong','errado')}</small></td><td class="spc"></td></tr>`
+  : `<tr><td><span class="vf">${esc(e[0])}</span>${tr(e) ? `<small>${esc(tr(e))}</small>` : ''}</td>${exSpk(e[0])}</tr>`).join('')}</tbody></table>`;
+const partCell = c => typeof c === 'string' ? `<span class="vf">${esc(c)}</span>` : `<span class="vf">${esc(c[0])}</span>${tr(c) ? `<small>${esc(tr(c))}</small>` : ''}`;
+const fit = (k, n) => k < n-1 ? ' class="pc"' : '';      // every part column but the last is only as wide as its words
+const partsTable = (cols, rows) => `<table class="tbl itbl parts${cols.length >= 4 ? ' wide' : ''}"><thead><tr>${cols.map((c,k) => `<th${fit(k, cols.length)}>${esc(pick(c))}</th>`).join('')}<th class="spc"></th></tr></thead>
+  <tbody>${rows.map(r => `<tr>${r.map((c,k) => `<td${fit(k, r.length)}>${partCell(c)}</td>`).join('')}${exSpk(partsText(r))}</tr>`).join('')}</tbody></table>`;
+const partsText = r => r.map(c => typeof c === 'string' ? c : c[0]).join(' ');
+const introItems = (arr, txt = pick) => `<ul class="ilist">${(arr||[]).map(p => { const cmp = typeof p[1] !== 'string', ex = cmp ? p[1] : p[2], cols = cmp ? null : p[3];
+  return `<li><div class="itx">${md(txt(p))}</div>${ex && ex.length ? (cols ? partsTable(cols, ex) : exTable(ex)) : ''}</li>`; }).join('')}</ul>`;
+const watchHTML = L => L.g && L.g.watch && L.g.watch.length ? `<div class="watch"><div class="kl">${ui('Watch out','Atenção')}</div>${introItems(L.g.watch)}</div>` : '';
+const cmpHTML = L => trl==='pt' && L.g && L.g.cmp ? `<div class="cmp"><div class="kl">Comparado com o português</div>${introItems(L.g.cmp, p => p[0])}</div>` : '';
+const introHTML = L => `<div class="keybox"><div class="kl">${ui('What it is','O que é')}</div><p>${md(pick(L.g.what))}</p></div>
+  <h3 class="ih">${ui('When to use it','Quando se usa')}</h3>${introItems(L.g.when)}
+  <h3 class="ih">${ui('How it works','Como funciona')}</h3>${introItems(L.g.how)}
+  ${watchHTML(L)}${cmpHTML(L)}`;
+const fullRulesHTML = L => rulesHTML(L) + (L.g ? watchHTML(L) + cmpHTML(L) : '');
 
 /* ---------- VOICE: one fixed voice per language, female by default ---------- */
 const FEMALE = /amélie|amelie|audrey|aurélie|aurelie|marie|virginie|julie|céline|celine|léa|lea|hortense|denise|sylvie|chantal|claire|ellen|fenna|colette|lotte|anna|sara|female|femme|vrouw|google français|google nederlands/i;
@@ -170,20 +260,51 @@ function bestDeviceVoice(){
   const score = v => (FEMALE.test(v.name) ? 4 : 0) + (MALE.test(v.name) ? -4 : 0) + (v.lang.toLowerCase().replace('_','-')===be ? 2 : 0) + (v.localService ? 1 : 0);
   return vs.slice().sort((a,b) => score(b)-score(a))[0];
 }
-function currentVoice(){
-  const pref = voicePref[lang];
-  if(pref === 'claude' && TTS) return {kind:'claude'};
-  if(pref && pref.startsWith('device:')){ const v = devVoices().find(x => x.name === pref.slice(7)); if(v) return {kind:'device', v}; }
+/* pre-recorded Belgian clips: audio/<lang>/<id>.mp3, listed in audio/index.js, built by tools/audio.mjs */
+const CLIP_VOICE = {fr:'Charline', nl:'Dena'};
+const CLIPS = {};
+const clipSet = l => CLIPS[l] || (CLIPS[l] = new Set(typeof AUDIO!=='undefined' && AUDIO[l] ? AUDIO[l].split(',') : []));
+const audioKey = t => String(t).replace(/[«»]/g, '').replace(/\s+/g, ' ').trim();   // same as tools/audio.mjs
+function audioId(str){                                                                // cyrb53, same as tools/audio.mjs
+  let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
+  for(let i = 0; i < str.length; i++){ const c = str.charCodeAt(i); h1 = Math.imul(h1 ^ c, 2654435761); h2 = Math.imul(h2 ^ c, 1597334677); }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+  return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36);
+}
+const clipFor = text => { const id = audioId(lang + '|' + audioKey(text)); return clipSet(lang).has(id) ? `audio/${lang}/${id}.mp3` : null; };
+let player = null;
+const stopSound = () => { try{ player && player.pause(); }catch(e){} try{ speechSynthesis.cancel(); }catch(e){} };
+function clipSay(src, rate){
+  return new Promise(res => {
+    try{
+      stopSound();
+      const a = player = new Audio(src);
+      a.playbackRate = rate < .8 ? .75 : 1;
+      a.onended = a.onpause = () => res(true);
+      a.onerror = () => res(false);
+      a.play().catch(err => res(err && err.name === 'AbortError'));
+    }catch(e){ res(false); }
+  });
+}
+function otherVoice(){
   const d = bestDeviceVoice();
   if(d) return {kind:'device', v:d};
   if(TTS) return {kind:'claude'};
   return null;
 }
+function currentVoice(){
+  const pref = voicePref[lang];
+  if(pref === 'claude' && TTS) return {kind:'claude'};
+  if(pref && pref.startsWith('device:')){ const v = devVoices().find(x => x.name === pref.slice(7)); if(v) return {kind:'device', v}; }
+  if(clipSet(lang).size) return {kind:'clip'};
+  return otherVoice();
+}
 try{ speechSynthesis.onvoiceschanged = () => { if(!$('ov').classList.contains('hide')) drawVoices(); }; speechSynthesis.getVoices(); }catch(e){}
 function deviceSay(text, rate, v){
   return new Promise(res => {
     try{
-      const s = speechSynthesis; s.cancel();
+      stopSound(); const s = speechSynthesis;
       const u = new SpeechSynthesisUtterance(text);
       u.voice = v; u.lang = v.lang; u.rate = rate; u.onend = u.onerror = res; s.speak(u);
     }catch(e){ res(); }
@@ -212,9 +333,11 @@ async function claudeSay(clean, rate){
 }
 async function say(text, rate=.9){
   const clean = text.replace(/[«»]/g,'');
-  const cv = currentVoice();
+  let cv = currentVoice();
+  if(cv && cv.kind === 'clip'){ const src = clipFor(clean); if(src && await clipSay(src, rate)) return; cv = otherVoice(); }
   if(cv && cv.kind === 'device') return deviceSay(clean, rate, cv.v);
   if(cv && cv.kind === 'claude'){ if(await claudeSay(clean, rate)) return; }
+  if(clipSet(lang).size) return toast(ui(`This text has no recording yet, and this browser has no ${langName()} voice. Try Chrome or Safari.`,`Este texto ainda não tem gravação e este navegador não tem voz em ${langName()}. Experimenta o Chrome ou o Safari.`));
   toast(ui(`No ${langName()} voice is available here. Open the page in Chrome or Safari, or in the Claude desktop app.`,`Não há nenhuma voz em ${langName()} disponível aqui. Abre a página no Chrome ou no Safari, ou na app Claude para computador.`));
 }
 const hasAudio = () => !!currentVoice();
@@ -270,9 +393,11 @@ function home(){
 /* ---------- LESSON PAGES: intro → rules → vocabulary → examples → practice ---------- */
 function notes(L, pg=0){
   $('seg').classList.add('hide');
-  const labels = [ui('Intro','Introdução'), ui('Rules','Regras'), ui('Words','Vocabulário'), ui('Examples','Exemplos')];
+  const labels = [ui('Intro','Introdução'), ui('Rules','Regras'), ui('Words','Vocabulário')].concat(L.g ? [] : [ui('Examples','Exemplos')]), last = labels.length-1;
   let body = '';
-  if(pg===0){
+  if(pg===0 && L.g){
+    body = introHTML(L);
+  } else if(pg===0){
     body = `<div class="keybox"><div class="kl">${ui('Key idea','Ideia principal')}</div><p>${md(pick(L.i[0]))}</p></div>
     <h3>${ui('In this lesson you will','Nesta lição vais')}</h3>
     <ul class="goals">
@@ -282,7 +407,7 @@ function notes(L, pg=0){
       <li>${ui('Finish with a short reading test','Terminar com um pequeno teste de leitura')}</li>
     </ul>`;
   } else if(pg===1){
-    body = rulesHTML(L, L.i.length>1 ? 1 : 0);
+    body = rulesHTML(L, L.g || L.i.length<2 ? 0 : 1);
   } else if(pg===2){
     body = `<p class="mean">${ui('Tap a word to see it in example sentences. Words with an opposite come in pairs.','Toca numa palavra para a veres em frases de exemplo. As palavras com contrário aparecem em pares.')}</p><div class="vcards">${vocabCards(L.v)}</div>`;
   } else {
@@ -292,17 +417,17 @@ function notes(L, pg=0){
     ${topBar(esc(unitLabel(L))+' · '+esc(pick(L.s)))}
     <h1>${esc(L.t)}</h1>
     <div class="mean">${esc(pick(L.m))}</div>
-    <div class="steps">${labels.map((l,i)=>`<button data-pg="${i}" aria-current="${i===pg}"><span>${i+1}</span>${l}</button>`).join('')}<button id="jump"><span>5</span>${ui('Practice','Prática')}</button></div>
+    <div class="steps">${labels.map((l,i)=>`<button data-pg="${i}" aria-current="${i===pg}"><span>${i+1}</span>${l}</button>`).join('')}<button id="jump"><span>${labels.length+1}</span>${ui('Practice','Prática')}</button></div>
     <div class="pg">${body}</div>
     <button class="talkbtn ${SMP?'':'hide'}" id="talk"><b>${ui('Conversation with Claude','Conversa com o Claude')}</b><span>${ui('Practise this topic in a short role-play, by voice or text','Pratica este tema numa pequena encenação, por voz ou texto')}</span></button>
-    <div class="dock two">${pg>0?`<button id="prev">${ui('Back','Anterior')}</button>`:''}<button class="pri" id="nxt">${pg<3?ui('Next','Seguinte')+': '+labels[pg+1]:(P(L.id)?.pass?ui('Practise again','Praticar outra vez'):ui('Start practice','Começar a prática'))}</button></div>
+    <div class="dock two">${pg>0?`<button id="prev">${ui('Back','Anterior')}</button>`:''}<button class="pri" id="nxt">${pg<last?ui('Next','Seguinte')+': '+labels[pg+1]:(P(L.id)?.pass?ui('Practise again','Praticar outra vez'):ui('Start practice','Começar a prática'))}</button></div>
   </div>`;
   $('bk').onclick = home;
   app.querySelectorAll('[data-pg]').forEach(b => b.onclick = () => notes(L, +b.dataset.pg));
   $('jump').onclick = () => startLesson(L);
   $('talk').onclick = () => talk(L);
   $('prev') && ($('prev').onclick = () => notes(L, pg-1));
-  $('nxt').onclick = () => pg<3 ? notes(L, pg+1) : startLesson(L);
+  $('nxt').onclick = () => pg<last ? notes(L, pg+1) : startLesson(L);
   bindCards(app);
   window.scrollTo(0,0);
 }
@@ -317,11 +442,12 @@ function reference(){
   $('bk').onclick = home;
   const draw = () => {
     const q = norm($('rq').value);
-    const ls = lessons().filter(L => !q || norm(L.t+' '+pick(L.m)+' '+L.i.map(pick).join(' ')+' '+JSON.stringify(L.cs||'')+JSON.stringify(L.tb||'')).includes(q));
+    const ls = lessons().filter(L => !q || norm(L.t+' '+pick(L.m)+' '+L.i.map(pick).join(' ')+' '+(L.g ? [L.g.what, ...(L.g.watch||[])].map(pick).join(' ') : '')+' '+JSON.stringify(L.cs||'')+JSON.stringify(L.tb||'')).includes(q));
     const units = [...new Set(ls.map(unitLabel))];
     $('rl').innerHTML = units.map(u => `<div class="unit">${esc(u)}</div>${ls.filter(L=>unitLabel(L)===u).map(L => `
       <details class="ref"><summary><b>${esc(L.t)}</b><small>${esc(pick(L.m))}</small></summary>
-      <div class="refb">${rulesHTML(L)}<button class="sec2" data-open="${L.id}">${ui('Open the lesson','Abrir a lição')}</button></div></details>`).join('')}`).join('') || `<p>${ui('Nothing found.','Nada encontrado.')}</p>`;
+      <div class="refb">${fullRulesHTML(L)}<button class="sec2" data-open="${L.id}">${ui('Open the lesson','Abrir a lição')}</button></div></details>`).join('')}`).join('') || `<p>${ui('Nothing found.','Nada encontrado.')}</p>`;
+    bindSay($('rl'));
     $('rl').querySelectorAll('[data-open]').forEach(b => b.onclick = () => notes(lessons().find(L => L.id===b.dataset.open)));
   };
   $('rq').oninput = draw; draw();
@@ -361,8 +487,8 @@ function vocabLib(){
 function ruleSheet(L){
   const ov = $('rs-ov');
   ov.innerHTML = `<div class="sheet tall notes" role="dialog" aria-label="Rules"><div class="sh-top"><h2>${esc(L.t)}</h2><button class="back" id="rs-x" aria-label="Close">✕</button></div>
-    <div class="mean">${esc(pick(L.m))}</div>${rulesHTML(L)}</div>`;
-  ov.classList.remove('hide');
+    <div class="mean">${esc(pick(L.m))}</div>${fullRulesHTML(L)}</div>`;
+  ov.classList.remove('hide'); bindSay(ov);
   $('rs-x').onclick = () => ov.classList.add('hide');
   ov.onclick = e => { if(e.target===ov) ov.classList.add('hide'); };
 }
@@ -374,7 +500,7 @@ const PRON = {fr:['je','tu','il','elle','on','nous','vous','ils','elles'], nl:['
 const cap = x => x ? x[0].toUpperCase()+x.slice(1) : x;
 const clean = t => t.replace(/[.,!?;:«»"]/g,'');
 const variants = f => f.split(' / ').map(x => x.trim());
-const subjFor = (t, form) => t.f.map((f,i) => variants(f[0]).some(v => v.toLowerCase()===String(form).toLowerCase()) ? SUBJ[lang][i][0] : null).filter(Boolean);
+const subjFor = (t, form) => t.f.map((f,i) => variants(f[0]).some(v => v.toLowerCase()===String(form).toLowerCase()) ? subjAt(i, f[0])[0] : null).filter(Boolean);
 const POOLS = {};
 function pools(L){
   const key = lang+L.id; if(POOLS[key]) return POOLS[key];
@@ -498,7 +624,7 @@ const fl = (label, content) => `<div class="fl"><span>${label}</span>${content}<
 const sent = (t, it) => `<span class="sline"><span><b>${esc(t)}</b>${it && tr(it) ? `<i> · ${esc(tr(it))}</i>` : ''}</span><button class="spk sm" data-say="${esc(t)}" aria-label="Listen">${SPK}</button></span>`;
 function formInfo(L, form){
   const out = [];
-  (L.cs||[]).forEach(t => t.f.forEach((f,i) => { if(f[0].toLowerCase()===String(form).toLowerCase()) out.push(SUBJ[lang][i][0] + (tr(SUBJ[lang][i]) ? ` (${tr(SUBJ[lang][i])})` : '')); }));
+  (L.cs||[]).forEach(t => t.f.forEach((f,i) => { if(f[0].toLowerCase()===String(form).toLowerCase()){ const sj = subjAt(i, f[0]); out.push(sj[0] + (tr(sj) ? ` (${tr(sj)})` : '')); } }));
   return [...new Set(out)];
 }
 function align(a, b){                       // word-level LCS: which words of a and b match, in order
@@ -602,6 +728,24 @@ function doDict(s, el){
     `<div class="row2"><button class="spk big" id="pl" aria-label="Play">${SPK}</button><button id="pls">${ui('Slower','Mais devagar')}</button></div>`);
   $('pl').onclick = () => say(s.it[0]); $('pls').onclick = () => say(s.it[0], .6);
 }
+/* Speech recognisers write numbers as digits ("70"); spell them out (Belgian French, Flemish) so they match the text. */
+function numWords(n){
+  if(lang === 'fr'){
+    const u = ['zéro','un','deux','trois','quatre','cinq','six','sept','huit','neuf','dix','onze','douze','treize','quatorze','quinze','seize','dix-sept','dix-huit','dix-neuf'];
+    const t = [,,'vingt','trente','quarante','cinquante','soixante','septante','quatre-vingt','nonante'];
+    if(n < 20) return u[n];
+    if(n < 100){ const a = Math.floor(n/10), b = n%10; return b ? t[a] + (b === 1 && a !== 8 ? '-et-un' : '-' + u[b]) : t[a] + (a === 8 ? 's' : ''); }
+    if(n < 1000){ const h = Math.floor(n/100), r = n%100; return (h > 1 ? u[h] + ' cent' + (r ? '' : 's') : 'cent') + (r ? ' ' + numWords(r) : ''); }
+    const k = Math.floor(n/1000), r = n%1000; return (k > 1 ? numWords(k) + ' ' : '') + 'mille' + (r ? ' ' + numWords(r) : '');
+  }
+  const u = ['nul','een','twee','drie','vier','vijf','zes','zeven','acht','negen','tien','elf','twaalf','dertien','veertien','vijftien','zestien','zeventien','achttien','negentien'];
+  const t = [,,'twintig','dertig','veertig','vijftig','zestig','zeventig','tachtig','negentig'];
+  if(n < 20) return u[n];
+  if(n < 100){ const a = Math.floor(n/10), b = n%10; return b ? u[b] + (/e$/.test(u[b]) ? 'ën' : 'en') + t[a] : t[a]; }
+  if(n < 1000){ const h = Math.floor(n/100), r = n%100; return (h > 1 ? u[h] : '') + 'honderd' + (r ? numWords(r) : ''); }
+  const k = Math.floor(n/1000), r = n%1000; return (k > 1 ? numWords(k) : '') + 'duizend' + (r ? ' ' + numWords(r) : '');
+}
+const spellNums = s => String(s).replace(/\d+/g, d => +d < 1e6 ? numWords(+d) : d);
 function doSay(s, el){
   const target = s.it[0];
   el.innerHTML = `<div class="kind">${ui('Speak','Fala')}</div><div class="prompt">${esc(trOr(s.it))}</div>
@@ -609,7 +753,7 @@ function doSay(s, el){
    <textarea class="winp" id="sv" rows="2" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('What you say appears here','O que disseres aparece aqui')}"></textarea>
    <div class="hintbox"><button type="button" id="hint">${ui('Show the words','Mostrar palavras')}</button><div id="hw" class="hw hide">${shuffle(target.split(' ').map(w => w.replace(/[.,!?;:]$/,''))).map(w=>`<span>${esc(w)}</span>`).join('')}</div></div>
    <div class="row2" style="margin-top:10px">${micHTML()}<button type="button" id="hear">${ui('Hear a model first','Ouvir um modelo primeiro')}</button></div>
-   ${DICT?'':kbHint()}
+   ${micNote()}
    <div style="margin-top:14px;display:grid;gap:8px"><button class="pri" id="chk">${ui('Check my speaking','Verificar a minha fala')}</button><button id="skip">${ui("I can't speak right now",'Agora não posso falar')}</button></div>`;
   bindMic($('sv'), $('mic'));
   $('hint').onclick = () => { $('hw').classList.remove('hide'); $('hint').classList.add('hide'); };
@@ -617,12 +761,21 @@ function doSay(s, el){
   $('skip').onclick = () => { if(!$('fb').innerHTML) next(); };
   $('chk').onclick = () => {
     if($('fb').innerHTML || !$('sv').value.trim()) return;
-    const got = $('sv').value, tw = norm(target).split(' '), pool = norm(got).split(' ');
-    let hits = 0;
-    const marked = target.split(' ').map(w => { const k = norm(w), i = k ? pool.indexOf(k) : -1; if(!k || i>=0){ if(k){ pool.splice(i,1); hits++; } return esc(w); } return `<mark>${esc(w)}</mark>`; }).join(' ');
-    const ok = hits/tw.length >= .8;
+    /* A target word counts when all its parts were heard: "J'apprends" needs "j" and "apprends", "vingt-et-un" three parts. */
+    const parts = x => norm(spellNums(x)).split(' ').filter(Boolean);
+    const got = $('sv').value, pool = parts(got);
+    let hits = 0, total = 0;
+    const marked = target.split(' ').map(w => {
+      const ps = parts(w); if(!ps.length) return esc(w);
+      total++;
+      const at = [];
+      for(const p of ps){ const i = pool.findIndex((x, j) => x === p && !at.includes(j)); if(i < 0) return `<mark>${esc(w)}</mark>`; at.push(i); }
+      at.sort((a, b) => b - a).forEach(i => pool.splice(i, 1)); hits++;
+      return esc(w);
+    }).join(' ');
+    const ok = hits/total >= .8;
     $('sv').disabled = true; $('chk').classList.add('hide'); $('skip').classList.add('hide');
-    feedback(ok, fl(ui('Words recognised','Palavras reconhecidas'), `<b>${hits}/${tw.length}</b>`) + fl(ui('Target (missed words marked)','Objetivo (palavras em falta marcadas)'), marked + (tr(s.it)?`<i> · ${esc(tr(s.it))}</i>`:'')) + fl(ui('We heard','Ouvimos'), esc(got)) + (ok ? '' : `<div class="fl">${ui('Listen to the model, then try saying it again slowly.','Ouve o modelo e volta a dizer devagar.')}</div>`), target);
+    feedback(ok, fl(ui('Words recognised','Palavras reconhecidas'), `<b>${hits}/${total}</b>`) + fl(ui('Target (missed words marked)','Objetivo (palavras em falta marcadas)'), marked + (tr(s.it)?`<i> · ${esc(tr(s.it))}</i>`:'')) + fl(ui('We heard','Ouvimos'), esc(got)) + (ok ? '' : `<div class="fl">${ui('Listen to the model, then try saying it again slowly.','Ouve o modelo e volta a dizer devagar.')}</div>`), target);
   };
 }
 
@@ -726,10 +879,10 @@ function doOpp(s, el){
     ch => fl(ui('You chose','Escolheste'), `<b>${esc(ch[0])}</b> = ${esc(trOr(ch))}`), fl(ui('Pair','Par'), `<b>${esc(s.it[0])}</b> (${esc(trOr(s.it))}) ≠ <b>${esc(o[0])}</b> (${esc(trOr(o))})`), o[0]);
 }
 function tableHL(t, i){
-  return `<table class="tbl mini"><tbody>${t.f.map((f,j) => `<tr class="${j===i?'hl':''}"><td>${cell(SUBJ[lang][j])}</td><td><span class="vf">${esc(f[0])}</span></td></tr>`).join('')}</tbody></table>`;
+  return `<table class="tbl mini"><tbody>${t.f.map((f,j) => `<tr class="${j===i?'hl':''}"><td>${cell(subjAt(j, f[0]))}</td><td><span class="vf">${esc(f[0])}</span></td></tr>`).join('')}</tbody></table>${elisionNote(t)}`;
 }
 function conjHead(s){
-  const t = s.t, sj = SUBJ[lang][s.i], f = t.f[s.i];
+  const t = s.t, f = t.f[s.i], sj = subjAt(s.i, f[0]);
   return {kind: ui('Conjugate','Conjuga'), prompt: `${esc(sj[0])} <span class="blank" id="bl">___</span>`,
     sub: `<b>${esc(t.v)}</b> · ${esc(trl==='pt'?t.pt:t.en)}${tr(sj)&&tr(f) ? ` — ${esc(tr(sj))} ${esc(tr(f))}` : ''}`};
 }
@@ -737,7 +890,7 @@ function doConj(s, el){
   const h = conjHead(s), right = s.mine[Math.floor(Math.random()*s.mine.length)], opts = shuffle([right, ...shuffle(s.others).slice(0,2)]);
   choiceStep(el, s, h.kind, h.prompt, h.sub, right, opts, x => x,
     ch => fl(ui('Why','Porquê'), `<b>${esc(ch)}</b> ${ui('is the form for','é a forma de')} ${esc(subjFor(s.t, ch).join(', '))}.`),
-    fl(ui('Answer','Resposta'), `<b>${esc(SUBJ[lang][s.i][0])} ${esc(s.t.f[s.i][0])}</b>`) + tableHL(s.t, s.i), right);
+    fl(ui('Answer','Resposta'), `<b>${esc(withSubj(subjAt(s.i, s.t.f[s.i][0])[0], s.t.f[s.i][0]))}</b>`) + tableHL(s.t, s.i), right);
   el.querySelectorAll('.opts button').forEach(b => b.addEventListener('click', () => { const ch = opts[+b.dataset.i]; $('bl').textContent = ch===right ? right+' ✓' : ch+' ✗'; $('bl').classList.add(ch===right?'okb':'nob'); }));
 }
 function doConjW(s, el){
@@ -753,7 +906,7 @@ function doConjW(s, el){
     const info = subjFor(s.t, got);
     feedback(g>0, (g===1 ? `<div class="fl"><span>${ui('Almost','Quase')}</span>${ui('Check the accents.','Verifica os acentos.')}</div>` : '')
       + (g===0 ? fl(ui('You wrote','Escreveste'), `<b>${esc(got)}</b>${info.length ? ' — '+ui('that is the form for ','essa é a forma de ')+esc(info.join(', ')) : ''}`) : '')
-      + fl(ui('Answer','Resposta'), `<b>${esc(SUBJ[lang][s.i][0])} ${esc(right)}</b>`) + tableHL(s.t, s.i), right);
+      + fl(ui('Answer','Resposta'), `<b>${esc(withSubj(subjAt(s.i, right)[0], right))}</b>`) + tableHL(s.t, s.i), right);
   };
 }
 function doRead(s, el){
@@ -832,7 +985,7 @@ $('home-btn').onclick = home;
 const drawTr = () => $('tr-choice').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.tr===trl));
 function drawVoices(){
   const box = $('voice-choice'); if(!box) return;
-  const cur = currentVoice(), opts = devVoices().map(v => ({id:'device:'+v.name, label:v.name.replace(/^(Microsoft|Google) /,'')+' ('+v.lang+')', on: cur && cur.kind==='device' && cur.v.name===v.name}));
+  const cur = currentVoice(), opts = (clipSet(lang).size ? [{id:'clip', label: CLIP_VOICE[lang] + ' (' + ui('Belgian, recorded','belga, gravada') + ')', on: cur && cur.kind==='clip'}] : []).concat(devVoices().map(v => ({id:'device:'+v.name, label:v.name.replace(/^(Microsoft|Google) /,'')+' ('+v.lang+')', on: cur && cur.kind==='device' && cur.v.name===v.name})));
   if(TTS) opts.push({id:'claude', label: ui('Claude voice','Voz do Claude'), on: cur && cur.kind==='claude'});
   $('voice-h').textContent = ui('Voice for ','Voz para ') + langName();
   box.innerHTML = opts.length ? opts.map(o => `<button data-v="${esc(o.id)}" aria-pressed="${!!o.on}">${esc(o.label)}</button>`).join('') + `<button id="vtest" class="vtest">${ui('Test','Testar')}</button>` : `<p>${ui('No voice available here.','Nenhuma voz disponível aqui.')}</p>`;
