@@ -1,0 +1,872 @@
+{
+const $ = id => document.getElementById(id);
+const app = $('app');
+const store = {
+  get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},
+  set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const md = s => esc(s).replace(/\*(.+?)\*/g,'<b>$1</b>');
+const shuffle = a => { a = a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]} return a; };
+const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const dayKey = d => d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+const DAY = 864e5, GAPS = [0, DAY, 3*DAY, 7*DAY, 16*DAY, 35*DAY];
+const SPK = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg>';
+
+let lang = store.get('samen3.lang','fr');
+let trl = store.get('samen3.tr','pt');
+let prog = store.get('samen3.prog',{fr:{},nl:{}});
+let days = store.get('samen3.days',[]);
+const save = () => { store.set('samen3.prog',prog); store.set('samen3.days',days); };
+const tr = it => trl==='en' ? it[1] : trl==='pt' ? it[2] : '';
+const trOr = it => tr(it) || it[1];
+const pick = p => trl==='pt' ? p[1] : p[0];
+const ui = (en,pt) => trl==='pt' ? pt : en;
+const cell = c => typeof c==='string' ? esc(c) : esc(c[0]) + (tr(c) ? `<small>${esc(tr(c))}</small>` : '');
+const passMark = n => Math.ceil(n*2/3);
+const hasTTS = 'speechSynthesis' in window;
+let DICT = null, SMP = null, TTS = null;
+const refreshTalk = () => document.querySelectorAll('.talkbtn').forEach(b => b.classList.toggle('hide', !SMP));
+const refreshMic = () => document.querySelectorAll('.micbtn').forEach(b => b.classList.toggle('hide', !DICT));
+try{
+  if(window.claude && typeof window.claude.use === 'function'){
+    window.claude.use('dictation').then(d => { DICT = d; refreshMic(); }).catch(()=>{});
+    window.claude.use('sample').then(f => { SMP = f; refreshTalk(); }).catch(()=>{});
+    window.claude.use('tts').then(t => { TTS = t; if(!t) ttsState = 'none'; }).catch(() => { ttsState = 'none'; });
+  }
+}catch(e){}
+let unsubs = [];
+function bindMic(input, btn){
+  if(!btn) return;
+  let on = false, base = '';
+  const label = () => { btn.textContent = on ? ui('Stop','Parar') : ui('Speak','Falar'); btn.classList.toggle('live', on); };
+  btn.onclick = () => {
+    if(!DICT) return;
+    if(on){ DICT.stop().catch(()=>{}); return; }
+    unsubs.forEach(u => { try{ typeof u==='function' && u(); }catch(e){} });
+    base = input.value.trim();
+    unsubs = [
+      DICT.onPartial(({text}) => { input.value = base + text; }),
+      DICT.onFinal(({text}) => { base = (base + text).replace(/^\s+/,''); input.value = base; }),
+      DICT.onState(({state}) => { on = state === 'listening' || state === 'starting'; label(); })
+    ];
+    DICT.start({language: lang}).catch(e => {
+      const c = (e && e.code) || String(e);
+      if(c === 'not_granted'){ DICT = null; refreshMic(); }
+      else if(c === 'unavailable') toast(ui(`Speech recognition in ${langName()} isn't available here. Use the microphone on your phone's keyboard instead.`,`O reconhecimento de voz em ${langName()} não está disponível aqui. Usa o microfone do teclado do telemóvel.`));
+      else if(c === 'rate_limited') toast(ui('The microphone is busy. Try again in a moment.','O microfone está ocupado. Tenta outra vez daqui a pouco.'));
+    });
+  };
+  label();
+}
+const micHTML = () => `<button type="button" class="micbtn ${DICT?'':'hide'}" id="mic">${ui('Speak','Falar')}</button>`;
+const kbHint = () => `<div class="hint">${ui(`No microphone button here? Tap the microphone on your phone's keyboard and speak. Add a ${lang==='fr'?'French':'Dutch'} keyboard in your phone settings so it understands ${langName()}.`,`Não vês o botão do microfone? Toca no microfone do teclado do telemóvel e fala. Adiciona um teclado em ${langName()} nas definições do telemóvel para ele perceber ${langName()}.`)}</div>`;
+const OLD_A2 = new Set(['fr-passe','fr-futur','nl-scheidbaar','nl-perfectum']);
+const UORD = ['Irregular verbs','Regular verbs','Building blocks','Everyday topics','Grammar','Dutch specials'];
+const UPT = {'Irregular verbs':'Verbos irregulares','Regular verbs':'Verbos regulares','Building blocks':'Bases da língua','Everyday topics':'Situações do dia a dia','Grammar':'Gramática','Dutch specials':'Particularidades do neerlandês'};
+const lvl = L => L.lv || (OLD_A2.has(L.id) ? 'A2' : 'A1');
+const unitLabel = L => lvl(L) + ' · ' + ui(L.u, UPT[L.u]||L.u);
+const SORTED = {};
+const lessons = () => SORTED[lang] || (SORTED[lang] = LESSONS[lang].map((l,i)=>[l,i]).sort((a,b) =>
+  lvl(a[0]).localeCompare(lvl(b[0])) || UORD.indexOf(a[0].u)-UORD.indexOf(b[0].u) || a[1]-b[1]).map(x=>x[0]));
+const langName = () => lang==='fr' ? ui('French','francês') : ui('Dutch','neerlandês');
+const P = id => prog[lang][id];
+const isDue = id => { const p = P(id); return p && p.pass && p.due <= Date.now(); };
+const oppOf = v => (typeof OPP!=='undefined' && OPP[lang] && OPP[lang][v[0]]) || null;
+const oppHTML = v => { const o = oppOf(v); return o ? `<small class="opp">≠ <b>${esc(o[0])}</b>${tr(o)?` · ${esc(tr(o))}`:''}</small>` : ''; };
+/* --- example-sentence corpus for word cards --- */
+const CORPUS = {};
+function corpus(){
+  if(CORPUS[lang]) return CORPUS[lang];
+  const out = [], seen = new Set();
+  const add = (t, en, pt) => { const k = normA(t); if(!k || seen.has(k)) return; seen.add(k); out.push({t, en:en||'', pt:pt||'', k:' '+k+' '}); };
+  LESSONS[lang].forEach(L => {
+    L.x.forEach(x => add(...x)); L.b.forEach(b => add(...b));
+    L.f.forEach(f => add(f[0].replace('___', f[1][0]), f[2], f[3]));
+    tables(L).forEach(t => t.r.forEach(r => r.forEach(c => { if(Array.isArray(c) && /[.?!]$/.test(c[0]) && c[0].includes(' ')) add(...c); })));
+    L.r.t.split(/(?<=[.!?»])\s+(?=[A-ZÀ-Ý«'])/).forEach(t => { if(t.split(' ').length > 3) add(t); });
+  });
+  return CORPUS[lang] = out;
+}
+const ART = /^(le |la |les |l'|un |une |des |du |de la |de |het |een |zich )/i;
+const normA = s => String(s).toLowerCase().replace(/[’']/g,"' ").replace(/[^\p{L}\p{N}']+/gu,' ').trim();
+function examplesFor(word){
+  const L = lessons().find(l => (l.cs||[]).some(t => norm(t.v) === norm(word)));
+  const keys = new Set();
+  word.split('/').forEach(w => { const k = normA(w.replace(/…/g,' ').trim().replace(ART,'')); if(k) keys.add(k); });
+  if(L) L.cs.forEach(t => { if(norm(t.v)===norm(word)) t.f.forEach(f => keys.add(normA(f[0].replace('…',' ')))); });
+  const own = ((typeof WEX!=='undefined' && WEX[lang] && WEX[lang][word]) || []).map(e => ({t:e[0], en:e[1], pt:e[2]}));
+  const hits = corpus().filter(c => [...keys].some(k => c.k.includes(' '+k+' ')) && !own.some(o => o.t===c.t));
+  return own.concat(hits.sort((a,b) => (b.en?1:0)-(a.en?1:0))).slice(0,6);
+}
+const EXTRA = {};
+const exRow = e => `<div class="exl"><div class="t"><b>${esc(e.t)}</b>${tr([e.t,e.en,e.pt])?`<small>${esc(tr([e.t,e.en,e.pt]))}</small>`:''}</div>${spkBtn(e.t)}</div>`;
+function wordCard(v, extra=''){
+  return `<div class="wcard" data-w="${esc(v[0])}"><div class="wtop"><button class="wopen" aria-expanded="false"><b>${esc(v[0])}</b><small>${esc(trOr(v))}</small>${extra}<span class="wmore">${ui('Examples','Exemplos')} ▾</span></button>${spkBtn(v[0])}</div><div class="wx hide"></div></div>`;
+}
+function bindCards(root){
+  bindSay(root);
+  root.querySelectorAll('.wcard').forEach(card => {
+    const btn = card.querySelector('.wopen'), box = card.querySelector('.wx'), w = card.dataset.w;
+    btn.onclick = () => {
+      const open = box.classList.toggle('hide') === false;
+      btn.setAttribute('aria-expanded', open);
+      card.querySelector('.wmore').textContent = (open ? ui('Hide','Esconder')+' ▴' : ui('Examples','Exemplos')+' ▾');
+      if(!open || box.dataset.done) return;
+      box.dataset.done = 1;
+      const ex = examplesFor(w).concat(EXTRA[lang+w]||[]);
+      box.innerHTML = (ex.length ? ex.map(exRow).join('') : `<p class="mean">${ui('No example in the lessons yet.','Ainda não há exemplos nas lições.')}</p>`)
+        + (SMP ? `<button class="morebtn">${ui('More examples from Claude','Mais exemplos do Claude')}</button>` : '');
+      bindSay(box);
+      const mb = box.querySelector('.morebtn');
+      mb && (mb.onclick = async () => {
+        mb.disabled = true; mb.textContent = ui('Writing examples…','A escrever exemplos…');
+        const target = lang==='fr' ? 'Belgian French' : 'Flemish Dutch';
+        const mine = trl==='en' ? 'English' : 'European Portuguese (pt-PT, never Brazilian)';
+        try{
+          const val = await SMP.json(`Write 3 short, natural example sentences in ${target} at CEFR A1-A2 level using the word or expression "${w}". Everyday situations in Belgium. Return only a JSON array of objects {"t": sentence, "tr": translation into ${mine}}.`, {modelTier:'quick'});
+          const arr = (Array.isArray(val) ? val : []).filter(o => o && typeof o.t==='string').slice(0,3).map(o => ({t:o.t, en: trl==='en'?String(o.tr||''):'', pt: trl==='pt'?String(o.tr||''):''}));
+          EXTRA[lang+w] = (EXTRA[lang+w]||[]).concat(arr);
+          mb.insertAdjacentHTML('beforebegin', arr.map(exRow).join(''));
+          bindSay(box);
+          mb.disabled = false; mb.textContent = ui('Even more examples','Ainda mais exemplos');
+        }catch(e){ mb.textContent = e && e.code==='rate_limited' ? ui('Too many requests, try later','Demasiados pedidos, tenta mais tarde') : ui('Could not get examples','Não foi possível obter exemplos'); }
+      });
+    };
+  });
+}
+function vocabCards(list){
+  const shown = new Set(), k = w => w.toLowerCase();
+  return list.map(v => {
+    if(shown.has(k(v[0]))) return '';
+    shown.add(k(v[0]));
+    let o = oppOf(v);
+    if(o && shown.has(k(o[0]))) o = null;
+    if(o){ shown.add(k(o[0])); const inList = list.find(x => k(x[0])===k(o[0])); if(inList) o = inList; }
+    return o ? `<div class="vpair">${wordCard(v)}<div class="vs">≠ ${ui('opposite','contrário')}</div>${wordCard(o)}</div>` : wordCard(v);
+  }).join('');
+}
+const tables = L => (L.tb ? (Array.isArray(L.tb) ? L.tb : [L.tb]) : []);
+
+function verbTable(t){
+  return `<div class="vcap">${esc(t.v)} <small>· ${esc(trl==='pt'?t.pt:t.en)}</small></div>
+  <table class="tbl"><thead><tr><th>${ui('Subject','Sujeito')}</th><th>${ui('Verb','Verbo')}</th></tr></thead>
+  <tbody>${t.f.map((f,i) => `<tr><td>${cell(SUBJ[lang][i])}</td><td><span class="vf">${esc(f[0])}</span>${tr(f)?`<small>${esc(tr(f))}</small>`:''}</td></tr>`).join('')}</tbody></table>`;
+}
+function genTable(t){
+  return `<div class="scroll" style="margin-top:14px"><table class="tbl"><thead><tr>${t.h.map(h=>`<th>${esc(pick(h))}</th>`).join('')}</tr></thead>
+  <tbody>${t.r.map(r=>`<tr>${r.map(c=>`<td>${cell(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+const rulesHTML = (L, from=0) => L.i.slice(from).map(p => `<p>${md(pick(p))}</p>`).join('') + (L.cs||[]).map(verbTable).join('') + tables(L).map(genTable).join('');
+
+/* ---------- VOICE: one fixed voice per language, female by default ---------- */
+const FEMALE = /amélie|amelie|audrey|aurélie|aurelie|marie|virginie|julie|céline|celine|léa|lea|hortense|denise|sylvie|chantal|claire|ellen|fenna|colette|lotte|anna|sara|female|femme|vrouw|google français|google nederlands/i;
+const MALE = /thomas|nicolas|xander|daniel|henri|paul|frank|male\b|homme/i;
+let voicePref = store.get('samen3.voice', {});            // {fr: 'device:<name>' | 'claude', nl: ...}
+const devVoices = () => { try{ const want = lang==='fr' ? 'fr' : 'nl'; return speechSynthesis.getVoices().filter(v => { const l = v.lang.replace('_','-').toLowerCase(); return l.startsWith(want) && l !== 'fr-ca' && !/canad|québ|queb/i.test(v.name); }); }catch(e){ return []; } };
+function bestDeviceVoice(){
+  const vs = devVoices(); if(!vs.length) return null;
+  const be = lang==='fr' ? 'fr-be' : 'nl-be';
+  const score = v => (FEMALE.test(v.name) ? 4 : 0) + (MALE.test(v.name) ? -4 : 0) + (v.lang.toLowerCase().replace('_','-')===be ? 2 : 0) + (v.localService ? 1 : 0);
+  return vs.slice().sort((a,b) => score(b)-score(a))[0];
+}
+function currentVoice(){
+  const pref = voicePref[lang];
+  if(pref === 'claude' && TTS) return {kind:'claude'};
+  if(pref && pref.startsWith('device:')){ const v = devVoices().find(x => x.name === pref.slice(7)); if(v) return {kind:'device', v}; }
+  const d = bestDeviceVoice();
+  if(d) return {kind:'device', v:d};
+  if(TTS) return {kind:'claude'};
+  return null;
+}
+try{ speechSynthesis.onvoiceschanged = () => { if(!$('ov').classList.contains('hide')) drawVoices(); }; speechSynthesis.getVoices(); }catch(e){}
+function deviceSay(text, rate, v){
+  return new Promise(res => {
+    try{
+      const s = speechSynthesis; s.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.voice = v; u.lang = v.lang; u.rate = rate; u.onend = u.onerror = res; s.speak(u);
+    }catch(e){ res(); }
+  });
+}
+let ttsState = 'waiting';
+function toast(msg){
+  let t = document.getElementById('toast');
+  if(!t){ t = document.createElement('div'); t.id = 'toast'; document.body.appendChild(t); }
+  t.textContent = msg; t.classList.add('on');
+  clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('on'), 6000);
+}
+async function claudeSay(clean, rate){
+  const base = {rate: rate < .8 ? .7 : .9, voice: 'airy'};
+  for(const language of (lang==='fr' ? ['fr-FR','fr'] : ['nl-NL','nl'])){
+    try{ await TTS.speak(clean, {...base, language}); return true; }
+    catch(e){
+      const code = (e && (e.code || e.message)) || String(e);
+      if(code === 'busy'){ toast(ui('Stop the microphone first, then press the speaker again.','Para primeiro o microfone e depois carrega outra vez no altifalante.')); return true; }
+      if(code === 'rate_limited'){ toast(ui('Too many sounds in a short time. Wait a moment.','Demasiados sons em pouco tempo. Espera um momento.')); return true; }
+      if(code === 'not_granted'){ TTS = null; return false; }
+      if(code === 'viewer_stopped' || code === 'stopped') return true;
+    }
+  }
+  return false;
+}
+async function say(text, rate=.9){
+  const clean = text.replace(/[«»]/g,'');
+  const cv = currentVoice();
+  if(cv && cv.kind === 'device') return deviceSay(clean, rate, cv.v);
+  if(cv && cv.kind === 'claude'){ if(await claudeSay(clean, rate)) return; }
+  toast(ui(`No ${langName()} voice is available here. Open the page in Chrome or Safari, or in the Claude desktop app.`,`Não há nenhuma voz em ${langName()} disponível aqui. Abre a página no Chrome ou no Safari, ou na app Claude para computador.`));
+}
+const hasAudio = () => !!currentVoice();
+function markDay(){ const k = dayKey(new Date()); if(!days.includes(k)){ days.push(k); days = days.slice(-500); } save(); }
+function inDays(t){ const n = Math.max(1, Math.round((t-Date.now())/DAY)); return n===1 ? ui('tomorrow','amanhã') : ui('in '+n+' days','daqui a '+n+' dias'); }
+const bindSay = root => root.querySelectorAll('[data-say]').forEach(b => b.onclick = () => { document.querySelectorAll('.spk.playing').forEach(x => x.classList.remove('playing')); b.classList.add('playing'); Promise.resolve(say(b.dataset.say)).finally(() => b.classList.remove('playing')); });
+const spkBtn = t => `<button class="spk" data-say="${esc(t)}" aria-label="Listen">${SPK}</button>`;
+const topBar = (label, back) => `<div class="top"><button class="back" id="bk" aria-label="Back">‹</button><span class="ltag">${label}</span></div>`;
+
+/* ---------- HOME ---------- */
+function home(){
+  $('seg').classList.remove('hide');
+  const ls = lessons();
+  const due = ls.filter(l => isDue(l.id));
+  const done = ls.filter(l => P(l.id)?.pass);
+  const next = ls.find(l => !P(l.id)?.pass);
+  const nextDue = done.map(l => P(l.id).due).sort((a,b)=>a-b)[0];
+  const a1 = ls.filter(l=>lvl(l)==='A1'), a2 = ls.filter(l=>lvl(l)==='A2');
+  let rev;
+  if(due.length) rev = `<b>${due.length} ${ui(due.length>1?'lessons to review':'lesson to review', due.length>1?'lições para rever':'lição para rever')}</b><span>${ui('A short review now keeps the grammar from fading.','Uma revisão curta agora evita que a gramática se perca.')}</span><button class="pri" id="go-rev">${ui('Start review','Começar revisão')}</button>`;
+  else if(done.length) rev = `<b>${ui('All reviews done','Revisões em dia')}</b><span>${ui('Next review','Próxima revisão')} ${inDays(nextDue)}.</span><button class="sec" id="go-rev">${ui('Practise anyway','Praticar na mesma')}</button>`;
+  else rev = `<b>${ui('Reviews unlock after your first lesson','As revisões começam depois da primeira lição')}</b><span>${ui("Pass a lesson's reading test and it comes back for review on a schedule.",'Passa o teste de leitura de uma lição e ela volta para revisão de forma programada.')}</span>`;
+  if(next) rev += `<button class="${due.length?'sec':'pri'}" id="go-next">${P(next.id)?ui('Retry','Repetir'):ui('Next lesson','Próxima lição')}: ${esc(next.t)}</button>`;
+  const units = [...new Set(ls.map(unitLabel))];
+  app.innerHTML = `
+  <section class="hero"><div class="wrap">
+    <h1>${lang==='fr'?'Français':'Nederlands'}</h1>
+    <p>${lang==='fr'?ui('Belgian French: read, write and speak with confidence at A1–A2, ready to start B1.','Francês da Bélgica: ler, escrever e falar com confiança no nível A1–A2, pronto para começar o B1.'):ui('Flemish Dutch: read, write and speak with confidence at A1–A2, ready to start B1.','Neerlandês da Flandres: ler, escrever e falar com confiança no nível A1–A2, pronto para começar o B1.')}</p>
+    <div class="stats">
+      <div class="stat"><b>${a1.filter(l=>P(l.id)?.pass).length}/${a1.length}</b><span>${ui('A1 lessons mastered','lições A1 dominadas')}</span></div>
+      <div class="stat"><b>${a2.filter(l=>P(l.id)?.pass).length}/${a2.length}</b><span>${ui('A2 lessons mastered','lições A2 dominadas')}</span></div>
+      <div class="stat"><b>${due.length}</b><span>${ui('reviews due','revisões por fazer')}</span></div>
+    </div>
+    <div class="rev">${rev}</div>
+    <div class="tools"><button id="go-ref"><b>${ui('Quick reference','Consulta rápida')}</b><span>${ui('All rules & tables','Todas as regras e tabelas')}</span></button><button id="go-voc"><b>${ui('Vocabulary','Vocabulário')}</b><span>${ui('Every word, searchable','Todas as palavras, com pesquisa')}</span></button></div>
+  </div></section>
+  <div class="wrap">
+    ${units.map(u => `<div class="unit">${esc(u)}</div><div class="ls">${ls.filter(l=>unitLabel(l)===u).map(l => {
+      const p = P(l.id), i = ls.indexOf(l)+1;
+      const pill = isDue(l.id) ? `<span class="pill due">${ui('Review','Rever')}</span>` : p?.pass ? `<span class="pill ok">${p.best}/${l.r.q.length}</span>` : p ? `<span class="pill try">${ui('Retry','Repetir')}</span>` : `<span class="pill">${ui('New','Nova')}</span>`;
+      return `<button class="lr" data-l="${l.id}"><span class="n">${i}</span><span class="t"><b>${esc(l.t)}</b><small>${esc(pick(l.m))} · ${esc(pick(l.s))}</small></span>${pill}</button>`;
+    }).join('')}</div>`).join('')}
+    <p class="foot">${ui('Progress is saved on this device. Switch FR / NL at the top anytime; each language keeps its own progress.','O progresso fica guardado neste dispositivo. Muda entre FR / NL no topo quando quiseres; cada língua tem o seu progresso.')}</p>
+  </div>`;
+  app.querySelectorAll('[data-l]').forEach(b => b.onclick = () => notes(ls.find(l => l.id===b.dataset.l)));
+  $('go-next') && ($('go-next').onclick = () => notes(next));
+  $('go-rev') && ($('go-rev').onclick = () => startReview(due.length ? due : done));
+  $('go-ref').onclick = () => reference();
+  $('go-voc').onclick = () => vocabLib();
+  window.scrollTo(0,0);
+}
+
+/* ---------- LESSON PAGES: intro → rules → vocabulary → examples → practice ---------- */
+function notes(L, pg=0){
+  $('seg').classList.add('hide');
+  const labels = [ui('Intro','Introdução'), ui('Rules','Regras'), ui('Words','Vocabulário'), ui('Examples','Exemplos')];
+  let body = '';
+  if(pg===0){
+    body = `<div class="keybox"><div class="kl">${ui('Key idea','Ideia principal')}</div><p>${md(pick(L.i[0]))}</p></div>
+    <h3>${ui('In this lesson you will','Nesta lição vais')}</h3>
+    <ul class="goals">
+      <li>${ui('Understand the rules of','Perceber as regras de')} <b>${esc(L.t)}</b> (${esc(pick(L.m))})</li>
+      <li>${ui(`Learn ${L.v.length} useful words for`,`Aprender ${L.v.length} palavras úteis para`)} ${esc(pick(L.s).toLowerCase())}</li>
+      <li>${ui('Practise reading, writing, listening and speaking','Praticar leitura, escrita, audição e fala')}</li>
+      <li>${ui('Finish with a short reading test','Terminar com um pequeno teste de leitura')}</li>
+    </ul>`;
+  } else if(pg===1){
+    body = rulesHTML(L, L.i.length>1 ? 1 : 0);
+  } else if(pg===2){
+    body = `<p class="mean">${ui('Tap a word to see it in example sentences. Words with an opposite come in pairs.','Toca numa palavra para a veres em frases de exemplo. As palavras com contrário aparecem em pares.')}</p><div class="vcards">${vocabCards(L.v)}</div>`;
+  } else {
+    body = `<div class="exs">${L.x.map(x => `<div class="ex"><div class="t"><b>${esc(x[0])}</b>${tr(x)?`<small>${esc(tr(x))}</small>`:''}</div>${spkBtn(x[0])}</div>`).join('')}</div>`;
+  }
+  app.innerHTML = `<div class="wrap notes">
+    ${topBar(esc(unitLabel(L))+' · '+esc(pick(L.s)))}
+    <h1>${esc(L.t)}</h1>
+    <div class="mean">${esc(pick(L.m))}</div>
+    <div class="steps">${labels.map((l,i)=>`<button data-pg="${i}" aria-current="${i===pg}"><span>${i+1}</span>${l}</button>`).join('')}<button id="jump"><span>5</span>${ui('Practice','Prática')}</button></div>
+    <div class="pg">${body}</div>
+    <button class="talkbtn ${SMP?'':'hide'}" id="talk"><b>${ui('Conversation with Claude','Conversa com o Claude')}</b><span>${ui('Practise this topic in a short role-play, by voice or text','Pratica este tema numa pequena encenação, por voz ou texto')}</span></button>
+    <div class="dock two">${pg>0?`<button id="prev">${ui('Back','Anterior')}</button>`:''}<button class="pri" id="nxt">${pg<3?ui('Next','Seguinte')+': '+labels[pg+1]:(P(L.id)?.pass?ui('Practise again','Praticar outra vez'):ui('Start practice','Começar a prática'))}</button></div>
+  </div>`;
+  $('bk').onclick = home;
+  app.querySelectorAll('[data-pg]').forEach(b => b.onclick = () => notes(L, +b.dataset.pg));
+  $('jump').onclick = () => startLesson(L);
+  $('talk').onclick = () => talk(L);
+  $('prev') && ($('prev').onclick = () => notes(L, pg-1));
+  $('nxt').onclick = () => pg<3 ? notes(L, pg+1) : startLesson(L);
+  bindCards(app);
+  window.scrollTo(0,0);
+}
+
+/* ---------- QUICK REFERENCE ---------- */
+function reference(){
+  $('seg').classList.add('hide');
+  app.innerHTML = `<div class="wrap notes">${topBar(ui('Quick reference','Consulta rápida'))}
+    <h1>${ui('Grammar at a glance','Gramática num relance')}</h1>
+    <input class="search" id="rq" type="search" placeholder="${ui('Search a topic, verb or rule','Procura um tema, verbo ou regra')}" aria-label="Search">
+    <div id="rl"></div></div>`;
+  $('bk').onclick = home;
+  const draw = () => {
+    const q = norm($('rq').value);
+    const ls = lessons().filter(L => !q || norm(L.t+' '+pick(L.m)+' '+L.i.map(pick).join(' ')+' '+JSON.stringify(L.cs||'')+JSON.stringify(L.tb||'')).includes(q));
+    const units = [...new Set(ls.map(unitLabel))];
+    $('rl').innerHTML = units.map(u => `<div class="unit">${esc(u)}</div>${ls.filter(L=>unitLabel(L)===u).map(L => `
+      <details class="ref"><summary><b>${esc(L.t)}</b><small>${esc(pick(L.m))}</small></summary>
+      <div class="refb">${rulesHTML(L)}<button class="sec2" data-open="${L.id}">${ui('Open the lesson','Abrir a lição')}</button></div></details>`).join('')}`).join('') || `<p>${ui('Nothing found.','Nada encontrado.')}</p>`;
+    $('rl').querySelectorAll('[data-open]').forEach(b => b.onclick = () => notes(lessons().find(L => L.id===b.dataset.open)));
+  };
+  $('rq').oninput = draw; draw();
+  window.scrollTo(0,0);
+}
+
+/* ---------- VOCABULARY LIBRARY ---------- */
+function vocabLib(){
+  $('seg').classList.add('hide');
+  const seen = new Set(), words = [];
+  lessons().forEach(L => L.v.forEach(v => { const k = v[0].toLowerCase(); if(!seen.has(k)){ seen.add(k); words.push({v, L}); } }));
+  lessons().forEach(L => L.v.forEach(v => { const o = oppOf(v); if(o && !seen.has(o[0].toLowerCase())){ seen.add(o[0].toLowerCase()); words.push({v:o, L, of:v}); } }));
+  const key = w => norm(w.replace(/^(le |la |les |l'|un |une |des |de |het |een |the )/i,''));
+  words.sort((a,b) => key(a.v[0]).localeCompare(key(b.v[0])));
+  app.innerHTML = `<div class="wrap notes">${topBar(ui('Vocabulary','Vocabulário'))}
+    <h1>${ui('Vocabulary library','Biblioteca de vocabulário')}</h1>
+    <p class="mean">${words.length} ${ui('words from all lessons','palavras de todas as lições')}</p>
+    <input class="search" id="vq" type="search" placeholder="${ui('Search in ','Procura em ')+langName()+ui(' or your language',' ou na tua língua')}" aria-label="Search">
+    <div class="vlist" id="vl"></div></div>`;
+  $('bk').onclick = home;
+  const draw = () => {
+    const q = norm($('vq').value);
+    const list = words.filter(w => !q || norm(w.v.join(' ')).includes(q));
+    let last = '';
+    $('vl').innerHTML = list.map(w => {
+      const L0 = key(w.v[0])[0]?.toUpperCase() || '';
+      const head = !q && L0 !== last ? `<div class="letter">${esc(last = L0)}</div>` : '';
+      return head + wordCard(w.v, `<small class="lsrc">${esc(w.L.t)}</small>`);
+    }).join('') || `<p>${ui('No words found.','Nenhuma palavra encontrada.')}</p>`;
+    bindCards($('vl'));
+  };
+  $('vq').oninput = draw; draw();
+  window.scrollTo(0,0);
+}
+
+/* ---------- RULE SHEET (opened from feedback) ---------- */
+function ruleSheet(L){
+  const ov = $('rs-ov');
+  ov.innerHTML = `<div class="sheet tall notes" role="dialog" aria-label="Rules"><div class="sh-top"><h2>${esc(L.t)}</h2><button class="back" id="rs-x" aria-label="Close">✕</button></div>
+    <div class="mean">${esc(pick(L.m))}</div>${rulesHTML(L)}</div>`;
+  ov.classList.remove('hide');
+  $('rs-x').onclick = () => ov.classList.add('hide');
+  ov.onclick = e => { if(e.target===ov) ov.classList.add('hide'); };
+}
+
+/* ---------- PLAYER ---------- */
+let run = null;
+/* ---------- EXERCISE POOLS (generated from lesson content, varied between runs) ---------- */
+const PRON = {fr:['je','tu','il','elle','on','nous','vous','ils','elles'], nl:['ik','jij','je','u','hij','zij','ze','het','wij','we','jullie']};
+const cap = x => x ? x[0].toUpperCase()+x.slice(1) : x;
+const clean = t => t.replace(/[.,!?;:«»"]/g,'');
+const variants = f => f.split(' / ').map(x => x.trim());
+const subjFor = (t, form) => t.f.map((f,i) => variants(f[0]).some(v => v.toLowerCase()===String(form).toLowerCase()) ? SUBJ[lang][i][0] : null).filter(Boolean);
+const POOLS = {};
+function pools(L){
+  const key = lang+L.id; if(POOLS[key]) return POOLS[key];
+  const P = {fill:[], conj:[], tf:[], sent:[], vocab:[]};
+  L.f.forEach((it,i) => P.fill.push({k:'fill', it, id:'f'+i}));
+  L.tf.forEach((it,i) => P.tf.push({k:'tf', it, id:'t'+i}));
+  const seenS = new Set();
+  const own = new Set([...L.b, ...L.x].map(it => it[0]));
+  [...L.b, ...L.x, ...L.v.flatMap(v => (typeof WEX!=='undefined' && WEX[lang] && WEX[lang][v[0]]) || [])].forEach(it => { if(!seenS.has(it[0])){ seenS.add(it[0]); P.sent.push({it, own: own.has(it[0]), id:'s'+norm(it[0]).slice(0,40)}); } });
+  const seenV = new Set(), addV = v => { const k = v[0].toLowerCase(); if(!seenV.has(k)){ seenV.add(k); P.vocab.push(v); } };
+  L.v.forEach(v => { addV(v); const o = oppOf(v); if(o) addV(o); });
+  const pr = PRON[lang];
+  (L.cs||[]).forEach((t, ti) => {
+    if(t.f.some(f => f[0].includes('…'))) return;
+    const forms = [...new Set(t.f.flatMap(f => variants(f[0])))];
+    t.f.forEach((f, i) => {
+      const mine = variants(f[0]), others = forms.filter(x => !mine.includes(x));
+      if(others.length) P.conj.push({k:'conj', t, i, mine, others, id:`c${ti}_${i}`});
+    });
+    P.sent.forEach(({it}, si) => {
+      const toks = it[0].split(' ');
+      toks.forEach((tok, k) => {
+        const c = clean(tok), row = t.f.findIndex(f => variants(f[0]).some(v => v.toLowerCase() === c.toLowerCase()));
+        if(row < 0 || c.includes("'")) return;
+        const nb = [toks[k-1], toks[k+1]].map(x => x ? clean(x).toLowerCase() : '');
+        if(!nb.some(x => pr.includes(x))) return;
+        if(lang==='nl' && ['je','jij'].includes(nb[1])) return;   // inversion: -t drops, explained in the lesson itself
+        const isCap = c[0] !== c[0].toLowerCase(), fx = x => isCap ? cap(x) : x;
+        const okSet = new Set(t.f.filter(f => variants(f[0]).some(v => v.toLowerCase()===c.toLowerCase())).flatMap(f => variants(f[0])).map(x => x.toLowerCase()));
+        const wrongs = shuffle(forms.filter(x => !okSet.has(x.toLowerCase())));
+        if(!wrongs.length) return;
+        const blanked = toks.map((x,j) => j===k ? x.replace(c,'___') : x).join(' ');
+        P.fill.push({k:'fill', it:[blanked, [fx(c), ...wrongs.slice(0,2).map(fx)], it[1], it[2]], id:`g${si}_${k}_${ti}`});
+        const w = wrongs[0], bad = toks.map((x,j) => j===k ? x.replace(c, fx(w)) : x).join(' ');
+        const ws = subjFor(t, w).join(', ');
+        P.tf.push({k:'tf', it:[bad, false, `«${fx(w)}» is the form for ${ws}. Correct: ${it[0]}`, `«${fx(w)}» é a forma de ${ws}. Correto: ${it[0]}`], id:`x${si}_${k}_${ti}`, tr:it});
+        P.tf.push({k:'tf', it:[it[0], true, `«${c}» is the right form here.`, `«${c}» é a forma certa aqui.`], id:`y${si}_${k}_${ti}`, tr:it});
+      });
+    });
+  });
+  // vocabulary gaps: blank a lesson word inside any example sentence; distractors are drawn fresh each time
+  const words = [...new Set(P.vocab.map(v => v[0]).filter(w => !/[\/…]/.test(w)))];
+  P.sent.forEach(({it}, si) => {
+    words.forEach(w => {
+      const re = new RegExp('(^|[\\s«(])(' + w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + ')(?=[\\s.,!?;:»)]|$)', 'i');
+      const m = it[0].match(re); if(!m) return;
+      const opp = (P.vocab.find(v => v[0]===w) && oppOf(P.vocab.find(v => v[0]===w))) || Object.entries((typeof OPP!=='undefined' && OPP[lang]) || {}).find(([k,v]) => v[0]===w)?.map(x => Array.isArray(x)?x:[x]);
+      const bad = new Set([w.toLowerCase(), ...(opp ? [String(opp[0]).toLowerCase()] : [])]);
+      const others = words.filter(x => !bad.has(x.toLowerCase()) && !it[0].toLowerCase().includes(x.toLowerCase()));
+      if(others.length < 2) return;
+      P.fill.push({k:'fill', id:`w${si}_${w}`, mk: () => ({k:'fill', it:[it[0].replace(re, (all, pre) => pre + '___'), [m[2], ...shuffle(others).slice(0,2)], it[1], it[2]]})});
+    });
+  });
+  return POOLS[key] = P;
+}
+function choose(L, arr, n){ return shuffle(arr).slice(0, n); }
+function vocabStep(L, P){
+  const w = P.vocab[Math.floor(Math.random()*P.vocab.length)];
+  const o = oppOf(w) || (OPP && OPP[lang] && Object.entries(OPP[lang]).find(([k,v]) => v[0]===w[0]) ? null : null);
+  const kinds = ['mean','rev']; if(oppOf(w)) kinds.push('opp','opp');
+  return {k: kinds[Math.floor(Math.random()*kinds.length)], it:w, pool:P.vocab};
+}
+function lessonSteps(L, scale=1){
+  const P = pools(L), hasC = P.conj.length > 0;
+  const short = P.sent.filter(s => s.it[0].split(' ').length <= 9 && s.it[1]);
+  const mt = [], seenM = new Set();
+  shuffle(P.vocab).forEach(v => { const m = trOr(v).toLowerCase(); if(mt.length < 5 && !seenM.has(m)){ seenM.add(m); mt.push(v); } });
+  const steps = [{k:'match', v:mt}];
+  steps.push(...choose(L, P.fill, hasC ? 2 : 3).map(x => x.mk ? x.mk() : ({...x})));
+  if(hasC){ const c = choose(L, P.conj, 2); c[0] && steps.push({...c[0], k:'conj'}); c[1] && steps.push({...c[1], k:'conjw'}); }
+  const mine = short.filter(x => x.own), ss = choose(L, short, 2), sw = choose(L, mine.filter(x => !ss.includes(x)), 2);
+  ss[0] && steps.push({k:'build', it:ss[0].it});
+  sw[0] && steps.push({k:'write', it:sw[0].it});
+  ss[1] && hasAudio() && steps.push({k:'dict', it:ss[1].it});
+  steps.push(...choose(L, P.tf, hasC ? 2 : 3).map(x => ({...x})));
+  steps.push(vocabStep(L, P));
+  const sp = sw[1] || shuffle(mine)[0]; sp && steps.push({k:'say', it:sp.it});
+  steps.forEach(s => s.L = L);
+  return steps;
+}
+function startLesson(L){
+  const steps = lessonSteps(L);
+  steps.push({k:'read', it:L.r, L});
+  run = {mode:'lesson', L, steps, i:0, ok:0, n:0};
+  step();
+}
+function startReview(ls){
+  const sel = ls.slice().sort((a,b) => (P(a.id)?.due||0)-(P(b.id)?.due||0)).slice(0,3);
+  let items = [];
+  sel.forEach(L => { items.push(...lessonSteps(L).filter(s => s.k !== 'match')); });
+  run = {mode:'review', ls:sel, steps:shuffle(items).slice(0,12), i:0, ok:0, n:0};
+  step();
+}
+function step(){
+  $('seg').classList.add('hide');
+  const s = run.steps[run.i];
+  const pct = Math.round(run.i/run.steps.length*100);
+  app.innerHTML = `<div class="wrap">
+    <div class="ptop"><button class="back" id="quit" aria-label="Close">✕</button><div class="bar"><i style="width:${pct}%"></i></div><button class="rulebtn" id="rb">${ui('Rules','Regras')}</button></div>
+    <div id="stage"></div><div id="fb"></div></div>`;
+  $('quit').onclick = home;
+  $('rb').onclick = () => ruleSheet(s.L);
+  ({match:doMatch, fill:doFill, build:doBuild, write:doWrite, dict:doDict, say:doSay, tf:doTF, mean:doMean, rev:doRev, opp:doOpp, conj:doConj, conjw:doConjW, read:doRead})[s.k](s, $('stage'));
+  window.scrollTo(0,0);
+}
+function feedback(ok, html, extraSay){
+  run.n++; if(ok) run.ok++;
+  const s = run.steps[run.i], fb = $('fb');
+  fb.className = 'fb ' + (ok?'good':'bad');
+  fb.innerHTML = `<div class="msg">${ok?ui('Correct!','Certo!'):ui('Not quite','Não é bem assim')}</div>${html?`<div class="why">${html}</div>`:''}
+    <div class="fbb">${ok?'':`<button id="fr">${ui('Review the rule','Rever a regra')}</button>`}<button class="pri" id="cont">${ui('Continue','Continuar')}</button></div>`;
+  bindSay(fb);
+  $('fr') && ($('fr').onclick = () => ruleSheet(s.L));
+  $('cont').onclick = next;
+  $('cont').focus({preventScroll:true});
+}
+function next(){ run.i++; run.i < run.steps.length ? step() : result(); }
+
+// feedback building blocks
+const fl = (label, content) => `<div class="fl"><span>${label}</span>${content}</div>`;
+const sent = (t, it) => `<span class="sline"><span><b>${esc(t)}</b>${it && tr(it) ? `<i> · ${esc(tr(it))}</i>` : ''}</span><button class="spk sm" data-say="${esc(t)}" aria-label="Listen">${SPK}</button></span>`;
+function formInfo(L, form){
+  const out = [];
+  (L.cs||[]).forEach(t => t.f.forEach((f,i) => { if(f[0].toLowerCase()===String(form).toLowerCase()) out.push(SUBJ[lang][i][0] + (tr(SUBJ[lang][i]) ? ` (${tr(SUBJ[lang][i])})` : '')); }));
+  return [...new Set(out)];
+}
+function align(a, b){                       // word-level LCS: which words of a and b match, in order
+  const A = a.map(x => norm(x)), B = b.map(x => norm(x)), n = A.length, m = B.length;
+  const d = Array.from({length:n+1}, () => new Array(m+1).fill(0));
+  for(let i=n-1;i>=0;i--) for(let j=m-1;j>=0;j--) d[i][j] = A[i] && A[i]===B[j] ? d[i+1][j+1]+1 : Math.max(d[i+1][j], d[i][j+1]);
+  const ma = new Set(), mb = new Set(); let i=0, j=0;
+  while(i<n && j<m){ if(A[i] && A[i]===B[j]){ ma.add(i); mb.add(j); i++; j++; } else if(d[i+1][j] >= d[i][j+1]) i++; else j++; }
+  return {ma, mb};
+}
+function diffHTML(got, target){
+  const a = got.trim().split(/\s+/), b = target.split(' '), {ma} = align(a, b);
+  return a.map((w,i) => ma.has(i) ? esc(w) : `<mark>${esc(w)}</mark>`).join(' ');
+}
+function missedHTML(got, target, it){
+  const a = got.trim().split(/\s+/), b = target.split(' '), {mb} = align(a, b);
+  const html = b.map((w,i) => mb.has(i) ? esc(w) : `<ins>${esc(w)}</ins>`).join(' ');
+  return `<span class="sline"><span><b>${html}</b>${it && tr(it) ? `<i> · ${esc(tr(it))}</i>` : ''}</span><button class="spk sm" data-say="${esc(target)}" aria-label="Listen">${SPK}</button></span>`;
+}
+
+function doMatch(s, el){
+  const v = s.v, right = shuffle(v.map((x,i)=>i));
+  let sel = null, left = v.length, miss = 0;
+  el.innerHTML = `<div class="kind">${ui('Match the pairs','Faz os pares')}</div><div class="prompt">${ui('Tap a word, then its meaning','Toca numa palavra e depois no significado')}</div><div class="sub"></div>
+   <div class="mt"><div>${v.map((x,i)=>`<button data-s="a" data-i="${i}">${esc(x[0])}</button>`).join('')}</div><div>${right.map(i=>`<button data-s="b" data-i="${i}">${esc(trOr(v[i]))}</button>`).join('')}</div></div>`;
+  el.querySelectorAll('.mt button').forEach(b => b.onclick = () => {
+    if(b.classList.contains('done')) return;
+    if(!sel || sel.dataset.s === b.dataset.s){ sel && sel.classList.remove('sel'); sel = b; b.classList.add('sel'); return; }
+    if(sel.dataset.i === b.dataset.i){
+      [sel,b].forEach(x => { x.classList.remove('sel'); x.classList.add('ok'); setTimeout(()=>{x.classList.remove('ok');x.classList.add('done')},350); });
+      left--; sel = null;
+      if(!left) setTimeout(() => feedback(miss<=1, (miss ? `${miss} ${ui('mismatch(es). The pairs:','erro(s). Os pares:')}` : ui('All pairs matched. The pairs:','Todos os pares certos:')) + `<div class="pairs">${v.map(x=>`<span><b>${esc(x[0])}</b> = ${esc(trOr(x))}</span>`).join('')}</div>`), 400);
+    } else {
+      miss++; const a = sel; [a,b].forEach(x => x.classList.add('no'));
+      setTimeout(()=>[a,b].forEach(x=>x.classList.remove('no','sel')),450); sel = null;
+    }
+  });
+}
+function doFill(s, el){
+  const [sent0, opts, en, pt] = s.it, ans = opts[0], full = sent0.replace('___', ans), item = [full, en, pt];
+  el.innerHTML = `<div class="kind">${ui('Complete the sentence','Completa a frase')}</div><div class="prompt">${esc(sent0).replace('___','<span class="blank" id="bl">___</span>')}</div><div class="sub">${esc(tr(item))}</div>
+   <div class="opts">${shuffle(opts).map(o=>`<button>${esc(o)}</button>`).join('')}</div>`;
+  el.querySelectorAll('.opts button').forEach(b => b.onclick = () => {
+    if($('fb').innerHTML) return;
+    const got = b.textContent, ok = got === ans;
+    el.querySelectorAll('.opts button').forEach(x => { if(x.textContent===ans) x.classList.add('ok'); });
+    if(!ok) b.classList.add('no');
+    $('bl').textContent = ok ? ans + ' ✓' : got + ' ✗';
+    $('bl').classList.add(ok ? 'okb' : 'nob');
+    if(!ok) $('bl').insertAdjacentHTML('afterend', ` <span class="blank okb">${esc(ans)} ✓</span>`);
+    let html = fl(ui('Sentence','Frase'), sent(full, item));
+    if(!ok){
+      html = fl(ui('You chose','Escolheste'), `<b>${esc(got)}</b>`) + fl(ui('Right answer','Resposta certa'), `<b>${esc(ans)}</b>`) + html;
+      const gi = formInfo(s.L, got), ai = formInfo(s.L, ans);
+      if(gi.length) html += fl(ui('Why','Porquê'), `<b>${esc(got)}</b> ${ui('is the form for','é a forma de')} ${esc(gi.join(', '))}` + (ai.length ? `; <b>${esc(ans)}</b> ${ui('is the form for','é a forma de')} ${esc(ai.join(', '))}.` : '.'));
+    }
+    feedback(ok, html, full);
+  });
+}
+function doBuild(s, el){
+  const [target] = s.it, words = target.split(' ');
+  let order = shuffle(words.map((w,i)=>i)); if(words.length>2 && order.every((x,i)=>x===i)) order.reverse();
+  const picked = [];
+  el.innerHTML = `<div class="kind">${ui('Build the sentence','Constrói a frase')}</div><div class="prompt">${esc(trOr(s.it))}</div><div class="sub">${ui('Tap the words in the right order','Toca nas palavras pela ordem certa')}</div>
+   <div class="ans" id="ans"></div><div class="tiles" id="tiles"></div><div style="margin-top:16px"><button class="pri" id="chk" disabled>${ui('Check','Verificar')}</button></div>`;
+  const draw = () => {
+    $('ans').innerHTML = picked.map((i,k)=>`<button data-k="${k}">${esc(words[i])}</button>`).join('');
+    $('tiles').innerHTML = order.map(i => `<button data-i="${i}" ${picked.includes(i)?'style="visibility:hidden"':''}>${esc(words[i])}</button>`).join('');
+    $('chk').disabled = picked.length !== words.length;
+    $('ans').querySelectorAll('button').forEach(b => b.onclick = () => { if(!$('fb').innerHTML){ picked.splice(+b.dataset.k,1); draw(); } });
+    $('tiles').querySelectorAll('button').forEach(b => b.onclick = () => { if(!$('fb').innerHTML){ picked.push(+b.dataset.i); draw(); } });
+  };
+  draw();
+  $('chk').onclick = () => {
+    const got = picked.map(i=>words[i]).join(' '), ok = got === target;
+    $('chk').classList.add('hide');
+    feedback(ok, ok ? fl(ui('Sentence','Frase'), sent(target, s.it)) : fl(ui('Your order','A tua ordem'), diffHTML(got, target)) + fl(ui('Correct','Correto'), sent(target, s.it)), target);
+  };
+}
+const normW = s => s.toLowerCase().replace(/[’`]/g,"'").replace(/[.,!?;:«»"…]/g,' ').replace(/\s+/g,' ').trim();
+const grade = (got, target) => normW(got)===normW(target) ? 2 : norm(got)===norm(target) ? 1 : 0;
+function typed(el, s, kind, prompt, sub, extra){
+  const target = s.it[0];
+  el.innerHTML = `<div class="kind">${kind}</div><div class="prompt">${prompt}</div><div class="sub">${sub}</div>${extra||''}
+   <form id="wf"><input class="winp" id="win" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('Type here','Escreve aqui')}">
+   ${s.k==='write' ? `<div class="hintbox"><button type="button" id="hint">${ui('Show the words','Mostrar palavras')}</button><div id="hw" class="hw hide">${shuffle(target.split(' ').map(w => w.replace(/[.,!?;:]$/,''))).map(w=>`<span>${esc(w)}</span>`).join('')}</div></div>` : ''}
+   <div style="margin-top:14px"><button class="pri" id="chk">${ui('Check','Verificar')}</button></div></form>`;
+  $('hint') && ($('hint').onclick = () => { $('hw').classList.remove('hide'); $('hint').classList.add('hide'); });
+  $('wf').onsubmit = e => {
+    e.preventDefault(); if($('fb').innerHTML || !$('win').value.trim()) return;
+    const got = $('win').value, g = grade(got, target); $('win').disabled = true; $('chk').classList.add('hide');
+    const html = g===2 ? fl(ui('Sentence','Frase'), sent(target, s.it))
+      : (g===1 ? `<div class="fl"><span>${ui('Almost','Quase')}</span>${ui('Only accents or apostrophes differ. Look closely:','Só diferem acentos ou apóstrofos. Repara:')}</div>` : fl(ui('You wrote','Escreveste'), diffHTML(got, target)))
+        + fl(ui('Correct','Correto') + (g===0 ? ' · ' + ui('missing words in green','palavras em falta a verde') : ''), g===0 ? missedHTML(got, target, s.it) : sent(target, s.it));
+    feedback(g>0, html, target);
+  };
+}
+function doWrite(s, el){ typed(el, s, ui('Write it','Escreve'), esc(trOr(s.it)), ui('Write this sentence in ','Escreve esta frase em ')+langName()+'.'); }
+function doDict(s, el){
+  typed(el, s, ui('Listen and write','Ouve e escreve'), ui('Type what you hear','Escreve o que ouves'), ui('Tap play as often as you need.','Carrega no play as vezes que precisares.'),
+    `<div class="row2"><button class="spk big" id="pl" aria-label="Play">${SPK}</button><button id="pls">${ui('Slower','Mais devagar')}</button></div>`);
+  $('pl').onclick = () => say(s.it[0]); $('pls').onclick = () => say(s.it[0], .6);
+}
+function doSay(s, el){
+  const target = s.it[0];
+  el.innerHTML = `<div class="kind">${ui('Speak','Fala')}</div><div class="prompt">${esc(trOr(s.it))}</div>
+   <div class="sub">${ui('Say this sentence out loud in ','Diz esta frase em voz alta em ')+langName()}.</div>
+   <textarea class="winp" id="sv" rows="2" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('What you say appears here','O que disseres aparece aqui')}"></textarea>
+   <div class="hintbox"><button type="button" id="hint">${ui('Show the words','Mostrar palavras')}</button><div id="hw" class="hw hide">${shuffle(target.split(' ').map(w => w.replace(/[.,!?;:]$/,''))).map(w=>`<span>${esc(w)}</span>`).join('')}</div></div>
+   <div class="row2" style="margin-top:10px">${micHTML()}<button type="button" id="hear">${ui('Hear a model first','Ouvir um modelo primeiro')}</button></div>
+   ${DICT?'':kbHint()}
+   <div style="margin-top:14px;display:grid;gap:8px"><button class="pri" id="chk">${ui('Check my speaking','Verificar a minha fala')}</button><button id="skip">${ui("I can't speak right now",'Agora não posso falar')}</button></div>`;
+  bindMic($('sv'), $('mic'));
+  $('hint').onclick = () => { $('hw').classList.remove('hide'); $('hint').classList.add('hide'); };
+  $('hear').onclick = () => say(target);
+  $('skip').onclick = () => { if(!$('fb').innerHTML) next(); };
+  $('chk').onclick = () => {
+    if($('fb').innerHTML || !$('sv').value.trim()) return;
+    const got = $('sv').value, tw = norm(target).split(' '), pool = norm(got).split(' ');
+    let hits = 0;
+    const marked = target.split(' ').map(w => { const k = norm(w), i = k ? pool.indexOf(k) : -1; if(!k || i>=0){ if(k){ pool.splice(i,1); hits++; } return esc(w); } return `<mark>${esc(w)}</mark>`; }).join(' ');
+    const ok = hits/tw.length >= .8;
+    $('sv').disabled = true; $('chk').classList.add('hide'); $('skip').classList.add('hide');
+    feedback(ok, fl(ui('Words recognised','Palavras reconhecidas'), `<b>${hits}/${tw.length}</b>`) + fl(ui('Target (missed words marked)','Objetivo (palavras em falta marcadas)'), marked + (tr(s.it)?`<i> · ${esc(tr(s.it))}</i>`:'')) + fl(ui('We heard','Ouvimos'), esc(got)) + (ok ? '' : `<div class="fl">${ui('Listen to the model, then try saying it again slowly.','Ouve o modelo e volta a dizer devagar.')}</div>`), target);
+  };
+}
+
+/* ---------- CONVERSATION WITH CLAUDE ---------- */
+function talk(L){
+  if(!SMP) return;
+  $('seg').classList.add('hide');
+  const target = lang==='fr' ? 'Belgian French (as spoken in Brussels and Wallonia)' : 'Flemish Dutch (as spoken in Flanders)';
+  const mine = trl==='en' ? 'English' : 'European Portuguese (pt-PT; never Brazilian Portuguese, never the gerund)';
+  const brief = `You are a friendly conversation partner helping a learner whose native language is Portuguese practise ${target} at CEFR level ${lvl(L)}.
+Scenario: ${L.s[0]}, in Belgium. Lesson topic: ${L.t} (${L.m[0]}). Useful words: ${L.v.map(v=>v[0]).join(', ')}.
+Play a realistic role in this scenario (for example a shop assistant, a colleague, a clerk or a neighbour). Use simple ${lvl(L)} language, at most two short sentences per turn, and use the lesson's grammar naturally. Ask the learner a question each turn so the conversation keeps going.
+Always answer in exactly this format, with nothing else:
+REPLY: <your next line, in ${target}>
+FEEDBACK: <in ${mine}: if the learner's last message had a mistake, give the corrected sentence and a one-line reason; if it was correct, say so in a few words; on your first turn write ->
+TRANSLATION: <your REPLY translated into ${mine}>
+Begin now: greet the learner and set the scene.`;
+  const msgs = [{role:'user', content:brief}];
+  app.innerHTML = `<div class="wrap notes">${topBar(ui('Conversation','Conversa')+' · '+esc(L.t))}
+    <h1>${esc(pick(L.s))}</h1>
+    <p class="mean">${ui(`Claude plays a role in ${langName()}. Answer by speaking or typing. After each message you get a short correction.`,`O Claude faz um papel em ${langName()}. Responde a falar ou a escrever. Depois de cada mensagem recebes uma pequena correção.`)}</p>
+    <div class="chat" id="chat"></div>
+    <form class="cform" id="cf"><textarea class="winp" id="ci" rows="2" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('Your answer in ','A tua resposta em ')+langName()}"></textarea>
+    <div class="row2" style="margin-top:8px">${micHTML()}<button class="pri" id="send" style="flex:1">${ui('Send','Enviar')}</button></div>${DICT?'':kbHint()}</form></div>`;
+  $('bk').onclick = () => notes(L);
+  bindMic($('ci'), $('mic'));
+  const chat = $('chat');
+  const bubble = (cls, html) => { const d = document.createElement('div'); d.className = 'bub '+cls; d.innerHTML = html; chat.appendChild(d); d.scrollIntoView({block:'end', behavior:'smooth'}); return d; };
+  const parse = t => { const g = k => (t.match(new RegExp(k+':\\s*([\\s\\S]*?)(?=\\n(?:REPLY|FEEDBACK|TRANSLATION):|$)'))||[])[1]?.trim() || ''; return {reply: g('REPLY') || t.trim(), fb: g('FEEDBACK'), tr: g('TRANSLATION')}; };
+  let busy = false, lastUser = null;
+  async function turn(){
+    busy = true; $('send').disabled = true;
+    const wait = bubble('them typing', ui('Claude is typing…','O Claude está a escrever…'));
+    try{
+      const res = await SMP(msgs, {modelTier:'quick', cache:false});
+      wait.remove();
+      msgs.push({role:'assistant', content:res.text});
+      const p = parse(res.text);
+      if(lastUser && p.fb && p.fb !== '-'){ const n = document.createElement('div'); n.className = 'fbnote'; n.textContent = p.fb; lastUser.after(n); }
+      bubble('them', `<div class="bt"><span>${esc(p.reply)}</span>${spkBtn(p.reply)}</div>${p.tr && trl!=='off' ? `<small>${esc(p.tr)}</small>` : ''}`);
+      bindSay(chat);
+    }catch(e){
+      wait.remove();
+      const code = e && e.code;
+      bubble('sys', code==='rate_limited' ? ui('Too many messages for now. Wait a minute and try again.','Demasiadas mensagens por agora. Espera um minuto e tenta outra vez.') : code==='not_granted' ? ui('Conversation practice needs your permission to ask Claude.','A conversa precisa da tua autorização para usar o Claude.') : ui('Something went wrong. Try sending again.','Algo correu mal. Tenta enviar outra vez.'));
+      if(code==='not_granted'){ SMP = null; }
+    }
+    busy = false; $('send').disabled = false;
+  }
+  $('cf').onsubmit = e => {
+    e.preventDefault();
+    const t = $('ci').value.trim(); if(!t || busy) return;
+    try{ DICT && DICT.stop().catch(()=>{}); }catch(err){}
+    lastUser = bubble('me', esc(t));
+    msgs.push({role:'user', content:t});
+    $('ci').value = '';
+    turn();
+  };
+  turn();
+  window.scrollTo(0,0);
+}
+function doTF(s, el){
+  const [st, a, wen, wpt] = s.it, why = trl==='pt' ? wpt : wen;
+  el.innerHTML = `<div class="kind">${ui('Correct or not?','Correta ou errada?')}</div><div class="prompt">${esc(st)}</div><div class="sub">${ui('Is this sentence correct?','Esta frase está correta?')}</div>
+   <div class="tfb"><button data-v="1">${ui('Correct','Correta')}</button><button data-v="0">${ui('Incorrect','Errada')}</button></div>`;
+  el.querySelectorAll('.tfb button').forEach(b => b.onclick = () => {
+    if($('fb').innerHTML) return;
+    const ok = (b.dataset.v==='1') === a;
+    el.querySelectorAll('.tfb button').forEach(x => x.classList.add((x.dataset.v==='1')===a ? 'ok' : (x===b ? 'no' : 'off')));
+    let html = fl(ui('Answer','Resposta'), `<b>${a ? ui('This sentence is correct.','Esta frase está correta.') : ui('This sentence has a mistake.','Esta frase tem um erro.')}</b>`) + fl(ui('Why','Porquê'), esc(why));
+    if(s.tr) html += fl(ui('Correct sentence','Frase correta'), sent(s.tr[0], s.tr));
+    if(!ok) html = fl(ui('You said','Disseste'), b.dataset.v==='1' ? ui('correct','correta') : ui('incorrect','errada')) + html;
+    feedback(ok, html);
+  });
+}
+function choiceStep(el, s, kind, prompt, sub, correct, opts, label, fbWrong, fbAll, sayIt){
+  el.innerHTML = `<div class="kind">${kind}</div><div class="prompt">${prompt}</div><div class="sub">${sub||''}</div>
+   <div class="opts">${opts.map((o,i)=>`<button data-i="${i}">${esc(label(o))}</button>`).join('')}</div>`;
+  el.querySelectorAll('.opts button').forEach(b => b.onclick = () => {
+    if($('fb').innerHTML) return;
+    const ch = opts[+b.dataset.i], ok = ch === correct;
+    el.querySelectorAll('.opts button').forEach(x => { if(opts[+x.dataset.i]===correct) x.classList.add('ok'); });
+    if(!ok) b.classList.add('no');
+    feedback(ok, (ok ? '' : fbWrong(ch)) + fbAll, sayIt);
+  });
+}
+function doMean(s, el){
+  const pool = shuffle((s.pool || s.L.v).filter(v => v !== s.it && trOr(v) !== trOr(s.it))).slice(0,3), opts = shuffle([s.it, ...pool]);
+  choiceStep(el, s, ui('Vocabulary','Vocabulário')+' · '+esc(s.L.t), `${ui('What does','O que significa')} “${esc(s.it[0])}” ${ui('mean?','?')}`, '', s.it, opts, o => trOr(o),
+    ch => fl(ui('You chose','Escolheste'), `${esc(trOr(ch))} = <b>${esc(ch[0])}</b>`), fl(esc(s.it[0]), esc(trOr(s.it))), s.it[0]);
+}
+function doRev(s, el){
+  const pool = shuffle((s.pool || s.L.v).filter(v => v !== s.it && v[0] !== s.it[0])).slice(0,3), opts = shuffle([s.it, ...pool]);
+  choiceStep(el, s, ui('Vocabulary','Vocabulário')+' · '+esc(s.L.t), `${ui('How do you say','Como se diz')} “${esc(trOr(s.it))}” ${ui('in ','em ')+langName()}?`, '', s.it, opts, o => o[0],
+    ch => fl(ui('You chose','Escolheste'), `<b>${esc(ch[0])}</b> = ${esc(trOr(ch))}`), fl(ui('Answer','Resposta'), sent(s.it[0], s.it)), s.it[0]);
+}
+function doOpp(s, el){
+  const o = oppOf(s.it);
+  const pool = shuffle((s.pool || s.L.v).filter(v => v[0] !== o[0] && v[0] !== s.it[0])).slice(0,3), opts = shuffle([o, ...pool]);
+  choiceStep(el, s, ui('Opposites','Contrários'), `${ui('What is the opposite of','Qual é o contrário de')} “${esc(s.it[0])}”?`, esc(trOr(s.it)), o, opts, x => x[0],
+    ch => fl(ui('You chose','Escolheste'), `<b>${esc(ch[0])}</b> = ${esc(trOr(ch))}`), fl(ui('Pair','Par'), `<b>${esc(s.it[0])}</b> (${esc(trOr(s.it))}) ≠ <b>${esc(o[0])}</b> (${esc(trOr(o))})`), o[0]);
+}
+function tableHL(t, i){
+  return `<table class="tbl mini"><tbody>${t.f.map((f,j) => `<tr class="${j===i?'hl':''}"><td>${cell(SUBJ[lang][j])}</td><td><span class="vf">${esc(f[0])}</span></td></tr>`).join('')}</tbody></table>`;
+}
+function conjHead(s){
+  const t = s.t, sj = SUBJ[lang][s.i], f = t.f[s.i];
+  return {kind: ui('Conjugate','Conjuga'), prompt: `${esc(sj[0])} <span class="blank" id="bl">___</span>`,
+    sub: `<b>${esc(t.v)}</b> · ${esc(trl==='pt'?t.pt:t.en)}${tr(sj)&&tr(f) ? ` — ${esc(tr(sj))} ${esc(tr(f))}` : ''}`};
+}
+function doConj(s, el){
+  const h = conjHead(s), right = s.mine[Math.floor(Math.random()*s.mine.length)], opts = shuffle([right, ...shuffle(s.others).slice(0,2)]);
+  choiceStep(el, s, h.kind, h.prompt, h.sub, right, opts, x => x,
+    ch => fl(ui('Why','Porquê'), `<b>${esc(ch)}</b> ${ui('is the form for','é a forma de')} ${esc(subjFor(s.t, ch).join(', '))}.`),
+    fl(ui('Answer','Resposta'), `<b>${esc(SUBJ[lang][s.i][0])} ${esc(s.t.f[s.i][0])}</b>`) + tableHL(s.t, s.i), right);
+  el.querySelectorAll('.opts button').forEach(b => b.addEventListener('click', () => { const ch = opts[+b.dataset.i]; $('bl').textContent = ch===right ? right+' ✓' : ch+' ✗'; $('bl').classList.add(ch===right?'okb':'nob'); }));
+}
+function doConjW(s, el){
+  const h = conjHead(s), right = s.t.f[s.i][0];
+  el.innerHTML = `<div class="kind">${h.kind} · ${ui('write it','escreve')}</div><div class="prompt">${h.prompt}</div><div class="sub">${h.sub}</div>
+   <form id="wf"><input class="winp" id="win" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('Type the verb form','Escreve a forma do verbo')}">
+   <div style="margin-top:14px"><button class="pri" id="chk">${ui('Check','Verificar')}</button></div></form>`;
+  $('wf').onsubmit = e => {
+    e.preventDefault(); if($('fb').innerHTML || !$('win').value.trim()) return;
+    const got = $('win').value.trim(), g = Math.max(...s.mine.map(v => grade(got, v)));
+    $('win').disabled = true; $('chk').classList.add('hide');
+    $('bl').textContent = g ? right+' ✓' : got+' ✗'; $('bl').classList.add(g?'okb':'nob');
+    const info = subjFor(s.t, got);
+    feedback(g>0, (g===1 ? `<div class="fl"><span>${ui('Almost','Quase')}</span>${ui('Check the accents.','Verifica os acentos.')}</div>` : '')
+      + (g===0 ? fl(ui('You wrote','Escreveste'), `<b>${esc(got)}</b>${info.length ? ' — '+ui('that is the form for ','essa é a forma de ')+esc(info.join(', ')) : ''}`) : '')
+      + fl(ui('Answer','Resposta'), `<b>${esc(SUBJ[lang][s.i][0])} ${esc(right)}</b>`) + tableHL(s.t, s.i), right);
+  };
+}
+function doRead(s, el){
+  const r = s.it;
+  el.innerHTML = `<div class="kind">${ui('Final test · reading','Teste final · leitura')}</div><div class="prompt">${ui('Read, then answer in a word or two','Lê e responde com uma ou duas palavras')}</div>
+   <div class="sub">${ui(`Get ${passMark(r.q.length)} of ${r.q.length} right to master this lesson.`,`Acerta ${passMark(r.q.length)} de ${r.q.length} para dominar esta lição.`)}</div>
+   <div class="text">${esc(r.t)} <button class="spk" id="rs" aria-label="Listen" style="display:inline-grid;vertical-align:middle;margin-left:6px">${SPK}</button></div>
+   ${trl!=='off' ? `<button class="trbtn" id="trb">${ui('Show translation','Mostrar tradução')}</button><p class="trtext hide" id="trt">${esc(trl==='pt'?r.pt:r.en)}</p>` : ''}
+   <form class="qs" id="qs">${r.q.map((q,i)=>`<div><label for="q${i}">${esc(q[0])}${trl!=='off'?`<small>${esc(trl==='pt'?q[2]:q[1])}</small>`:''}</label><input id="q${i}" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="r" id="r${i}"></div></div>`).join('')}
+   <button class="pri" id="chk">${ui('Check answers','Verificar respostas')}</button></form>`;
+  $('rs').onclick = () => say(r.t);
+  $('trb') && ($('trb').onclick = () => { const t=$('trt'); t.classList.toggle('hide'); $('trb').textContent = t.classList.contains('hide') ? ui('Show translation','Mostrar tradução') : ui('Hide translation','Esconder tradução'); });
+  $('qs').onsubmit = e => {
+    e.preventDefault();
+    if(run.final) return;
+    let got = 0;
+    r.q.forEach((q,i) => {
+      const a = norm($('q'+i).value), ok = a && q[3].some(k => a.includes(norm(k)));
+      if(ok) got++;
+      $('q'+i).disabled = true;
+      $('r'+i).innerHTML = ok ? `<span style="color:var(--ok);font-weight:600">✓ ${ui('Correct','Certo')}</span>` : `<span style="color:var(--red);font-weight:600">✗ ${ui('Expected','Resposta esperada')}: ${esc(q[3][0])}</span>`;
+    });
+    run.final = {got, n:r.q.length};
+    $('chk').classList.add('hide');
+    const pass = got >= passMark(r.q.length), fb = $('fb');
+    if(!pass && $('trt')){ $('trt').classList.remove('hide'); }
+    fb.className = 'fb ' + (pass?'good':'bad');
+    fb.innerHTML = `<div class="msg">${got}/${r.q.length} ${ui('on the reading test','no teste de leitura')}</div>${pass?'':`<div class="why">${ui('The translation is now shown under the text: compare it with each question to see where the answer was.','A tradução aparece agora por baixo do texto: compara-a com cada pergunta para ver onde estava a resposta.')}</div>`}<div class="fbb"><button class="pri" id="cont">${ui('See result','Ver resultado')}</button></div>`;
+    $('cont').onclick = result;
+  };
+}
+
+/* ---------- RESULT ---------- */
+function result(){
+  const now = Date.now();
+  if(run.mode==='lesson'){
+    const L = run.L, f = run.final, pass = f.got >= passMark(f.n);
+    const p = prog[lang][L.id] || {box:0, best:0};
+    p.best = Math.max(p.best||0, f.got);
+    if(pass){ p.pass = true; p.box = Math.max(p.box||0, 1); p.due = now + GAPS[p.box]; }
+    prog[lang][L.id] = p; markDay();
+    app.innerHTML = `<div class="wrap res"><div class="badge" style="background:${pass?'var(--yel)':'var(--chip)'}">${pass?'✓':'↻'}</div>
+     <h1>${pass?ui('Lesson mastered','Lição dominada'):ui('Almost there','Quase lá')}</h1>
+     <div class="scores"><div><b>${run.ok}/${run.n}</b><span>${ui('exercises','exercícios')}</span></div><div><b>${f.got}/${f.n}</b><span>${ui('reading test','teste de leitura')}</span></div></div>
+     <p>${pass ? ui(`This lesson comes back for a short review ${inDays(p.due)}. Each good review pushes the next one further away.`,`Esta lição volta para uma revisão curta ${inDays(p.due)}. Cada boa revisão afasta a seguinte.`) : ui(`You need ${passMark(f.n)} of ${f.n} on the reading test. Re-read the rules, then try again.`,`Precisas de ${passMark(f.n)} em ${f.n} no teste de leitura. Relê as regras e tenta outra vez.`)}</p>
+     <div class="btns">${pass?'':`<button class="pri" id="again">${ui('Re-read the rules and retry','Reler as regras e repetir')}</button>`}<button class="talkbtn ${SMP?'':'hide'}" id="talk"><b>${ui('Now talk about it with Claude','Agora conversa sobre isto com o Claude')}</b><span>${ui('A short role-play with corrections','Uma pequena encenação com correções')}</span></button><button class="${pass?'pri':''}" id="hm">${ui('Back to lessons','Voltar às lições')}</button></div></div>`;
+    $('again') && ($('again').onclick = () => notes(L, 1));
+    $('talk').onclick = () => talk(L);
+  } else {
+    const good = run.ok/run.n >= .75;
+    run.ls.forEach(L => { const p = prog[lang][L.id]; if(!p) return;
+      p.box = good ? Math.min(p.box+1, 5) : Math.max(1, p.box-1);
+      p.due = now + GAPS[p.box]; });
+    markDay();
+    const soon = Math.min(...run.ls.map(L => prog[lang][L.id].due));
+    app.innerHTML = `<div class="wrap res"><div class="badge" style="background:${good?'var(--yel)':'var(--chip)'}">${good?'✓':'↻'}</div>
+     <h1>${good?ui('Review done','Revisão feita'):ui('Keep at it','Continua')}</h1>
+     <div class="scores"><div><b>${run.ok}/${run.n}</b><span>${ui('correct','certas')}</span></div><div><b>${run.ls.length}</b><span>${ui('lessons reviewed','lições revistas')}</span></div></div>
+     <p>${good ? ui('Nice. Next review ','Muito bem. Próxima revisão ')+inDays(soon)+'.' : ui('These lessons come back ','Estas lições voltam ')+inDays(soon)+ui('. Re-reading their rules helps.','. Reler as regras ajuda.')}</p>
+     <div class="btns"><button class="pri" id="hm">${ui('Back to lessons','Voltar às lições')}</button></div></div>`;
+  }
+  save();
+  $('hm').onclick = home;
+  window.scrollTo(0,0);
+}
+
+/* ---------- CHROME ---------- */
+function setLang(l){
+  lang = l; store.set('samen3.lang', l);
+  $('l-fr').setAttribute('aria-pressed', l==='fr'); $('l-nl').setAttribute('aria-pressed', l==='nl');
+  home();
+}
+$('l-fr').onclick = () => setLang('fr');
+$('l-nl').onclick = () => setLang('nl');
+$('home-btn').onclick = home;
+const drawTr = () => $('tr-choice').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.tr===trl));
+function drawVoices(){
+  const box = $('voice-choice'); if(!box) return;
+  const cur = currentVoice(), opts = devVoices().map(v => ({id:'device:'+v.name, label:v.name.replace(/^(Microsoft|Google) /,'')+' ('+v.lang+')', on: cur && cur.kind==='device' && cur.v.name===v.name}));
+  if(TTS) opts.push({id:'claude', label: ui('Claude voice','Voz do Claude'), on: cur && cur.kind==='claude'});
+  $('voice-h').textContent = ui('Voice for ','Voz para ') + langName();
+  box.innerHTML = opts.length ? opts.map(o => `<button data-v="${esc(o.id)}" aria-pressed="${!!o.on}">${esc(o.label)}</button>`).join('') + `<button id="vtest" class="vtest">${ui('Test','Testar')}</button>` : `<p>${ui('No voice available here.','Nenhuma voz disponível aqui.')}</p>`;
+  box.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { voicePref[lang] = b.dataset.v; store.set('samen3.voice', voicePref); drawVoices(); say(lang==='fr' ? 'Bonjour, je suis votre voix.' : 'Goeiedag, ik ben je stem.'); });
+  $('vtest') && ($('vtest').onclick = () => say(lang==='fr' ? 'Bonjour, je suis votre voix.' : 'Goeiedag, ik ben je stem.'));
+}
+$('gear').onclick = () => { drawTr(); drawVoices(); $('reset').textContent = ui('Reset progress for this language','Repor o progresso desta língua'); $('ov').classList.remove('hide'); };
+$('tr-choice').onclick = e => { const b = e.target.closest('button'); if(!b) return; trl = b.dataset.tr; store.set('samen3.tr', trl); drawTr(); };
+$('close-ov').onclick = () => { $('ov').classList.add('hide'); if(!app.querySelector('#stage')) home(); };
+$('ov').onclick = e => { if(e.target.id==='ov') $('close-ov').onclick(); };
+$('reset').onclick = () => {
+  if($('reset').dataset.c){ prog[lang] = {}; save(); delete $('reset').dataset.c; $('reset').textContent = ui('Progress reset','Progresso reposto'); return; }
+  $('reset').dataset.c = 1; $('reset').textContent = ui('Tap again to confirm','Toca outra vez para confirmar');
+};
+/* ---------- answer fields: target language, no autocorrect, accent bar ---------- */
+const ACCENTS = {fr:['é','è','ê','à','â','ç','ù','û','ô','î','ï','ë','œ'], nl:['ë','ï','é','è','ü','ö',"'"]};
+function prepInputs(root){
+  root.querySelectorAll('input.winp, textarea.winp, .qs input').forEach(el => {
+    if(el.dataset.prepped) return; el.dataset.prepped = 1;
+    el.setAttribute('lang', lang==='fr' ? 'fr-BE' : 'nl-BE');
+    el.setAttribute('autocorrect','off'); el.setAttribute('autocapitalize','off');
+    el.setAttribute('autocomplete','off'); el.setAttribute('spellcheck','false');
+    el.setAttribute('enterkeyhint','done'); el.setAttribute('data-gramm','false');
+    const bar = document.createElement('div'); bar.className = 'accents';
+    bar.innerHTML = ACCENTS[lang].map(c => `<button type="button" tabindex="-1">${esc(c)}</button>`).join('');
+    bar.querySelectorAll('button').forEach(b => {
+      b.onmousedown = e => e.preventDefault();
+      b.onclick = () => { if(el.disabled) return; const st = el.selectionStart ?? el.value.length, en = el.selectionEnd ?? el.value.length;
+        el.value = el.value.slice(0,st) + b.textContent + el.value.slice(en); el.focus(); el.setSelectionRange(st+1, st+1); };
+    });
+    el.after(bar);
+  });
+}
+new MutationObserver(() => prepInputs(app)).observe(app, {childList:true, subtree:true});
+try{ speechSynthesis.getVoices(); }catch(e){}
+setLang(lang);
+}
