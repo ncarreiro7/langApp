@@ -123,7 +123,8 @@ function bindMic(input, btn, prompt){
     if(!DICT || busy) return;
     if(on){ DICT.stop().catch(()=>{}); return; }
     unsubs.forEach(u => { try{ typeof u==='function' && u(); }catch(e){} });
-    base = input.value.trim();
+    base = ''; input.value = '';                  // a new attempt replaces the last one; pieces of this attempt still join up
+    input.dispatchEvent(new Event('input', {bubbles: true}));
     unsubs = [
       DICT.onPartial(({text}) => { input.value = (base + text).replace(/^\s+/,''); }),
       DICT.onFinal(({text}) => { base = (base + text).replace(/^\s+/,''); input.value = base; }),
@@ -261,8 +262,12 @@ function verbTable(t){
   <tbody>${t.f.map((f,i) => `<tr><td>${cell(subjAt(i, f[0]))}</td><td><span class="vf">${esc(f[0])}</span>${tr(f)?`<small>${esc(tr(f))}</small>`:''}</td></tr>`).join('')}</tbody></table>${elisionNote(t)}`;
 }
 function genTable(t){
-  return `<div class="scroll" style="margin-top:14px"><table class="tbl"><thead><tr>${t.h.map(h=>`<th>${esc(pick(h))}</th>`).join('')}</tr></thead>
-  <tbody>${t.r.map(r=>`<tr>${r.map(c=>`<td>${cell(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  // Same look as the other tables: target text emphasised, translation small and grey underneath, a speaker per row.
+  const gcell = c => typeof c === 'string' ? `<span class="vf">${esc(c)}</span>` : `<span class="vf">${esc(c[0])}</span>${tr(c) ? `<small>${esc(tr(c))}</small>` : ''}`;
+  const txt = c => typeof c === 'string' ? c : c[0];
+  const say = r => { const s = r.map(txt).filter(x => x && x !== '—'); const sent = s.filter(x => /[.?!]$/.test(x)); return (sent.length ? sent : s).join(', '); };
+  return `<div class="scroll" style="margin-top:14px"><table class="tbl gen"><thead><tr>${t.h.map(h=>`<th>${esc(pick(h))}</th>`).join('')}<th class="spc"></th></tr></thead>
+  <tbody>${t.r.map(r=>`<tr>${r.map(c=>`<td>${gcell(c)}</td>`).join('')}${say(r) ? exSpk(say(r)) : '<td class="spc"></td>'}</tr>`).join('')}</tbody></table></div>`;
 }
 // New-format lessons (with L.g) write rules as items like the intro: [en, pt, examples?, cols?]; old ones as paragraphs.
 const rulesHTML = (L, from=0) => (L.g ? introItems(L.i) : L.i.slice(from).map(p => `<p>${md(pick(p))}</p>`).join('')) + (L.cs||[]).map(verbTable).join('') + tables(L).map(genTable).join('');
@@ -278,6 +283,8 @@ const partCell = c => typeof c === 'string' ? `<span class="vf">${esc(c)}</span>
 // Every part column but the last is only as wide as its words; a short phrase there stays on one line (no word-by-word wrapping).
 // Columns share the width in proportion to their longest text (target or translation), so no column is
 // squeezed to one word while another takes the spare room. Short columns never wrap.
+// One lesson per id: if a file is loaded twice or an old copy lingers, the last definition wins.
+for(const l of Object.keys(LESSONS)){ const m = new Map(); LESSONS[l].forEach(L => m.set(L.id, L)); LESSONS[l].splice(0, LESSONS[l].length, ...m.values()); }
 const partW = c => typeof c === 'string' ? c.length : Math.max(c[0].length, (c[1] || '').length * .8, (c[2] || '').length * .8);
 const partsTable = (cols, rows) => {
   const n = cols.length;
@@ -855,6 +862,16 @@ function doSay(s, el){
     const ok = hits/total >= .8;
     $('sv').disabled = true; $('chk').classList.add('hide'); $('skip').classList.add('hide');
     feedback(ok, fl(ui('Words recognised','Palavras reconhecidas'), `<b>${hits}/${total}</b>`) + fl(ui('Target (missed words marked)','Objetivo (palavras em falta marcadas)'), marked + (tr(s.it)?`<i> · ${esc(tr(s.it))}</i>`:'')) + fl(ui('We heard','Ouvimos'), esc(got)) + (ok ? '' : `<div class="fl">${ui('Listen to the model, then try saying it again slowly.','Ouve o modelo e volta a dizer devagar.')}</div>`), target);
+    if(!ok){                                     // speaking is practice: another go replaces this attempt in the score
+      const again = document.createElement('button'); again.id = 'again'; again.textContent = ui('Try again','Tentar outra vez');
+      $('cont').before(again);
+      again.onclick = () => {
+        run.n--;
+        const fb = $('fb'); fb.className = ''; fb.innerHTML = '';
+        $('sv').disabled = false; $('sv').value = ''; $('chk').classList.remove('hide'); $('skip').classList.remove('hide');
+        $('mic') ? $('mic').focus() : $('sv').focus();
+      };
+    }
   };
 }
 
@@ -996,10 +1013,14 @@ function dialogueHTML(t, lg){
   const re = /«\s*((?:[^«»]|«[^«»]*»)+?)\s*»|(^|[\s:(])'(?![st]\s)(\S[\s\S]*?[.?!,…])'(?=[\s.,;:!?)]|$)/g;
   const out = [];
   let who = '';
+  // A script ("Pedro : « … » Léa : « … »", nothing else) shows the names in a column. In a story, "Pedro vraagt:"
+  // stays part of the narration and the line follows on its own, with a dash and quotation marks.
+  const LABEL = /[\p{Lu}][\p{L}'’ -]{0,30}?\s?:/gu;
+  const script = t.replace(new RegExp(re.source, 'g'), ' ').replace(LABEL, ' ').trim() === '';
   const narr = txt => {
     txt = txt.trim(); if(!txt) return;
     // a speaker label before a line: "Pedro :" / "Mevrouw Peeters:"
-    const sp = txt.match(/^(.*?)\s*(?:^|(?<=[.!?…»]\s*))([\p{Lu}][\p{L}'’ -]{0,30}?)\s?:$/u);
+    const sp = script && txt.match(/^(.*?)\s*(?:^|(?<=[.!?…»]\s*))([\p{Lu}][\p{L}'’ -]{0,30}?)\s?:$/u);
     if(sp && sp[2].split(' ').length <= 3){ who = sp[2]; txt = sp[1].trim(); if(!txt) return; }
     const prev = out[out.length-1];
     if(prev && prev.d){
@@ -1016,7 +1037,33 @@ function dialogueHTML(t, lg){
   narr(t.slice(last));
   if(!out.some(o => o.d)) return `<p>${esc(t)}</p>`;
   const dash = lg === 'pt' ? '—' : '–';
-  return out.map(o => o.d ? (o.who ? `<p class="dl sp"><b class="who">${esc(o.who)}</b><span>${esc(o.s)}</span></p>` : `<p class="dl">${dash}\u00a0${esc(o.s)}${o.tag ? (lg === 'pt' ? ` ${dash} ` : ' ') + esc(o.tag) : ''}</p>`) : `<p>${esc(o.s)}</p>`).join('');
+  // French puts a space before ? ! : ; and inside « »: make it non-breaking so the mark never starts a line.
+  const nb = x => lg === 'fr' ? esc(x).replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : esc(x);
+  const [q0, q1] = lg === 'fr' ? ['«\u00a0', '\u00a0»'] : lg === 'pt' ? ['«', '»'] : ['‘', '’'];
+  return out.map(o => o.d ? (o.who ? `<p class="dl sp"><b class="who">${esc(o.who)}</b><span>${nb(o.s)}</span></p>` : `<p class="dl">${dash}\u00a0${q0}${nb(o.s)}${q1}${o.tag ? ', ' + nb(o.tag) : ''}</p>`) : `<p>${nb(o.s)}</p>`).join('');
+}
+/* Reading-test answers: it's a reading test, not a spelling test. A keyword counts when it appears in the answer,
+   numbers count as digits or words (45 = vijfenveertig), and a small typo still counts (one letter wrong in a word
+   of 5+ letters, two in 10+): then the right spelling is shown. Returns null, or {fix: correct spelling or ''}. */
+function lev(a, b){
+  const d = Array.from({length: b.length + 1}, (_, j) => j);
+  for(let i = 1; i <= a.length; i++){ let p = d[0]; d[0] = i;
+    for(let j = 1; j <= b.length; j++){ const t = d[j]; d[j] = Math.min(d[j] + 1, d[j-1] + 1, p + (a[i-1] === b[j-1] ? 0 : 1)); p = t; } }
+  return d[b.length];
+}
+function answerMatch(raw, keys){
+  const a = norm(spellNums(raw)); if(!a) return null;
+  const forms = keys.flatMap(k => [k, spellNums(k)]).map(k => ({k, n: norm(k)})).filter(x => x.n);
+  if(forms.some(x => a.includes(x.n))) return {fix: ''};
+  const words = a.split(' ');
+  for(const x of forms){
+    const len = x.n.split(' ').length, tol = x.n.length >= 10 ? 2 : x.n.length >= 5 ? 1 : 0;
+    if(!tol) continue;
+    for(let i = 0; i + len <= words.length; i++){
+      if(lev(words.slice(i, i + len).join(' '), x.n) <= tol) return {fix: /\d/.test(x.k) ? spellNums(x.k) : x.k};
+    }
+  }
+  return null;
 }
 function doRead(s, el){
   const r = s.it;
@@ -1033,10 +1080,13 @@ function doRead(s, el){
     if(run.final) return;
     let got = 0;
     r.q.forEach((q,i) => {
-      const a = norm($('q'+i).value), ok = a && q[3].some(k => a.includes(norm(k)));
+      const m = answerMatch($('q'+i).value, q[3]), ok = !!m;
       if(ok) got++;
       $('q'+i).disabled = true;
-      $('r'+i).innerHTML = ok ? `<span style="color:var(--ok);font-weight:600">✓ ${ui('Correct','Certo')}</span>` : `<span style="color:var(--red);font-weight:600">✗ ${ui('Expected','Resposta esperada')}: ${esc(q[3][0])}</span>`;
+      const accepted = [...new Set(q[3])].join(' / ');
+      $('r'+i).innerHTML = ok
+        ? `<span style="color:var(--ok);font-weight:600">✓ ${ui('Correct','Certo')}</span>${m.fix ? ` <span class="spellfix">· ${ui('spelling','escreve-se')}: <b>${esc(m.fix)}</b></span>` : ''}`
+        : `<span style="color:var(--red);font-weight:600">✗ ${ui('Expected','Resposta esperada')}: ${esc(accepted)}</span>`;
     });
     run.final = {got, n:r.q.length};
     $('chk').classList.add('hide');

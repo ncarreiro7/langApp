@@ -7,7 +7,7 @@ import {fileURLToPath} from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const files = [...html.matchAll(/<script src="(content\/[^"]+)"><\/script>/g)].map(m => m[1]);
+const files = [...html.matchAll(/<script src="(content\/[^"?]+)(?:\?[^"]*)?"><\/script>/g)].map(m => m[1]);
 const ctx = vm.createContext({});
 for(const f of files){                       // one script per file, like the browser: errors name the file
   try{ vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx, {filename: f}); }

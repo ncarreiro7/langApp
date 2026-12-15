@@ -10663,6 +10663,330 @@
  },
  {
   "lang": "fr",
+  "id": "25nf6o3r71w",
+  "text": "je veux",
+  "say": "je veux"
+ },
+ {
+  "lang": "fr",
+  "id": "29o1vpm8wkd",
+  "text": "j'ai besoin de",
+  "say": "j'ai besoin de"
+ },
+ {
+  "lang": "fr",
+  "id": "j0xfbzx8rc",
+  "text": "commander",
+  "say": "commander"
+ },
+ {
+  "lang": "fr",
+  "id": "1c7i7dxj9es",
+  "text": "Bonsoir, je voudrais une table, s'il vous plaît.",
+  "say": "Bonsoir, je voudrais une table, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "lalqgi6r5x",
+  "text": "Je voudrais commander.",
+  "say": "Je voudrais commander."
+ },
+ {
+  "lang": "fr",
+  "id": "3axxcvo4hq",
+  "text": "Je voudrais l'addition.",
+  "say": "Je voudrais l'addition."
+ },
+ {
+  "lang": "fr",
+  "id": "29tmwkkee6n",
+  "text": "Non, merci.",
+  "say": "Non, merci."
+ },
+ {
+  "lang": "fr",
+  "id": "lp6s1c96qm",
+  "text": "Je voudrais un thé, s'il vous plaît.",
+  "say": "Je voudrais un thé, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "g4ibr77r62",
+  "text": "J'ai besoin de la carte.",
+  "say": "J'ai besoin de la carte."
+ },
+ {
+  "lang": "fr",
+  "id": "rwrjxq8q77",
+  "text": "J'ai besoin d' aide.",
+  "say": "J'ai besoin d' aide."
+ },
+ {
+  "lang": "fr",
+  "id": "1j2600u82os",
+  "text": "Je voudrais réserver une table.",
+  "say": "Je voudrais réserver une table."
+ },
+ {
+  "lang": "fr",
+  "id": "24utqsdutdr",
+  "text": "Ana : Bonjour ! Je voudrais un thé, s'il vous plaît. Le serveur : Voilà, madame. Ana : Merci ! Je voudrais payer. Le serveur : Ça fait trois euros.",
+  "say": "Ana : Bonjour ! Je voudrais un thé, s'il vous plaît. Le serveur : Voilà, madame. Ana : Merci ! Je voudrais payer. Le serveur : Ça fait trois euros."
+ },
+ {
+  "lang": "fr",
+  "id": "1rjt0x33auu",
+  "text": "Je voudrais l'addition, s'il vous plaît.",
+  "say": "Je voudrais l'addition, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "2gap2g6hgtt",
+  "text": "Je voudrais payer.",
+  "say": "Je voudrais payer."
+ },
+ {
+  "lang": "fr",
+  "id": "20abq1w9zr3",
+  "text": "Je voudrais un thé.",
+  "say": "Je voudrais un thé."
+ },
+ {
+  "lang": "fr",
+  "id": "185cmojir99",
+  "text": "Je voudrais la carte.",
+  "say": "Je voudrais la carte."
+ },
+ {
+  "lang": "fr",
+  "id": "258nlk5le1u",
+  "text": "Je voudrais une table.",
+  "say": "Je voudrais une table."
+ },
+ {
+  "lang": "fr",
+  "id": "sy0nto9lwz",
+  "text": "J'ai besoin d'eau.",
+  "say": "J'ai besoin d'eau."
+ },
+ {
+  "lang": "fr",
+  "id": "11hrwsyopwt",
+  "text": "Je voudrais un café, s'il vous plaît, madame.",
+  "say": "Je voudrais un café, s'il vous plaît, madame."
+ },
+ {
+  "lang": "fr",
+  "id": "1zlyvkt20vt",
+  "text": "J'ai besoin de la carte, s'il vous plaît.",
+  "say": "J'ai besoin de la carte, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "12bfhx4xoxf",
+  "text": "Je voudrais payer, s'il vous plaît.",
+  "say": "Je voudrais payer, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "20hgh36hbim",
+  "text": "J'ai besoin d'une table.",
+  "say": "J'ai besoin d'une table."
+ },
+ {
+  "lang": "fr",
+  "id": "g7wo63udnr",
+  "text": "raconter",
+  "say": "raconter"
+ },
+ {
+  "lang": "fr",
+  "id": "cyq01nud1c",
+  "text": "une histoire",
+  "say": "une histoire"
+ },
+ {
+  "lang": "fr",
+  "id": "1l5sb7810ek",
+  "text": "lentement",
+  "say": "lentement"
+ },
+ {
+  "lang": "fr",
+  "id": "i8vugl7qwb",
+  "text": "un peu",
+  "say": "un peu"
+ },
+ {
+  "lang": "fr",
+  "id": "1wz6kyla0rk",
+  "text": "Je parle un peu néerlandais.",
+  "say": "Je parle un peu néerlandais."
+ },
+ {
+  "lang": "fr",
+  "id": "1f9mvhp4b6r",
+  "text": "Elle dit merci.",
+  "say": "Elle dit merci."
+ },
+ {
+  "lang": "fr",
+  "id": "1d16eg7brzr",
+  "text": "Il raconte une histoire.",
+  "say": "Il raconte une histoire."
+ },
+ {
+  "lang": "fr",
+  "id": "26fwo00iqvu",
+  "text": "Je parle portugais et français.",
+  "say": "Je parle portugais et français."
+ },
+ {
+  "lang": "fr",
+  "id": "2627538v3qm",
+  "text": "Ça veut dire quoi ?",
+  "say": "Ça veut dire quoi ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1oa6qbldsya",
+  "text": "Je parle français.",
+  "say": "Je parle français."
+ },
+ {
+  "lang": "fr",
+  "id": "28hjuc0iv5q",
+  "text": "Pedro : Bonjour ! Vous parlez anglais ? La vendeuse : Non. Je parle français et néerlandais. Pedro : Je parle un peu français. Parlez plus lentement, s'il vous plaît. La vendeuse : Oui, pas de problème !",
+  "say": "Pedro : Bonjour ! Vous parlez anglais ? La vendeuse : Non. Je parle français et néerlandais. Pedro : Je parle un peu français. Parlez plus lentement, s'il vous plaît. La vendeuse : Oui, pas de problème !"
+ },
+ {
+  "lang": "fr",
+  "id": "ms0sx2es9l",
+  "text": "Je parle avec Léa.",
+  "say": "Je parle avec Léa."
+ },
+ {
+  "lang": "fr",
+  "id": "ivr8s1qhkb",
+  "text": "Il dit bonjour.",
+  "say": "Il dit bonjour."
+ },
+ {
+  "lang": "fr",
+  "id": "s7elwrad8f",
+  "text": "Je dis merci à Marc.",
+  "say": "Je dis merci à Marc."
+ },
+ {
+  "lang": "fr",
+  "id": "9h6m7k84rh",
+  "text": "Elle raconte une histoire.",
+  "say": "Elle raconte une histoire."
+ },
+ {
+  "lang": "fr",
+  "id": "11w056jhbj5",
+  "text": "Je parle à Paul.",
+  "say": "Je parle à Paul."
+ },
+ {
+  "lang": "fr",
+  "id": "1eef32ndz7m",
+  "text": "Je dis bonjour.",
+  "say": "Je dis bonjour."
+ },
+ {
+  "lang": "fr",
+  "id": "24mqqyiquxw",
+  "text": "Je raconte une histoire.",
+  "say": "Je raconte une histoire."
+ },
+ {
+  "lang": "fr",
+  "id": "1d1ypaklv7f",
+  "text": "Il dit que Léa est malade.",
+  "say": "Il dit que Léa est malade."
+ },
+ {
+  "lang": "fr",
+  "id": "ufrvylf4j3",
+  "text": "Elle dit que c'est trois euros.",
+  "say": "Elle dit que c'est trois euros."
+ },
+ {
+  "lang": "fr",
+  "id": "pot448swi",
+  "text": "Parlez plus lentement, s'il vous plaît.",
+  "say": "Parlez plus lentement, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "293apqev8wa",
+  "text": "Comment on dit ça en français ?",
+  "say": "Comment on dit ça en français ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1j3s5b5vob4",
+  "text": "Vous dites merci.",
+  "say": "Vous dites merci."
+ },
+ {
+  "lang": "fr",
+  "id": "1tq8zprsmzj",
+  "text": "Je dis bonjour à Léa.",
+  "say": "Je dis bonjour à Léa."
+ },
+ {
+  "lang": "fr",
+  "id": "29a6qhic9lz",
+  "text": "Je raconte une histoire à Léa.",
+  "say": "Je raconte une histoire à Léa."
+ },
+ {
+  "lang": "fr",
+  "id": "nn6c2ftp50",
+  "text": "Comment on dit ça en néerlandais ?",
+  "say": "Comment on dit ça en néerlandais ?"
+ },
+ {
+  "lang": "fr",
+  "id": "9yv3rakr5e",
+  "text": "le français",
+  "say": "le français"
+ },
+ {
+  "lang": "fr",
+  "id": "1qtpo722pmd",
+  "text": "le néerlandais",
+  "say": "le néerlandais"
+ },
+ {
+  "lang": "fr",
+  "id": "npg5icbskc",
+  "text": "l'anglais",
+  "say": "l'anglais"
+ },
+ {
+  "lang": "fr",
+  "id": "2277ider5fb",
+  "text": "le portugais",
+  "say": "le portugais"
+ },
+ {
+  "lang": "fr",
+  "id": "5suz41y8ae",
+  "text": "Ils disent bonjour.",
+  "say": "Ils disent bonjour."
+ },
+ {
+  "lang": "fr",
+  "id": "fsyelxrbsp",
+  "text": "Nous racontons une histoire.",
+  "say": "Nous racontons une histoire."
+ },
+ {
+  "lang": "fr",
   "id": "nvuq6mjwh6",
   "text": "Après les vacances, je suis reposé.",
   "say": "Après les vacances, je suis reposé."
@@ -11740,6 +12064,30 @@
   "id": "d1wtlbaaxr",
   "text": "Un café, c'est combien ?",
   "say": "Un café, c'est combien ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1soavd556ch",
+  "text": "Je voudrais la carte, s'il vous plaît.",
+  "say": "Je voudrais la carte, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "28ob27bzk64",
+  "text": "L'addition, s'il vous plaît !",
+  "say": "L'addition, s'il vous plaît !"
+ },
+ {
+  "lang": "fr",
+  "id": "y76bs9bd8f",
+  "text": "Je voudrais payer, madame.",
+  "say": "Je voudrais payer, madame."
+ },
+ {
+  "lang": "fr",
+  "id": "17lh32zqslh",
+  "text": "Vous pouvez répéter, madame ?",
+  "say": "Vous pouvez répéter, madame ?"
  },
  {
   "lang": "fr",
@@ -21313,6 +21661,318 @@
  },
  {
   "lang": "nl",
+  "id": "idlujigcw8",
+  "text": "ik wil graag",
+  "say": "ik wil graag"
+ },
+ {
+  "lang": "nl",
+  "id": "1w0f0w2452n",
+  "text": "ik had graag",
+  "say": "ik had graag"
+ },
+ {
+  "lang": "nl",
+  "id": "yu4lgd4pid",
+  "text": "ik wil",
+  "say": "ik wil"
+ },
+ {
+  "lang": "nl",
+  "id": "liainnn1mt",
+  "text": "bestellen",
+  "say": "bestellen"
+ },
+ {
+  "lang": "nl",
+  "id": "881xttuz3b",
+  "text": "Goeieavond, ik wil graag een tafel, alstublieft.",
+  "say": "Goeieavond, ik wil graag een tafel, alstublieft."
+ },
+ {
+  "lang": "nl",
+  "id": "sah5hnf2wx",
+  "text": "Ik had graag de kaart.",
+  "say": "Ik had graag de kaart."
+ },
+ {
+  "lang": "nl",
+  "id": "16mrn7pfoo6",
+  "text": "Ik wil graag betalen, alstublieft.",
+  "say": "Ik wil graag betalen, alstublieft."
+ },
+ {
+  "lang": "nl",
+  "id": "of4bse7xnf",
+  "text": "Ik heb de rekening nodig.",
+  "say": "Ik heb de rekening nodig."
+ },
+ {
+  "lang": "nl",
+  "id": "op9p4ehod2",
+  "text": "Ik wil graag een thee, alstublieft.",
+  "say": "Ik wil graag een thee, alstublieft."
+ },
+ {
+  "lang": "nl",
+  "id": "o51s477kzt",
+  "text": "Ik heb de kaart nodig.",
+  "say": "Ik heb de kaart nodig."
+ },
+ {
+  "lang": "nl",
+  "id": "23acxj7uqlu",
+  "text": "Ik wil graag een tafel reserveren.",
+  "say": "Ik wil graag een tafel reserveren."
+ },
+ {
+  "lang": "nl",
+  "id": "28qjqjmcsec",
+  "text": "Ana: Goeiedag! Ik wil graag een thee, alstublieft. De ober: Alstublieft, mevrouw. Ana: Dank u! Ik wil graag betalen. De ober: Dat is drie euro.",
+  "say": "Ana: Goeiedag! Ik wil graag een thee, alstublieft. De ober: Alstublieft, mevrouw. Ana: Dank u! Ik wil graag betalen. De ober: Dat is drie euro."
+ },
+ {
+  "lang": "nl",
+  "id": "69606pk9pf",
+  "text": "Ik had graag de rekening.",
+  "say": "Ik had graag de rekening."
+ },
+ {
+  "lang": "nl",
+  "id": "155xvfn4wn6",
+  "text": "Ik wil graag betalen.",
+  "say": "Ik wil graag betalen."
+ },
+ {
+  "lang": "nl",
+  "id": "g9r0z1f3b",
+  "text": "Ik wil graag een thee.",
+  "say": "Ik wil graag een thee."
+ },
+ {
+  "lang": "nl",
+  "id": "1rw6ljkgow2",
+  "text": "Ik wil graag de kaart.",
+  "say": "Ik wil graag de kaart."
+ },
+ {
+  "lang": "nl",
+  "id": "tgr20iww7f",
+  "text": "Ik had graag een tafel.",
+  "say": "Ik had graag een tafel."
+ },
+ {
+  "lang": "nl",
+  "id": "cv0f2vrv5o",
+  "text": "Ik wil graag de rekening betalen.",
+  "say": "Ik wil graag de rekening betalen."
+ },
+ {
+  "lang": "nl",
+  "id": "12ywjz8q9cs",
+  "text": "Ik wil graag hier betalen.",
+  "say": "Ik wil graag hier betalen."
+ },
+ {
+  "lang": "nl",
+  "id": "1uzab3zprcf",
+  "text": "Ik heb water nodig.",
+  "say": "Ik heb water nodig."
+ },
+ {
+  "lang": "nl",
+  "id": "2270ufs0dot",
+  "text": "Ik wil graag een broodje.",
+  "say": "Ik wil graag een broodje."
+ },
+ {
+  "lang": "nl",
+  "id": "hvyfqr90hm",
+  "text": "Ik wil graag hier bestellen.",
+  "say": "Ik wil graag hier bestellen."
+ },
+ {
+  "lang": "nl",
+  "id": "10zy1pkchif",
+  "text": "Ik had graag een koffie.",
+  "say": "Ik had graag een koffie."
+ },
+ {
+  "lang": "nl",
+  "id": "10i96683595",
+  "text": "Ik wil graag bestellen.",
+  "say": "Ik wil graag bestellen."
+ },
+ {
+  "lang": "nl",
+  "id": "2dimp4upldb",
+  "text": "Ik heb een tafel nodig.",
+  "say": "Ik heb een tafel nodig."
+ },
+ {
+  "lang": "nl",
+  "id": "9s4pnzy7ej",
+  "text": "praten",
+  "say": "praten"
+ },
+ {
+  "lang": "nl",
+  "id": "1lmmfyfotk1",
+  "text": "vertellen",
+  "say": "vertellen"
+ },
+ {
+  "lang": "nl",
+  "id": "ht2abo3vkj",
+  "text": "een beetje",
+  "say": "een beetje"
+ },
+ {
+  "lang": "nl",
+  "id": "26txt5q3487",
+  "text": "Ik spreek een beetje Nederlands.",
+  "say": "Ik spreek een beetje Nederlands."
+ },
+ {
+  "lang": "nl",
+  "id": "2g8ypeaxkr7",
+  "text": "Zij zegt dank u.",
+  "say": "Zij zegt dank u."
+ },
+ {
+  "lang": "nl",
+  "id": "zxs9p4ts8t",
+  "text": "Kunt u dat herhalen, alstublieft?",
+  "say": "Kunt u dat herhalen, alstublieft?"
+ },
+ {
+  "lang": "nl",
+  "id": "1wbrnt75r85",
+  "text": "Ik spreek Portugees en Frans.",
+  "say": "Ik spreek Portugees en Frans."
+ },
+ {
+  "lang": "nl",
+  "id": "1klh5gtqo7c",
+  "text": "Kunt u trager spreken?",
+  "say": "Kunt u trager spreken?"
+ },
+ {
+  "lang": "nl",
+  "id": "1ekflcuivii",
+  "text": "Ik spreek Nederlands.",
+  "say": "Ik spreek Nederlands."
+ },
+ {
+  "lang": "nl",
+  "id": "2413t2wjb8b",
+  "text": "Hij zegt goeiedag.",
+  "say": "Hij zegt goeiedag."
+ },
+ {
+  "lang": "nl",
+  "id": "b5fpbi755y",
+  "text": "Ik praat met Lies.",
+  "say": "Ik praat met Lies."
+ },
+ {
+  "lang": "nl",
+  "id": "26bwubfqonk",
+  "text": "Pedro: Goeiedag! Spreekt u Engels? De verkoopster: Nee, ik spreek Nederlands en Frans. Pedro: Ik spreek een beetje Nederlands. Kunt u trager spreken? De verkoopster: Ja, geen probleem!",
+  "say": "Pedro: Goeiedag! Spreekt u Engels? De verkoopster: Nee, ik spreek Nederlands en Frans. Pedro: Ik spreek een beetje Nederlands. Kunt u trager spreken? De verkoopster: Ja, geen probleem!"
+ },
+ {
+  "lang": "nl",
+  "id": "67t4jmutsc",
+  "text": "Zij vertelt een verhaal.",
+  "say": "Zij vertelt een verhaal."
+ },
+ {
+  "lang": "nl",
+  "id": "1sxtmmmfeps",
+  "text": "Ik praat met Tom.",
+  "say": "Ik praat met Tom."
+ },
+ {
+  "lang": "nl",
+  "id": "1fvtud1kxq2",
+  "text": "Ik zeg dank u.",
+  "say": "Ik zeg dank u."
+ },
+ {
+  "lang": "nl",
+  "id": "a42fxw2zdr",
+  "text": "Ik vertel een verhaal.",
+  "say": "Ik vertel een verhaal."
+ },
+ {
+  "lang": "nl",
+  "id": "29g86292dzb",
+  "text": "Hij zegt dat Lies ziek is.",
+  "say": "Hij zegt dat Lies ziek is."
+ },
+ {
+  "lang": "nl",
+  "id": "ps3u97orgk",
+  "text": "Zij zegt dat het drie euro is.",
+  "say": "Zij zegt dat het drie euro is."
+ },
+ {
+  "lang": "nl",
+  "id": "259nsor7lxn",
+  "text": "Ik spreek Frans.",
+  "say": "Ik spreek Frans."
+ },
+ {
+  "lang": "nl",
+  "id": "11zcj13jb3s",
+  "text": "Hij vertelt een verhaal.",
+  "say": "Hij vertelt een verhaal."
+ },
+ {
+  "lang": "nl",
+  "id": "h1t6954gfv",
+  "text": "Ze zegt dat Tom moe is.",
+  "say": "Ze zegt dat Tom moe is."
+ },
+ {
+  "lang": "nl",
+  "id": "zlvjr8qtw6",
+  "text": "Ik praat met Jan.",
+  "say": "Ik praat met Jan."
+ },
+ {
+  "lang": "nl",
+  "id": "1s43i6lgv7i",
+  "text": "Hoe zeg je dat in het Frans?",
+  "say": "Hoe zeg je dat in het Frans?"
+ },
+ {
+  "lang": "nl",
+  "id": "1zsgs5pnhbx",
+  "text": "het Engels",
+  "say": "het Engels"
+ },
+ {
+  "lang": "nl",
+  "id": "qwm4au84vf",
+  "text": "het Portugees",
+  "say": "het Portugees"
+ },
+ {
+  "lang": "nl",
+  "id": "4yh38u0vh2",
+  "text": "Wij zeggen goeiemorgen.",
+  "say": "Wij zeggen goeiemorgen."
+ },
+ {
+  "lang": "nl",
+  "id": "1vnt1u8r4cx",
+  "text": "Praat je met Ana?",
+  "say": "Praat je met Ana?"
+ },
+ {
+  "lang": "nl",
   "id": "1hlzh9nthpx",
   "text": "Na de vakantie ben ik uitgerust.",
   "say": "Na de vakantie ben ik uitgerust."
@@ -21757,12 +22417,6 @@
  },
  {
   "lang": "nl",
-  "id": "zxs9p4ts8t",
-  "text": "Kunt u dat herhalen, alstublieft?",
-  "say": "Kunt u dat herhalen, alstublieft?"
- },
- {
-  "lang": "nl",
   "id": "m3wui02nih",
   "text": "Dank je voor de koffie!",
   "say": "Dank je voor de koffie!"
@@ -22078,6 +22732,36 @@
   "id": "jhwb5podej",
   "text": "Een koffie, hoeveel is het?",
   "say": "Een koffie, hoeveel is het?"
+ },
+ {
+  "lang": "nl",
+  "id": "20xs3bg0p8m",
+  "text": "Ik wil graag de kaart, alstublieft.",
+  "say": "Ik wil graag de kaart, alstublieft."
+ },
+ {
+  "lang": "nl",
+  "id": "23wvnex2gv",
+  "text": "De rekening, alstublieft!",
+  "say": "De rekening, alstublieft!"
+ },
+ {
+  "lang": "nl",
+  "id": "nhmfxl6mob",
+  "text": "Ik wil graag betalen, meneer.",
+  "say": "Ik wil graag betalen, meneer."
+ },
+ {
+  "lang": "nl",
+  "id": "1l6p70ffws7",
+  "text": "Spreekt u Nederlands?",
+  "say": "Spreekt u Nederlands?"
+ },
+ {
+  "lang": "nl",
+  "id": "utzwv1u17w",
+  "text": "Kunt u dat herhalen, meneer?",
+  "say": "Kunt u dat herhalen, meneer?"
  },
  {
   "lang": "nl",

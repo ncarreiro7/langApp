@@ -5,7 +5,7 @@
 const PATH = {
 fr:[
  ["First words","Primeiras palavras",["fr-salutations","fr-nom","fr-merci","fr-origine","fr-habiter","fr-alphabet","fr-nombres","fr-nombres2"]],
- ["Simple sentences","Frases simples",["fr-etre","fr-articles","fr-avoir","fr-er","fr-negation","fr-questions"]],
+ ["Simple sentences","Frases simples",["fr-etre","fr-articles","fr-voudrais","fr-avoir","fr-er","fr-negation","fr-questions","fr-parler"]],
  ["People and things","Pessoas e coisas",["fr-possessifs","fr-tuvous","fr-adjectifs","fr-pluriel","fr-decrire","fr-ce","fr-leun"]],
  ["Daily life","Dia a dia",["fr-aller","fr-faire","fr-heure","fr-pronominaux","fr-manger","fr-aimer","fr-prendre","fr-vouloir","fr-pouvoir","fr-devoir","fr-besoin"]],
  ["Home and town","Casa e cidade",["fr-maison","fr-prepositions","fr-mettre","fr-directions","fr-meteo"]],
@@ -15,7 +15,7 @@ fr:[
 ],
 nl:[
  ["First words","Primeiras palavras",["nl-begroeten","nl-naam","nl-bedankt","nl-afkomst","nl-wonen","nl-alfabet","nl-getallen","nl-getallen2"]],
- ["Simple sentences","Frases simples",["nl-zijn","nl-lidwoorden","nl-hebben","nl-regel","nl-ontkenning","nl-vragen"]],
+ ["Simple sentences","Frases simples",["nl-zijn","nl-lidwoorden","nl-wilgraag","nl-hebben","nl-regel","nl-ontkenning","nl-vragen","nl-spreken"]],
  ["People and things","Pessoas e coisas",["nl-bezit","nl-jiju","nl-adjectieven","nl-meervoud","nl-beschrijven","nl-deze","nl-deeen"]],
  ["Daily life","Dia a dia",["nl-gaan","nl-tijd","nl-inversie","nl-doenmaken","nl-wederkerend","nl-eten","nl-graag","nl-willen","nl-kunnen","nl-moeten","nl-mogen","nl-nodig"]],
  ["Home and town","Casa e cidade",["nl-huis","nl-voorzetsels","nl-zetten","nl-weg","nl-weer"]],

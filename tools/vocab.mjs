@@ -18,7 +18,7 @@ import {fileURLToPath} from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const files = [...html.matchAll(/<script src="(content\/[^"]+)"><\/script>/g)].map(m => m[1]);
+const files = [...html.matchAll(/<script src="(content\/[^"?]+)(?:\?[^"]*)?"><\/script>/g)].map(m => m[1]);
 const ctx = vm.createContext({});
 for(const f of files) vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx, {filename: f});
 const {LESSONS, OPP, WEX, SUBJ, PATH} = vm.runInContext('({LESSONS, OPP, WEX, SUBJ, PATH})', ctx);
@@ -68,7 +68,11 @@ const VOCAB = {fr: new Set(BASE.fr), nl: new Set(BASE.nl)};
 for(const lang of ['fr', 'nl']) for(const L of LESSONS[lang]){ L.v.forEach(v => words(v[0]).forEach(w => VOCAB[lang].add(w))); (L.g && L.g.key || []).forEach(k => k[2].forEach(p => words(p).forEach(w => VOCAB[lang].add(w)))); }
 // Dutch writes numbers as one word (vijfentwintig, tweehonderd): known when it splits into taught parts and en / ën.
 const splits = (w, known) => !w ? true : [...Array(w.length)].some((_, k) => { const head = w.slice(0, k+1); return (known.has(head) || head === 'en' || head === 'ën') && splits(w.slice(k+1), known); });
-const knows = (known, w, lang) => /^\p{L}'(en|s)$/u.test(w) || (lang === 'nl' && w.length > 6 && /(tig|tien|honderd|duizend)$/.test(w) && splits(w, known)) || known.has(w) || NAMES.has(w) || FORMS[lang](w).some(b => b !== w && known.has(b));
+// Regular verb forms of a taught infinitive: racontons ← raconter, finis ← finir; vertelt ← vertellen, praat ← praten.
+const VERB = {fr: w => { const m = w.match(/^(.+?)(e|es|ent|ons|ez|é|ée|és|ées|ais|ait|aient|ions|iez|ai|as|a|is|it|issons|issez|issent)$/); return m ? [m[1] + 'er', m[1] + 'ir', m[1] + 're'] : []; },
+              nl: w => { const st = w.replace(/t$/, ''); const last = st.slice(-1), v = st.match(/([aeiou])\1([^aeiou])$/);
+                return [st + 'en', st + last + 'en', v ? st.replace(/([aeiou])\1([^aeiou])$/, '$1$2') + 'en' : '']; }};
+const knows = (known, w, lang) => VERB[lang](w).some(f => f && known.has(f)) || /^\p{L}'(en|s)$/u.test(w) || (lang === 'nl' && w.length > 6 && /(tig|tien|honderd|duizend)$/.test(w) && splits(w, known)) || known.has(w) || NAMES.has(w) || FORMS[lang](w).some(b => b !== w && known.has(b));
 const isList = e => !Array.isArray(e[0]) && e[1] !== false && !/[.?!]$/.test(e[0]) && e[0].split(' ').length <= 3;
 function teaches(L, lang){
   const t = new Set();
