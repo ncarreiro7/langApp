@@ -49,7 +49,6 @@ fr:{
  "souvent":["rarement","rarely","raramente"],
  "donner":["recevoir","to receive","receber"],
  "envoyer":["recevoir","to receive","receber"],
- "le prix":["la réduction","discount","o desconto"]
 },
 nl:{
  "moe":["uitgerust","rested","descansado"],

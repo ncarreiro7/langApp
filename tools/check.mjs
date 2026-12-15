@@ -20,7 +20,8 @@ const only = new Set(process.argv.slice(2));
 const isStr = x => typeof x === 'string' && x.trim() !== '';
 const pair = x => Array.isArray(x) && x.length === 2 && x.every(isStr);
 // English explanation text must not refer to Portuguese.
-const EN_PT = /portug|\b(ser|estar|tenho|não)\b/i;
+const EN_PT_RE = /portug|\b(ser|estar|tenho|não)\b/i;
+const EN_PT = {test: t => EN_PT_RE.test(String(t).replace(/\*[^*]+\*/g, ''))};  // starred words are target language
 // Brazilian forms and the gerund (pt-PT uses "estar a + infinitivo").
 const BR = /\b(trem|ônibus|onibus|banheiro|celular|café da manhã|cardápio|bonde|geladeira|xícara|você está \w+ndo|estou \w+ndo|está \w+ndo|estamos \w+ndo|estão \w+ndo|tô)\b/i;
 
@@ -74,6 +75,14 @@ for(const lang of ['fr', 'nl']){
     else {
       if(!pair(L.g.what)) bad(L, 'g.what must be [en, pt]');
       else if(EN_PT.test(L.g.what[0])) bad(L, `g.what: English text refers to Portuguese`);
+      if(L.g.key !== undefined){              // key phrases under "What it is": [[labelEn, labelPt, [phrase, ...]], ...]
+        if(!Array.isArray(L.g.key) || L.g.key.length < 2 || L.g.key.length > 5) bad(L, 'g.key must list 2 to 5 groups');
+        else L.g.key.forEach((k, n) => {
+          if(!Array.isArray(k) || k.length !== 3 || !isStr(k[0]) || !isStr(k[1]) || !Array.isArray(k[2]) || !k[2].length || !k[2].every(isStr)) bad(L, `g.key group ${n+1}: must be [labelEn, labelPt, [phrase, ...]]`);
+          else if(EN_PT.test(k[0])) bad(L, `g.key group ${n+1}: English label refers to Portuguese`);
+        });
+        if((L.g.what[0].match(/\*[^*]+\*/g) || []).length > 2) bad(L, 'g.what: with g.key, keep "what" a short definition and put the phrases in key');
+      } else if((L.g.what[0].match(/\*[^*]+\*/g) || []).length > 4) bad(L, 'g.what lists many phrases: move them into g.key');
       checkItems(L, 'g.when', L.g.when, {min: 2, max: 4});
       checkItems(L, 'g.how', L.g.how, {min: 2, max: 3});
       checkItems(L, 'g.watch', L.g.watch, {min: 1, max: 4});

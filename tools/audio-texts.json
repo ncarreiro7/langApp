@@ -3013,288 +3013,6 @@
  },
  {
   "lang": "fr",
-  "id": "220ngtfrihd",
-  "text": "l'euro",
-  "say": "l'euro"
- },
- {
-  "lang": "fr",
-  "id": "rqg5aqykrw",
-  "text": "le prix",
-  "say": "le prix"
- },
- {
-  "lang": "fr",
-  "id": "xahrktf97r",
-  "text": "la réduction",
-  "say": "la réduction"
- },
- {
-  "lang": "fr",
-  "id": "co4mssou6u",
-  "text": "le numéro",
-  "say": "le numéro"
- },
- {
-  "lang": "fr",
-  "id": "ub5hxb8yb0",
-  "text": "combien",
-  "say": "combien"
- },
- {
-  "lang": "fr",
-  "id": "1sq1cm8rnv4",
-  "text": "cent",
-  "say": "cent"
- },
- {
-  "lang": "fr",
-  "id": "1jr12lpoqj0",
-  "text": "mille",
-  "say": "mille"
- },
- {
-  "lang": "fr",
-  "id": "6u6i636d1m",
-  "text": "Ça fait douze euros.",
-  "say": "Ça fait douze euros."
- },
- {
-  "lang": "fr",
-  "id": "1pg3varn9f4",
-  "text": "J'ai trente-quatre ans.",
-  "say": "J'ai trente-quatre ans."
- },
- {
-  "lang": "fr",
-  "id": "fy0xt4ep5c",
-  "text": "Je prends le bus septante et un.",
-  "say": "Je prends le bus septante et un."
- },
- {
-  "lang": "fr",
-  "id": "1ncnjkgrick",
-  "text": "Ça coûte nonante-neuf euros.",
-  "say": "Ça coûte nonante-neuf euros."
- },
- {
-  "lang": "fr",
-  "id": "wxbwy3060g",
-  "text": "Il y a vingt et un étudiants.",
-  "say": "Il y a vingt et un étudiants."
- },
- {
-  "lang": "fr",
-  "id": "73dh3le8w9",
-  "text": "Combien ça coûte ?",
-  "say": "Combien ça coûte ?"
- },
- {
-  "lang": "fr",
-  "id": "1ky71o8yvdz",
-  "text": "Ça fait septante-cinq euros.",
-  "say": "Ça fait septante-cinq euros."
- },
- {
-  "lang": "fr",
-  "id": "ao8xkn6ofo",
-  "text": "J'habite au numéro quarante-deux.",
-  "say": "J'habite au numéro quarante-deux."
- },
- {
-  "lang": "fr",
-  "id": "wxmp37h3d5",
-  "text": "70 = septante",
-  "say": "70 = septante"
- },
- {
-  "lang": "fr",
-  "id": "xu5p2o6v89",
-  "text": "21 = vingt et un",
-  "say": "21 = vingt et un"
- },
- {
-  "lang": "fr",
-  "id": "1kjoie7vt5t",
-  "text": "90 = nonante",
-  "say": "90 = nonante"
- },
- {
-  "lang": "fr",
-  "id": "21g7ux409ht",
-  "text": "Au marché, Rosa achète des fruits. Les pommes coûtent deux euros cinquante le kilo. Elle prend aussi des fraises à quatre euros. Le total fait six euros cinquante. Elle paie avec un billet de dix euros et elle reçoit trois euros cinquante.",
-  "say": "Au marché, Rosa achète des fruits. Les pommes coûtent deux euros cinquante le kilo. Elle prend aussi des fraises à quatre euros. Le total fait six euros cinquante. Elle paie avec un billet de dix euros et elle reçoit trois euros cinquante."
- },
- {
-  "lang": "fr",
-  "id": "2bkuyadrw0r",
-  "text": "dix-sept euros.",
-  "say": "dix-sept euros."
- },
- {
-  "lang": "fr",
-  "id": "2arkuazlevs",
-  "text": "vingt-deux euros.",
-  "say": "vingt-deux euros."
- },
- {
-  "lang": "fr",
-  "id": "10kh4kjh05",
-  "text": "septante-cinq euros.",
-  "say": "septante-cinq euros."
- },
- {
-  "lang": "fr",
-  "id": "2flrq9r7hn1",
-  "text": "vingt et un.",
-  "say": "vingt et un."
- },
- {
-  "lang": "fr",
-  "id": "ojlnfwu7qq",
-  "text": "trente et un.",
-  "say": "trente et un."
- },
- {
-  "lang": "fr",
-  "id": "kxcjwn421h",
-  "text": "septante et un.",
-  "say": "septante et un."
- },
- {
-  "lang": "fr",
-  "id": "1bxs32lt0qf",
-  "text": "cent cinquante euros.",
-  "say": "cent cinquante euros."
- },
- {
-  "lang": "fr",
-  "id": "1zpflpmkd56",
-  "text": "mille deux cents euros.",
-  "say": "mille deux cents euros."
- },
- {
-  "lang": "fr",
-  "id": "1smezq7nxg5",
-  "text": "Ça coûte septante euros.",
-  "say": "Ça coûte septante euros."
- },
- {
-  "lang": "fr",
-  "id": "18jtfv14pv0",
-  "text": "Ça coûte quatre-vingts euros.",
-  "say": "Ça coûte quatre-vingts euros."
- },
- {
-  "lang": "fr",
-  "id": "lolho4da3y",
-  "text": "Ça coûte nonante euros.",
-  "say": "Ça coûte nonante euros."
- },
- {
-  "lang": "fr",
-  "id": "mi5s48spha",
-  "text": "J'ai vingt et un ans.",
-  "say": "J'ai vingt et un ans."
- },
- {
-  "lang": "fr",
-  "id": "yavosqb5f6",
-  "text": "Il a quatre-vingt-un ans.",
-  "say": "Il a quatre-vingt-un ans."
- },
- {
-  "lang": "fr",
-  "id": "ys5fkfmoc9",
-  "text": "J'ai six ans.",
-  "say": "J'ai six ans."
- },
- {
-  "lang": "fr",
-  "id": "a6dfxz32n5",
-  "text": "Il a neuf ans.",
-  "say": "Il a neuf ans."
- },
- {
-  "lang": "fr",
-  "id": "4y8fziv1e9",
-  "text": "Ça fait dix euros.",
-  "say": "Ça fait dix euros."
- },
- {
-  "lang": "fr",
-  "id": "ofil3wxkpi",
-  "text": "vingt-deux",
-  "say": "vingt-deux"
- },
- {
-  "lang": "fr",
-  "id": "da56jsd70f",
-  "text": "vingt et un",
-  "say": "vingt et un"
- },
- {
-  "lang": "fr",
-  "id": "1ghz0scl0nt",
-  "text": "Ça coûte cent euros.",
-  "say": "Ça coûte cent euros."
- },
- {
-  "lang": "fr",
-  "id": "27syuevf2e5",
-  "text": "zéro, un, deux, trois, quatre, cinq",
-  "say": "zéro, un, deux, trois, quatre, cinq"
- },
- {
-  "lang": "fr",
-  "id": "pcrbu7mhxs",
-  "text": "six, sept, huit, neuf, dix",
-  "say": "six, sept, huit, neuf, dix"
- },
- {
-  "lang": "fr",
-  "id": "1qnzjf3v8uw",
-  "text": "onze, douze, treize, quatorze, quinze, seize",
-  "say": "onze, douze, treize, quatorze, quinze, seize"
- },
- {
-  "lang": "fr",
-  "id": "tt99utuwnk",
-  "text": "dix-sept, dix-huit, dix-neuf",
-  "say": "dix-sept, dix-huit, dix-neuf"
- },
- {
-  "lang": "fr",
-  "id": "1y9lckvnids",
-  "text": "vingt, trente, quarante, cinquante, soixante",
-  "say": "vingt, trente, quarante, cinquante, soixante"
- },
- {
-  "lang": "fr",
-  "id": "nv7djqgo1s",
-  "text": "septante, quatre-vingts, nonante",
-  "say": "septante, quatre-vingts, nonante"
- },
- {
-  "lang": "fr",
-  "id": "jpj1f58loj",
-  "text": "vingt et un, vingt-deux, vingt-trois",
-  "say": "vingt et un, vingt-deux, vingt-trois"
- },
- {
-  "lang": "fr",
-  "id": "1tj2y55rt26",
-  "text": "septante et un, septante-deux",
-  "say": "septante et un, septante-deux"
- },
- {
-  "lang": "fr",
-  "id": "11s1nlfo7ca",
-  "text": "Ça coûte mille euros.",
-  "say": "Ça coûte mille euros."
- },
- {
-  "lang": "fr",
   "id": "airhobdjoh",
   "text": "l'heure",
   "say": "l'heure"
@@ -5923,282 +5641,6 @@
  },
  {
   "lang": "fr",
-  "id": "23szdy6smxx",
-  "text": "bonjour",
-  "say": "bonjour"
- },
- {
-  "lang": "fr",
-  "id": "erd02d3sxo",
-  "text": "au revoir",
-  "say": "au revoir"
- },
- {
-  "lang": "fr",
-  "id": "22qt4gsrlcj",
-  "text": "enchanté",
-  "say": "enchanté"
- },
- {
-  "lang": "fr",
-  "id": "11aa2wrliwh",
-  "text": "à tantôt",
-  "say": "à tantôt"
- },
- {
-  "lang": "fr",
-  "id": "iah58c13z3",
-  "text": "à bientôt",
-  "say": "à bientôt"
- },
- {
-  "lang": "fr",
-  "id": "1mj57yjuuiz",
-  "text": "s'il vous plaît",
-  "say": "s'il vous plaît"
- },
- {
-  "lang": "fr",
-  "id": "2ety56ufu5q",
-  "text": "merci",
-  "say": "merci"
- },
- {
-  "lang": "fr",
-  "id": "hr5d4letok",
-  "text": "Bonjour, je m'appelle Sofia.",
-  "say": "Bonjour, je m'appelle Sofia."
- },
- {
-  "lang": "fr",
-  "id": "1mmbilbxerf",
-  "text": "Je viens de Porto.",
-  "say": "Je viens de Porto."
- },
- {
-  "lang": "fr",
-  "id": "1via3jdb3oa",
-  "text": "Merci beaucoup, madame.",
-  "say": "Merci beaucoup, madame."
- },
- {
-  "lang": "fr",
-  "id": "27xehi2pycq",
-  "text": "Au revoir, bonne soirée !",
-  "say": "Au revoir, bonne soirée !"
- },
- {
-  "lang": "fr",
-  "id": "1xr0r2y0x7d",
-  "text": "Enchanté, je suis Pedro.",
-  "say": "Enchanté, je suis Pedro."
- },
- {
-  "lang": "fr",
-  "id": "a5ov895ueo",
-  "text": "Au revoir et à tantôt !",
-  "say": "Au revoir et à tantôt !"
- },
- {
-  "lang": "fr",
-  "id": "wpk0ggmr16",
-  "text": "Enchantée, je m'appelle Léa.",
-  "say": "Enchantée, je m'appelle Léa."
- },
- {
-  "lang": "fr",
-  "id": "2dkz9tuhj4z",
-  "text": "Il est vingt heures. Bonsoir, madame !",
-  "say": "Il est vingt heures. Bonsoir, madame !"
- },
- {
-  "lang": "fr",
-  "id": "1exgqnlg5ey",
-  "text": "Ce matin, Ana commence un nouveau travail à Namur. Elle dit : Bonjour, je m'appelle Ana. Je suis portugaise et j'habite à Namur. Un collègue répond : Enchanté, moi, c'est Thomas. Je viens de Liège. À midi, Thomas demande : Ça va, Ana ? Ça va bien, merci ! Le soir, Ana dit : Au revoir, Thomas, à demain !",
-  "say": "Ce matin, Ana commence un nouveau travail à Namur. Elle dit : Bonjour, je m'appelle Ana. Je suis portugaise et j'habite à Namur. Un collègue répond : Enchanté, moi, c'est Thomas. Je viens de Liège. À midi, Thomas demande : Ça va, Ana ? Ça va bien, merci ! Le soir, Ana dit : Au revoir, Thomas, à demain !"
- },
- {
-  "lang": "fr",
-  "id": "bjsymfdda6",
-  "text": "Bonjour, madame !",
-  "say": "Bonjour, madame !"
- },
- {
-  "lang": "fr",
-  "id": "1r00bwkp7nm",
-  "text": "Bonsoir, monsieur !",
-  "say": "Bonsoir, monsieur !"
- },
- {
-  "lang": "fr",
-  "id": "2fq2ja4yeam",
-  "text": "Au revoir, bonne journée !",
-  "say": "Au revoir, bonne journée !"
- },
- {
-  "lang": "fr",
-  "id": "jlpenl8z8h",
-  "text": "À tantôt !",
-  "say": "À tantôt !"
- },
- {
-  "lang": "fr",
-  "id": "rwn6w1bgft",
-  "text": "À bientôt !",
-  "say": "À bientôt !"
- },
- {
-  "lang": "fr",
-  "id": "1b6m7dx61la",
-  "text": "À demain !",
-  "say": "À demain !"
- },
- {
-  "lang": "fr",
-  "id": "qgl8scsxmv",
-  "text": "Je m'appelle Pedro.",
-  "say": "Je m'appelle Pedro."
- },
- {
-  "lang": "fr",
-  "id": "omp3s8eznp",
-  "text": "Enchanté !",
-  "say": "Enchanté !"
- },
- {
-  "lang": "fr",
-  "id": "1xybmm549iy",
-  "text": "Merci beaucoup !",
-  "say": "Merci beaucoup !"
- },
- {
-  "lang": "fr",
-  "id": "pe3gmqiskc",
-  "text": "De rien.",
-  "say": "De rien."
- },
- {
-  "lang": "fr",
-  "id": "1yf86do9d8v",
-  "text": "Je m'appelle Sofia.",
-  "say": "Je m'appelle Sofia."
- },
- {
-  "lang": "fr",
-  "id": "bhqn6hz2yl",
-  "text": "Je viens de Lisbonne.",
-  "say": "Je viens de Lisbonne."
- },
- {
-  "lang": "fr",
-  "id": "1k1slco9hqv",
-  "text": "Comment allez-vous ? Très bien, merci.",
-  "say": "Comment allez-vous ? Très bien, merci."
- },
- {
-  "lang": "fr",
-  "id": "17ak79m94gh",
-  "text": "Ça va ? Ça va, et toi ?",
-  "say": "Ça va ? Ça va, et toi ?"
- },
- {
-  "lang": "fr",
-  "id": "1waemc2eeas",
-  "text": "Bonne journée !",
-  "say": "Bonne journée !"
- },
- {
-  "lang": "fr",
-  "id": "1dmjxkj6dpb",
-  "text": "Bonne soirée !",
-  "say": "Bonne soirée !"
- },
- {
-  "lang": "fr",
-  "id": "13hadcpw7v1",
-  "text": "Bon week-end !",
-  "say": "Bon week-end !"
- },
- {
-  "lang": "fr",
-  "id": "8u3m1c0re0",
-  "text": "Enchanté, je m'appelle Marc.",
-  "say": "Enchanté, je m'appelle Marc."
- },
- {
-  "lang": "fr",
-  "id": "t6okexxup",
-  "text": "Bonsoir, madame !",
-  "say": "Bonsoir, madame !"
- },
- {
-  "lang": "fr",
-  "id": "qqypj7i0kl",
-  "text": "Bonne nuit, les enfants !",
-  "say": "Bonne nuit, les enfants !"
- },
- {
-  "lang": "fr",
-  "id": "2fpxupqauzr",
-  "text": "Salut, Marie ! Ça va ?",
-  "say": "Salut, Marie ! Ça va ?"
- },
- {
-  "lang": "fr",
-  "id": "1r0nuy22nic",
-  "text": "Bonjour, monsieur.",
-  "say": "Bonjour, monsieur."
- },
- {
-  "lang": "fr",
-  "id": "enyy264fg8",
-  "text": "Un café, s'il vous plaît.",
-  "say": "Un café, s'il vous plaît."
- },
- {
-  "lang": "fr",
-  "id": "1zhyqanebfy",
-  "text": "Votre café, s'il vous plaît.",
-  "say": "Votre café, s'il vous plaît."
- },
- {
-  "lang": "fr",
-  "id": "dxz26tu3y7",
-  "text": "Bonne nuit !",
-  "say": "Bonne nuit !"
- },
- {
-  "lang": "fr",
-  "id": "lk6mgljgtc",
-  "text": "Bonsoir, madame.",
-  "say": "Bonsoir, madame."
- },
- {
-  "lang": "fr",
-  "id": "cjiwtwv8zp",
-  "text": "Au revoir et à demain !",
-  "say": "Au revoir et à demain !"
- },
- {
-  "lang": "fr",
-  "id": "ys5dd50o0g",
-  "text": "Il est français, elle est française.",
-  "say": "Il est français, elle est française."
- },
- {
-  "lang": "fr",
-  "id": "txmo14dw7o",
-  "text": "J'habite à Liège.",
-  "say": "J'habite à Liège."
- },
- {
-  "lang": "fr",
-  "id": "1g7687c40kw",
-  "text": "Merci, madame. Avec plaisir !",
-  "say": "Merci, madame. Avec plaisir !"
- },
- {
-  "lang": "fr",
   "id": "eswprgoaa1",
   "text": "tu / vous",
   "say": "tu, vous"
@@ -6502,240 +5944,6 @@
   "id": "1xtkx680g8u",
   "text": "Au bureau, on se tutoie.",
   "say": "Au bureau, on se tutoie."
- },
- {
-  "lang": "fr",
-  "id": "21ghzdjevi3",
-  "text": "le prénom",
-  "say": "le prénom"
- },
- {
-  "lang": "fr",
-  "id": "a2gbnqf2k3",
-  "text": "épeler",
-  "say": "épeler"
- },
- {
-  "lang": "fr",
-  "id": "12hox7oup2x",
-  "text": "la majuscule",
-  "say": "la majuscule"
- },
- {
-  "lang": "fr",
-  "id": "zldyrdnz9u",
-  "text": "la minuscule",
-  "say": "la minuscule"
- },
- {
-  "lang": "fr",
-  "id": "wt91fszjld",
-  "text": "l'arobase",
-  "say": "l'arobase"
- },
- {
-  "lang": "fr",
-  "id": "1l4nwzdzqhb",
-  "text": "le nom de famille",
-  "say": "le nom de famille"
- },
- {
-  "lang": "fr",
-  "id": "ydejx6kcdg",
-  "text": "Comment ça s'écrit ?",
-  "say": "Comment ça s'écrit ?"
- },
- {
-  "lang": "fr",
-  "id": "1wr43lzhs8v",
-  "text": "Vous pouvez épeler, s'il vous plaît ?",
-  "say": "Vous pouvez épeler, s'il vous plaît ?"
- },
- {
-  "lang": "fr",
-  "id": "1o3wvecrwe5",
-  "text": "Ça s'écrit avec deux l.",
-  "say": "Ça s'écrit avec deux l."
- },
- {
-  "lang": "fr",
-  "id": "2dfy5su5gkr",
-  "text": "C'est un e accent aigu.",
-  "say": "C'est un e accent aigu."
- },
- {
-  "lang": "fr",
-  "id": "1m0zuvje4p0",
-  "text": "Mon nom de famille, c'est Silva.",
-  "say": "Mon nom de famille, c'est Silva."
- },
- {
-  "lang": "fr",
-  "id": "233bkgz0t9r",
-  "text": "Le nom en majuscules, s'il vous plaît.",
-  "say": "Le nom en majuscules, s'il vous plaît."
- },
- {
-  "lang": "fr",
-  "id": "130ro592kt4",
-  "text": "Vous pouvez répéter la lettre ?",
-  "say": "Vous pouvez répéter la lettre ?"
- },
- {
-  "lang": "fr",
-  "id": "bplgogk15d",
-  "text": "Ça s'écrit avec un c cédille.",
-  "say": "Ça s'écrit avec un c cédille."
- },
- {
-  "lang": "fr",
-  "id": "1eiyp5iss5r",
-  "text": "Mon adresse, c'est ana arobase gmail point com.",
-  "say": "Mon adresse, c'est ana arobase gmail point com."
- },
- {
-  "lang": "fr",
-  "id": "16pzgscesdt",
-  "text": "Waterloo s'écrit avec un double vé.",
-  "say": "Waterloo s'écrit avec un double vé."
- },
- {
-  "lang": "fr",
-  "id": "1qdpe713d8j",
-  "text": "Pedro est à la commune de Namur. L'employée demande : Votre nom de famille, s'il vous plaît ? Pereira. Vous pouvez épeler ? P, E, R, E, I, R, A. L'employée écrit le nom en majuscules. Puis elle demande son adresse mail. Pedro dit : pedro point pereira arobase gmail point com.",
-  "say": "Pedro est à la commune de Namur. L'employée demande : Votre nom de famille, s'il vous plaît ? Pereira. Vous pouvez épeler ? P, E, R, E, I, R, A. L'employée écrit le nom en majuscules. Puis elle demande son adresse mail. Pedro dit : pedro point pereira arobase gmail point com."
- },
- {
-  "lang": "fr",
-  "id": "uabj4dzx1r",
-  "text": "C'est ana point silva arobase gmail point com.",
-  "say": "C'est ana point silva arobase gmail point com."
- },
- {
-  "lang": "fr",
-  "id": "1532j53hkdf",
-  "text": "Isabelle, avec deux l.",
-  "say": "Isabelle, avec deux l."
- },
- {
-  "lang": "fr",
-  "id": "1gdi64ylwif",
-  "text": "Avec un e accent aigu.",
-  "say": "Avec un e accent aigu."
- },
- {
-  "lang": "fr",
-  "id": "1wsnrhdrdq0",
-  "text": "e accent aigu.",
-  "say": "e accent aigu."
- },
- {
-  "lang": "fr",
-  "id": "q5m34sks07",
-  "text": "c cédille.",
-  "say": "c cédille."
- },
- {
-  "lang": "fr",
-  "id": "27zkwk94n2e",
-  "text": "deux l.",
-  "say": "deux l."
- },
- {
-  "lang": "fr",
-  "id": "28jzhczqdn5",
-  "text": "S majuscule.",
-  "say": "S majuscule."
- },
- {
-  "lang": "fr",
-  "id": "20ao3spmp29",
-  "text": "Ana A, N, A.",
-  "say": "Ana A, N, A."
- },
- {
-  "lang": "fr",
-  "id": "1e1yu2ynncx",
-  "text": "Léa L, E accent aigu, A.",
-  "say": "Léa L, E accent aigu, A."
- },
- {
-  "lang": "fr",
-  "id": "ci56untd4y",
-  "text": "Gand G comme Georges.",
-  "say": "Gand G comme Georges."
- },
- {
-  "lang": "fr",
-  "id": "28eg7m9meoj",
-  "text": "marc point dupont arobase proximus point be.",
-  "say": "marc point dupont arobase proximus point be."
- },
- {
-  "lang": "fr",
-  "id": "x9657ldvpe",
-  "text": "léa tiret bas martin arobase gmail point com.",
-  "say": "léa tiret bas martin arobase gmail point com."
- },
- {
-  "lang": "fr",
-  "id": "2a4bw09uz4n",
-  "text": "Ça s'écrit avec un i, pas avec un e.",
-  "say": "Ça s'écrit avec un i, pas avec un e."
- },
- {
-  "lang": "fr",
-  "id": "2axrfoc0j67",
-  "text": "G comme Gand, J comme Jean.",
-  "say": "G comme Gand, J comme Jean."
- },
- {
-  "lang": "fr",
-  "id": "dbc4c5su2",
-  "text": "Waterloo, avec un double vé.",
-  "say": "Waterloo, avec un double vé."
- },
- {
-  "lang": "fr",
-  "id": "23c7yfeuwse",
-  "text": "Yves, avec un i grec.",
-  "say": "Yves, avec un i grec."
- },
- {
-  "lang": "fr",
-  "id": "1c8s3a2ijdb",
-  "text": "Ça s'écrit avec un é.",
-  "say": "Ça s'écrit avec un é."
- },
- {
-  "lang": "fr",
-  "id": "19rv3leuk5n",
-  "text": "Français s'écrit avec un c cédille.",
-  "say": "Français s'écrit avec un c cédille."
- },
- {
-  "lang": "fr",
-  "id": "elf23br239",
-  "text": "Ça s'écrit avec deux s.",
-  "say": "Ça s'écrit avec deux s."
- },
- {
-  "lang": "fr",
-  "id": "2cpzar2558r",
-  "text": "Votre nom, ça s'écrit comment ?",
-  "say": "Votre nom, ça s'écrit comment ?"
- },
- {
-  "lang": "fr",
-  "id": "17z4xeh3c7r",
-  "text": "Noël s'écrit avec un e tréma.",
-  "say": "Noël s'écrit avec un e tréma."
- },
- {
-  "lang": "fr",
-  "id": "2fnfisqdcoj",
-  "text": "C'est jean tiret bas dupont arobase gmail point com.",
-  "say": "C'est jean tiret bas dupont arobase gmail point com."
  },
  {
   "lang": "fr",
@@ -9811,6 +9019,1650 @@
  },
  {
   "lang": "fr",
+  "id": "23szdy6smxx",
+  "text": "bonjour",
+  "say": "bonjour"
+ },
+ {
+  "lang": "fr",
+  "id": "erd02d3sxo",
+  "text": "au revoir",
+  "say": "au revoir"
+ },
+ {
+  "lang": "fr",
+  "id": "2a78ovbf8nj",
+  "text": "bonne journée",
+  "say": "bonne journée"
+ },
+ {
+  "lang": "fr",
+  "id": "20z1j9gtxig",
+  "text": "bonsoir",
+  "say": "bonsoir"
+ },
+ {
+  "lang": "fr",
+  "id": "25jngb93zvy",
+  "text": "bonne soirée",
+  "say": "bonne soirée"
+ },
+ {
+  "lang": "fr",
+  "id": "1uxq8dc1zf4",
+  "text": "bonne nuit",
+  "say": "bonne nuit"
+ },
+ {
+  "lang": "fr",
+  "id": "vbv4ogqewa",
+  "text": "salut",
+  "say": "salut"
+ },
+ {
+  "lang": "fr",
+  "id": "1jmfdh1dwnw",
+  "text": "à demain",
+  "say": "à demain"
+ },
+ {
+  "lang": "fr",
+  "id": "11aa2wrliwh",
+  "text": "à tantôt",
+  "say": "à tantôt"
+ },
+ {
+  "lang": "fr",
+  "id": "ge7uc2vj6g",
+  "text": "madame",
+  "say": "madame"
+ },
+ {
+  "lang": "fr",
+  "id": "19ooekguu5z",
+  "text": "monsieur",
+  "say": "monsieur"
+ },
+ {
+  "lang": "fr",
+  "id": "1wn00dslpht",
+  "text": "Bonjour, monsieur !",
+  "say": "Bonjour, monsieur !"
+ },
+ {
+  "lang": "fr",
+  "id": "100idzqznhj",
+  "text": "Au revoir, madame, bonne journée !",
+  "say": "Au revoir, madame, bonne journée !"
+ },
+ {
+  "lang": "fr",
+  "id": "1626mon41ph",
+  "text": "Bonsoir, Marie !",
+  "say": "Bonsoir, Marie !"
+ },
+ {
+  "lang": "fr",
+  "id": "ivfjd85nc2",
+  "text": "Salut, Paul ! À demain !",
+  "say": "Salut, Paul ! À demain !"
+ },
+ {
+  "lang": "fr",
+  "id": "1noy7y8ph74",
+  "text": "Bonne nuit, Léa !",
+  "say": "Bonne nuit, Léa !"
+ },
+ {
+  "lang": "fr",
+  "id": "ac495nslns",
+  "text": "Au revoir et bonne soirée !",
+  "say": "Au revoir et bonne soirée !"
+ },
+ {
+  "lang": "fr",
+  "id": "bjsymfdda6",
+  "text": "Bonjour, madame !",
+  "say": "Bonjour, madame !"
+ },
+ {
+  "lang": "fr",
+  "id": "27xehi2pycq",
+  "text": "Au revoir, bonne soirée !",
+  "say": "Au revoir, bonne soirée !"
+ },
+ {
+  "lang": "fr",
+  "id": "1r00bwkp7nm",
+  "text": "Bonsoir, monsieur !",
+  "say": "Bonsoir, monsieur !"
+ },
+ {
+  "lang": "fr",
+  "id": "u3ffuomgs4",
+  "text": "Paul : Bonjour, madame ! Madame Dubois : Bonjour, Paul ! Paul : Au revoir, madame, bonne journée ! Madame Dubois : Au revoir, Paul, à demain !",
+  "say": "Paul : Bonjour, madame ! Madame Dubois : Bonjour, Paul ! Paul : Au revoir, madame, bonne journée ! Madame Dubois : Au revoir, Paul, à demain !"
+ },
+ {
+  "lang": "fr",
+  "id": "2fq2ja4yeam",
+  "text": "Au revoir, bonne journée !",
+  "say": "Au revoir, bonne journée !"
+ },
+ {
+  "lang": "fr",
+  "id": "1ssl31rlb4f",
+  "text": "Salut, Marc !",
+  "say": "Salut, Marc !"
+ },
+ {
+  "lang": "fr",
+  "id": "1cpb8lrg6ir",
+  "text": "le jour Bonjour ! Bonne journée !",
+  "say": "le jour Bonjour ! Bonne journée !"
+ },
+ {
+  "lang": "fr",
+  "id": "15z1nc7yj4y",
+  "text": "le soir Bonsoir ! Bonne soirée !",
+  "say": "le soir Bonsoir ! Bonne soirée !"
+ },
+ {
+  "lang": "fr",
+  "id": "1ygu4dh03m3",
+  "text": "la nuit — Bonne nuit !",
+  "say": "la nuit — Bonne nuit !"
+ },
+ {
+  "lang": "fr",
+  "id": "20x441jhfjl",
+  "text": "entre amis Salut ! Salut !",
+  "say": "entre amis Salut ! Salut !"
+ },
+ {
+  "lang": "fr",
+  "id": "i9x6hzskh6",
+  "text": "Salut, à tantôt !",
+  "say": "Salut, à tantôt !"
+ },
+ {
+  "lang": "fr",
+  "id": "3otphrz8v6",
+  "text": "Bonsoir, Léa !",
+  "say": "Bonsoir, Léa !"
+ },
+ {
+  "lang": "fr",
+  "id": "t6okexxup",
+  "text": "Bonsoir, madame !",
+  "say": "Bonsoir, madame !"
+ },
+ {
+  "lang": "fr",
+  "id": "1r0nuy22nic",
+  "text": "Bonjour, monsieur.",
+  "say": "Bonjour, monsieur."
+ },
+ {
+  "lang": "fr",
+  "id": "20crvhyu5rt",
+  "text": "Bonjour, Marc !",
+  "say": "Bonjour, Marc !"
+ },
+ {
+  "lang": "fr",
+  "id": "1e92chegma7",
+  "text": "Bonne soirée, Paul !",
+  "say": "Bonne soirée, Paul !"
+ },
+ {
+  "lang": "fr",
+  "id": "tk5tj7n4km",
+  "text": "Bonjour, Léa !",
+  "say": "Bonjour, Léa !"
+ },
+ {
+  "lang": "fr",
+  "id": "2egi47xsxgl",
+  "text": "Salut, à demain !",
+  "say": "Salut, à demain !"
+ },
+ {
+  "lang": "fr",
+  "id": "2689fav5x5w",
+  "text": "je m'appelle",
+  "say": "je m'appelle"
+ },
+ {
+  "lang": "fr",
+  "id": "1lac38l56qf",
+  "text": "je suis",
+  "say": "je suis"
+ },
+ {
+  "lang": "fr",
+  "id": "22qt4gsrlcj",
+  "text": "enchanté",
+  "say": "enchanté"
+ },
+ {
+  "lang": "fr",
+  "id": "20w97tk32jv",
+  "text": "comment",
+  "say": "comment"
+ },
+ {
+  "lang": "fr",
+  "id": "17ocfldrrhr",
+  "text": "moi",
+  "say": "moi"
+ },
+ {
+  "lang": "fr",
+  "id": "186xsev8nvy",
+  "text": "et vous ?",
+  "say": "et vous ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1jmn6cqj0u5",
+  "text": "et toi ?",
+  "say": "et toi ?"
+ },
+ {
+  "lang": "fr",
+  "id": "5vw59woe90",
+  "text": "Bonsoir, je m'appelle Marie.",
+  "say": "Bonsoir, je m'appelle Marie."
+ },
+ {
+  "lang": "fr",
+  "id": "29mf6zi9aco",
+  "text": "Enchanté, moi, c'est Paul.",
+  "say": "Enchanté, moi, c'est Paul."
+ },
+ {
+  "lang": "fr",
+  "id": "1m8n7z1clpy",
+  "text": "Comment vous appelez-vous, madame ?",
+  "say": "Comment vous appelez-vous, madame ?"
+ },
+ {
+  "lang": "fr",
+  "id": "5ikjo7w7ds",
+  "text": "Salut ! Tu t'appelles comment ?",
+  "say": "Salut ! Tu t'appelles comment ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1xr0r2y0x7d",
+  "text": "Enchanté, je suis Pedro.",
+  "say": "Enchanté, je suis Pedro."
+ },
+ {
+  "lang": "fr",
+  "id": "uljhkgbczl",
+  "text": "Je m'appelle Ana, et toi ?",
+  "say": "Je m'appelle Ana, et toi ?"
+ },
+ {
+  "lang": "fr",
+  "id": "qgl8scsxmv",
+  "text": "Je m'appelle Pedro.",
+  "say": "Je m'appelle Pedro."
+ },
+ {
+  "lang": "fr",
+  "id": "1ft40wtc1ty",
+  "text": "Enchantée, je suis Marie.",
+  "say": "Enchantée, je suis Marie."
+ },
+ {
+  "lang": "fr",
+  "id": "11akqpdma5b",
+  "text": "Je m'appelle Ana, et vous ?",
+  "say": "Je m'appelle Ana, et vous ?"
+ },
+ {
+  "lang": "fr",
+  "id": "20ibxwkb54i",
+  "text": "Léa : Bonjour ! Comment vous appelez-vous ? Pedro : Je m'appelle Pedro. Et vous ? Léa : Moi, c'est Léa. Enchantée ! Pedro : Enchanté, Léa !",
+  "say": "Léa : Bonjour ! Comment vous appelez-vous ? Pedro : Je m'appelle Pedro. Et vous ? Léa : Moi, c'est Léa. Enchantée ! Pedro : Enchanté, Léa !"
+ },
+ {
+  "lang": "fr",
+  "id": "1xiis4hkvqv",
+  "text": "Bonjour, je m'appelle Ana.",
+  "say": "Bonjour, je m'appelle Ana."
+ },
+ {
+  "lang": "fr",
+  "id": "67po18ksa9",
+  "text": "Moi, c'est Léa.",
+  "say": "Moi, c'est Léa."
+ },
+ {
+  "lang": "fr",
+  "id": "21gwwogapz5",
+  "text": "Je suis Marc.",
+  "say": "Je suis Marc."
+ },
+ {
+  "lang": "fr",
+  "id": "1t62cply8ub",
+  "text": "Enchanté, Léa !",
+  "say": "Enchanté, Léa !"
+ },
+ {
+  "lang": "fr",
+  "id": "1yf86do9d8v",
+  "text": "Je m'appelle Sofia.",
+  "say": "Je m'appelle Sofia."
+ },
+ {
+  "lang": "fr",
+  "id": "1nm4g5cau2d",
+  "text": "Je suis Paul.",
+  "say": "Je suis Paul."
+ },
+ {
+  "lang": "fr",
+  "id": "wseo6xo4gw",
+  "text": "Moi, c'est Marie.",
+  "say": "Moi, c'est Marie."
+ },
+ {
+  "lang": "fr",
+  "id": "17rft5kpvca",
+  "text": "Comment vous appelez-vous ? Je m'appelle Ana.",
+  "say": "Comment vous appelez-vous ? Je m'appelle Ana."
+ },
+ {
+  "lang": "fr",
+  "id": "2cx5ar3pp46",
+  "text": "Tu t'appelles comment ? Moi, c'est Tom.",
+  "say": "Tu t'appelles comment ? Moi, c'est Tom."
+ },
+ {
+  "lang": "fr",
+  "id": "wpk0ggmr16",
+  "text": "Enchantée, je m'appelle Léa.",
+  "say": "Enchantée, je m'appelle Léa."
+ },
+ {
+  "lang": "fr",
+  "id": "8u3m1c0re0",
+  "text": "Enchanté, je m'appelle Marc.",
+  "say": "Enchanté, je m'appelle Marc."
+ },
+ {
+  "lang": "fr",
+  "id": "11015vo6z9j",
+  "text": "Je m'appelle Nuno.",
+  "say": "Je m'appelle Nuno."
+ },
+ {
+  "lang": "fr",
+  "id": "sgmg6jcdmm",
+  "text": "Je suis Pedro.",
+  "say": "Je suis Pedro."
+ },
+ {
+  "lang": "fr",
+  "id": "1xi6rgb48oc",
+  "text": "Je m'appelle Tom.",
+  "say": "Je m'appelle Tom."
+ },
+ {
+  "lang": "fr",
+  "id": "yovgoivlx1",
+  "text": "Enchantée, monsieur.",
+  "say": "Enchantée, monsieur."
+ },
+ {
+  "lang": "fr",
+  "id": "1mj57yjuuiz",
+  "text": "s'il vous plaît",
+  "say": "s'il vous plaît"
+ },
+ {
+  "lang": "fr",
+  "id": "1036p1n6z1c",
+  "text": "s'il te plaît",
+  "say": "s'il te plaît"
+ },
+ {
+  "lang": "fr",
+  "id": "2ety56ufu5q",
+  "text": "merci",
+  "say": "merci"
+ },
+ {
+  "lang": "fr",
+  "id": "2cycdxjelp2",
+  "text": "merci beaucoup",
+  "say": "merci beaucoup"
+ },
+ {
+  "lang": "fr",
+  "id": "1z3unisa2f1",
+  "text": "de rien",
+  "say": "de rien"
+ },
+ {
+  "lang": "fr",
+  "id": "t5ndomfr08",
+  "text": "voilà",
+  "say": "voilà"
+ },
+ {
+  "lang": "fr",
+  "id": "1njntqvfbb4",
+  "text": "pardon",
+  "say": "pardon"
+ },
+ {
+  "lang": "fr",
+  "id": "18tmhl8a8fs",
+  "text": "un thé",
+  "say": "un thé"
+ },
+ {
+  "lang": "fr",
+  "id": "fgw4vljf91",
+  "text": "Bonjour, un thé, s'il vous plaît.",
+  "say": "Bonjour, un thé, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "um9rjx0xmt",
+  "text": "Voilà, monsieur.",
+  "say": "Voilà, monsieur."
+ },
+ {
+  "lang": "fr",
+  "id": "1xybmm549iy",
+  "text": "Merci beaucoup !",
+  "say": "Merci beaucoup !"
+ },
+ {
+  "lang": "fr",
+  "id": "1h2urx4hlom",
+  "text": "Avec plaisir, madame.",
+  "say": "Avec plaisir, madame."
+ },
+ {
+  "lang": "fr",
+  "id": "e6u359n6vu",
+  "text": "Pardon, monsieur.",
+  "say": "Pardon, monsieur."
+ },
+ {
+  "lang": "fr",
+  "id": "enyy264fg8",
+  "text": "Un café, s'il vous plaît.",
+  "say": "Un café, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "24h9bb7qarc",
+  "text": "Merci beaucoup, madame !",
+  "say": "Merci beaucoup, madame !"
+ },
+ {
+  "lang": "fr",
+  "id": "1otu61ed6c7",
+  "text": "Merci ! — De rien.",
+  "say": "Merci ! — De rien."
+ },
+ {
+  "lang": "fr",
+  "id": "ex873ppqtm",
+  "text": "Pedro : Bonjour ! Un café, s'il vous plaît. La serveuse : Voilà, monsieur. Pedro : Merci beaucoup ! La serveuse : Avec plaisir !",
+  "say": "Pedro : Bonjour ! Un café, s'il vous plaît. La serveuse : Voilà, monsieur. Pedro : Merci beaucoup ! La serveuse : Avec plaisir !"
+ },
+ {
+  "lang": "fr",
+  "id": "uyykx2xx60",
+  "text": "Un thé, s'il te plaît.",
+  "say": "Un thé, s'il te plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "b89wjs9k3g",
+  "text": "Merci, monsieur !",
+  "say": "Merci, monsieur !"
+ },
+ {
+  "lang": "fr",
+  "id": "6i24zkt2fo",
+  "text": "Merci beaucoup, Léa !",
+  "say": "Merci beaucoup, Léa !"
+ },
+ {
+  "lang": "fr",
+  "id": "4ab3xspu7l",
+  "text": "De rien, madame.",
+  "say": "De rien, madame."
+ },
+ {
+  "lang": "fr",
+  "id": "1ofllcnrcfy",
+  "text": "Avec plaisir !",
+  "say": "Avec plaisir !"
+ },
+ {
+  "lang": "fr",
+  "id": "ygy77u2kcn",
+  "text": "Merci ! De rien.",
+  "say": "Merci ! De rien."
+ },
+ {
+  "lang": "fr",
+  "id": "37ces1gmfi",
+  "text": "Merci beaucoup ! Avec plaisir !",
+  "say": "Merci beaucoup ! Avec plaisir !"
+ },
+ {
+  "lang": "fr",
+  "id": "10e5wcm11fs",
+  "text": "S'il vous plaît, monsieur.",
+  "say": "S'il vous plaît, monsieur."
+ },
+ {
+  "lang": "fr",
+  "id": "2fbrvkewuo",
+  "text": "Voilà, un café.",
+  "say": "Voilà, un café."
+ },
+ {
+  "lang": "fr",
+  "id": "vba3it7sip",
+  "text": "Un thé, s'il vous plaît, madame.",
+  "say": "Un thé, s'il vous plaît, madame."
+ },
+ {
+  "lang": "fr",
+  "id": "u6vtwkijoz",
+  "text": "Pardon, madame !",
+  "say": "Pardon, madame !"
+ },
+ {
+  "lang": "fr",
+  "id": "1z6ahdf47i9",
+  "text": "De rien, monsieur.",
+  "say": "De rien, monsieur."
+ },
+ {
+  "lang": "fr",
+  "id": "e89cns7t44",
+  "text": "Un café, s'il te plaît, Marc.",
+  "say": "Un café, s'il te plaît, Marc."
+ },
+ {
+  "lang": "fr",
+  "id": "1ykpb8iwzpm",
+  "text": "Bonjour, un café, s'il vous plaît.",
+  "say": "Bonjour, un café, s'il vous plaît."
+ },
+ {
+  "lang": "fr",
+  "id": "14wsfkbst5u",
+  "text": "Merci ! Avec plaisir !",
+  "say": "Merci ! Avec plaisir !"
+ },
+ {
+  "lang": "fr",
+  "id": "2angn200eu0",
+  "text": "Voilà, madame.",
+  "say": "Voilà, madame."
+ },
+ {
+  "lang": "fr",
+  "id": "16mh9zgi6bm",
+  "text": "je viens de",
+  "say": "je viens de"
+ },
+ {
+  "lang": "fr",
+  "id": "ehel9g1q3r",
+  "text": "d'où",
+  "say": "d'où"
+ },
+ {
+  "lang": "fr",
+  "id": "1qipsmm5hjq",
+  "text": "le Portugal",
+  "say": "le Portugal"
+ },
+ {
+  "lang": "fr",
+  "id": "1rowbbtew07",
+  "text": "la Belgique",
+  "say": "la Belgique"
+ },
+ {
+  "lang": "fr",
+  "id": "myte7ehgny",
+  "text": "la France",
+  "say": "la France"
+ },
+ {
+  "lang": "fr",
+  "id": "23ighsraruq",
+  "text": "belge",
+  "say": "belge"
+ },
+ {
+  "lang": "fr",
+  "id": "253xcs8e1ka",
+  "text": "français",
+  "say": "français"
+ },
+ {
+  "lang": "fr",
+  "id": "34hpry3px9",
+  "text": "Je viens de Coimbra.",
+  "say": "Je viens de Coimbra."
+ },
+ {
+  "lang": "fr",
+  "id": "13uc1j10v3u",
+  "text": "Je suis portugais, je viens du Portugal.",
+  "say": "Je suis portugais, je viens du Portugal."
+ },
+ {
+  "lang": "fr",
+  "id": "krrqy1060b",
+  "text": "Moi, je viens de France.",
+  "say": "Moi, je viens de France."
+ },
+ {
+  "lang": "fr",
+  "id": "26zzbr7im0y",
+  "text": "Tu viens d'où ?",
+  "say": "Tu viens d'où ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1ef8hq98vb2",
+  "text": "Je viens de Belgique.",
+  "say": "Je viens de Belgique."
+ },
+ {
+  "lang": "fr",
+  "id": "17f2l5444rm",
+  "text": "Ana est portugaise.",
+  "say": "Ana est portugaise."
+ },
+ {
+  "lang": "fr",
+  "id": "2dhqh487jpc",
+  "text": "Léa : Bonjour ! Vous venez d'où ? Pedro : Je viens du Portugal, de Porto. Et vous ? Léa : Moi, je suis belge. Je viens de Liège.",
+  "say": "Léa : Bonjour ! Vous venez d'où ? Pedro : Je viens du Portugal, de Porto. Et vous ? Léa : Moi, je suis belge. Je viens de Liège."
+ },
+ {
+  "lang": "fr",
+  "id": "bhqn6hz2yl",
+  "text": "Je viens de Lisbonne.",
+  "say": "Je viens de Lisbonne."
+ },
+ {
+  "lang": "fr",
+  "id": "1mmbilbxerf",
+  "text": "Je viens de Porto.",
+  "say": "Je viens de Porto."
+ },
+ {
+  "lang": "fr",
+  "id": "2ads2fb6sxp",
+  "text": "Vous venez d'où, madame ?",
+  "say": "Vous venez d'où, madame ?"
+ },
+ {
+  "lang": "fr",
+  "id": "7g0gajcrt8",
+  "text": "Tu viens d'où, Paul ?",
+  "say": "Tu viens d'où, Paul ?"
+ },
+ {
+  "lang": "fr",
+  "id": "pzq27n7jok",
+  "text": "Je suis portugaise.",
+  "say": "Je suis portugaise."
+ },
+ {
+  "lang": "fr",
+  "id": "1ijycd3lmb2",
+  "text": "Je viens d'Anvers.",
+  "say": "Je viens d'Anvers."
+ },
+ {
+  "lang": "fr",
+  "id": "1tbwuoq2e4c",
+  "text": "Marie est belge.",
+  "say": "Marie est belge."
+ },
+ {
+  "lang": "fr",
+  "id": "1jwgm88eiee",
+  "text": "Je viens de Braga.",
+  "say": "Je viens de Braga."
+ },
+ {
+  "lang": "fr",
+  "id": "g9hwq6n2l1",
+  "text": "Je viens de Faro.",
+  "say": "Je viens de Faro."
+ },
+ {
+  "lang": "fr",
+  "id": "16ybsdfvlid",
+  "text": "Je viens de Liège.",
+  "say": "Je viens de Liège."
+ },
+ {
+  "lang": "fr",
+  "id": "1tievgk3x9l",
+  "text": "Je viens de France.",
+  "say": "Je viens de France."
+ },
+ {
+  "lang": "fr",
+  "id": "2fda33d8nsr",
+  "text": "Je suis française.",
+  "say": "Je suis française."
+ },
+ {
+  "lang": "fr",
+  "id": "21n1r5rpljd",
+  "text": "j'habite",
+  "say": "j'habite"
+ },
+ {
+  "lang": "fr",
+  "id": "2edc9nrh3js",
+  "text": "vous habitez",
+  "say": "vous habitez"
+ },
+ {
+  "lang": "fr",
+  "id": "1rehy0llhnh",
+  "text": "tu habites",
+  "say": "tu habites"
+ },
+ {
+  "lang": "fr",
+  "id": "cbuu0rm8xh",
+  "text": "où",
+  "say": "où"
+ },
+ {
+  "lang": "fr",
+  "id": "1oigepp7f52",
+  "text": "à",
+  "say": "à"
+ },
+ {
+  "lang": "fr",
+  "id": "29geo1s6c8i",
+  "text": "J'habite à Charleroi.",
+  "say": "J'habite à Charleroi."
+ },
+ {
+  "lang": "fr",
+  "id": "zzyt3nh06a",
+  "text": "J'habite ici, à Bruxelles.",
+  "say": "J'habite ici, à Bruxelles."
+ },
+ {
+  "lang": "fr",
+  "id": "2r04a5ssfz",
+  "text": "Je viens du Portugal et j'habite en Belgique.",
+  "say": "Je viens du Portugal et j'habite en Belgique."
+ },
+ {
+  "lang": "fr",
+  "id": "15lmbs0lp7k",
+  "text": "J'habite en Belgique.",
+  "say": "J'habite en Belgique."
+ },
+ {
+  "lang": "fr",
+  "id": "xxzcxr7qx",
+  "text": "J'habite au Portugal.",
+  "say": "J'habite au Portugal."
+ },
+ {
+  "lang": "fr",
+  "id": "b884he86m8",
+  "text": "Marc : Bonsoir ! Tu habites où ? Ana : J'habite à Gand. Et toi ? Marc : Moi, j'habite ici, à Bruxelles.",
+  "say": "Marc : Bonsoir ! Tu habites où ? Ana : J'habite à Gand. Et toi ? Marc : Moi, j'habite ici, à Bruxelles."
+ },
+ {
+  "lang": "fr",
+  "id": "2dmereehqmu",
+  "text": "J'habite à Namur.",
+  "say": "J'habite à Namur."
+ },
+ {
+  "lang": "fr",
+  "id": "m43qdbbjxa",
+  "text": "Vous habitez où, monsieur ?",
+  "say": "Vous habitez où, monsieur ?"
+ },
+ {
+  "lang": "fr",
+  "id": "k3cgr35fb6",
+  "text": "Tu habites où, Léa ?",
+  "say": "Tu habites où, Léa ?"
+ },
+ {
+  "lang": "fr",
+  "id": "18surcu61qg",
+  "text": "J'habite à Gand.",
+  "say": "J'habite à Gand."
+ },
+ {
+  "lang": "fr",
+  "id": "225y8tqfyr6",
+  "text": "Je viens de Porto et j'habite à Liège.",
+  "say": "Je viens de Porto et j'habite à Liège."
+ },
+ {
+  "lang": "fr",
+  "id": "nbueo5nwtr",
+  "text": "Je viens du Portugal et j'habite ici.",
+  "say": "Je viens du Portugal et j'habite ici."
+ },
+ {
+  "lang": "fr",
+  "id": "1johl7y3i0l",
+  "text": "J'habite à Louvain.",
+  "say": "J'habite à Louvain."
+ },
+ {
+  "lang": "fr",
+  "id": "txmo14dw7o",
+  "text": "J'habite à Liège.",
+  "say": "J'habite à Liège."
+ },
+ {
+  "lang": "fr",
+  "id": "jqi1szco77",
+  "text": "J'habite en France.",
+  "say": "J'habite en France."
+ },
+ {
+  "lang": "fr",
+  "id": "x8szuxdhhv",
+  "text": "Moi, j'habite ici.",
+  "say": "Moi, j'habite ici."
+ },
+ {
+  "lang": "fr",
+  "id": "23ouwqior5c",
+  "text": "J'habite à Mons.",
+  "say": "J'habite à Mons."
+ },
+ {
+  "lang": "fr",
+  "id": "zrqmj6lqjc",
+  "text": "Bonjour ! Vous habitez où ?",
+  "say": "Bonjour ! Vous habitez où ?"
+ },
+ {
+  "lang": "fr",
+  "id": "a2gbnqf2k3",
+  "text": "épeler",
+  "say": "épeler"
+ },
+ {
+  "lang": "fr",
+  "id": "21ghzdjevi3",
+  "text": "le prénom",
+  "say": "le prénom"
+ },
+ {
+  "lang": "fr",
+  "id": "29831523aus",
+  "text": "le nom",
+  "say": "le nom"
+ },
+ {
+  "lang": "fr",
+  "id": "ww480kgtb",
+  "text": "l'accent",
+  "say": "l'accent"
+ },
+ {
+  "lang": "fr",
+  "id": "20otllbcafj",
+  "text": "deux",
+  "say": "deux"
+ },
+ {
+  "lang": "fr",
+  "id": "1qn3qmlnfyw",
+  "text": "Ça s'écrit comment ?",
+  "say": "Ça s'écrit comment ?"
+ },
+ {
+  "lang": "fr",
+  "id": "c22suj4ntt",
+  "text": "Le prénom, c'est Ana.",
+  "say": "Le prénom, c'est Ana."
+ },
+ {
+  "lang": "fr",
+  "id": "1ttal9xe0k8",
+  "text": "Le nom, c'est Silva : S, I, L, V, A.",
+  "say": "Le nom, c'est Silva : S, I, L, V, A."
+ },
+ {
+  "lang": "fr",
+  "id": "3hoxidahs5",
+  "text": "Mathilde, avec un h.",
+  "say": "Mathilde, avec un h."
+ },
+ {
+  "lang": "fr",
+  "id": "1wr43lzhs8v",
+  "text": "Vous pouvez épeler, s'il vous plaît ?",
+  "say": "Vous pouvez épeler, s'il vous plaît ?"
+ },
+ {
+  "lang": "fr",
+  "id": "1532j53hkdf",
+  "text": "Isabelle, avec deux l.",
+  "say": "Isabelle, avec deux l."
+ },
+ {
+  "lang": "fr",
+  "id": "ip4y6pw96e",
+  "text": "Y, c'est i grec.",
+  "say": "Y, c'est i grec."
+ },
+ {
+  "lang": "fr",
+  "id": "xny5acdph7",
+  "text": "L'employée : Bonjour, monsieur. Le nom, s'il vous plaît ? Pedro : Pereira. L'employée : Vous pouvez épeler ? Pedro : P, E, R, E, I, R, A.",
+  "say": "L'employée : Bonjour, monsieur. Le nom, s'il vous plaît ? Pedro : Pereira. L'employée : Vous pouvez épeler ? Pedro : P, E, R, E, I, R, A."
+ },
+ {
+  "lang": "fr",
+  "id": "23pv0vk30jd",
+  "text": "S, I, L, V, A.",
+  "say": "S, I, L, V, A."
+ },
+ {
+  "lang": "fr",
+  "id": "20ao3spmp29",
+  "text": "Ana A, N, A.",
+  "say": "Ana A, N, A."
+ },
+ {
+  "lang": "fr",
+  "id": "12x9m3l46yr",
+  "text": "Pedro P, E, D, R, O.",
+  "say": "Pedro P, E, D, R, O."
+ },
+ {
+  "lang": "fr",
+  "id": "1e1yu2ynncx",
+  "text": "Léa L, E accent aigu, A.",
+  "say": "Léa L, E accent aigu, A."
+ },
+ {
+  "lang": "fr",
+  "id": "125fekbliku",
+  "text": "Isabelle avec deux l.",
+  "say": "Isabelle avec deux l."
+ },
+ {
+  "lang": "fr",
+  "id": "ve6m9tuhk1",
+  "text": "Hélène avec un e accent aigu.",
+  "say": "Hélène avec un e accent aigu."
+ },
+ {
+  "lang": "fr",
+  "id": "1ycr0v2rvtb",
+  "text": "Rita : R, I, T, A.",
+  "say": "Rita : R, I, T, A."
+ },
+ {
+  "lang": "fr",
+  "id": "14oijq7myk7",
+  "text": "Jorge : J, O, R, G, E.",
+  "say": "Jorge : J, O, R, G, E."
+ },
+ {
+  "lang": "fr",
+  "id": "29joridge8c",
+  "text": "Yves : i grec, V, E, S.",
+  "say": "Yves : i grec, V, E, S."
+ },
+ {
+  "lang": "fr",
+  "id": "10gb33dz6zw",
+  "text": "José : J, O, S, E accent aigu.",
+  "say": "José : J, O, S, E accent aigu."
+ },
+ {
+  "lang": "fr",
+  "id": "1owvnlpd7gl",
+  "text": "a",
+  "say": "a"
+ },
+ {
+  "lang": "fr",
+  "id": "6z4zcdpe9e",
+  "text": "e",
+  "say": "e"
+ },
+ {
+  "lang": "fr",
+  "id": "1f5r29qyhmq",
+  "text": "i",
+  "say": "i"
+ },
+ {
+  "lang": "fr",
+  "id": "uk25f2nyiz",
+  "text": "o",
+  "say": "o"
+ },
+ {
+  "lang": "fr",
+  "id": "1xgr2jnxu3k",
+  "text": "u",
+  "say": "u"
+ },
+ {
+  "lang": "fr",
+  "id": "2tdq4bcoms",
+  "text": "y",
+  "say": "y"
+ },
+ {
+  "lang": "fr",
+  "id": "19fbdde1coa",
+  "text": "Léa, avec un e accent aigu.",
+  "say": "Léa, avec un e accent aigu."
+ },
+ {
+  "lang": "fr",
+  "id": "1e5p069pxqx",
+  "text": "Vanessa, avec deux s.",
+  "say": "Vanessa, avec deux s."
+ },
+ {
+  "lang": "fr",
+  "id": "ub5hxb8yb0",
+  "text": "combien",
+  "say": "combien"
+ },
+ {
+  "lang": "fr",
+  "id": "220ngtfrihd",
+  "text": "l'euro",
+  "say": "l'euro"
+ },
+ {
+  "lang": "fr",
+  "id": "ns18mgbcg7",
+  "text": "l'an",
+  "say": "l'an"
+ },
+ {
+  "lang": "fr",
+  "id": "co4mssou6u",
+  "text": "le numéro",
+  "say": "le numéro"
+ },
+ {
+  "lang": "fr",
+  "id": "2z39cyo34e",
+  "text": "C'est combien, madame ?",
+  "say": "C'est combien, madame ?"
+ },
+ {
+  "lang": "fr",
+  "id": "25iqctlbdte",
+  "text": "C'est quatre euros.",
+  "say": "C'est quatre euros."
+ },
+ {
+  "lang": "fr",
+  "id": "4wdepns3ni",
+  "text": "J'ai douze ans.",
+  "say": "J'ai douze ans."
+ },
+ {
+  "lang": "fr",
+  "id": "1lo6zjg3lt",
+  "text": "J'habite au numéro dix-neuf.",
+  "say": "J'habite au numéro dix-neuf."
+ },
+ {
+  "lang": "fr",
+  "id": "tt7rh6i2yw",
+  "text": "Un thé, c'est trois euros.",
+  "say": "Un thé, c'est trois euros."
+ },
+ {
+  "lang": "fr",
+  "id": "h77h7d6bnq",
+  "text": "J'ai vingt ans.",
+  "say": "J'ai vingt ans."
+ },
+ {
+  "lang": "fr",
+  "id": "1j81pjc6qpi",
+  "text": "12 = douze",
+  "say": "12 = douze"
+ },
+ {
+  "lang": "fr",
+  "id": "6mu3nncl5v",
+  "text": "17 = dix-sept",
+  "say": "17 = dix-sept"
+ },
+ {
+  "lang": "fr",
+  "id": "arez5etesn",
+  "text": "J'ai quinze ans. (15)",
+  "say": "J'ai quinze ans. (15)"
+ },
+ {
+  "lang": "fr",
+  "id": "12hvqrtt746",
+  "text": "Pedro : Bonjour ! Un café, s'il vous plaît. C'est combien ? Le serveur : C'est trois euros. Pedro : Voilà. Merci ! Le serveur : Merci, monsieur !",
+  "say": "Pedro : Bonjour ! Un café, s'il vous plaît. C'est combien ? Le serveur : C'est trois euros. Pedro : Voilà. Merci ! Le serveur : Merci, monsieur !"
+ },
+ {
+  "lang": "fr",
+  "id": "utsxfwje16",
+  "text": "C'est cinq euros.",
+  "say": "C'est cinq euros."
+ },
+ {
+  "lang": "fr",
+  "id": "1iow3vmvgue",
+  "text": "J'ai dix-huit ans.",
+  "say": "J'ai dix-huit ans."
+ },
+ {
+  "lang": "fr",
+  "id": "23lko03h9x1",
+  "text": "J'habite au numéro sept.",
+  "say": "J'habite au numéro sept."
+ },
+ {
+  "lang": "fr",
+  "id": "frg99o26y3",
+  "text": "deux euros.",
+  "say": "deux euros."
+ },
+ {
+  "lang": "fr",
+  "id": "6vqoi4ubcq",
+  "text": "dix euros.",
+  "say": "dix euros."
+ },
+ {
+  "lang": "fr",
+  "id": "19mi2mnjbun",
+  "text": "seize ans.",
+  "say": "seize ans."
+ },
+ {
+  "lang": "fr",
+  "id": "f5abexhx",
+  "text": "C'est douze euros.",
+  "say": "C'est douze euros."
+ },
+ {
+  "lang": "fr",
+  "id": "1u3drmwlbuq",
+  "text": "J'ai quinze ans.",
+  "say": "J'ai quinze ans."
+ },
+ {
+  "lang": "fr",
+  "id": "1pflz5gnfot",
+  "text": "J'habite au numéro neuf.",
+  "say": "J'habite au numéro neuf."
+ },
+ {
+  "lang": "fr",
+  "id": "19shq1cyisc",
+  "text": "C'est deux euros.",
+  "say": "C'est deux euros."
+ },
+ {
+  "lang": "fr",
+  "id": "ys5fkfmoc9",
+  "text": "J'ai six ans.",
+  "say": "J'ai six ans."
+ },
+ {
+  "lang": "fr",
+  "id": "o04si75sox",
+  "text": "J'ai dix-sept ans.",
+  "say": "J'ai dix-sept ans."
+ },
+ {
+  "lang": "fr",
+  "id": "1u8l6epqtvd",
+  "text": "J'ai dix-neuf ans.",
+  "say": "J'ai dix-neuf ans."
+ },
+ {
+  "lang": "fr",
+  "id": "2g7ze3lfavj",
+  "text": "J'ai treize ans.",
+  "say": "J'ai treize ans."
+ },
+ {
+  "lang": "fr",
+  "id": "1t8xob53qlx",
+  "text": "zéro",
+  "say": "zéro"
+ },
+ {
+  "lang": "fr",
+  "id": "gm358wjgxb",
+  "text": "un",
+  "say": "un"
+ },
+ {
+  "lang": "fr",
+  "id": "11ybosg6p7c",
+  "text": "trois",
+  "say": "trois"
+ },
+ {
+  "lang": "fr",
+  "id": "2avyncri15y",
+  "text": "quatre",
+  "say": "quatre"
+ },
+ {
+  "lang": "fr",
+  "id": "6dg9x7kftg",
+  "text": "cinq",
+  "say": "cinq"
+ },
+ {
+  "lang": "fr",
+  "id": "43cknp2k1y",
+  "text": "six",
+  "say": "six"
+ },
+ {
+  "lang": "fr",
+  "id": "1qg4w04sna1",
+  "text": "sept",
+  "say": "sept"
+ },
+ {
+  "lang": "fr",
+  "id": "c8dbfg1zzm",
+  "text": "huit",
+  "say": "huit"
+ },
+ {
+  "lang": "fr",
+  "id": "6hg8vsbp7r",
+  "text": "neuf",
+  "say": "neuf"
+ },
+ {
+  "lang": "fr",
+  "id": "143lcwtzksi",
+  "text": "dix",
+  "say": "dix"
+ },
+ {
+  "lang": "fr",
+  "id": "761vd9et6t",
+  "text": "onze",
+  "say": "onze"
+ },
+ {
+  "lang": "fr",
+  "id": "bz2xvgrc4c",
+  "text": "douze",
+  "say": "douze"
+ },
+ {
+  "lang": "fr",
+  "id": "1k8m1vl3zck",
+  "text": "treize",
+  "say": "treize"
+ },
+ {
+  "lang": "fr",
+  "id": "15jnaqss0u2",
+  "text": "quatorze",
+  "say": "quatorze"
+ },
+ {
+  "lang": "fr",
+  "id": "21krckgsoug",
+  "text": "quinze",
+  "say": "quinze"
+ },
+ {
+  "lang": "fr",
+  "id": "zvmgla1wxt",
+  "text": "seize",
+  "say": "seize"
+ },
+ {
+  "lang": "fr",
+  "id": "1jsg4ruq4to",
+  "text": "dix-sept",
+  "say": "dix-sept"
+ },
+ {
+  "lang": "fr",
+  "id": "45f9dqiio4",
+  "text": "dix-huit",
+  "say": "dix-huit"
+ },
+ {
+  "lang": "fr",
+  "id": "9dzl6avs73",
+  "text": "dix-neuf",
+  "say": "dix-neuf"
+ },
+ {
+  "lang": "fr",
+  "id": "26q0snqa1fs",
+  "text": "vingt",
+  "say": "vingt"
+ },
+ {
+  "lang": "fr",
+  "id": "a3wg5o470d",
+  "text": "ça fait",
+  "say": "ça fait"
+ },
+ {
+  "lang": "fr",
+  "id": "by5oltclo6",
+  "text": "septante",
+  "say": "septante"
+ },
+ {
+  "lang": "fr",
+  "id": "g4tbxciyhs",
+  "text": "nonante",
+  "say": "nonante"
+ },
+ {
+  "lang": "fr",
+  "id": "1sq1cm8rnv4",
+  "text": "cent",
+  "say": "cent"
+ },
+ {
+  "lang": "fr",
+  "id": "1jr12lpoqj0",
+  "text": "mille",
+  "say": "mille"
+ },
+ {
+  "lang": "fr",
+  "id": "1tnxpdga0o1",
+  "text": "Ça fait trente euros.",
+  "say": "Ça fait trente euros."
+ },
+ {
+  "lang": "fr",
+  "id": "1lrscpc3vrl",
+  "text": "J'ai quarante-cinq ans.",
+  "say": "J'ai quarante-cinq ans."
+ },
+ {
+  "lang": "fr",
+  "id": "2dpx5u6yonv",
+  "text": "J'habite au numéro soixante.",
+  "say": "J'habite au numéro soixante."
+ },
+ {
+  "lang": "fr",
+  "id": "28s1qgprvla",
+  "text": "C'est nonante-neuf euros.",
+  "say": "C'est nonante-neuf euros."
+ },
+ {
+  "lang": "fr",
+  "id": "1ky71o8yvdz",
+  "text": "Ça fait septante-cinq euros.",
+  "say": "Ça fait septante-cinq euros."
+ },
+ {
+  "lang": "fr",
+  "id": "fdlvlnzh7l",
+  "text": "J'ai trente et un ans.",
+  "say": "J'ai trente et un ans."
+ },
+ {
+  "lang": "fr",
+  "id": "wxmp37h3d5",
+  "text": "70 = septante",
+  "say": "70 = septante"
+ },
+ {
+  "lang": "fr",
+  "id": "xu5p2o6v89",
+  "text": "21 = vingt et un",
+  "say": "21 = vingt et un"
+ },
+ {
+  "lang": "fr",
+  "id": "1kjoie7vt5t",
+  "text": "90 = nonante",
+  "say": "90 = nonante"
+ },
+ {
+  "lang": "fr",
+  "id": "conw7m1bfs",
+  "text": "Ana : Bonjour ! C'est combien ? Le vendeur : C'est quarante euros. Ana : Et ça ? Le vendeur : Ça, c'est septante euros. Ana : Merci, au revoir !",
+  "say": "Ana : Bonjour ! C'est combien ? Le vendeur : C'est quarante euros. Ana : Et ça ? Le vendeur : Ça, c'est septante euros. Ana : Merci, au revoir !"
+ },
+ {
+  "lang": "fr",
+  "id": "lotv81d5m3",
+  "text": "Ça fait vingt-cinq euros.",
+  "say": "Ça fait vingt-cinq euros."
+ },
+ {
+  "lang": "fr",
+  "id": "p7bbnrke6c",
+  "text": "C'est cent euros.",
+  "say": "C'est cent euros."
+ },
+ {
+  "lang": "fr",
+  "id": "1hn98lil0fm",
+  "text": "J'habite au numéro quarante et un.",
+  "say": "J'habite au numéro quarante et un."
+ },
+ {
+  "lang": "fr",
+  "id": "2flrq9r7hn1",
+  "text": "vingt et un.",
+  "say": "vingt et un."
+ },
+ {
+  "lang": "fr",
+  "id": "21qz14xjgnd",
+  "text": "trente -cinq.",
+  "say": "trente -cinq."
+ },
+ {
+  "lang": "fr",
+  "id": "23m947lrrya",
+  "text": "septante -huit.",
+  "say": "septante -huit."
+ },
+ {
+  "lang": "fr",
+  "id": "onwc779oea",
+  "text": "Ça fait quarante euros.",
+  "say": "Ça fait quarante euros."
+ },
+ {
+  "lang": "fr",
+  "id": "1lzwa63gf90",
+  "text": "J'ai cinquante ans.",
+  "say": "J'ai cinquante ans."
+ },
+ {
+  "lang": "fr",
+  "id": "ea97rx5psz",
+  "text": "C'est mille euros.",
+  "say": "C'est mille euros."
+ },
+ {
+  "lang": "fr",
+  "id": "70u8pvidfp",
+  "text": "Ça fait septante euros.",
+  "say": "Ça fait septante euros."
+ },
+ {
+  "lang": "fr",
+  "id": "1qgdmy2wqvp",
+  "text": "Ça fait quatre-vingts euros.",
+  "say": "Ça fait quatre-vingts euros."
+ },
+ {
+  "lang": "fr",
+  "id": "gfh1j6s21b",
+  "text": "Ça fait nonante euros.",
+  "say": "Ça fait nonante euros."
+ },
+ {
+  "lang": "fr",
+  "id": "mi5s48spha",
+  "text": "J'ai vingt et un ans.",
+  "say": "J'ai vingt et un ans."
+ },
+ {
+  "lang": "fr",
+  "id": "15mhehky67e",
+  "text": "C'est deux cents euros.",
+  "say": "C'est deux cents euros."
+ },
+ {
+  "lang": "fr",
+  "id": "1a4t30oca8m",
+  "text": "C'est deux mille euros.",
+  "say": "C'est deux mille euros."
+ },
+ {
+  "lang": "fr",
+  "id": "1pg3varn9f4",
+  "text": "J'ai trente-quatre ans.",
+  "say": "J'ai trente-quatre ans."
+ },
+ {
+  "lang": "fr",
+  "id": "p3j4xfbeu2",
+  "text": "Ça fait cent euros.",
+  "say": "Ça fait cent euros."
+ },
+ {
+  "lang": "fr",
+  "id": "7w184fi41z",
+  "text": "trente",
+  "say": "trente"
+ },
+ {
+  "lang": "fr",
+  "id": "142xyiwyz1p",
+  "text": "quarante",
+  "say": "quarante"
+ },
+ {
+  "lang": "fr",
+  "id": "1syax2orsgd",
+  "text": "cinquante",
+  "say": "cinquante"
+ },
+ {
+  "lang": "fr",
+  "id": "1vf81bcrnm2",
+  "text": "soixante",
+  "say": "soixante"
+ },
+ {
+  "lang": "fr",
+  "id": "1msr4bqi54a",
+  "text": "quatre-vingts",
+  "say": "quatre-vingts"
+ },
+ {
+  "lang": "fr",
+  "id": "da56jsd70f",
+  "text": "vingt et un",
+  "say": "vingt et un"
+ },
+ {
+  "lang": "fr",
+  "id": "ofil3wxkpi",
+  "text": "vingt-deux",
+  "say": "vingt-deux"
+ },
+ {
+  "lang": "fr",
+  "id": "1cbifggmfqy",
+  "text": "trente et un",
+  "say": "trente et un"
+ },
+ {
+  "lang": "fr",
+  "id": "5ifdgljdik",
+  "text": "quarante-cinq",
+  "say": "quarante-cinq"
+ },
+ {
+  "lang": "fr",
+  "id": "fszk6p011v",
+  "text": "septante et un",
+  "say": "septante et un"
+ },
+ {
+  "lang": "fr",
+  "id": "2aauz4tehb2",
+  "text": "nonante-neuf",
+  "say": "nonante-neuf"
+ },
+ {
+  "lang": "fr",
+  "id": "1bqotneq8il",
+  "text": "cent cinquante",
+  "say": "cent cinquante"
+ },
+ {
+  "lang": "fr",
+  "id": "1k2zoofls9l",
+  "text": "deux cents",
+  "say": "deux cents"
+ },
+ {
+  "lang": "fr",
+  "id": "26iitw6sfgc",
+  "text": "deux mille",
+  "say": "deux mille"
+ },
+ {
+  "lang": "fr",
   "id": "nvuq6mjwh6",
   "text": "Après les vacances, je suis reposé.",
   "say": "Après les vacances, je suis reposé."
@@ -9997,9 +10849,9 @@
  },
  {
   "lang": "fr",
-  "id": "26ximnn0uyw",
-  "text": "Ça coûte un euro cinquante.",
-  "say": "Ça coûte un euro cinquante."
+  "id": "h0pzmoplth",
+  "text": "C'est un euro.",
+  "say": "C'est un euro."
  },
  {
   "lang": "fr",
@@ -10015,15 +10867,9 @@
  },
  {
   "lang": "fr",
-  "id": "1ktcif964px",
-  "text": "Le vélo coûte cent euros.",
-  "say": "Le vélo coûte cent euros."
- },
- {
-  "lang": "fr",
-  "id": "2azjki29rwt",
-  "text": "Le loyer est de mille euros.",
-  "say": "Le loyer est de mille euros."
+  "id": "29uv4k2zw6i",
+  "text": "Ça fait mille euros.",
+  "say": "Ça fait mille euros."
  },
  {
   "lang": "fr",
@@ -10261,27 +11107,27 @@
  },
  {
   "lang": "fr",
-  "id": "hz2iyi2j89",
-  "text": "Bonjour, je suis votre nouvelle voisine.",
-  "say": "Bonjour, je suis votre nouvelle voisine."
+  "id": "mcbhjgn7u3",
+  "text": "Bonjour, Marie !",
+  "say": "Bonjour, Marie !"
  },
  {
   "lang": "fr",
-  "id": "1hbbk9eolsc",
-  "text": "Au revoir, madame, et merci !",
-  "say": "Au revoir, madame, et merci !"
+  "id": "1rqzz455qpz",
+  "text": "Au revoir, monsieur, à demain !",
+  "say": "Au revoir, monsieur, à demain !"
  },
  {
   "lang": "fr",
-  "id": "29mf6zi9aco",
-  "text": "Enchanté, moi, c'est Paul.",
-  "say": "Enchanté, moi, c'est Paul."
+  "id": "1matq97s1pz",
+  "text": "Enchanté, moi, c'est Tom.",
+  "say": "Enchanté, moi, c'est Tom."
  },
  {
   "lang": "fr",
-  "id": "oihdkl3g47",
-  "text": "Je vais au marché, à tantôt !",
-  "say": "Je vais au marché, à tantôt !"
+  "id": "2dje83salmc",
+  "text": "Au revoir, à tantôt !",
+  "say": "Au revoir, à tantôt !"
  },
  {
   "lang": "fr",
@@ -10291,9 +11137,15 @@
  },
  {
   "lang": "fr",
-  "id": "2aci5txi4zq",
-  "text": "Merci pour le café !",
-  "say": "Merci pour le café !"
+  "id": "clo99eocqg",
+  "text": "Un thé, s'il vous plaît, monsieur.",
+  "say": "Un thé, s'il vous plaît, monsieur."
+ },
+ {
+  "lang": "fr",
+  "id": "14cv4quafal",
+  "text": "Merci, madame !",
+  "say": "Merci, madame !"
  },
  {
   "lang": "fr",
@@ -10357,15 +11209,15 @@
  },
  {
   "lang": "fr",
-  "id": "1368v55auw5",
-  "text": "Mon prénom, c'est Ana, avec un seul n.",
-  "say": "Mon prénom, c'est Ana, avec un seul n."
+  "id": "y9z5eiyue8",
+  "text": "Le prénom, c'est Léa : L, E accent aigu, A.",
+  "say": "Le prénom, c'est Léa : L, E accent aigu, A."
  },
  {
   "lang": "fr",
-  "id": "1c5hu2e59sa",
-  "text": "Je peux épeler mon nom.",
-  "say": "Je peux épeler mon nom."
+  "id": "95kdkcltz3",
+  "text": "Vous pouvez épeler le nom ?",
+  "say": "Vous pouvez épeler le nom ?"
  },
  {
   "lang": "fr",
@@ -10831,9 +11683,9 @@
  },
  {
   "lang": "fr",
-  "id": "jj6l2qzm56",
-  "text": "J'ai reçu une lettre de la banque.",
-  "say": "J'ai reçu une lettre de la banque."
+  "id": "1vsishpcz0g",
+  "text": "P, c'est la lettre de Pedro.",
+  "say": "P, c'est la lettre de Pedro."
  },
  {
   "lang": "fr",
@@ -10858,6 +11710,36 @@
   "id": "2dzjf6ax6ac",
   "text": "Merci pour ta réponse.",
   "say": "Merci pour ta réponse."
+ },
+ {
+  "lang": "fr",
+  "id": "27ga7rylrra",
+  "text": "Bonsoir, Paul !",
+  "say": "Bonsoir, Paul !"
+ },
+ {
+  "lang": "fr",
+  "id": "11gt1s7qk80",
+  "text": "Salut, Léa ! À tantôt !",
+  "say": "Salut, Léa ! À tantôt !"
+ },
+ {
+  "lang": "fr",
+  "id": "r88xpey7xo",
+  "text": "Merci ! — De rien !",
+  "say": "Merci ! — De rien !"
+ },
+ {
+  "lang": "fr",
+  "id": "vjbnt0c9ku",
+  "text": "Tu habites où, Marc ?",
+  "say": "Tu habites où, Marc ?"
+ },
+ {
+  "lang": "fr",
+  "id": "d1wtlbaaxr",
+  "text": "Un café, c'est combien ?",
+  "say": "Un café, c'est combien ?"
  },
  {
   "lang": "fr",
@@ -14083,258 +14965,6 @@
  },
  {
   "lang": "nl",
-  "id": "d1q6y4hi8q",
-  "text": "de euro",
-  "say": "de euro"
- },
- {
-  "lang": "nl",
-  "id": "1rr34z80r7s",
-  "text": "de prijs",
-  "say": "de prijs"
- },
- {
-  "lang": "nl",
-  "id": "1wb7mhohav3",
-  "text": "het nummer",
-  "say": "het nummer"
- },
- {
-  "lang": "nl",
-  "id": "10nknkmdn8s",
-  "text": "hoeveel",
-  "say": "hoeveel"
- },
- {
-  "lang": "nl",
-  "id": "9brwc4af5j",
-  "text": "honderd",
-  "say": "honderd"
- },
- {
-  "lang": "nl",
-  "id": "100o2gkhmgz",
-  "text": "duizend",
-  "say": "duizend"
- },
- {
-  "lang": "nl",
-  "id": "1an2lgq5nqv",
-  "text": "Dat is twaalf euro.",
-  "say": "Dat is twaalf euro."
- },
- {
-  "lang": "nl",
-  "id": "19kiti1qmj3",
-  "text": "Ik ben vierendertig jaar.",
-  "say": "Ik ben vierendertig jaar."
- },
- {
-  "lang": "nl",
-  "id": "uli5t6ecij",
-  "text": "Het kost negenennegentig euro.",
-  "say": "Het kost negenennegentig euro."
- },
- {
-  "lang": "nl",
-  "id": "287mfgqfk68",
-  "text": "Ik woon op nummer tweeënveertig.",
-  "say": "Ik woon op nummer tweeënveertig."
- },
- {
-  "lang": "nl",
-  "id": "ace6onghof",
-  "text": "Er zijn eenentwintig studenten.",
-  "say": "Er zijn eenentwintig studenten."
- },
- {
-  "lang": "nl",
-  "id": "ngivdkzmvg",
-  "text": "Dat is vijfenzeventig euro.",
-  "say": "Dat is vijfenzeventig euro."
- },
- {
-  "lang": "nl",
-  "id": "28domw0hysb",
-  "text": "Ik woon op nummer achttien.",
-  "say": "Ik woon op nummer achttien."
- },
- {
-  "lang": "nl",
-  "id": "awkoe809ju",
-  "text": "25 = vijfentwintig",
-  "say": "25 = vijfentwintig"
- },
- {
-  "lang": "nl",
-  "id": "1oph4yuk05t",
-  "text": "80 = tachtig",
-  "say": "80 = tachtig"
- },
- {
-  "lang": "nl",
-  "id": "688gc0ysru",
-  "text": "13 = dertien",
-  "say": "13 = dertien"
- },
- {
-  "lang": "nl",
-  "id": "h5dnonuzfx",
-  "text": "Op de markt koopt Rosa fruit. De appels kosten twee euro vijftig per kilo. Ze neemt ook aardbeien voor vier euro. Samen is dat zes euro vijftig. Ze betaalt met een biljet van tien euro en krijgt drie euro vijftig terug.",
-  "say": "Op de markt koopt Rosa fruit. De appels kosten twee euro vijftig per kilo. Ze neemt ook aardbeien voor vier euro. Samen is dat zes euro vijftig. Ze betaalt met een biljet van tien euro en krijgt drie euro vijftig terug."
- },
- {
-  "lang": "nl",
-  "id": "2c0tyb36ydi",
-  "text": "Ik neem bus eenenzeventig.",
-  "say": "Ik neem bus eenenzeventig."
- },
- {
-  "lang": "nl",
-  "id": "201qjfau7re",
-  "text": "dertien euro.",
-  "say": "dertien euro."
- },
- {
-  "lang": "nl",
-  "id": "qvoxmi1nkf",
-  "text": "veertien euro.",
-  "say": "veertien euro."
- },
- {
-  "lang": "nl",
-  "id": "1bg7jfb01lo",
-  "text": "negentien euro.",
-  "say": "negentien euro."
- },
- {
-  "lang": "nl",
-  "id": "242198bj4rj",
-  "text": "vijf en twintig.",
-  "say": "vijf en twintig."
- },
- {
-  "lang": "nl",
-  "id": "l8upiydzrh",
-  "text": "vier en dertig.",
-  "say": "vier en dertig."
- },
- {
-  "lang": "nl",
-  "id": "165ek1mta3q",
-  "text": "negen en negentig.",
-  "say": "negen en negentig."
- },
- {
-  "lang": "nl",
-  "id": "npvt7k97iv",
-  "text": "Het kost honderd euro.",
-  "say": "Het kost honderd euro."
- },
- {
-  "lang": "nl",
-  "id": "psd16yrt08",
-  "text": "Het kost honderdvijftig euro.",
-  "say": "Het kost honderdvijftig euro."
- },
- {
-  "lang": "nl",
-  "id": "1g4g6rca65y",
-  "text": "Het kost duizend euro.",
-  "say": "Het kost duizend euro."
- },
- {
-  "lang": "nl",
-  "id": "28qrm245m84",
-  "text": "Ik ben tweeëntwintig jaar.",
-  "say": "Ik ben tweeëntwintig jaar."
- },
- {
-  "lang": "nl",
-  "id": "ba1d67y11i",
-  "text": "Ik woon op nummer drieëndertig.",
-  "say": "Ik woon op nummer drieëndertig."
- },
- {
-  "lang": "nl",
-  "id": "2fbv3myp9xl",
-  "text": "Het kost tachtig euro.",
-  "say": "Het kost tachtig euro."
- },
- {
-  "lang": "nl",
-  "id": "21rsczlmz4h",
-  "text": "Ik ben veertig jaar.",
-  "say": "Ik ben veertig jaar."
- },
- {
-  "lang": "nl",
-  "id": "vfcz9ytqq9",
-  "text": "Ik heb een kind.",
-  "say": "Ik heb een kind."
- },
- {
-  "lang": "nl",
-  "id": "dn79c2ag0g",
-  "text": "Ik heb één kind.",
-  "say": "Ik heb één kind."
- },
- {
-  "lang": "nl",
-  "id": "1bwyebzytul",
-  "text": "vijfentwintig",
-  "say": "vijfentwintig"
- },
- {
-  "lang": "nl",
-  "id": "2652ckh7qfo",
-  "text": "nul, een, twee, drie, vier, vijf, zes",
-  "say": "nul, een, twee, drie, vier, vijf, zes"
- },
- {
-  "lang": "nl",
-  "id": "6jiiej0bxf",
-  "text": "zeven, acht, negen, tien, elf, twaalf",
-  "say": "zeven, acht, negen, tien, elf, twaalf"
- },
- {
-  "lang": "nl",
-  "id": "b6qg83d25s",
-  "text": "dertien, veertien, vijftien, zestien",
-  "say": "dertien, veertien, vijftien, zestien"
- },
- {
-  "lang": "nl",
-  "id": "18eesbpc8d5",
-  "text": "zeventien, achttien, negentien",
-  "say": "zeventien, achttien, negentien"
- },
- {
-  "lang": "nl",
-  "id": "b6xlrjcrzy",
-  "text": "twintig, dertig, veertig, vijftig",
-  "say": "twintig, dertig, veertig, vijftig"
- },
- {
-  "lang": "nl",
-  "id": "1mrbcfj65mo",
-  "text": "zestig, zeventig, tachtig, negentig",
-  "say": "zestig, zeventig, tachtig, negentig"
- },
- {
-  "lang": "nl",
-  "id": "2co99sdigco",
-  "text": "eenentwintig, vijfentwintig",
-  "say": "eenentwintig, vijfentwintig"
- },
- {
-  "lang": "nl",
-  "id": "18rzmmy05vq",
-  "text": "tweeëntwintig, drieënveertig",
-  "say": "tweeëntwintig, drieënveertig"
- },
- {
-  "lang": "nl",
   "id": "16l1ndbtlrf",
   "text": "het uur",
   "say": "het uur"
@@ -14521,204 +15151,6 @@
  },
  {
   "lang": "nl",
-  "id": "6x9mi2ocle",
-  "text": "het huis",
-  "say": "het huis"
- },
- {
-  "lang": "nl",
-  "id": "qa730cl7zr",
-  "text": "de auto",
-  "say": "de auto"
- },
- {
-  "lang": "nl",
-  "id": "tfgxnf3wy5",
-  "text": "het brood",
-  "say": "het brood"
- },
- {
-  "lang": "nl",
-  "id": "1uxytx4vbq8",
-  "text": "de melk",
-  "say": "de melk"
- },
- {
-  "lang": "nl",
-  "id": "tm849gsf1a",
-  "text": "het water",
-  "say": "het water"
- },
- {
-  "lang": "nl",
-  "id": "575kwqh1lo",
-  "text": "de eieren",
-  "say": "de eieren"
- },
- {
-  "lang": "nl",
-  "id": "q9i3zxsmsl",
-  "text": "Ik wil graag een brood.",
-  "say": "Ik wil graag een brood."
- },
- {
-  "lang": "nl",
-  "id": "1zhvalpor9g",
-  "text": "De auto is rood.",
-  "say": "De auto is rood."
- },
- {
-  "lang": "nl",
-  "id": "1llr83zhjus",
-  "text": "Ik koop melk en eieren.",
-  "say": "Ik koop melk en eieren."
- },
- {
-  "lang": "nl",
-  "id": "zt964w9rgi",
-  "text": "Het meisje is vijf jaar.",
-  "say": "Het meisje is vijf jaar."
- },
- {
-  "lang": "nl",
-  "id": "8mrz65ekt0",
-  "text": "De kinderen zijn op school.",
-  "say": "De kinderen zijn op school."
- },
- {
-  "lang": "nl",
-  "id": "ybn87jty7b",
-  "text": "De auto staat voor het huis.",
-  "say": "De auto staat voor het huis."
- },
- {
-  "lang": "nl",
-  "id": "1js6hasrgs8",
-  "text": "Ik koop een brood en melk.",
-  "say": "Ik koop een brood en melk."
- },
- {
-  "lang": "nl",
-  "id": "rdhok8ya9z",
-  "text": "De kinderen spelen.",
-  "say": "De kinderen spelen."
- },
- {
-  "lang": "nl",
-  "id": "a5onz41u0",
-  "text": "Ik wil een broodje.",
-  "say": "Ik wil een broodje."
- },
- {
-  "lang": "nl",
-  "id": "hka4nvx05q",
-  "text": "Op zaterdag doet Pedro boodschappen in de supermarkt. Hij neemt brood, melk en eieren. Hij koopt ook vlees voor het avondeten en een fles wijn. De kassa is naast de uitgang. Pedro zet de tassen in de auto.",
-  "say": "Op zaterdag doet Pedro boodschappen in de supermarkt. Hij neemt brood, melk en eieren. Hij koopt ook vlees voor het avondeten en een fles wijn. De kassa is naast de uitgang. Pedro zet de tassen in de auto."
- },
- {
-  "lang": "nl",
-  "id": "jyxhcrisws",
-  "text": "De melk is koud.",
-  "say": "De melk is koud."
- },
- {
-  "lang": "nl",
-  "id": "1asoym3v1lv",
-  "text": "Het brood is vers.",
-  "say": "Het brood is vers."
- },
- {
-  "lang": "nl",
-  "id": "1wbvpr8w2jd",
-  "text": "De huizen zijn groot.",
-  "say": "De huizen zijn groot."
- },
- {
-  "lang": "nl",
-  "id": "2cz5sv07q6b",
-  "text": "Ik koop een brood.",
-  "say": "Ik koop een brood."
- },
- {
-  "lang": "nl",
-  "id": "195dt1ea2s7",
-  "text": "Ik koop een auto.",
-  "say": "Ik koop een auto."
- },
- {
-  "lang": "nl",
-  "id": "2270ufs0dot",
-  "text": "Ik wil graag een broodje.",
-  "say": "Ik wil graag een broodje."
- },
- {
-  "lang": "nl",
-  "id": "p88oayik28",
-  "text": "De man en de vrouw zijn hier.",
-  "say": "De man en de vrouw zijn hier."
- },
- {
-  "lang": "nl",
-  "id": "1q3lmi1zro7",
-  "text": "Het kind speelt.",
-  "say": "Het kind speelt."
- },
- {
-  "lang": "nl",
-  "id": "2a9zb4y3npu",
-  "text": "Ik wil één broodje.",
-  "say": "Ik wil één broodje."
- },
- {
-  "lang": "nl",
-  "id": "5ctt80obr",
-  "text": "de man, de vrouw",
-  "say": "de man, de vrouw"
- },
- {
-  "lang": "nl",
-  "id": "26mw90vlsol",
-  "text": "Ik koop melk.",
-  "say": "Ik koop melk."
- },
- {
-  "lang": "nl",
-  "id": "195z6d6iql9",
-  "text": "Ik koop eieren.",
-  "say": "Ik koop eieren."
- },
- {
-  "lang": "nl",
-  "id": "5qd45t4k8d",
-  "text": "de auto, de melk",
-  "say": "de auto, de melk"
- },
- {
-  "lang": "nl",
-  "id": "1d8h6v82fts",
-  "text": "het huis, het brood",
-  "say": "het huis, het brood"
- },
- {
-  "lang": "nl",
-  "id": "24b9ykwkrve",
-  "text": "de huizen",
-  "say": "de huizen"
- },
- {
-  "lang": "nl",
-  "id": "1ovun9bzfif",
-  "text": "het broodje",
-  "say": "het broodje"
- },
- {
-  "lang": "nl",
-  "id": "2c99o3xryy4",
-  "text": "een man, een huis",
-  "say": "een man, een huis"
- },
- {
-  "lang": "nl",
   "id": "27548brpz09",
   "text": "de man",
   "say": "de man"
@@ -14728,6 +15160,342 @@
   "id": "1zoix2px26r",
   "text": "de vrouw",
   "say": "de vrouw"
+ },
+ {
+  "lang": "nl",
+  "id": "270j0f7u56t",
+  "text": "het meisje",
+  "say": "het meisje"
+ },
+ {
+  "lang": "nl",
+  "id": "6x9mi2ocle",
+  "text": "het huis",
+  "say": "het huis"
+ },
+ {
+  "lang": "nl",
+  "id": "1ovun9bzfif",
+  "text": "het broodje",
+  "say": "het broodje"
+ },
+ {
+  "lang": "nl",
+  "id": "tm849gsf1a",
+  "text": "het water",
+  "say": "het water"
+ },
+ {
+  "lang": "nl",
+  "id": "6xqq5evupm",
+  "text": "groot",
+  "say": "groot"
+ },
+ {
+  "lang": "nl",
+  "id": "ibdnqxfep2",
+  "text": "klein",
+  "say": "klein"
+ },
+ {
+  "lang": "nl",
+  "id": "15i3z80cmaw",
+  "text": "Het kind is klein.",
+  "say": "Het kind is klein."
+ },
+ {
+  "lang": "nl",
+  "id": "27fx9hqe0wu",
+  "text": "De vrouw is hier.",
+  "say": "De vrouw is hier."
+ },
+ {
+  "lang": "nl",
+  "id": "19m5ysou7rf",
+  "text": "Een koffie en een broodje, alstublieft.",
+  "say": "Een koffie en een broodje, alstublieft."
+ },
+ {
+  "lang": "nl",
+  "id": "1wbvpr8w2jd",
+  "text": "De huizen zijn groot.",
+  "say": "De huizen zijn groot."
+ },
+ {
+  "lang": "nl",
+  "id": "iulgw1knic",
+  "text": "Het broodje is klein.",
+  "say": "Het broodje is klein."
+ },
+ {
+  "lang": "nl",
+  "id": "k3u4axfa79",
+  "text": "Het meisje is hier.",
+  "say": "Het meisje is hier."
+ },
+ {
+  "lang": "nl",
+  "id": "3dp88l3rfi",
+  "text": "De kinderen zijn groot.",
+  "say": "De kinderen zijn groot."
+ },
+ {
+  "lang": "nl",
+  "id": "j4dl5ipeon",
+  "text": "De kinderen zijn hier.",
+  "say": "De kinderen zijn hier."
+ },
+ {
+  "lang": "nl",
+  "id": "xqkng08zc1",
+  "text": "De woning is klein.",
+  "say": "De woning is klein."
+ },
+ {
+  "lang": "nl",
+  "id": "250vwajprbt",
+  "text": "Ana: Is het huis groot? Tom: Ja, het huis is groot. Ana: En de kinderen? Tom: De kinderen zijn hier. Het meisje is vijf jaar.",
+  "say": "Ana: Is het huis groot? Tom: Ja, het huis is groot. Ana: En de kinderen? Tom: De kinderen zijn hier. Het meisje is vijf jaar."
+ },
+ {
+  "lang": "nl",
+  "id": "upyl8rhj7t",
+  "text": "De man is hier.",
+  "say": "De man is hier."
+ },
+ {
+  "lang": "nl",
+  "id": "wqmp5hclo3",
+  "text": "Een broodje, alstublieft.",
+  "say": "Een broodje, alstublieft."
+ },
+ {
+  "lang": "nl",
+  "id": "23xuxkbsh6q",
+  "text": "Water, alstublieft.",
+  "say": "Water, alstublieft."
+ },
+ {
+  "lang": "nl",
+  "id": "12p6ozdkyxi",
+  "text": "De vrouw is Belgische.",
+  "say": "De vrouw is Belgische."
+ },
+ {
+  "lang": "nl",
+  "id": "13qi4lgz0np",
+  "text": "het huis de huizen.",
+  "say": "het huis de huizen."
+ },
+ {
+  "lang": "nl",
+  "id": "1qdgbnk8b2u",
+  "text": "het kind de kinderen.",
+  "say": "het kind de kinderen."
+ },
+ {
+  "lang": "nl",
+  "id": "27gz24mad03",
+  "text": "de man de mannen.",
+  "say": "de man de mannen."
+ },
+ {
+  "lang": "nl",
+  "id": "2f3zzuko7pj",
+  "text": "het huis een huis huizen.",
+  "say": "het huis een huis huizen."
+ },
+ {
+  "lang": "nl",
+  "id": "1y3clvfa6x",
+  "text": "de man een man mannen.",
+  "say": "de man een man mannen."
+ },
+ {
+  "lang": "nl",
+  "id": "1zbxtamfg4z",
+  "text": "Het meisje is Portugese.",
+  "say": "Het meisje is Portugese."
+ },
+ {
+  "lang": "nl",
+  "id": "wc6r9owp66",
+  "text": "het ziekenhuis",
+  "say": "het ziekenhuis"
+ },
+ {
+  "lang": "nl",
+  "id": "1pukeziuiyk",
+  "text": "het stadhuis",
+  "say": "het stadhuis"
+ },
+ {
+  "lang": "nl",
+  "id": "19sm1377pc7",
+  "text": "de Kerkstraat",
+  "say": "de Kerkstraat"
+ },
+ {
+  "lang": "nl",
+  "id": "1k87kmci07q",
+  "text": "het verhaal",
+  "say": "het verhaal"
+ },
+ {
+  "lang": "nl",
+  "id": "yqrcpkc0ln",
+  "text": "de verkoper",
+  "say": "de verkoper"
+ },
+ {
+  "lang": "nl",
+  "id": "p88oayik28",
+  "text": "De man en de vrouw zijn hier.",
+  "say": "De man en de vrouw zijn hier."
+ },
+ {
+  "lang": "nl",
+  "id": "29cfxdz9b0r",
+  "text": "Een man en een vrouw.",
+  "say": "Een man en een vrouw."
+ },
+ {
+  "lang": "nl",
+  "id": "1js0n1iy30",
+  "text": "de stad, de straat, de naam",
+  "say": "de stad, de straat, de naam"
+ },
+ {
+  "lang": "nl",
+  "id": "24b9ykwkrve",
+  "text": "de huizen",
+  "say": "de huizen"
+ },
+ {
+  "lang": "nl",
+  "id": "1aiodl89p0q",
+  "text": "de kinderen",
+  "say": "de kinderen"
+ },
+ {
+  "lang": "nl",
+  "id": "9hkzmhy54q",
+  "text": "de mannen",
+  "say": "de mannen"
+ },
+ {
+  "lang": "nl",
+  "id": "2b1iw3n02ad",
+  "text": "de collega",
+  "say": "de collega"
+ },
+ {
+  "lang": "nl",
+  "id": "2573lcryvp0",
+  "text": "de bakker",
+  "say": "de bakker"
+ },
+ {
+  "lang": "nl",
+  "id": "zgco2qh8fk",
+  "text": "de woning",
+  "say": "de woning"
+ },
+ {
+  "lang": "nl",
+  "id": "1dghn2xukes",
+  "text": "de vrijheid",
+  "say": "de vrijheid"
+ },
+ {
+  "lang": "nl",
+  "id": "249v2rw4nxg",
+  "text": "de informatie",
+  "say": "de informatie"
+ },
+ {
+  "lang": "nl",
+  "id": "1thgiz0as48",
+  "text": "de universiteit",
+  "say": "de universiteit"
+ },
+ {
+  "lang": "nl",
+  "id": "ukrcna5rm0",
+  "text": "de bakkerij",
+  "say": "de bakkerij"
+ },
+ {
+  "lang": "nl",
+  "id": "wdmkjzcy34",
+  "text": "het huisje",
+  "say": "het huisje"
+ },
+ {
+  "lang": "nl",
+  "id": "d5cpxb4pn1",
+  "text": "het leven",
+  "say": "het leven"
+ },
+ {
+  "lang": "nl",
+  "id": "2evsqn279qr",
+  "text": "het Nederlands",
+  "say": "het Nederlands"
+ },
+ {
+  "lang": "nl",
+  "id": "rhz934c2xn",
+  "text": "het Frans",
+  "say": "het Frans"
+ },
+ {
+  "lang": "nl",
+  "id": "1yyne0mbe14",
+  "text": "het gesprek",
+  "say": "het gesprek"
+ },
+ {
+  "lang": "nl",
+  "id": "1mv8vbq51o",
+  "text": "het bezoek",
+  "say": "het bezoek"
+ },
+ {
+  "lang": "nl",
+  "id": "96nb7byke3",
+  "text": "het moment",
+  "say": "het moment"
+ },
+ {
+  "lang": "nl",
+  "id": "1btnecn1vax",
+  "text": "het museum",
+  "say": "het museum"
+ },
+ {
+  "lang": "nl",
+  "id": "tfgxnf3wy5",
+  "text": "het brood",
+  "say": "het brood"
+ },
+ {
+  "lang": "nl",
+  "id": "1axwign8y1y",
+  "text": "het boek",
+  "say": "het boek"
+ },
+ {
+  "lang": "nl",
+  "id": "2bv0q96a7hw",
+  "text": "het jaar",
+  "say": "het jaar"
+ },
+ {
+  "lang": "nl",
+  "id": "1swqwcngzn2",
+  "text": "Eén broodje, alstublieft.",
+  "say": "Eén broodje, alstublieft."
  },
  {
   "lang": "nl",
@@ -15307,12 +16075,6 @@
  },
  {
   "lang": "nl",
-  "id": "1axwign8y1y",
-  "text": "het boek",
-  "say": "het boek"
- },
- {
-  "lang": "nl",
   "id": "19tl0p3zlnd",
   "text": "de koffie",
   "say": "de koffie"
@@ -15418,12 +16180,6 @@
   "id": "lgtrcs5drg",
   "text": "Hij drinkt geen koffie.",
   "say": "Hij drinkt geen koffie."
- },
- {
-  "lang": "nl",
-  "id": "k3u4axfa79",
-  "text": "Het meisje is hier.",
-  "say": "Het meisje is hier."
  },
  {
   "lang": "nl",
@@ -15574,6 +16330,18 @@
   "id": "njzo8couqw",
   "text": "Ik schrijf twee brieven.",
   "say": "Ik schrijf twee brieven."
+ },
+ {
+  "lang": "nl",
+  "id": "1q3lmi1zro7",
+  "text": "Het kind speelt.",
+  "say": "Het kind speelt."
+ },
+ {
+  "lang": "nl",
+  "id": "rdhok8ya9z",
+  "text": "De kinderen spelen.",
+  "say": "De kinderen spelen."
  },
  {
   "lang": "nl",
@@ -16078,18 +16846,6 @@
   "id": "1cjliliuuvy",
   "text": "Wat wil dat zeggen?",
   "say": "Wat wil dat zeggen?"
- },
- {
-  "lang": "nl",
-  "id": "6xqq5evupm",
-  "text": "groot",
-  "say": "groot"
- },
- {
-  "lang": "nl",
-  "id": "ibdnqxfep2",
-  "text": "klein",
-  "say": "klein"
  },
  {
   "lang": "nl",
@@ -17029,252 +17785,6 @@
  },
  {
   "lang": "nl",
-  "id": "j91k8c2u9m",
-  "text": "goeiedag",
-  "say": "goeiedag"
- },
- {
-  "lang": "nl",
-  "id": "vjvaapqfxw",
-  "text": "tot ziens",
-  "say": "tot ziens"
- },
- {
-  "lang": "nl",
-  "id": "1y2l3oj34nf",
-  "text": "aangenaam",
-  "say": "aangenaam"
- },
- {
-  "lang": "nl",
-  "id": "1azujqwyy4h",
-  "text": "tot straks",
-  "say": "tot straks"
- },
- {
-  "lang": "nl",
-  "id": "b7rq41nqv7",
-  "text": "dank u",
-  "say": "dank u"
- },
- {
-  "lang": "nl",
-  "id": "14wfcsglc1r",
-  "text": "alstublieft",
-  "say": "alstublieft"
- },
- {
-  "lang": "nl",
-  "id": "1j42mmbp05c",
-  "text": "Goeiedag, ik heet Sofia.",
-  "say": "Goeiedag, ik heet Sofia."
- },
- {
-  "lang": "nl",
-  "id": "12j1iic3amd",
-  "text": "Ik kom uit Porto.",
-  "say": "Ik kom uit Porto."
- },
- {
-  "lang": "nl",
-  "id": "1ns2szbvgt4",
-  "text": "Hoe gaat het met u?",
-  "say": "Hoe gaat het met u?"
- },
- {
-  "lang": "nl",
-  "id": "1wqhoh9vyec",
-  "text": "Dank u wel, mevrouw.",
-  "say": "Dank u wel, mevrouw."
- },
- {
-  "lang": "nl",
-  "id": "9typhebn7n",
-  "text": "Tot ziens, nog een fijne avond!",
-  "say": "Tot ziens, nog een fijne avond!"
- },
- {
-  "lang": "nl",
-  "id": "y5h5pn201n",
-  "text": "Aangenaam, ik ben Pedro.",
-  "say": "Aangenaam, ik ben Pedro."
- },
- {
-  "lang": "nl",
-  "id": "18jm42x9wzv",
-  "text": "Dag en tot straks!",
-  "say": "Dag en tot straks!"
- },
- {
-  "lang": "nl",
-  "id": "4m1f3em0g9",
-  "text": "Ik heet Pedro.",
-  "say": "Ik heet Pedro."
- },
- {
-  "lang": "nl",
-  "id": "jgonxj0gfm",
-  "text": "Ik woon in Antwerpen.",
-  "say": "Ik woon in Antwerpen."
- },
- {
-  "lang": "nl",
-  "id": "7706x79grv",
-  "text": "Ana komt uit Portugal en woont nu in Leuven. Vandaag is haar eerste dag op het werk. Ze zegt: 'Goeiedag, ik heet Ana.' Haar collega antwoordt: 'Aangenaam, ik ben Bram. Ik kom uit Brugge.' 's Middags vraagt Bram: 'Hoe gaat het, Ana?' 'Goed, merci!' 's Avonds zegt Ana: 'Dag Bram, tot morgen!'",
-  "say": "Ana komt uit Portugal en woont nu in Leuven. Vandaag is haar eerste dag op het werk. Ze zegt: 'Goeiedag, ik heet Ana.' Haar collega antwoordt: 'Aangenaam, ik ben Bram. Ik kom uit Brugge.' 's Middags vraagt Bram: 'Hoe gaat het, Ana?' 'Goed, merci!' 's Avonds zegt Ana: 'Dag Bram, tot morgen!'"
- },
- {
-  "lang": "nl",
-  "id": "23xmepvp4em",
-  "text": "Goeiemorgen, mevrouw!",
-  "say": "Goeiemorgen, mevrouw!"
- },
- {
-  "lang": "nl",
-  "id": "1xkybuzks4x",
-  "text": "Goeienavond, meneer!",
-  "say": "Goeienavond, meneer!"
- },
- {
-  "lang": "nl",
-  "id": "wlh4ryyq4l",
-  "text": "Dag! Tot morgen!",
-  "say": "Dag! Tot morgen!"
- },
- {
-  "lang": "nl",
-  "id": "1x5tk4itlq2",
-  "text": "Tot straks!",
-  "say": "Tot straks!"
- },
- {
-  "lang": "nl",
-  "id": "piix0saph1",
-  "text": "Aangenaam, ik ben Sofie.",
-  "say": "Aangenaam, ik ben Sofie."
- },
- {
-  "lang": "nl",
-  "id": "1meqhe1cqn6",
-  "text": "Dank u wel!",
-  "say": "Dank u wel!"
- },
- {
-  "lang": "nl",
-  "id": "2dl6io5whjt",
-  "text": "Graag gedaan.",
-  "say": "Graag gedaan."
- },
- {
-  "lang": "nl",
-  "id": "2e5941djtqa",
-  "text": "Hoe gaat het met u? Goed, dank u.",
-  "say": "Hoe gaat het met u? Goed, dank u."
- },
- {
-  "lang": "nl",
-  "id": "2bd9egfvlr8",
-  "text": "Hoe gaat het? Goed, en met jou?",
-  "say": "Hoe gaat het? Goed, en met jou?"
- },
- {
-  "lang": "nl",
-  "id": "tdk5a3gs8h",
-  "text": "Nog een fijne dag!",
-  "say": "Nog een fijne dag!"
- },
- {
-  "lang": "nl",
-  "id": "1yeptag4x9r",
-  "text": "Nog een fijne avond!",
-  "say": "Nog een fijne avond!"
- },
- {
-  "lang": "nl",
-  "id": "j7dpkcr0n4",
-  "text": "Goed weekend!",
-  "say": "Goed weekend!"
- },
- {
-  "lang": "nl",
-  "id": "bgxb71xhv7",
-  "text": "Dag Tom!",
-  "say": "Dag Tom!"
- },
- {
-  "lang": "nl",
-  "id": "ijaf3ufee2",
-  "text": "Dag mevrouw, tot ziens!",
-  "say": "Dag mevrouw, tot ziens!"
- },
- {
-  "lang": "nl",
-  "id": "vk0m77lwe",
-  "text": "Een koffie, alstublieft.",
-  "say": "Een koffie, alstublieft."
- },
- {
-  "lang": "nl",
-  "id": "hr6ueiii08",
-  "text": "Alstublieft, uw koffie.",
-  "say": "Alstublieft, uw koffie."
- },
- {
-  "lang": "nl",
-  "id": "1pskum38iyn",
-  "text": "Merci, tot straks!",
-  "say": "Merci, tot straks!"
- },
- {
-  "lang": "nl",
-  "id": "29yku74qxre",
-  "text": "Salut, tot morgen!",
-  "say": "Salut, tot morgen!"
- },
- {
-  "lang": "nl",
-  "id": "hgqy275gsm",
-  "text": "Goedemorgen, meneer Peeters.",
-  "say": "Goedemorgen, meneer Peeters."
- },
- {
-  "lang": "nl",
-  "id": "1yevx16u98q",
-  "text": "Slaapwel!",
-  "say": "Slaapwel!"
- },
- {
-  "lang": "nl",
-  "id": "fvacarppcu",
-  "text": "Hallo, hoe gaat het?",
-  "say": "Hallo, hoe gaat het?"
- },
- {
-  "lang": "nl",
-  "id": "jy0mt1ju4w",
-  "text": "Tot ziens, nog een fijne dag!",
-  "say": "Tot ziens, nog een fijne dag!"
- },
- {
-  "lang": "nl",
-  "id": "9kdf0zx4hy",
-  "text": "Ik ben Lucas.",
-  "say": "Ik ben Lucas."
- },
- {
-  "lang": "nl",
-  "id": "13m1vp5qqm6",
-  "text": "Hij is Belg.",
-  "say": "Hij is Belg."
- },
- {
-  "lang": "nl",
-  "id": "10ynddijc55",
-  "text": "Merci! Graag gedaan.",
-  "say": "Merci! Graag gedaan."
- },
- {
-  "lang": "nl",
   "id": "2f0oz9sw8wm",
   "text": "jij / u",
   "say": "jij, u"
@@ -17425,6 +17935,12 @@
  },
  {
   "lang": "nl",
+  "id": "1meqhe1cqn6",
+  "text": "Dank u wel!",
+  "say": "Dank u wel!"
+ },
+ {
+  "lang": "nl",
   "id": "2fxi7jd8kd9",
   "text": "Lucas komt uit Porto en woont in Antwerpen. 's Ochtends gaat hij naar de bakker. De bakker zegt: 'Goeiedag, meneer. Wat wenst u?' Lucas antwoordt: 'Een brood, alstublieft.' Daarna gaat hij naar het werk. Zijn collega Lies zegt: 'Hallo Lucas! Heb je goesting in een koffie?'",
   "say": "Lucas komt uit Porto en woont in Antwerpen. 's Ochtends gaat hij naar de bakker. De bakker zegt: 'Goeiedag, meneer. Wat wenst u?' Lucas antwoordt: 'Een brood, alstublieft.' Daarna gaat hij naar het werk. Zijn collega Lies zegt: 'Hallo Lucas! Heb je goesting in een koffie?'"
@@ -17566,240 +18082,6 @@
   "id": "2cblrue0j7o",
   "text": "Mag ik jij zeggen?",
   "say": "Mag ik jij zeggen?"
- },
- {
-  "lang": "nl",
-  "id": "ujqngv9ghy",
-  "text": "de letter",
-  "say": "de letter"
- },
- {
-  "lang": "nl",
-  "id": "jjo9jg5kz",
-  "text": "spellen",
-  "say": "spellen"
- },
- {
-  "lang": "nl",
-  "id": "r27lem7120",
-  "text": "de hoofdletter",
-  "say": "de hoofdletter"
- },
- {
-  "lang": "nl",
-  "id": "142lam2ajgl",
-  "text": "de kleine letter",
-  "say": "de kleine letter"
- },
- {
-  "lang": "nl",
-  "id": "2g74uc828ja",
-  "text": "het apenstaartje",
-  "say": "het apenstaartje"
- },
- {
-  "lang": "nl",
-  "id": "1xu5rc2qj9b",
-  "text": "de achternaam",
-  "say": "de achternaam"
- },
- {
-  "lang": "nl",
-  "id": "19w46ri5rwn",
-  "text": "Hoe schrijf je dat?",
-  "say": "Hoe schrijf je dat?"
- },
- {
-  "lang": "nl",
-  "id": "ltixi6ql41",
-  "text": "Kunt u dat spellen, alstublieft?",
-  "say": "Kunt u dat spellen, alstublieft?"
- },
- {
-  "lang": "nl",
-  "id": "1y9pvm0vpf6",
-  "text": "Dat schrijf je met twee l'en.",
-  "say": "Dat schrijf je met twee l'en."
- },
- {
-  "lang": "nl",
-  "id": "24wql7jbzki",
-  "text": "Mijn naam schrijf je met een lange ij.",
-  "say": "Mijn naam schrijf je met een lange ij."
- },
- {
-  "lang": "nl",
-  "id": "uv0r5pqi7v",
-  "text": "Mijn achternaam is Silva.",
-  "say": "Mijn achternaam is Silva."
- },
- {
-  "lang": "nl",
-  "id": "4ddrb5lfw6",
-  "text": "Uw naam in hoofdletters, alstublieft.",
-  "say": "Uw naam in hoofdletters, alstublieft."
- },
- {
-  "lang": "nl",
-  "id": "27op3b1sp5c",
-  "text": "Welke letter is dat?",
-  "say": "Welke letter is dat?"
- },
- {
-  "lang": "nl",
-  "id": "1ebfr15w2iu",
-  "text": "Mijn adres is ana apenstaartje telenet punt be.",
-  "say": "Mijn adres is ana apenstaartje telenet punt be."
- },
- {
-  "lang": "nl",
-  "id": "1n3qnthz664",
-  "text": "Pedro is op het gemeentehuis in Mechelen. De bediende vraagt zijn achternaam. Pedro zegt: 'Pereira.' 'Kunt u dat spellen, alstublieft?' 'P, E, R, E, I, R, A.' De bediende schrijft de naam in hoofdletters. Dan vraagt ze zijn mailadres. Pedro zegt: 'pedro punt pereira apenstaartje gmail punt com.'",
-  "say": "Pedro is op het gemeentehuis in Mechelen. De bediende vraagt zijn achternaam. Pedro zegt: 'Pereira.' 'Kunt u dat spellen, alstublieft?' 'P, E, R, E, I, R, A.' De bediende schrijft de naam in hoofdletters. Dan vraagt ze zijn mailadres. Pedro zegt: 'pedro punt pereira apenstaartje gmail punt com.'"
- },
- {
-  "lang": "nl",
-  "id": "15kbmlv5hjq",
-  "text": "Kunt u dat spellen?",
-  "say": "Kunt u dat spellen?"
- },
- {
-  "lang": "nl",
-  "id": "tdeh8pglki",
-  "text": "Mijn mailadres is ana punt silva apenstaartje gmail punt com.",
-  "say": "Mijn mailadres is ana punt silva apenstaartje gmail punt com."
- },
- {
-  "lang": "nl",
-  "id": "114zs2k3nki",
-  "text": "Met twee l'en.",
-  "say": "Met twee l'en."
- },
- {
-  "lang": "nl",
-  "id": "rc7p2trj79",
-  "text": "Met een hoofdletter.",
-  "say": "Met een hoofdletter."
- },
- {
-  "lang": "nl",
-  "id": "plz4cctc2j",
-  "text": "Met een dubbele o.",
-  "say": "Met een dubbele o."
- },
- {
-  "lang": "nl",
-  "id": "1a6xwzdjyir",
-  "text": "Met een hoofdletter P.",
-  "say": "Met een hoofdletter P."
- },
- {
-  "lang": "nl",
-  "id": "13elcajlvf1",
-  "text": "wijn met een lange ij.",
-  "say": "wijn met een lange ij."
- },
- {
-  "lang": "nl",
-  "id": "1de1atom8xh",
-  "text": "mei met een korte ei.",
-  "say": "mei met een korte ei."
- },
- {
-  "lang": "nl",
-  "id": "1f9k8fjs158",
-  "text": "jan punt peeters apenstaartje telenet punt be.",
-  "say": "jan punt peeters apenstaartje telenet punt be."
- },
- {
-  "lang": "nl",
-  "id": "27n2k5o9kh0",
-  "text": "lies liggend streepje maes apenstaartje gmail punt com.",
-  "say": "lies liggend streepje maes apenstaartje gmail punt com."
- },
- {
-  "lang": "nl",
-  "id": "s9gnzll66t",
-  "text": "Met een g, van Gent.",
-  "say": "Met een g, van Gent."
- },
- {
-  "lang": "nl",
-  "id": "17zdsmoh89q",
-  "text": "Met een h, van Hasselt.",
-  "say": "Met een h, van Hasselt."
- },
- {
-  "lang": "nl",
-  "id": "1szu222mhiy",
-  "text": "Met een v, van Vilvoorde.",
-  "say": "Met een v, van Vilvoorde."
- },
- {
-  "lang": "nl",
-  "id": "5gwe13ok9t",
-  "text": "Met een w, van Waregem.",
-  "say": "Met een w, van Waregem."
- },
- {
-  "lang": "nl",
-  "id": "4sw3hf6i44",
-  "text": "Hij komt uit IJsland.",
-  "say": "Hij komt uit IJsland."
- },
- {
-  "lang": "nl",
-  "id": "1jpqzzcgg3c",
-  "text": "Yves, met een i-grec.",
-  "say": "Yves, met een i-grec."
- },
- {
-  "lang": "nl",
-  "id": "gwvyq06zd1",
-  "text": "Goeiemorgen!",
-  "say": "Goeiemorgen!"
- },
- {
-  "lang": "nl",
-  "id": "nafqqjwplp",
-  "text": "Mijn adres is pedro apenstaartje gmail punt com.",
-  "say": "Mijn adres is pedro apenstaartje gmail punt com."
- },
- {
-  "lang": "nl",
-  "id": "jeg0350xyh",
-  "text": "Ik schrijf het met een lange ij.",
-  "say": "Ik schrijf het met een lange ij."
- },
- {
-  "lang": "nl",
-  "id": "qi1m63rh1g",
-  "text": "Hoe schrijft u uw naam?",
-  "say": "Hoe schrijft u uw naam?"
- },
- {
-  "lang": "nl",
-  "id": "1axj37zzzwr",
-  "text": "Mei schrijf je met een korte ei.",
-  "say": "Mei schrijf je met een korte ei."
- },
- {
-  "lang": "nl",
-  "id": "1edljrt46lh",
-  "text": "Peeters, met twee e's.",
-  "say": "Peeters, met twee e's."
- },
- {
-  "lang": "nl",
-  "id": "1rfyfuc8aeu",
-  "text": "Gent schrijf je met een hoofdletter.",
-  "say": "Gent schrijf je met een hoofdletter."
- },
- {
-  "lang": "nl",
-  "id": "1gzzd0brete",
-  "text": "Het is jan streepje peeters apenstaartje telenet punt be.",
-  "say": "Het is jan streepje peeters apenstaartje telenet punt be."
  },
  {
   "lang": "nl",
@@ -18985,6 +19267,12 @@
  },
  {
   "lang": "nl",
+  "id": "ybn87jty7b",
+  "text": "De auto staat voor het huis.",
+  "say": "De auto staat voor het huis."
+ },
+ {
+  "lang": "nl",
   "id": "hoanz2a405",
   "text": "Het boek ligt in de kast.",
   "say": "Het boek ligt in de kast."
@@ -19429,6 +19717,1602 @@
  },
  {
   "lang": "nl",
+  "id": "1zl3gasvtry",
+  "text": "goeiemorgen",
+  "say": "goeiemorgen"
+ },
+ {
+  "lang": "nl",
+  "id": "j91k8c2u9m",
+  "text": "goeiedag",
+  "say": "goeiedag"
+ },
+ {
+  "lang": "nl",
+  "id": "vjvaapqfxw",
+  "text": "tot ziens",
+  "say": "tot ziens"
+ },
+ {
+  "lang": "nl",
+  "id": "1qlwya55cu1",
+  "text": "fijne dag",
+  "say": "fijne dag"
+ },
+ {
+  "lang": "nl",
+  "id": "z8j0cvn16h",
+  "text": "goeieavond",
+  "say": "goeieavond"
+ },
+ {
+  "lang": "nl",
+  "id": "1t8frka8ggn",
+  "text": "fijne avond",
+  "say": "fijne avond"
+ },
+ {
+  "lang": "nl",
+  "id": "2genlul8tha",
+  "text": "slaapwel",
+  "say": "slaapwel"
+ },
+ {
+  "lang": "nl",
+  "id": "13scix8ivdt",
+  "text": "hallo",
+  "say": "hallo"
+ },
+ {
+  "lang": "nl",
+  "id": "1jg3kbgpngt",
+  "text": "dag",
+  "say": "dag"
+ },
+ {
+  "lang": "nl",
+  "id": "tyghahx6xj",
+  "text": "tot morgen",
+  "say": "tot morgen"
+ },
+ {
+  "lang": "nl",
+  "id": "1azujqwyy4h",
+  "text": "tot straks",
+  "say": "tot straks"
+ },
+ {
+  "lang": "nl",
+  "id": "1b6feoly3op",
+  "text": "mevrouw",
+  "say": "mevrouw"
+ },
+ {
+  "lang": "nl",
+  "id": "219j68t5dsq",
+  "text": "meneer",
+  "say": "meneer"
+ },
+ {
+  "lang": "nl",
+  "id": "xlyfu1hkms",
+  "text": "Goeiemorgen, Jan!",
+  "say": "Goeiemorgen, Jan!"
+ },
+ {
+  "lang": "nl",
+  "id": "453on16a3j",
+  "text": "Tot ziens, mevrouw, fijne dag!",
+  "say": "Tot ziens, mevrouw, fijne dag!"
+ },
+ {
+  "lang": "nl",
+  "id": "1koqz6lbbjq",
+  "text": "Goeieavond, meneer!",
+  "say": "Goeieavond, meneer!"
+ },
+ {
+  "lang": "nl",
+  "id": "gq8ilpjabo",
+  "text": "Dag, Tom, tot morgen!",
+  "say": "Dag, Tom, tot morgen!"
+ },
+ {
+  "lang": "nl",
+  "id": "1y9bmr17x5w",
+  "text": "Slaapwel, Lies!",
+  "say": "Slaapwel, Lies!"
+ },
+ {
+  "lang": "nl",
+  "id": "15x2bhpti5p",
+  "text": "Tot ziens en fijne avond!",
+  "say": "Tot ziens en fijne avond!"
+ },
+ {
+  "lang": "nl",
+  "id": "8iywfwlvu6",
+  "text": "Goeiedag, meneer!",
+  "say": "Goeiedag, meneer!"
+ },
+ {
+  "lang": "nl",
+  "id": "23xmepvp4em",
+  "text": "Goeiemorgen, mevrouw!",
+  "say": "Goeiemorgen, mevrouw!"
+ },
+ {
+  "lang": "nl",
+  "id": "9ew8iq2swh",
+  "text": "Tot ziens, fijne avond!",
+  "say": "Tot ziens, fijne avond!"
+ },
+ {
+  "lang": "nl",
+  "id": "1rzbwiymmph",
+  "text": "Tom: Goeiemorgen, mevrouw Peeters! Mevrouw Peeters: Dag, Tom! Tom: Tot ziens, mevrouw, fijne dag! Mevrouw Peeters: Dag, tot morgen!",
+  "say": "Tom: Goeiemorgen, mevrouw Peeters! Mevrouw Peeters: Dag, Tom! Tom: Tot ziens, mevrouw, fijne dag! Mevrouw Peeters: Dag, tot morgen!"
+ },
+ {
+  "lang": "nl",
+  "id": "2032ksgrvny",
+  "text": "Tot ziens, fijne dag!",
+  "say": "Tot ziens, fijne dag!"
+ },
+ {
+  "lang": "nl",
+  "id": "u0ylv6z89n",
+  "text": "Goeieavond, mevrouw!",
+  "say": "Goeieavond, mevrouw!"
+ },
+ {
+  "lang": "nl",
+  "id": "1g46g449zry",
+  "text": "Dag, fijne avond!",
+  "say": "Dag, fijne avond!"
+ },
+ {
+  "lang": "nl",
+  "id": "rzopyzuqja",
+  "text": "'s morgens Goeiemorgen! Fijne dag!",
+  "say": "'s morgens Goeiemorgen! Fijne dag!"
+ },
+ {
+  "lang": "nl",
+  "id": "ic6czaegvu",
+  "text": "overdag Goeiedag! Fijne dag!",
+  "say": "overdag Goeiedag! Fijne dag!"
+ },
+ {
+  "lang": "nl",
+  "id": "26wi0yvoaal",
+  "text": "'s avonds Goeieavond! Fijne avond!",
+  "say": "'s avonds Goeieavond! Fijne avond!"
+ },
+ {
+  "lang": "nl",
+  "id": "1p0b8g687wa",
+  "text": "'s nachts — Slaapwel!",
+  "say": "'s nachts — Slaapwel!"
+ },
+ {
+  "lang": "nl",
+  "id": "dpsz1qfjes",
+  "text": "altijd Hallo! Dag! Dag! Tot ziens!",
+  "say": "altijd Hallo! Dag! Dag! Tot ziens!"
+ },
+ {
+  "lang": "nl",
+  "id": "jry5kxtakt",
+  "text": "Dag, tot morgen!",
+  "say": "Dag, tot morgen!"
+ },
+ {
+  "lang": "nl",
+  "id": "118y37nmg28",
+  "text": "Tot ziens, tot straks!",
+  "say": "Tot ziens, tot straks!"
+ },
+ {
+  "lang": "nl",
+  "id": "3z8yiegh0l",
+  "text": "Goeieavond, Jan!",
+  "say": "Goeieavond, Jan!"
+ },
+ {
+  "lang": "nl",
+  "id": "1hcy6nccsel",
+  "text": "Goeiedag, mevrouw!",
+  "say": "Goeiedag, mevrouw!"
+ },
+ {
+  "lang": "nl",
+  "id": "58ovi1si59",
+  "text": "Dag, Lies!",
+  "say": "Dag, Lies!"
+ },
+ {
+  "lang": "nl",
+  "id": "8qrr50zphf",
+  "text": "Hallo, Tom!",
+  "say": "Hallo, Tom!"
+ },
+ {
+  "lang": "nl",
+  "id": "1wjmjqqfvmh",
+  "text": "Goeiedag, Lies!",
+  "say": "Goeiedag, Lies!"
+ },
+ {
+  "lang": "nl",
+  "id": "1ifx2y62e7d",
+  "text": "Fijne avond, Tom!",
+  "say": "Fijne avond, Tom!"
+ },
+ {
+  "lang": "nl",
+  "id": "78gcgqq7w8",
+  "text": "Dag, tot straks!",
+  "say": "Dag, tot straks!"
+ },
+ {
+  "lang": "nl",
+  "id": "q911en6k5n",
+  "text": "ik heet",
+  "say": "ik heet"
+ },
+ {
+  "lang": "nl",
+  "id": "1lmz7aec70j",
+  "text": "ik ben",
+  "say": "ik ben"
+ },
+ {
+  "lang": "nl",
+  "id": "1y2l3oj34nf",
+  "text": "aangenaam",
+  "say": "aangenaam"
+ },
+ {
+  "lang": "nl",
+  "id": "1rxvmgz0a3q",
+  "text": "hoe",
+  "say": "hoe"
+ },
+ {
+  "lang": "nl",
+  "id": "22m6zbyv485",
+  "text": "de naam",
+  "say": "de naam"
+ },
+ {
+  "lang": "nl",
+  "id": "1hjkjvddt37",
+  "text": "en u?",
+  "say": "en u?"
+ },
+ {
+  "lang": "nl",
+  "id": "1rt987u9spj",
+  "text": "en jij?",
+  "say": "en jij?"
+ },
+ {
+  "lang": "nl",
+  "id": "1860mpsd0y1",
+  "text": "Goeiedag, ik heet Pedro.",
+  "say": "Goeiedag, ik heet Pedro."
+ },
+ {
+  "lang": "nl",
+  "id": "1ysujs1h6pg",
+  "text": "Aangenaam, ik ben Lies.",
+  "say": "Aangenaam, ik ben Lies."
+ },
+ {
+  "lang": "nl",
+  "id": "2futhem3xue",
+  "text": "Hoe heet u, meneer?",
+  "say": "Hoe heet u, meneer?"
+ },
+ {
+  "lang": "nl",
+  "id": "1pjodcuahyw",
+  "text": "Mijn naam is Jan Peeters.",
+  "say": "Mijn naam is Jan Peeters."
+ },
+ {
+  "lang": "nl",
+  "id": "y5h5pn201n",
+  "text": "Aangenaam, ik ben Pedro.",
+  "say": "Aangenaam, ik ben Pedro."
+ },
+ {
+  "lang": "nl",
+  "id": "4m1f3em0g9",
+  "text": "Ik heet Pedro.",
+  "say": "Ik heet Pedro."
+ },
+ {
+  "lang": "nl",
+  "id": "2cxng1h9kwq",
+  "text": "Hoe heet u, mevrouw?",
+  "say": "Hoe heet u, mevrouw?"
+ },
+ {
+  "lang": "nl",
+  "id": "x7ewuk9o2c",
+  "text": "Ik heet Tom, en jij?",
+  "say": "Ik heet Tom, en jij?"
+ },
+ {
+  "lang": "nl",
+  "id": "1dvhbqpin4y",
+  "text": "Lies: Goeiedag! Hoe heet u? Pedro: Ik heet Pedro. En u? Lies: Ik ben Lies. Aangenaam! Pedro: Aangenaam, Lies!",
+  "say": "Lies: Goeiedag! Hoe heet u? Pedro: Ik heet Pedro. En u? Lies: Ik ben Lies. Aangenaam! Pedro: Aangenaam, Lies!"
+ },
+ {
+  "lang": "nl",
+  "id": "147rzjspdkk",
+  "text": "Ik heet Sofie.",
+  "say": "Ik heet Sofie."
+ },
+ {
+  "lang": "nl",
+  "id": "1tz80q9p70s",
+  "text": "Ik ben Jan.",
+  "say": "Ik ben Jan."
+ },
+ {
+  "lang": "nl",
+  "id": "3wpe2aj7iv",
+  "text": "Mijn naam is Ana Silva.",
+  "say": "Mijn naam is Ana Silva."
+ },
+ {
+  "lang": "nl",
+  "id": "1gk14oh525f",
+  "text": "Hoe heet u? Ik heet Jan.",
+  "say": "Hoe heet u? Ik heet Jan."
+ },
+ {
+  "lang": "nl",
+  "id": "2awcendvyuq",
+  "text": "Hoe heet je? Ik ben Lies.",
+  "say": "Hoe heet je? Ik ben Lies."
+ },
+ {
+  "lang": "nl",
+  "id": "fkh06m2ojo",
+  "text": "Aangenaam, ik ben Marie.",
+  "say": "Aangenaam, ik ben Marie."
+ },
+ {
+  "lang": "nl",
+  "id": "1l28fydz19u",
+  "text": "Mijn naam is Ana.",
+  "say": "Mijn naam is Ana."
+ },
+ {
+  "lang": "nl",
+  "id": "u35ebrkt3w",
+  "text": "Ik heet Nuno.",
+  "say": "Ik heet Nuno."
+ },
+ {
+  "lang": "nl",
+  "id": "un722d44ap",
+  "text": "Ik ben Pedro.",
+  "say": "Ik ben Pedro."
+ },
+ {
+  "lang": "nl",
+  "id": "1po6ym5i2j5",
+  "text": "Ik heet Tom.",
+  "say": "Ik heet Tom."
+ },
+ {
+  "lang": "nl",
+  "id": "12f1brryni4",
+  "text": "Aangenaam, meneer.",
+  "say": "Aangenaam, meneer."
+ },
+ {
+  "lang": "nl",
+  "id": "14wfcsglc1r",
+  "text": "alstublieft",
+  "say": "alstublieft"
+ },
+ {
+  "lang": "nl",
+  "id": "yprxvl5i6p",
+  "text": "alsjeblieft",
+  "say": "alsjeblieft"
+ },
+ {
+  "lang": "nl",
+  "id": "ghyj018ob5",
+  "text": "dank u wel",
+  "say": "dank u wel"
+ },
+ {
+  "lang": "nl",
+  "id": "fxrwnkazcq",
+  "text": "dank je wel",
+  "say": "dank je wel"
+ },
+ {
+  "lang": "nl",
+  "id": "5zw6lwbty4",
+  "text": "merci",
+  "say": "merci"
+ },
+ {
+  "lang": "nl",
+  "id": "1qgt0r2gage",
+  "text": "graag gedaan",
+  "say": "graag gedaan"
+ },
+ {
+  "lang": "nl",
+  "id": "137dqe4xclm",
+  "text": "pardon",
+  "say": "pardon"
+ },
+ {
+  "lang": "nl",
+  "id": "z01ju6f710",
+  "text": "sorry",
+  "say": "sorry"
+ },
+ {
+  "lang": "nl",
+  "id": "bnzpd5fc12",
+  "text": "een koffie",
+  "say": "een koffie"
+ },
+ {
+  "lang": "nl",
+  "id": "m17qu45tja",
+  "text": "een thee",
+  "say": "een thee"
+ },
+ {
+  "lang": "nl",
+  "id": "991z35ih88",
+  "text": "Goeiemorgen, een thee, alstublieft.",
+  "say": "Goeiemorgen, een thee, alstublieft."
+ },
+ {
+  "lang": "nl",
+  "id": "ig8r7nhxzb",
+  "text": "Alstublieft, meneer.",
+  "say": "Alstublieft, meneer."
+ },
+ {
+  "lang": "nl",
+  "id": "udakaezkcm",
+  "text": "Dank u wel, mevrouw!",
+  "say": "Dank u wel, mevrouw!"
+ },
+ {
+  "lang": "nl",
+  "id": "1dobd64znyk",
+  "text": "Graag gedaan!",
+  "say": "Graag gedaan!"
+ },
+ {
+  "lang": "nl",
+  "id": "1qt55o7yqjx",
+  "text": "Pardon, mevrouw.",
+  "say": "Pardon, mevrouw."
+ },
+ {
+  "lang": "nl",
+  "id": "vk0m77lwe",
+  "text": "Een koffie, alstublieft.",
+  "say": "Een koffie, alstublieft."
+ },
+ {
+  "lang": "nl",
+  "id": "10feo90b6n4",
+  "text": "Dank je wel, Tom!",
+  "say": "Dank je wel, Tom!"
+ },
+ {
+  "lang": "nl",
+  "id": "6vaivqajp1",
+  "text": "Dank u wel! — Graag gedaan.",
+  "say": "Dank u wel! — Graag gedaan."
+ },
+ {
+  "lang": "nl",
+  "id": "c4dxtv72zm",
+  "text": "Pedro: Goeiedag! Een koffie, alstublieft. De ober: Alstublieft, meneer. Pedro: Dank u wel! De ober: Graag gedaan!",
+  "say": "Pedro: Goeiedag! Een koffie, alstublieft. De ober: Alstublieft, meneer. Pedro: Dank u wel! De ober: Graag gedaan!"
+ },
+ {
+  "lang": "nl",
+  "id": "ey58vgp6so",
+  "text": "Een thee, alsjeblieft.",
+  "say": "Een thee, alsjeblieft."
+ },
+ {
+  "lang": "nl",
+  "id": "23fir8x981r",
+  "text": "Dank u wel, meneer!",
+  "say": "Dank u wel, meneer!"
+ },
+ {
+  "lang": "nl",
+  "id": "1xe1oyds22g",
+  "text": "Merci, Lies!",
+  "say": "Merci, Lies!"
+ },
+ {
+  "lang": "nl",
+  "id": "one78pj54l",
+  "text": "Graag gedaan, mevrouw.",
+  "say": "Graag gedaan, mevrouw."
+ },
+ {
+  "lang": "nl",
+  "id": "m36yny4jro",
+  "text": "Dank u wel! Graag gedaan.",
+  "say": "Dank u wel! Graag gedaan."
+ },
+ {
+  "lang": "nl",
+  "id": "3p00wp0tuc",
+  "text": "Merci! Graag gedaan!",
+  "say": "Merci! Graag gedaan!"
+ },
+ {
+  "lang": "nl",
+  "id": "93nin85bu6",
+  "text": "Alstublieft, een koffie.",
+  "say": "Alstublieft, een koffie."
+ },
+ {
+  "lang": "nl",
+  "id": "xbf5fnp5uw",
+  "text": "Alsjeblieft, Tom!",
+  "say": "Alsjeblieft, Tom!"
+ },
+ {
+  "lang": "nl",
+  "id": "izli2hxsdh",
+  "text": "Een thee, alstublieft, mevrouw.",
+  "say": "Een thee, alstublieft, mevrouw."
+ },
+ {
+  "lang": "nl",
+  "id": "1po1k7s29by",
+  "text": "Pardon, meneer!",
+  "say": "Pardon, meneer!"
+ },
+ {
+  "lang": "nl",
+  "id": "1y2yaugumrn",
+  "text": "Sorry, mevrouw!",
+  "say": "Sorry, mevrouw!"
+ },
+ {
+  "lang": "nl",
+  "id": "7iaty9n454",
+  "text": "Graag gedaan, meneer.",
+  "say": "Graag gedaan, meneer."
+ },
+ {
+  "lang": "nl",
+  "id": "273wgi8qah4",
+  "text": "Merci, mevrouw!",
+  "say": "Merci, mevrouw!"
+ },
+ {
+  "lang": "nl",
+  "id": "28cnehrfvfy",
+  "text": "Goeiedag, een koffie, alstublieft.",
+  "say": "Goeiedag, een koffie, alstublieft."
+ },
+ {
+  "lang": "nl",
+  "id": "5f2jlcb5po",
+  "text": "Dank je wel, Jan!",
+  "say": "Dank je wel, Jan!"
+ },
+ {
+  "lang": "nl",
+  "id": "2febeawibhv",
+  "text": "ik kom uit",
+  "say": "ik kom uit"
+ },
+ {
+  "lang": "nl",
+  "id": "1qw908us3el",
+  "text": "waar",
+  "say": "waar"
+ },
+ {
+  "lang": "nl",
+  "id": "1tuz4pdk7uj",
+  "text": "vandaan",
+  "say": "vandaan"
+ },
+ {
+  "lang": "nl",
+  "id": "11xytfusws5",
+  "text": "Portugal",
+  "say": "Portugal"
+ },
+ {
+  "lang": "nl",
+  "id": "1o6swc02j83",
+  "text": "België",
+  "say": "België"
+ },
+ {
+  "lang": "nl",
+  "id": "222sx433b1s",
+  "text": "Belg",
+  "say": "Belg"
+ },
+ {
+  "lang": "nl",
+  "id": "1rqi9z3vvzm",
+  "text": "Ik kom uit Faro.",
+  "say": "Ik kom uit Faro."
+ },
+ {
+  "lang": "nl",
+  "id": "7lcmwzchhr",
+  "text": "Ik ben Belg, ik kom uit Antwerpen.",
+  "say": "Ik ben Belg, ik kom uit Antwerpen."
+ },
+ {
+  "lang": "nl",
+  "id": "1bj6kzztdlz",
+  "text": "Ana is Portugese, ze komt uit Porto.",
+  "say": "Ana is Portugese, ze komt uit Porto."
+ },
+ {
+  "lang": "nl",
+  "id": "114brcecpt9",
+  "text": "Ana is Portugese.",
+  "say": "Ana is Portugese."
+ },
+ {
+  "lang": "nl",
+  "id": "gn2f8ckm7e",
+  "text": "Lies: Goeiedag! Waar komt u vandaan? Pedro: Ik kom uit Portugal, uit Porto. En u? Lies: Ik ben Belgische. Ik kom uit Gent.",
+  "say": "Lies: Goeiedag! Waar komt u vandaan? Pedro: Ik kom uit Portugal, uit Porto. En u? Lies: Ik ben Belgische. Ik kom uit Gent."
+ },
+ {
+  "lang": "nl",
+  "id": "109wi1m36s8",
+  "text": "Waar komt u vandaan, mevrouw?",
+  "say": "Waar komt u vandaan, mevrouw?"
+ },
+ {
+  "lang": "nl",
+  "id": "1j5484vc94t",
+  "text": "Waar kom je vandaan, Tom?",
+  "say": "Waar kom je vandaan, Tom?"
+ },
+ {
+  "lang": "nl",
+  "id": "12j1iic3amd",
+  "text": "Ik kom uit Porto.",
+  "say": "Ik kom uit Porto."
+ },
+ {
+  "lang": "nl",
+  "id": "2bcg6k9fejl",
+  "text": "Ik kom uit België.",
+  "say": "Ik kom uit België."
+ },
+ {
+  "lang": "nl",
+  "id": "28uj2yykgzi",
+  "text": "Ik ben Portugese.",
+  "say": "Ik ben Portugese."
+ },
+ {
+  "lang": "nl",
+  "id": "ktu4j9vp93",
+  "text": "Jan is Belg.",
+  "say": "Jan is Belg."
+ },
+ {
+  "lang": "nl",
+  "id": "2aam84gowsb",
+  "text": "Lies is Belgische.",
+  "say": "Lies is Belgische."
+ },
+ {
+  "lang": "nl",
+  "id": "u4pyn44cvp",
+  "text": "Ik kom uit Frankrijk.",
+  "say": "Ik kom uit Frankrijk."
+ },
+ {
+  "lang": "nl",
+  "id": "1wstrv1eprs",
+  "text": "Ik kom uit Braga.",
+  "say": "Ik kom uit Braga."
+ },
+ {
+  "lang": "nl",
+  "id": "tlv54xvqfv",
+  "text": "Ik kom uit Gent.",
+  "say": "Ik kom uit Gent."
+ },
+ {
+  "lang": "nl",
+  "id": "1ynrmjnz674",
+  "text": "Goeiedag! Waar komt u vandaan?",
+  "say": "Goeiedag! Waar komt u vandaan?"
+ },
+ {
+  "lang": "nl",
+  "id": "1kgpmmrcb4x",
+  "text": "ik woon",
+  "say": "ik woon"
+ },
+ {
+  "lang": "nl",
+  "id": "s2vcuzk8se",
+  "text": "u woont",
+  "say": "u woont"
+ },
+ {
+  "lang": "nl",
+  "id": "4ie9wue0o3",
+  "text": "in",
+  "say": "in"
+ },
+ {
+  "lang": "nl",
+  "id": "vkn2xziuy2",
+  "text": "de stad",
+  "say": "de stad"
+ },
+ {
+  "lang": "nl",
+  "id": "22senvtgu99",
+  "text": "Ik woon in Brugge.",
+  "say": "Ik woon in Brugge."
+ },
+ {
+  "lang": "nl",
+  "id": "29vcl98qnri",
+  "text": "Ik woon hier, in de Kerkstraat.",
+  "say": "Ik woon hier, in de Kerkstraat."
+ },
+ {
+  "lang": "nl",
+  "id": "1q8h8c7yeaq",
+  "text": "Ik kom uit Portugal en ik woon in België.",
+  "say": "Ik kom uit Portugal en ik woon in België."
+ },
+ {
+  "lang": "nl",
+  "id": "28q8lk41m1d",
+  "text": "Ik woon in Brussel.",
+  "say": "Ik woon in Brussel."
+ },
+ {
+  "lang": "nl",
+  "id": "jgonxj0gfm",
+  "text": "Ik woon in Antwerpen.",
+  "say": "Ik woon in Antwerpen."
+ },
+ {
+  "lang": "nl",
+  "id": "1mfdgnig93v",
+  "text": "Tom: Goeieavond! Waar woon je? Ana: Ik woon in Gent. En jij? Tom: Ik woon hier, in Brussel.",
+  "say": "Tom: Goeieavond! Waar woon je? Ana: Ik woon in Gent. En jij? Tom: Ik woon hier, in Brussel."
+ },
+ {
+  "lang": "nl",
+  "id": "24xaq09zkkk",
+  "text": "Ik woon in België.",
+  "say": "Ik woon in België."
+ },
+ {
+  "lang": "nl",
+  "id": "12mqvjraukk",
+  "text": "Waar woont u, meneer?",
+  "say": "Waar woont u, meneer?"
+ },
+ {
+  "lang": "nl",
+  "id": "vrikkltdwo",
+  "text": "Waar woon je, Lies?",
+  "say": "Waar woon je, Lies?"
+ },
+ {
+  "lang": "nl",
+  "id": "1x39ie9fgf3",
+  "text": "Ik woon in de Kerkstraat.",
+  "say": "Ik woon in de Kerkstraat."
+ },
+ {
+  "lang": "nl",
+  "id": "bxrfmg87we",
+  "text": "Ik kom uit Porto en ik woon in Leuven.",
+  "say": "Ik kom uit Porto en ik woon in Leuven."
+ },
+ {
+  "lang": "nl",
+  "id": "1kit656uka6",
+  "text": "Ik kom uit Portugal en ik woon hier.",
+  "say": "Ik kom uit Portugal en ik woon hier."
+ },
+ {
+  "lang": "nl",
+  "id": "ltbnuzy84i",
+  "text": "Ik woon in Mechelen.",
+  "say": "Ik woon in Mechelen."
+ },
+ {
+  "lang": "nl",
+  "id": "2z301wrqdk",
+  "text": "Ik woon in Hasselt.",
+  "say": "Ik woon in Hasselt."
+ },
+ {
+  "lang": "nl",
+  "id": "ujqngv9ghy",
+  "text": "de letter",
+  "say": "de letter"
+ },
+ {
+  "lang": "nl",
+  "id": "jjo9jg5kz",
+  "text": "spellen",
+  "say": "spellen"
+ },
+ {
+  "lang": "nl",
+  "id": "r27lem7120",
+  "text": "de hoofdletter",
+  "say": "de hoofdletter"
+ },
+ {
+  "lang": "nl",
+  "id": "142lam2ajgl",
+  "text": "de kleine letter",
+  "say": "de kleine letter"
+ },
+ {
+  "lang": "nl",
+  "id": "1xu5rc2qj9b",
+  "text": "de achternaam",
+  "say": "de achternaam"
+ },
+ {
+  "lang": "nl",
+  "id": "dfoua6qme1",
+  "text": "twee",
+  "say": "twee"
+ },
+ {
+  "lang": "nl",
+  "id": "19w46ri5rwn",
+  "text": "Hoe schrijf je dat?",
+  "say": "Hoe schrijf je dat?"
+ },
+ {
+  "lang": "nl",
+  "id": "uv0r5pqi7v",
+  "text": "Mijn achternaam is Silva.",
+  "say": "Mijn achternaam is Silva."
+ },
+ {
+  "lang": "nl",
+  "id": "2gm080j3bbd",
+  "text": "Mijn naam is Lies: L, I, E, S.",
+  "say": "Mijn naam is Lies: L, I, E, S."
+ },
+ {
+  "lang": "nl",
+  "id": "b4n9p9w01z",
+  "text": "Annelies, met twee n'en.",
+  "say": "Annelies, met twee n'en."
+ },
+ {
+  "lang": "nl",
+  "id": "15kbmlv5hjq",
+  "text": "Kunt u dat spellen?",
+  "say": "Kunt u dat spellen?"
+ },
+ {
+  "lang": "nl",
+  "id": "1b2epxy6iz0",
+  "text": "Mijn achternaam is Pereira.",
+  "say": "Mijn achternaam is Pereira."
+ },
+ {
+  "lang": "nl",
+  "id": "pqb5m5ne6c",
+  "text": "Hasselt, met twee s'en.",
+  "say": "Hasselt, met twee s'en."
+ },
+ {
+  "lang": "nl",
+  "id": "21xz8dx7ljk",
+  "text": "Rijkers, met een lange ij.",
+  "say": "Rijkers, met een lange ij."
+ },
+ {
+  "lang": "nl",
+  "id": "4t0i96azwc",
+  "text": "De bediende: Goeiedag. Hoe heet u? Pedro: Pedro Pereira. De bediende: Kunt u dat spellen, alstublieft? Pedro: P, E, R, E, I, R, A. De bediende: Dank u wel.",
+  "say": "De bediende: Goeiedag. Hoe heet u? Pedro: Pedro Pereira. De bediende: Kunt u dat spellen, alstublieft? Pedro: P, E, R, E, I, R, A. De bediende: Dank u wel."
+ },
+ {
+  "lang": "nl",
+  "id": "ltixi6ql41",
+  "text": "Kunt u dat spellen, alstublieft?",
+  "say": "Kunt u dat spellen, alstublieft?"
+ },
+ {
+  "lang": "nl",
+  "id": "2975y3wqn7u",
+  "text": "P, E, D, R, O.",
+  "say": "P, E, D, R, O."
+ },
+ {
+  "lang": "nl",
+  "id": "1vemq79s06f",
+  "text": "Ana A, N, A.",
+  "say": "Ana A, N, A."
+ },
+ {
+  "lang": "nl",
+  "id": "29hu0krzw07",
+  "text": "Silva S, I, L, V, A.",
+  "say": "Silva S, I, L, V, A."
+ },
+ {
+  "lang": "nl",
+  "id": "20ir6irp9g5",
+  "text": "Hasselt met twee s'en.",
+  "say": "Hasselt met twee s'en."
+ },
+ {
+  "lang": "nl",
+  "id": "fewg44jl98",
+  "text": "Gent met een hoofdletter.",
+  "say": "Gent met een hoofdletter."
+ },
+ {
+  "lang": "nl",
+  "id": "69zpir19it",
+  "text": "Rijkers met een lange ij.",
+  "say": "Rijkers met een lange ij."
+ },
+ {
+  "lang": "nl",
+  "id": "16vwr40u9wr",
+  "text": "Gent: G, E, N, T.",
+  "say": "Gent: G, E, N, T."
+ },
+ {
+  "lang": "nl",
+  "id": "1dbwkt5smz4",
+  "text": "Hasselt: H, A, S, S, E, L, T.",
+  "say": "Hasselt: H, A, S, S, E, L, T."
+ },
+ {
+  "lang": "nl",
+  "id": "1650t9gromg",
+  "text": "Heidi, met een korte ei.",
+  "say": "Heidi, met een korte ei."
+ },
+ {
+  "lang": "nl",
+  "id": "1hagn8jmufk",
+  "text": "Wim: W, I, M.",
+  "say": "Wim: W, I, M."
+ },
+ {
+  "lang": "nl",
+  "id": "jjp39xja1a",
+  "text": "Goeiedag!",
+  "say": "Goeiedag!"
+ },
+ {
+  "lang": "nl",
+  "id": "7smfi4by7b",
+  "text": "Mijn naam, met een lange ij.",
+  "say": "Mijn naam, met een lange ij."
+ },
+ {
+  "lang": "nl",
+  "id": "3cc31l5szl",
+  "text": "a",
+  "say": "a"
+ },
+ {
+  "lang": "nl",
+  "id": "1hpqffo8wnm",
+  "text": "e",
+  "say": "e"
+ },
+ {
+  "lang": "nl",
+  "id": "1cj11xd40j",
+  "text": "i",
+  "say": "i"
+ },
+ {
+  "lang": "nl",
+  "id": "1doodo13rca",
+  "text": "o",
+  "say": "o"
+ },
+ {
+  "lang": "nl",
+  "id": "17v8u3f43bw",
+  "text": "u",
+  "say": "u"
+ },
+ {
+  "lang": "nl",
+  "id": "sg0nua4z2d",
+  "text": "Gent, met een hoofdletter.",
+  "say": "Gent, met een hoofdletter."
+ },
+ {
+  "lang": "nl",
+  "id": "10nknkmdn8s",
+  "text": "hoeveel",
+  "say": "hoeveel"
+ },
+ {
+  "lang": "nl",
+  "id": "d1q6y4hi8q",
+  "text": "de euro",
+  "say": "de euro"
+ },
+ {
+  "lang": "nl",
+  "id": "1wb7mhohav3",
+  "text": "het nummer",
+  "say": "het nummer"
+ },
+ {
+  "lang": "nl",
+  "id": "l1a6uq97wn",
+  "text": "Hoeveel is het, mevrouw?",
+  "say": "Hoeveel is het, mevrouw?"
+ },
+ {
+  "lang": "nl",
+  "id": "u0uewnbe6z",
+  "text": "Het is vier euro.",
+  "say": "Het is vier euro."
+ },
+ {
+  "lang": "nl",
+  "id": "jyetb3gdar",
+  "text": "Ik ben zeventien jaar.",
+  "say": "Ik ben zeventien jaar."
+ },
+ {
+  "lang": "nl",
+  "id": "h4xkduluuo",
+  "text": "Ik woon op nummer acht.",
+  "say": "Ik woon op nummer acht."
+ },
+ {
+  "lang": "nl",
+  "id": "zq0vfhfu6o",
+  "text": "Een thee is twee euro.",
+  "say": "Een thee is twee euro."
+ },
+ {
+  "lang": "nl",
+  "id": "2adynq312ta",
+  "text": "Ik ben twintig jaar.",
+  "say": "Ik ben twintig jaar."
+ },
+ {
+  "lang": "nl",
+  "id": "1mf21us77wa",
+  "text": "Hoeveel is het?",
+  "say": "Hoeveel is het?"
+ },
+ {
+  "lang": "nl",
+  "id": "hm7am7n1jh",
+  "text": "12 = twaalf",
+  "say": "12 = twaalf"
+ },
+ {
+  "lang": "nl",
+  "id": "688gc0ysru",
+  "text": "13 = dertien",
+  "say": "13 = dertien"
+ },
+ {
+  "lang": "nl",
+  "id": "1fqzixk9s1t",
+  "text": "Het is tien euro.",
+  "say": "Het is tien euro."
+ },
+ {
+  "lang": "nl",
+  "id": "21hfho9xech",
+  "text": "Pedro: Goeiedag! Een koffie, alstublieft. Hoeveel is het? De ober: Het is drie euro. Pedro: Alstublieft. Dank u wel!",
+  "say": "Pedro: Goeiedag! Een koffie, alstublieft. Hoeveel is het? De ober: Het is drie euro. Pedro: Alstublieft. Dank u wel!"
+ },
+ {
+  "lang": "nl",
+  "id": "1duu1bvhqjh",
+  "text": "Het is vijf euro.",
+  "say": "Het is vijf euro."
+ },
+ {
+  "lang": "nl",
+  "id": "14t5yml08hi",
+  "text": "Ik ben achttien jaar.",
+  "say": "Ik ben achttien jaar."
+ },
+ {
+  "lang": "nl",
+  "id": "13yz5oly61d",
+  "text": "Ik woon op nummer zeven.",
+  "say": "Ik woon op nummer zeven."
+ },
+ {
+  "lang": "nl",
+  "id": "129g86kibqe",
+  "text": "twee euro.",
+  "say": "twee euro."
+ },
+ {
+  "lang": "nl",
+  "id": "290vke9797r",
+  "text": "tien euro.",
+  "say": "tien euro."
+ },
+ {
+  "lang": "nl",
+  "id": "1d7of4na8n6",
+  "text": "zestien jaar.",
+  "say": "zestien jaar."
+ },
+ {
+  "lang": "nl",
+  "id": "2a85ildxlnr",
+  "text": "Het is twaalf euro.",
+  "say": "Het is twaalf euro."
+ },
+ {
+  "lang": "nl",
+  "id": "8g52jbzjr5",
+  "text": "Ik ben vijftien jaar.",
+  "say": "Ik ben vijftien jaar."
+ },
+ {
+  "lang": "nl",
+  "id": "gg2bmk4naz",
+  "text": "Ik woon op nummer negen.",
+  "say": "Ik woon op nummer negen."
+ },
+ {
+  "lang": "nl",
+  "id": "o5xi7vld1",
+  "text": "Ik ben dertien jaar.",
+  "say": "Ik ben dertien jaar."
+ },
+ {
+  "lang": "nl",
+  "id": "14fok8bc54c",
+  "text": "Ik ben elf jaar.",
+  "say": "Ik ben elf jaar."
+ },
+ {
+  "lang": "nl",
+  "id": "2so2xj8c6y",
+  "text": "Een koffie is drie euro.",
+  "say": "Een koffie is drie euro."
+ },
+ {
+  "lang": "nl",
+  "id": "e88wa5ijsd",
+  "text": "nul",
+  "say": "nul"
+ },
+ {
+  "lang": "nl",
+  "id": "f466753omt",
+  "text": "een",
+  "say": "een"
+ },
+ {
+  "lang": "nl",
+  "id": "evt4h83qcn",
+  "text": "drie",
+  "say": "drie"
+ },
+ {
+  "lang": "nl",
+  "id": "1p9b1isfoyh",
+  "text": "vier",
+  "say": "vier"
+ },
+ {
+  "lang": "nl",
+  "id": "177vyydnkro",
+  "text": "vijf",
+  "say": "vijf"
+ },
+ {
+  "lang": "nl",
+  "id": "27xwrtpxign",
+  "text": "zes",
+  "say": "zes"
+ },
+ {
+  "lang": "nl",
+  "id": "49t2a2vaun",
+  "text": "zeven",
+  "say": "zeven"
+ },
+ {
+  "lang": "nl",
+  "id": "h3ns00sgr7",
+  "text": "acht",
+  "say": "acht"
+ },
+ {
+  "lang": "nl",
+  "id": "n9prmgw13v",
+  "text": "negen",
+  "say": "negen"
+ },
+ {
+  "lang": "nl",
+  "id": "vbvv6uqn87",
+  "text": "tien",
+  "say": "tien"
+ },
+ {
+  "lang": "nl",
+  "id": "abvnveyolj",
+  "text": "elf",
+  "say": "elf"
+ },
+ {
+  "lang": "nl",
+  "id": "g7ws1w1emj",
+  "text": "twaalf",
+  "say": "twaalf"
+ },
+ {
+  "lang": "nl",
+  "id": "12q5gnlbh5p",
+  "text": "dertien",
+  "say": "dertien"
+ },
+ {
+  "lang": "nl",
+  "id": "q47noayn0y",
+  "text": "veertien",
+  "say": "veertien"
+ },
+ {
+  "lang": "nl",
+  "id": "mj99in9x9l",
+  "text": "vijftien",
+  "say": "vijftien"
+ },
+ {
+  "lang": "nl",
+  "id": "1ghelfy5zat",
+  "text": "zestien",
+  "say": "zestien"
+ },
+ {
+  "lang": "nl",
+  "id": "uzoaey7at0",
+  "text": "zeventien",
+  "say": "zeventien"
+ },
+ {
+  "lang": "nl",
+  "id": "xzajtaqgxo",
+  "text": "achttien",
+  "say": "achttien"
+ },
+ {
+  "lang": "nl",
+  "id": "2euogcy66lp",
+  "text": "negentien",
+  "say": "negentien"
+ },
+ {
+  "lang": "nl",
+  "id": "1tyn1n8j1t7",
+  "text": "twintig",
+  "say": "twintig"
+ },
+ {
+  "lang": "nl",
+  "id": "c9rr7h3i6z",
+  "text": "het kost",
+  "say": "het kost"
+ },
+ {
+  "lang": "nl",
+  "id": "7nvgh4g3yl",
+  "text": "dat is",
+  "say": "dat is"
+ },
+ {
+  "lang": "nl",
+  "id": "1084d8udxii",
+  "text": "tachtig",
+  "say": "tachtig"
+ },
+ {
+  "lang": "nl",
+  "id": "9brwc4af5j",
+  "text": "honderd",
+  "say": "honderd"
+ },
+ {
+  "lang": "nl",
+  "id": "100o2gkhmgz",
+  "text": "duizend",
+  "say": "duizend"
+ },
+ {
+  "lang": "nl",
+  "id": "lcy36ulhsn",
+  "text": "Het kost dertig euro.",
+  "say": "Het kost dertig euro."
+ },
+ {
+  "lang": "nl",
+  "id": "rrqz7m6jr8",
+  "text": "Ik ben vijfenveertig jaar.",
+  "say": "Ik ben vijfenveertig jaar."
+ },
+ {
+  "lang": "nl",
+  "id": "vzc8881800",
+  "text": "Ik woon op nummer zestig.",
+  "say": "Ik woon op nummer zestig."
+ },
+ {
+  "lang": "nl",
+  "id": "ip34h0129v",
+  "text": "Dat is negenennegentig euro.",
+  "say": "Dat is negenennegentig euro."
+ },
+ {
+  "lang": "nl",
+  "id": "251cq62da3d",
+  "text": "Het kost vijfenzeventig euro.",
+  "say": "Het kost vijfenzeventig euro."
+ },
+ {
+  "lang": "nl",
+  "id": "s1ae5kacqt",
+  "text": "Ik ben eenendertig jaar.",
+  "say": "Ik ben eenendertig jaar."
+ },
+ {
+  "lang": "nl",
+  "id": "awkoe809ju",
+  "text": "25 = vijfentwintig",
+  "say": "25 = vijfentwintig"
+ },
+ {
+  "lang": "nl",
+  "id": "1oph4yuk05t",
+  "text": "80 = tachtig",
+  "say": "80 = tachtig"
+ },
+ {
+  "lang": "nl",
+  "id": "1s0qz6baigh",
+  "text": "22 = tweeëntwintig",
+  "say": "22 = tweeëntwintig"
+ },
+ {
+  "lang": "nl",
+  "id": "27dwvio3myw",
+  "text": "Ana: Goeiedag! Hoeveel kost het? De verkoper: Het kost veertig euro. Ana: En dat? De verkoper: Dat kost zeventig euro. Ana: Dank u wel, tot ziens!",
+  "say": "Ana: Goeiedag! Hoeveel kost het? De verkoper: Het kost veertig euro. Ana: En dat? De verkoper: Dat kost zeventig euro. Ana: Dank u wel, tot ziens!"
+ },
+ {
+  "lang": "nl",
+  "id": "1xwfkw7z813",
+  "text": "Het kost vijfentwintig euro.",
+  "say": "Het kost vijfentwintig euro."
+ },
+ {
+  "lang": "nl",
+  "id": "rpgqjby5j5",
+  "text": "Dat is honderd euro.",
+  "say": "Dat is honderd euro."
+ },
+ {
+  "lang": "nl",
+  "id": "1q3982xzdzn",
+  "text": "Ik ben tweeëndertig jaar.",
+  "say": "Ik ben tweeëndertig jaar."
+ },
+ {
+  "lang": "nl",
+  "id": "tgrghwybu0",
+  "text": "Ik woon op nummer eenenveertig.",
+  "say": "Ik woon op nummer eenenveertig."
+ },
+ {
+  "lang": "nl",
+  "id": "242198bj4rj",
+  "text": "vijf en twintig.",
+  "say": "vijf en twintig."
+ },
+ {
+  "lang": "nl",
+  "id": "xl11uq8314",
+  "text": "een en dertig.",
+  "say": "een en dertig."
+ },
+ {
+  "lang": "nl",
+  "id": "xb9j4f3syp",
+  "text": "acht en zeventig.",
+  "say": "acht en zeventig."
+ },
+ {
+  "lang": "nl",
+  "id": "1noupd11ikc",
+  "text": "Het kost veertig euro.",
+  "say": "Het kost veertig euro."
+ },
+ {
+  "lang": "nl",
+  "id": "13okjiyyoni",
+  "text": "Ik ben vijftig jaar.",
+  "say": "Ik ben vijftig jaar."
+ },
+ {
+  "lang": "nl",
+  "id": "idez52l5fe",
+  "text": "Dat is duizend euro.",
+  "say": "Dat is duizend euro."
+ },
+ {
+  "lang": "nl",
+  "id": "28qrm245m84",
+  "text": "Ik ben tweeëntwintig jaar.",
+  "say": "Ik ben tweeëntwintig jaar."
+ },
+ {
+  "lang": "nl",
+  "id": "2fbv3myp9xl",
+  "text": "Het kost tachtig euro.",
+  "say": "Het kost tachtig euro."
+ },
+ {
+  "lang": "nl",
+  "id": "npvt7k97iv",
+  "text": "Het kost honderd euro.",
+  "say": "Het kost honderd euro."
+ },
+ {
+  "lang": "nl",
+  "id": "1wrdxd3lofz",
+  "text": "Ik ben vijfentwintig jaar.",
+  "say": "Ik ben vijfentwintig jaar."
+ },
+ {
+  "lang": "nl",
+  "id": "1g4g6rca65y",
+  "text": "Het kost duizend euro.",
+  "say": "Het kost duizend euro."
+ },
+ {
+  "lang": "nl",
+  "id": "1flzghyyi6b",
+  "text": "dertig",
+  "say": "dertig"
+ },
+ {
+  "lang": "nl",
+  "id": "10kya8qizah",
+  "text": "veertig",
+  "say": "veertig"
+ },
+ {
+  "lang": "nl",
+  "id": "29czgzmy8xz",
+  "text": "vijftig",
+  "say": "vijftig"
+ },
+ {
+  "lang": "nl",
+  "id": "1i8ceryuss5",
+  "text": "zestig",
+  "say": "zestig"
+ },
+ {
+  "lang": "nl",
+  "id": "4dsdn3nn31",
+  "text": "zeventig",
+  "say": "zeventig"
+ },
+ {
+  "lang": "nl",
+  "id": "e5dznn6yvy",
+  "text": "negentig",
+  "say": "negentig"
+ },
+ {
+  "lang": "nl",
+  "id": "1unop0q12s7",
+  "text": "eenentwintig",
+  "say": "eenentwintig"
+ },
+ {
+  "lang": "nl",
+  "id": "203tgd5coi9",
+  "text": "tweeëntwintig",
+  "say": "tweeëntwintig"
+ },
+ {
+  "lang": "nl",
+  "id": "1zmkj8vpty4",
+  "text": "eenendertig",
+  "say": "eenendertig"
+ },
+ {
+  "lang": "nl",
+  "id": "p0k7jbkrol",
+  "text": "vijfenveertig",
+  "say": "vijfenveertig"
+ },
+ {
+  "lang": "nl",
+  "id": "a17sv17mza",
+  "text": "drieënzeventig",
+  "say": "drieënzeventig"
+ },
+ {
+  "lang": "nl",
+  "id": "13gocnqrh2r",
+  "text": "negenennegentig",
+  "say": "negenennegentig"
+ },
+ {
+  "lang": "nl",
+  "id": "ebwpntaamz",
+  "text": "honderdvijftig",
+  "say": "honderdvijftig"
+ },
+ {
+  "lang": "nl",
+  "id": "x2m9q5jffk",
+  "text": "tweehonderd",
+  "say": "tweehonderd"
+ },
+ {
+  "lang": "nl",
+  "id": "15s1m0g5be6",
+  "text": "tweeduizend",
+  "say": "tweeduizend"
+ },
+ {
+  "lang": "nl",
   "id": "1hlzh9nthpx",
   "text": "Na de vakantie ben ik uitgerust.",
   "say": "Na de vakantie ben ik uitgerust."
@@ -19453,9 +21337,9 @@
  },
  {
   "lang": "nl",
-  "id": "1wxqnwdddxz",
-  "text": "Het kind speelt in de tuin.",
-  "say": "Het kind speelt in de tuin."
+  "id": "2dvswyx1smt",
+  "text": "Het kind is vijf jaar.",
+  "say": "Het kind is vijf jaar."
  },
  {
   "lang": "nl",
@@ -19588,18 +21472,6 @@
   "id": "bpuipoubbl",
   "text": "De prijs is te hoog.",
   "say": "De prijs is te hoog."
- },
- {
-  "lang": "nl",
-  "id": "ibmp9vuwt5",
-  "text": "De fiets kost honderd euro.",
-  "say": "De fiets kost honderd euro."
- },
- {
-  "lang": "nl",
-  "id": "1xf5ctyjcn7",
-  "text": "De huur is duizend euro.",
-  "say": "De huur is duizend euro."
  },
  {
   "lang": "nl",
@@ -19825,33 +21697,39 @@
  },
  {
   "lang": "nl",
-  "id": "1hxg8bieb3o",
-  "text": "Goeiedag, ik ben de nieuwe buurvrouw.",
-  "say": "Goeiedag, ik ben de nieuwe buurvrouw."
+  "id": "1cqx66ti4r4",
+  "text": "Goeiedag, meneer Peeters!",
+  "say": "Goeiedag, meneer Peeters!"
  },
  {
   "lang": "nl",
-  "id": "34dvdyft4n",
-  "text": "Tot ziens en bedankt!",
-  "say": "Tot ziens en bedankt!"
+  "id": "gz5667597",
+  "text": "Tot ziens, mevrouw, tot morgen!",
+  "say": "Tot ziens, mevrouw, tot morgen!"
  },
  {
   "lang": "nl",
-  "id": "1ysujs1h6pg",
-  "text": "Aangenaam, ik ben Lies.",
-  "say": "Aangenaam, ik ben Lies."
+  "id": "1c78rl3b43d",
+  "text": "Aangenaam, ik heet Tom.",
+  "say": "Aangenaam, ik heet Tom."
  },
  {
   "lang": "nl",
-  "id": "1ajvo1y86v0",
-  "text": "Ik ga naar de bakker, tot straks!",
-  "say": "Ik ga naar de bakker, tot straks!"
+  "id": "wvrzythfer",
+  "text": "Dag, Lies, tot straks!",
+  "say": "Dag, Lies, tot straks!"
  },
  {
   "lang": "nl",
   "id": "15tz8oipymp",
   "text": "Dank u voor de hulp.",
   "say": "Dank u voor de hulp."
+ },
+ {
+  "lang": "nl",
+  "id": "1arsmhtuqbv",
+  "text": "Een thee, alstublieft, meneer.",
+  "say": "Een thee, alstublieft, meneer."
  },
  {
   "lang": "nl",
@@ -19909,21 +21787,21 @@
  },
  {
   "lang": "nl",
-  "id": "y9082wz0p2",
-  "text": "Wat is de eerste letter?",
-  "say": "Wat is de eerste letter?"
+  "id": "1ad7z1rx8py",
+  "text": "Hoe schrijf je de letter G?",
+  "say": "Hoe schrijf je de letter G?"
  },
  {
   "lang": "nl",
-  "id": "vqgx2p4hup",
-  "text": "Ik kan mijn naam spellen.",
-  "say": "Ik kan mijn naam spellen."
+  "id": "1q5wmv5g90y",
+  "text": "Kunt u de achternaam spellen?",
+  "say": "Kunt u de achternaam spellen?"
  },
  {
   "lang": "nl",
-  "id": "r8kv0iilpg",
-  "text": "Brussel begint met een hoofdletter.",
-  "say": "Brussel begint met een hoofdletter."
+  "id": "1rfyfuc8aeu",
+  "text": "Gent schrijf je met een hoofdletter.",
+  "say": "Gent schrijf je met een hoofdletter."
  },
  {
   "lang": "nl",
@@ -19939,9 +21817,9 @@
  },
  {
   "lang": "nl",
-  "id": "21kuqs1o0wi",
-  "text": "Mijn achternaam begint met een P.",
-  "say": "Mijn achternaam begint met een P."
+  "id": "1cz3e1rkbdg",
+  "text": "Mijn achternaam is Peeters.",
+  "say": "Mijn achternaam is Peeters."
  },
  {
   "lang": "nl",
@@ -20176,6 +22054,30 @@
   "id": "b6tqww8nfj",
   "text": "De winter is lang in België.",
   "say": "De winter is lang in België."
+ },
+ {
+  "lang": "nl",
+  "id": "2gislvu5pg9",
+  "text": "Dag, Jan!",
+  "say": "Dag, Jan!"
+ },
+ {
+  "lang": "nl",
+  "id": "1d82pxdsn12",
+  "text": "Dank je wel! — Graag gedaan!",
+  "say": "Dank je wel! — Graag gedaan!"
+ },
+ {
+  "lang": "nl",
+  "id": "2eqdcclctxl",
+  "text": "Waar kom je vandaan, Lies?",
+  "say": "Waar kom je vandaan, Lies?"
+ },
+ {
+  "lang": "nl",
+  "id": "jhwb5podej",
+  "text": "Een koffie, hoeveel is het?",
+  "say": "Een koffie, hoeveel is het?"
  },
  {
   "lang": "nl",

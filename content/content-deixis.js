@@ -1,7 +1,8 @@
 // This / that and here / there.
 LESSONS.fr.push(
 {id:"fr-ce", u:"Building blocks", t:"Ce, cette… ici, là", m:["this, that, here, there","este, esse, aqui, ali"], s:["Shopping","Compras"],
- g:{what:["*Ce, cet, cette* and *ces* point to something: \"this\" or \"that\". *Ici*, *là* and *là-bas* say where: here, there, over there.","*Ce, cet, cette* e *ces* apontam para algo: \"este\", \"esse\" ou \"aquele\". *Ici*, *là* e *là-bas* dizem onde: aqui, ali, lá."],
+ g:{what:["Words to point at things (this, that) and to say where they are (here, there).", "Palavras para apontar para coisas (este, esse) e para dizer onde estão (aqui, ali)."],
+    key:[["This / that", "Este / esse", ["ce", "cet", "cette", "ces"]], ["Where", "Onde", ["ici", "là", "là-bas"]]],
     when:[["To point at something, in a shop or in the street.","Para apontar para algo, numa loja ou na rua.",[["Je voudrais ce pain, s'il vous plaît.","I'd like this bread, please.","Queria este pão, por favor."],["Cette rue est très calme.","This street is very quiet.","Esta rua é muito calma."]]],
       ["To point without naming the thing: *ça*.","Para apontar sem dizer o nome da coisa: *ça*.",[["C'est quoi, ça ?","What's that?","O que é isso?"],["Je prends ça.","I'll take this.","Levo isto."]]],
       ["To say where: *ici*, *là*, *là-bas*.","Para dizer onde: *ici*, *là*, *là-bas*.",[["Vous habitez ici ?","Do you live here?","Mora aqui?"],["La gare est là-bas.","The station is over there.","A estação é lá."]]]],
@@ -47,7 +48,8 @@ LESSONS.fr.push(
 
 LESSONS.nl.push(
 {id:"nl-deze", u:"Building blocks", t:"Deze, dit, die, dat… hier, daar", m:["this, that, here, there","este, esse, aqui, ali"], s:["Shopping","Compras"],
- g:{what:["*Deze, dit, die* and *dat* point to something: \"this\" or \"that\". *Hier*, *daar* and *ginder* say where: here, there, over there.","*Deze, dit, die* e *dat* apontam para algo: \"este\" ou \"esse / aquele\". *Hier*, *daar* e *ginder* dizem onde: aqui, ali, lá."],
+ g:{what:["Words to point at things (this, that) and to say where they are (here, there).", "Palavras para apontar para coisas (este, esse) e para dizer onde estão (aqui, ali)."],
+    key:[["This (near)", "Este (perto)", ["deze", "dit"]], ["That (further away)", "Esse / aquele (mais longe)", ["die", "dat"]], ["Where", "Onde", ["hier", "daar", "ginder"]]],
     when:[["To point at something near you: *deze / dit*.","Para apontar para algo perto de ti: *deze / dit*.",[["Ik neem deze tafel.","I'll take this table.","Fico com esta mesa."],["Deze straat is heel rustig.","This street is very quiet.","Esta rua é muito calma."]]],
       ["To point at something further away: *die / dat*.","Para apontar para algo mais longe: *die / dat*.",[["Ik wil graag dat brood.","I'd like that bread.","Queria esse pão."],["Die schoenen zijn duur.","Those shoes are expensive.","Esses sapatos são caros."]]],
       ["Without a noun: *dit* (this) and *dat* (that).","Sem nome: *dit* (isto) e *dat* (isso).",[["Wat is dat?","What's that?","O que é isso?"],["Dit is lekker.","This is tasty.","Isto é bom."]]],

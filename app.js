@@ -275,19 +275,54 @@ const exTable = ex => `<table class="tbl itbl"><tbody>${ex.map(e => e[1] === fal
   ? `<tr class="no"><td><s class="wrong">${esc(e[0])}</s><small>${ui('wrong','errado')}</small></td><td class="spc"></td></tr>`
   : `<tr><td><span class="vf">${esc(e[0])}</span>${tr(e) ? `<small>${esc(tr(e))}</small>` : ''}</td>${exSpk(e[0])}</tr>`).join('')}</tbody></table>`;
 const partCell = c => typeof c === 'string' ? `<span class="vf">${esc(c)}</span>` : `<span class="vf">${esc(c[0])}</span>${tr(c) ? `<small>${esc(tr(c))}</small>` : ''}`;
-const fit = (k, n) => k < n-1 ? ' class="pc"' : '';      // every part column but the last is only as wide as its words
-const partsTable = (cols, rows) => `<table class="tbl itbl parts${cols.length >= 4 ? ' wide' : ''}"><thead><tr>${cols.map((c,k) => `<th${fit(k, cols.length)}>${esc(pick(c))}</th>`).join('')}<th class="spc"></th></tr></thead>
-  <tbody>${rows.map(r => `<tr>${r.map((c,k) => `<td${fit(k, r.length)}>${partCell(c)}</td>`).join('')}${exSpk(partsText(r))}</tr>`).join('')}</tbody></table>`;
+// Every part column but the last is only as wide as its words; a short phrase there stays on one line (no word-by-word wrapping).
+// Columns share the width in proportion to their longest text (target or translation), so no column is
+// squeezed to one word while another takes the spare room. Short columns never wrap.
+const partW = c => typeof c === 'string' ? c.length : Math.max(c[0].length, (c[1] || '').length * .8, (c[2] || '').length * .8);
+const partsTable = (cols, rows) => {
+  const n = cols.length;
+  const w = cols.map((c, k) => Math.min(34, Math.max(6, pick(c).length, ...rows.map(r => partW(r[k])))));
+  const sum = w.reduce((a, b) => a + b, 0);
+  const cell = k => ` class="pc${n < 4 && w[k] <= 14 ? ' nw' : ''}" style="width:${(w[k] / sum * 100).toFixed(1)}%"`;
+  return `<table class="tbl itbl parts${n >= 4 ? ' wide' : ''}"><thead><tr>${cols.map((c,k) => `<th${cell(k)}>${esc(pick(c))}</th>`).join('')}<th class="spc"></th></tr></thead>
+  <tbody>${rows.map(r => `<tr>${r.map((c,k) => `<td class="pc${n < 4 && w[k] <= 14 ? ' nw' : ''}">${partCell(c)}</td>`).join('')}${exSpk(partsText(r))}</tr>`).join('')}</tbody></table>`;
+};
 const partsText = r => r.map(c => typeof c === 'string' ? c : c[0]).join(' ');
-const introItems = (arr, txt = pick) => `<ul class="ilist">${(arr||[]).map(p => { const cmp = typeof p[1] !== 'string', ex = cmp ? p[1] : p[2], cols = cmp ? null : p[3];
-  return `<li><div class="itx">${md(txt(p))}</div>${ex && ex.length ? (cols ? partsTable(cols, ex) : exTable(ex)) : ''}</li>`; }).join('')}</ul>`;
+// An item that starts with a short label ("Arriving: …") shows the label on its own line, then the explanation.
+const itemText = t => { const m = t.match(/^([^:*~]{2,42}):\s+([\s\S]+)$/); return m ? `<div class="ilab">${md(m[1])}</div><div class="itx">${md(cap(m[2]))}</div>` : `<div class="itx">${md(t)}</div>`; };
+// seen (optional Set): examples already shown higher up the same page are left out, so each example appears once.
+const exKey = (e, cols) => norm(cols ? partsText(e) : e[0]);
+const introItems = (arr, txt = pick, seen = null) => `<ul class="ilist">${(arr||[]).map(p => { const cmp = typeof p[1] !== 'string', cols = cmp ? null : p[3];
+  let ex = (cmp ? p[1] : p[2]) || [];
+  if(seen){ ex = ex.filter(e => !seen.has(exKey(e, cols))); ex.forEach(e => seen.add(exKey(e, cols))); }
+  return `<li>${itemText(txt(p))}${ex.length ? (cols ? partsTable(cols, ex) : isWordList(ex) ? wordGrid(ex) : exTable(ex)) : ''}</li>`; }).join('')}</ul>`;
+// A list of single words or short forms (numbers, letters…) shows as a compact grid instead of one tall row per entry.
+const isWordList = ex => ex.length >= 3 && ex.every(e => e[1] !== false && !/[.?!]$/.test(e[0]) && e[0].split(' ').length <= 3);
+const wordGrid = ex => `<div class="wgrid">${ex.map(e => `<div class="wg"><span class="vf">${esc(e[0])}</span><div class="wgb"><small>${esc(tr(e) || '')}</small><button class="spk sm" data-say="${esc(e[0])}" aria-label="Listen">${SPK}</button></div></div>`).join('')}</div>`;
 const watchHTML = L => L.g && L.g.watch && L.g.watch.length ? `<div class="watch"><div class="kl">${ui('Watch out','Atenção')}</div>${introItems(L.g.watch)}</div>` : '';
 const cmpHTML = L => trl==='pt' && L.g && L.g.cmp ? `<div class="cmp"><div class="kl">Comparado com o português</div>${introItems(L.g.cmp, p => p[0])}</div>` : '';
-const introHTML = L => `<div class="keybox"><div class="kl">${ui('What it is','O que é')}</div><p>${md(pick(L.g.what))}</p></div>
+const keyHTML = L => L.g.key && L.g.key.length ? `<dl class="keyp">${L.g.key.map(k => `<div><dt>${esc(trl==='pt' ? k[1] : k[0])}</dt><dd>${k[2].map(x => `<i>${esc(x)}</i>`).join('')}</dd></div>`).join('')}</dl>` : '';
+const introHTML = L => `<div class="keybox"><div class="kl">${ui('What it is','O que é')}</div><p>${md(pick(L.g.what))}</p>${keyHTML(L)}</div>
   <h3 class="ih">${ui('When to use it','Quando se usa')}</h3>${introItems(L.g.when)}
   <h3 class="ih">${ui('How it works','Como funciona')}</h3>${introItems(L.g.how)}
   ${watchHTML(L)}${cmpHTML(L)}`;
-const fullRulesHTML = L => rulesHTML(L) + (L.g ? watchHTML(L) + cmpHTML(L) : '');
+const fullRulesHTML = L => L.g ? lessonHTML(L) : rulesHTML(L);
+const LSECS = () => [['what', ui('What it is','O que é')], ['when', ui("When it's used",'Quando se usa')], ['how', ui("How it's used",'Como se usa')],
+  ['rule', ui('The rule','A regra')], ['watch', ui('Exceptions and traps','Exceções e armadilhas')], ['cmp', 'Comparado com o português']];
+function lessonHTML(L, withNav = false){
+  const g = L.g, seen = new Set(), T = Object.fromEntries(LSECS());
+  const sec = (id, body, cls = '') => body ? `<section class="lsec ${cls}" id="sec-${id}"><h3 class="ih">${T[id]}</h3>${body}</section>` : '';
+  const parts = [
+    `<section class="lsec" id="sec-what"><div class="keybox"><div class="kl">${T.what}</div><p>${md(pick(g.what))}</p>${keyHTML(L)}</div></section>`,
+    sec('when', g.when && g.when.length ? introItems(g.when, pick, seen) : ''),
+    sec('how', g.how && g.how.length ? introItems(g.how, pick, seen) : ''),
+    sec('rule', introItems(L.i, pick, seen) + (L.cs||[]).map(verbTable).join('') + tables(L).map(genTable).join('')),
+    g.watch && g.watch.length ? `<section class="lsec watch" id="sec-watch"><div class="kl">${T.watch}</div>${introItems(g.watch, pick, seen)}</section>` : '',
+    trl==='pt' && g.cmp && g.cmp.length ? `<section class="lsec cmp" id="sec-cmp"><div class="kl">${T.cmp}</div>${introItems(g.cmp, p => p[0], seen)}</section>` : ''];
+  const present = LSECS().filter(([id]) => id!=='what' && (id!=='cmp' || trl==='pt') && (id==='rule' || (g[id] && g[id].length)));
+  const nav = withNav ? `<nav class="secnav" aria-label="${ui('On this page','Nesta página')}">${present.map(([id,t]) => `<button data-sec="${id}">${t}</button>`).join('')}</nav>` : '';
+  return nav + parts.join('');
+}
 
 /* ---------- VOICE: one fixed voice per language, female by default ---------- */
 const FEMALE = /amélie|amelie|audrey|aurélie|aurelie|marie|virginie|julie|céline|celine|léa|lea|hortense|denise|sylvie|chantal|claire|ellen|fenna|colette|lotte|anna|sara|female|femme|vrouw|google français|google nederlands/i;
@@ -433,10 +468,13 @@ function home(){
 /* ---------- LESSON PAGES: intro → rules → vocabulary → examples → practice ---------- */
 function notes(L, pg=0){
   $('seg').classList.add('hide');
-  const labels = [ui('Intro','Introdução'), ui('Rules','Regras'), ui('Words','Vocabulário')].concat(L.g ? [] : [ui('Examples','Exemplos')]), last = labels.length-1;
+  const labels = L.g ? [ui('Lesson','Lição'), ui('Words','Vocabulário')] : [ui('Intro','Introdução'), ui('Rules','Regras'), ui('Words','Vocabulário'), ui('Examples','Exemplos')], last = labels.length-1;
+  const VOC = L.g ? 1 : 2;
   let body = '';
   if(pg===0 && L.g){
-    body = introHTML(L);
+    body = lessonHTML(L, true);
+  } else if(pg===VOC){
+    body = `<p class="mean">${ui('Tap a word to see it in example sentences. Words with an opposite come in pairs.','Toca numa palavra para a veres em frases de exemplo. As palavras com contrário aparecem em pares.')}</p><div class="vcards">${vocabCards(L.v)}</div>`;
   } else if(pg===0){
     body = `<div class="keybox"><div class="kl">${ui('Key idea','Ideia principal')}</div><p>${md(pick(L.i[0]))}</p></div>
     <h3>${ui('In this lesson you will','Nesta lição vais')}</h3>
@@ -448,8 +486,6 @@ function notes(L, pg=0){
     </ul>`;
   } else if(pg===1){
     body = rulesHTML(L, L.g || L.i.length<2 ? 0 : 1);
-  } else if(pg===2){
-    body = `<p class="mean">${ui('Tap a word to see it in example sentences. Words with an opposite come in pairs.','Toca numa palavra para a veres em frases de exemplo. As palavras com contrário aparecem em pares.')}</p><div class="vcards">${vocabCards(L.v)}</div>`;
   } else {
     body = `<div class="exs">${L.x.map(x => `<div class="ex"><div class="t"><b>${esc(x[0])}</b>${tr(x)?`<small>${esc(tr(x))}</small>`:''}</div>${spkBtn(x[0])}</div>`).join('')}</div>`;
   }
@@ -465,6 +501,7 @@ function notes(L, pg=0){
   $('bk').onclick = home;
   app.querySelectorAll('[data-pg]').forEach(b => b.onclick = () => notes(L, +b.dataset.pg));
   $('jump').onclick = () => startLesson(L);
+  app.querySelectorAll('[data-sec]').forEach(b => b.onclick = () => { const t = $('sec-'+b.dataset.sec); t && t.scrollIntoView({behavior:'smooth', block:'start'}); });
   $('talk').onclick = () => talk(L);
   $('prev') && ($('prev').onclick = () => notes(L, pg-1));
   $('nxt').onclick = () => pg<last ? notes(L, pg+1) : startLesson(L);
@@ -958,8 +995,12 @@ function doConjW(s, el){
 function dialogueHTML(t, lg){
   const re = /«\s*((?:[^«»]|«[^«»]*»)+?)\s*»|(^|[\s:(])'(?![st]\s)(\S[\s\S]*?[.?!,…])'(?=[\s.,;:!?)]|$)/g;
   const out = [];
+  let who = '';
   const narr = txt => {
     txt = txt.trim(); if(!txt) return;
+    // a speaker label before a line: "Pedro :" / "Mevrouw Peeters:"
+    const sp = txt.match(/^(.*?)\s*(?:^|(?<=[.!?…»]\s*))([\p{Lu}][\p{L}'’ -]{0,30}?)\s?:$/u);
+    if(sp && sp[2].split(' ').length <= 3){ who = sp[2]; txt = sp[1].trim(); if(!txt) return; }
     const prev = out[out.length-1];
     if(prev && prev.d){
       const k = txt.search(/[.!?…](\s|$)/), head = k < 0 ? txt : txt.slice(0, k+1);
@@ -971,11 +1012,11 @@ function dialogueHTML(t, lg){
     out.push({d:false, s:txt});
   };
   let last = 0, m;
-  while((m = re.exec(t))){ const pre = m[2] || ''; narr(t.slice(last, m.index + pre.length)); out.push({d:true, s:(m[1] || m[3]).trim()}); last = re.lastIndex; }
+  while((m = re.exec(t))){ const pre = m[2] || ''; narr(t.slice(last, m.index + pre.length)); out.push({d:true, s:(m[1] || m[3]).trim(), who}); who = ''; last = re.lastIndex; }
   narr(t.slice(last));
   if(!out.some(o => o.d)) return `<p>${esc(t)}</p>`;
   const dash = lg === 'pt' ? '—' : '–';
-  return out.map(o => o.d ? `<p class="dl">${dash}\u00a0${esc(o.s)}${o.tag ? (lg === 'pt' ? ` ${dash} ` : ' ') + esc(o.tag) : ''}</p>` : `<p>${esc(o.s)}</p>`).join('');
+  return out.map(o => o.d ? (o.who ? `<p class="dl sp"><b class="who">${esc(o.who)}</b><span>${esc(o.s)}</span></p>` : `<p class="dl">${dash}\u00a0${esc(o.s)}${o.tag ? (lg === 'pt' ? ` ${dash} ` : ' ') + esc(o.tag) : ''}</p>`) : `<p>${esc(o.s)}</p>`).join('');
 }
 function doRead(s, el){
   const r = s.it;
@@ -1023,7 +1064,7 @@ function result(){
      <div class="scores"><div><b>${run.ok}/${run.n}</b><span>${ui('exercises','exercícios')}</span></div><div><b>${f.got}/${f.n}</b><span>${ui('reading test','teste de leitura')}</span></div></div>
      <p>${pass ? ui(`This lesson comes back for a short review ${inDays(p.due)}. Each good review pushes the next one further away.`,`Esta lição volta para uma revisão curta ${inDays(p.due)}. Cada boa revisão afasta a seguinte.`) : ui(`You need ${passMark(f.n)} of ${f.n} on the reading test. Re-read the rules, then try again.`,`Precisas de ${passMark(f.n)} em ${f.n} no teste de leitura. Relê as regras e tenta outra vez.`)}</p>
      <div class="btns">${pass?'':`<button class="pri" id="again">${ui('Re-read the rules and retry','Reler as regras e repetir')}</button>`}<button class="talkbtn ${SMP?'':'hide'}" id="talk"><b>${ui('Now talk about it with Claude','Agora conversa sobre isto com o Claude')}</b><span>${ui('A short role-play with corrections','Uma pequena encenação com correções')}</span></button><button class="${pass?'pri':''}" id="hm">${ui('Back to lessons','Voltar às lições')}</button></div></div>`;
-    $('again') && ($('again').onclick = () => notes(L, 1));
+    $('again') && ($('again').onclick = () => notes(L, L.g ? 0 : 1));
     $('talk').onclick = () => talk(L);
   } else {
     const good = run.ok/run.n >= .75;

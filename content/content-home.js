@@ -89,7 +89,8 @@ LESSONS.fr.push(
   q:[["Dans quelle ville habite Emma ?","In which town does Emma live?","Em que cidade mora a Emma?",["namur"]],["Où regarde Hugo ? (un meuble)","Where does Hugo look? (a piece of furniture)","Onde procura o Hugo? (um móvel)",["canapé","armoire"]],["Où sont les clés ?","Where are the keys?","Onde estão as chaves?",["lit","livre"]]]}},
 
 {id:"fr-meteo", u:"Everyday topics", t:"La météo et les saisons", m:["weather & seasons","o tempo e as estações"], s:["Small talk","Conversa de circunstância"],
- g:{what:["To talk about the weather, French mostly uses *il fait*, *il y a* and a few verbs with *il*: *il pleut*, *il neige*.","Para falar do tempo, o francês usa sobretudo *il fait*, *il y a* e alguns verbos com *il*: *il pleut*, *il neige*."],
+ g:{what:["How to talk about the weather and the seasons.", "Como falar do tempo e das estações do ano."],
+    key:[["Il fait + adjective", "Il fait + adjetivo", ["il fait beau", "il fait froid", "il fait chaud"]], ["Il y a + noun", "Il y a + nome", ["il y a du soleil", "il y a du vent"]], ["Weather verbs", "Verbos do tempo", ["il pleut", "il neige"]]],
     when:[["To start a conversation, with a neighbour or a colleague.","Para começar uma conversa, com um vizinho ou um colega.",[["Il fait beau aujourd'hui !","It's nice today!","Hoje está bom tempo!"],["Encore de la pluie !","Rain again!","Outra vez chuva!"]]],
       ["To ask about the weather or the forecast.","Para perguntar pelo tempo ou pela previsão.",[["Quel temps fait-il ?","What's the weather like?","Como está o tempo?"],["Tu as vu la météo ?","Have you seen the forecast?","Viste a previsão do tempo?"]]],
       ["To talk about the seasons.","Para falar das estações do ano.",[["En automne, il y a beaucoup de vent.","In autumn it's very windy.","No outono, há muito vento."],["Au printemps, il fait doux.","In spring it's mild.","Na primavera, está ameno."]]]],
@@ -216,7 +217,8 @@ LESSONS.nl.push(
   q:[["Wat zoekt Sara?","What is Sara looking for?","De que está a Sara à procura?",["gsm","telefoon"]],["Waar kijkt Tom? (een meubel)","Where does Tom look? (a piece of furniture)","Onde procura o Tom? (um móvel)",["zetel","kast"]],["Waar ligt de gsm?","Where is the phone?","Onde está o telemóvel?",["bed","boek"]]]}},
 
 {id:"nl-weer", u:"Everyday topics", t:"Het weer en de seizoenen", m:["weather & seasons","o tempo e as estações"], s:["Small talk","Conversa de circunstância"],
- g:{what:["To talk about the weather, Dutch uses *het* + verb (*het regent*) or *het is* + adjective (*het is koud*).","Para falar do tempo, o neerlandês usa *het* + verbo (*het regent*) ou *het is* + adjetivo (*het is koud*)."],
+ g:{what:["How to talk about the weather and the seasons.", "Como falar do tempo e das estações do ano."],
+    key:[["Het + verb", "Het + verbo", ["het regent", "het sneeuwt", "het waait"]], ["Het is + adjective", "Het is + adjetivo", ["het is koud", "het is warm", "het is mooi weer"]]],
     when:[["To start a conversation, with a neighbour or a colleague.","Para começar uma conversa, com um vizinho ou um colega.",[["Het is mooi weer vandaag!","The weather is nice today!","Hoje está bom tempo!"],["Alweer regen!","Rain again!","Outra vez chuva!"]]],
       ["To ask about the weather or the forecast.","Para perguntar pelo tempo ou pela previsão.",[["Wat voor weer is het?","What's the weather like?","Como está o tempo?"],["Wat zegt het weerbericht?","What does the forecast say?","O que diz a previsão do tempo?"]]],
       ["To talk about the seasons.","Para falar das estações do ano.",[["In de herfst waait het veel.","In autumn it's often windy.","No outono, há muito vento."],["In de lente zijn er veel bloemen.","In spring there are lots of flowers.","Na primavera há muitas flores."]]]],

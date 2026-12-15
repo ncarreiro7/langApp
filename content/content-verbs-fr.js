@@ -124,7 +124,7 @@ LESSONS.fr.push(
   q:[["Dans quelle ville sortent-ils ?","Which city do they go out in?","Em que cidade saem?",["gand"]],["Jusqu'à quelle heure dorment-ils le samedi ?","Until what time do they sleep on Saturdays?","Até que horas dormem ao sábado?",["dix","10"]],["Qui sort la poubelle ?","Who takes out the bin?","Quem põe o lixo lá fora?",["bram"]]]}},
 
 {id:"fr-voir", u:"Irregular verbs", t:"Voir", m:["to see","ver"], s:["Meeting friends","Encontros com amigos"],
- g:{what:["*Voir* means \"to see\". It is irregular: *nous* and *vous* have a *y*: *nous voyons, vous voyez*.","*Voir* significa \"ver\". É irregular: *nous* e *vous* têm um *y*: *nous voyons, vous voyez*."],
+ g:{what:["*Voir* means \"to see\". It is irregular: the *nous* and *vous* forms have a y (*nous voyons, vous voyez*).","*Voir* significa \"ver\". É irregular: as formas de *nous* e *vous* têm um y (*nous voyons, vous voyez*)."],
     when:[["To see something or someone.","Para ver alguma coisa ou alguém.",[["Je vois la gare.","I can see the station.","Vejo a estação."],["Tu vois Marc ce soir ?","Are you seeing Marc tonight?","Vais ver o Marc esta noite?"]]],
       ["To meet up: *on se voit*.","Para combinar um encontro: *on se voit*.",[["On se voit demain ?","Shall we meet tomorrow?","Vemo-nos amanhã?"],["On se voit à huit heures.","See you at eight.","Vemo-nos às oito."]]],
       ["To say you understand: *je vois*.","Para dizer que se percebe: *je vois*.",[["Ah, je vois !","Oh, I see!","Ah, estou a ver!"]]]],

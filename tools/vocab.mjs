@@ -1,0 +1,123 @@
+// "Only taught words" check for A1 lessons.
+//   node tools/vocab.mjs              summary per lesson, in learning-path order
+//   node tools/vocab.mjs <id> [...]   list the untaught words of these lessons, with the sentence they appear in
+//   node tools/vocab.mjs --strict     exit 1 when an A1 lesson uses an untaught word (used by check.mjs users and CI)
+//
+// A word counts as taught once a lesson at or before the current one (in PATH order) teaches it through:
+//   - its vocabulary (v) and their opposites (OPP),
+//   - its verb tables (cs) and the subject pronouns,
+//   - its key phrases (g.key),
+//   - word lists in its intro or rules (examples of 1–3 words without final punctuation: numbers, letters…),
+//   - L.teach: an optional list of extra words the lesson introduces on purpose ([word, en, pt]).
+// Always allowed: names (a capitalised word that is not the first of its sentence), numbers, letters
+// spelled out (single letters), and the small set of grammar words below.
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+import {fileURLToPath} from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const files = [...html.matchAll(/<script src="(content\/[^"]+)"><\/script>/g)].map(m => m[1]);
+const ctx = vm.createContext({});
+for(const f of files) vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx, {filename: f});
+const {LESSONS, OPP, WEX, SUBJ, PATH} = vm.runInContext('({LESSONS, OPP, WEX, SUBJ, PATH})', ctx);
+
+// Grammar words a beginner meets from the first lesson; everything else must be taught.
+const BASE = {
+  fr: `le la les l un une des de d du à au aux et ou je j tu il elle on nous vous ils elles me m te t se s ce c ça
+       ne n pas oui non très et qu que`.split(/\s+/),
+  nl: `de het een en of ik jij je u hij zij ze wij we jullie niet ja nee 't`.split(/\s+/)
+};
+// Split a text into words. French elision is split off (j'habite → j + habite), hyphens split (dix-sept → dix + sept);
+// aujourd'hui, Dutch 's and foto's stay whole.
+const ELIDE = /^(j|l|d|n|m|t|s|c|qu|jusqu|lorsqu|puisqu)'(.+)$/;
+const words = t => String(t).toLowerCase().replace(/[’`]/g, "'").replace(/…/g, ' ')
+  .split(/[^\p{L}\p{N}'-]+/u).flatMap(w => w.split('-'))
+  .flatMap(w => { const m = w.match(ELIDE); return m ? [m[1], m[2]] : [w]; })
+  .map(w => w.replace(/^'+|'+$/g, '')).filter(w => w && !/^\d+$/.test(w));
+
+function sentencesOf(L, lang){
+  const out = [];
+  const add = (where, t) => { if(typeof t === 'string' && t.trim()) out.push([where, t]); };
+  const ex = (where, list, cols) => (list || []).forEach(e => {
+    if(e[1] === false) return;                    // a wrong form, shown crossed out
+    if(cols || Array.isArray(e[0])) add(where, e.map(c => typeof c === 'string' ? c : c[0]).join(' '));
+    else add(where, e[0]);
+  });
+  if(L.g){
+    ['when', 'how', 'watch'].forEach(k => (L.g[k] || []).forEach(p => ex(`g.${k}`, p[2], p[3])));
+    (L.g.cmp || []).forEach(p => ex('g.cmp', p[1]));
+  }
+  (L.i || []).forEach(p => Array.isArray(p[2]) && ex('rule', p[2], p[3]));
+  L.x.forEach(x => add('x', x[0])); L.b.forEach(b => add('b', b[0]));
+  L.f.forEach(f => add('f', f[0].replace('___', f[1][0])));
+  L.tf.forEach(t => t[1] && add('tf', t[0]));   // false statements are deliberately wrong
+  add('reading', L.r.t);                        // reading-test questions are instructions (always shown with a translation): not checked
+  L.v.forEach(v => ((WEX[lang] || {})[v[0]] || []).forEach(e => add('word example', e[0])));
+  return out;
+}
+// Names: any capitalised word that appears mid-sentence somewhere in the content counts as a name everywhere.
+const NAMES = new Set();
+for(const lang of ['fr', 'nl']) for(const L of LESSONS[lang]) for(const [, t] of sentencesOf(L, lang))
+  t.split(/(?<=[.!?:«»'"])\s+/).forEach(part => part.split(/[^\p{L}'’-]+/u).filter(Boolean).forEach((r, k) => { if(k > 0 && /^\p{Lu}\p{Ll}/u.test(r)) NAMES.add(r.toLowerCase()); }));
+// Plural and feminine forms of a taught word count as taught (the plural and gender rules are taught early).
+const FORMS = {fr: w => [w.replace(/(s|x)$/, ''), w.replace(/es$/, ''), w.replace(/e$/, ''), w.replace(/aux$/, 'al'), w.replace(/eaux$/, 'eau'), w.replace(/ées?$/, 'é'), w.replace(/ives?$/, 'if'), w.replace(/euses?$/, 'eux')],
+               nl: w => [w.replace(/'?s$/, ''), w.replace(/en$/, ''), w.replace(/e$/, ''), w.replace(/([^aeiou])\1en$/, '$1'), w.replace(/([^aeiou])en$/, (m, c) => c)]};
+const VOCAB = {fr: new Set(BASE.fr), nl: new Set(BASE.nl)};
+for(const lang of ['fr', 'nl']) for(const L of LESSONS[lang]){ L.v.forEach(v => words(v[0]).forEach(w => VOCAB[lang].add(w))); (L.g && L.g.key || []).forEach(k => k[2].forEach(p => words(p).forEach(w => VOCAB[lang].add(w)))); }
+// Dutch writes numbers as one word (vijfentwintig, tweehonderd): known when it splits into taught parts and en / ën.
+const splits = (w, known) => !w ? true : [...Array(w.length)].some((_, k) => { const head = w.slice(0, k+1); return (known.has(head) || head === 'en' || head === 'ën') && splits(w.slice(k+1), known); });
+const knows = (known, w, lang) => /^\p{L}'(en|s)$/u.test(w) || (lang === 'nl' && w.length > 6 && /(tig|tien|honderd|duizend)$/.test(w) && splits(w, known)) || known.has(w) || NAMES.has(w) || FORMS[lang](w).some(b => b !== w && known.has(b));
+const isList = e => !Array.isArray(e[0]) && e[1] !== false && !/[.?!]$/.test(e[0]) && e[0].split(' ').length <= 3;
+function teaches(L, lang){
+  const t = new Set();
+  const addAll = s => words(s).forEach(w => t.add(w));
+  L.v.forEach(v => { addAll(v[0]); const o = OPP[lang] && OPP[lang][v[0]]; if(o) addAll(o[0]); });
+  (L.cs || []).forEach(tb => { addAll(tb.v); tb.f.forEach(f => addAll(f[0])); SUBJ[lang].forEach(s => addAll(s[0])); });
+  (L.g && L.g.key || []).forEach(k => k[2].forEach(addAll));
+  const lists = arr => (arr || []).forEach(p => Array.isArray(p[2]) && !p[3] && p[2].length >= 2 && p[2].every(isList) && p[2].forEach(e => addAll(e[0])));
+  lists(L.i); if(L.g) ['when', 'how', 'watch'].forEach(k => lists(L.g[k]));
+  (L.teach || []).forEach(w => addAll(Array.isArray(w) ? w[0] : w));
+  return t;
+}
+function untaught(text, known, lang){
+  const out = [];
+  text = text.replace(/(^|[.!?…»]\s*)[\p{Lu}][\p{L}'’ -]{0,30}?\s?:\s*(?=«)/gu, '$1');   // speaker labels before a dialogue line
+  // first word of each sentence may be capitalised without being a name
+  const parts = text.split(/(?<=[.!?:«»'"])\s+/);
+  for(const part of parts){
+    const raw = part.split(/[^\p{L}\p{N}'’-]+/u).filter(Boolean);
+    raw.forEach((r, k) => {
+      const isName = /^\p{Lu}/u.test(r) && !/^\p{Lu}+$/u.test(r) && (k > 0 || !VOCAB[lang].has(r.toLowerCase().replace(/^\p{L}'/u, '')));
+      if(isName || r.length === 1) return;                            // names, spelled-out letters
+      words(r).forEach(w => { if(!knows(known, w, lang) && !(w.length === 1 && /^\p{L}$/u.test(w) && raw.length > 2 && raw.every(x => x.length <= 2))) out.push(w); });
+    });
+  }
+  return out;
+}
+
+const args = process.argv.slice(2), strict = args.includes('--strict'), only = new Set(args.filter(a => !a.startsWith('--')));
+let failing = 0, report = [];
+for(const lang of ['fr', 'nl']){
+  const byId = Object.fromEntries(LESSONS[lang].map(L => [L.id, L]));
+  const known = new Set(BASE[lang]);
+  for(const [title, , ids] of PATH[lang]){
+    for(const id of ids){
+      const L = byId[id]; if(!L) continue;
+      teaches(L, lang).forEach(w => known.add(w));
+      if((L.lv || 'A1') !== 'A1') continue;
+      const miss = new Map();
+      for(const [where, s] of sentencesOf(L, lang)) for(const w of untaught(s, known, lang)){ if(!miss.has(w)) miss.set(w, [where, s]); }
+      if(miss.size) failing++;
+      if(only.size && !only.has(id)) continue;
+      if(only.size){
+        report.push(`\n${id} (${title}): ${miss.size} untaught word(s)`);
+        for(const [w, [where, s]] of miss) report.push(`  ${w.padEnd(14)} ${where}: ${s}`);
+      } else report.push(`${lang} ${id.padEnd(18)} ${String(miss.size).padStart(3)} untaught  ${[...miss.keys()].slice(0, 12).join(', ')}${miss.size > 12 ? '…' : ''}`);
+    }
+  }
+}
+console.log(report.join('\n'));
+console.log(`\n${failing} A1 lesson(s) use untaught words.`);
+if(strict && failing) process.exit(1);
