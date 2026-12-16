@@ -122,6 +122,26 @@ header .wrap{display:flex;align-items:center;gap:8px;min-height:48px}
 .dock{position:sticky;bottom:0;padding:16px 0 calc(16px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 30%);margin-top:20px}
 .dock.two{display:flex;gap:8px}.dock.two button:not(.pri){flex:0 0 auto;padding:0 24px;min-height:56px;border-radius:999px;background:var(--surface);border-color:var(--outline);color:var(--primary)}
 
+/* what to change or what was asked, above an answer field */
+.cue{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;background:var(--c-high);border-radius:12px;padding:12px 8px 12px 16px;margin:0 0 14px;font-size:18px;line-height:26px}
+.cue b{flex:1 1 60%}.cue small{flex:1 1 100%;color:var(--soft);font-size:14px;line-height:20px}
+.meet{margin-bottom:20px}.keybox+p{margin-top:16px}.goals+textarea,.hw+textarea{margin-top:14px}
+.tbl.gen.wide{font-size:13px}.tbl.gen.wide th{font-size:12px;padding:8px 6px}.tbl.gen.wide td{padding:8px 5px}.tbl.gen.wide .vf{font-size:14px}.tbl.gen.wide td small{font-size:12px}.tbl.gen.wide .spc{width:40px;padding:4px 2px}
+/* three buttons: the other two share a row, Continue gets its own */
+.fbb:has(#appeal){flex-wrap:wrap}.fbb:has(#appeal) button{flex:1 1 auto!important}.fbb:has(#appeal) .pri{flex:1 1 100%!important}
+.wrap.res{padding-left:16px;padding-right:16px}
+/* feedback without a mark: own sentences and messages */
+.fb.plain{background:var(--c-high);color:var(--on-surface)}
+.hw span small{color:var(--soft);font-weight:400}
+/* folded parts of the lesson page */
+details.more{margin-top:20px;border:1px solid var(--ov);border-radius:16px;padding:0 16px}
+details.more>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:16px;font-weight:500;list-style:none}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::after{content:'+';font-size:22px;font-weight:400;color:var(--primary)}
+details.more[open]>summary::after{content:'–'}
+details.more[open]{padding-bottom:16px}
+.tools .wide{grid-column:1/-1;background:var(--pc);color:var(--on-pc);border-color:transparent}.tools .wide span{color:inherit;opacity:.85}
+
 /* lesson steps: filter chips */
 .steps{display:flex;gap:8px;overflow-x:auto;margin:4px -16px 20px;padding:2px 16px 4px;scrollbar-width:none}
 .steps button{flex:none;display:flex;align-items:center;gap:8px;font-weight:500;font-size:14px;padding:0 14px 0 6px;min-height:36px;border-radius:8px;background:transparent;border-color:var(--outline);color:var(--on-sv)}
@@ -291,6 +311,23 @@ textarea.winp{resize:vertical;font:inherit;font-size:18px}
 .res p{font-size:16px;max-width:42ch;margin:0 auto 24px;color:var(--soft)}
 .btns{display:grid;gap:8px}
 .btns button:not(.pri):not(.talkbtn){border-radius:999px;min-height:56px;background:transparent;border-color:var(--outline);color:var(--primary)}
+/* stories and role-plays */
+.lr .n.ic{background:var(--tc);color:var(--on-tc)}.lr .n.ic svg{width:20px;height:20px}
+.splay{display:flex;align-items:center;gap:16px;background:var(--pc);color:var(--on-pc);border-radius:20px;padding:14px 16px;margin:12px 0 20px}
+.splay .spk{background:var(--primary);color:var(--on-primary)}.splay b{display:block;font-size:18px;line-height:24px;font-weight:500}
+.slow{display:flex;align-items:center;gap:8px;min-height:36px;font-size:14px;cursor:pointer}.slow input{width:20px;height:20px;accent-color:var(--primary);margin:0}
+.qcards{display:grid;gap:24px}.qq b{font-size:18px}.qq small{display:block;color:var(--tr);font-size:14px}.qq{margin-bottom:10px}
+.lines{display:grid;gap:4px}.ln{display:flex;align-items:center;gap:8px;border-radius:12px;background:var(--c-low);padding-right:8px}
+.ln.on{background:var(--pc)}
+.lnt{flex:1;text-align:left;border:0;background:none;padding:10px 4px 10px 14px;font-weight:400;font-size:17px;line-height:1.5}
+.lnt .who{display:block;font-size:13px;line-height:18px;font-weight:500;color:var(--primary)}.lnt small{display:block;color:var(--tr);font-size:14px;line-height:20px}.ln.on small{color:inherit}
+.steps button:disabled{opacity:.6;cursor:default}
+.scores.one{grid-template-columns:1fr}
+.task{font-size:20px;line-height:28px;margin:4px 0 12px}
+.micbtn.plain{background:transparent;border-color:var(--outline);color:var(--primary);padding:0 16px}
+.rr{margin-top:16px;border-radius:20px;background:var(--c-low);padding:16px 18px}.rr .msg{font-weight:500;font-size:18px;margin-bottom:6px}
+.rr.good{background:var(--ok-c);color:var(--on-ok-c)}.rr.bad{background:var(--err-c);color:var(--on-err-c)}
+.bub .show{padding:0;margin:4px 0 0;min-height:36px}
 /* conversation */
 .talkbtn{display:block;width:100%;text-align:left;margin-top:16px;padding:14px 16px;border-radius:16px;background:var(--c-low);font-weight:400}
 .talkbtn b{display:block;font-size:16px;font-weight:500}.talkbtn span{font-size:14px;color:var(--soft)}
@@ -362,27 +399,41 @@ textarea.winp{resize:vertical;font:inherit;font-size:18px}
 </div></div>
 
 <div class="ov hide" id="rs-ov"></div>
-<script src="content/content-fr.js?v=20261215h"></script>
-<script src="content/content-nl.js?v=20261215h"></script>
-<script src="content/content-topics.js?v=20261215h"></script>
-<script src="content/content-a1.js?v=20261215h"></script>
-<script src="content/content-deixis.js?v=20261215h"></script>
-<script src="content/content-articles.js?v=20261215h"></script>
-<script src="content/content-plural.js?v=20261215h"></script>
-<script src="content/content-a2-fr.js?v=20261215h"></script>
-<script src="content/content-a2-nl.js?v=20261215h"></script>
-<script src="content/content-opposites.js?v=20261215h"></script>
-<script src="content/content-examples.js?v=20261215h"></script>
-<script src="content/content-firststeps.js?v=20261215h"></script>
-<script src="content/content-describe.js?v=20261215h"></script>
-<script src="content/content-home.js?v=20261215h"></script>
-<script src="content/content-verbs-fr.js?v=20261215h"></script>
-<script src="content/content-stage1.js?v=20261215h"></script>
-<script src="content/content-wants.js?v=20261215h"></script>
-<script src="content/content-speak.js?v=20261215h"></script>
-<script src="content/content-path.js?v=20261215h"></script>
-<script src="audio/index.js?v=20261215h"></script>
-<script src="whisper.js?v=20261215h"></script>
-<script src="app.js?v=20261215h"></script>
+<script src="content/content-numbers.js?v=20261216d"></script>
+<script src="content/content-fr.js?v=20261216d"></script>
+<script src="content/content-nl.js?v=20261216d"></script>
+<script src="content/content-topics.js?v=20261216d"></script>
+<script src="content/content-a1.js?v=20261216d"></script>
+<script src="content/content-deixis.js?v=20261216d"></script>
+<script src="content/content-articles.js?v=20261216d"></script>
+<script src="content/content-plural.js?v=20261216d"></script>
+<script src="content/content-a2-fr.js?v=20261216d"></script>
+<script src="content/content-a2-nl.js?v=20261216d"></script>
+<script src="content/content-opposites.js?v=20261216d"></script>
+<script src="content/content-examples.js?v=20261216d"></script>
+<script src="content/content-firststeps.js?v=20261216d"></script>
+<script src="content/content-describe.js?v=20261216d"></script>
+<script src="content/content-home.js?v=20261216d"></script>
+<script src="content/content-verbs-fr.js?v=20261216d"></script>
+<script src="content/content-stage1.js?v=20261216d"></script>
+<script src="content/content-wants.js?v=20261216d"></script>
+<script src="content/content-speak.js?v=20261216d"></script>
+<script src="content/content-words-fr.js?v=20261216d"></script>
+<script src="content/content-words-nl.js?v=20261216d"></script>
+<script src="content/content-grammar-extra.js?v=20261216d"></script>
+<script src="content/content-grammar-a2.js?v=20261216d"></script>
+<script src="content/content-words-a2.js?v=20261216d"></script>
+<script src="content/content-drills.js?v=20261216d"></script>
+<script src="content/content-path.js?v=20261216d"></script>
+<script src="content/content-stories.js?v=20261216d"></script>
+<script src="content/content-stories-a2.js?v=20261216d"></script>
+<script src="content/content-roles.js?v=20261216d"></script>
+<script src="content/content-roles-a2.js?v=20261216d"></script>
+<script src="content/content-questions.js?v=20261216d"></script>
+<script src="content/content-sounds.js?v=20261216d"></script>
+<script src="content/content-cando.js?v=20261216d"></script>
+<script src="audio/index.js?v=20261216d"></script>
+<script src="whisper.js?v=20261216d"></script>
+<script src="app.js?v=20261216d"></script>
 </body>
 </html>

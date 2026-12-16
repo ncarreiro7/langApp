@@ -1,13 +1,21 @@
 # Introduction to Languages
 
-A grammar-first language trainer for living in Belgium: **Belgian French** and **Flemish Dutch**, for a learner whose own language is Portuguese (or English). The goal is reading, writing and speaking with confidence at A1–A2, ready to start B1.
+A language course for living in Belgium: **Belgian French** and **Flemish Dutch**, for a learner whose own language is Portuguese (or English). The goal is reading, listening, writing and speaking with confidence at A1–A2: managing alone at the town hall, the doctor, work and the shops, ready to start B1.
 
 ## What's inside
 
-- **90 lessons** (French and Dutch), grouped by level and unit: first steps (greetings, formal and informal "you", the alphabet and spelling), irregular verbs (one verb per lesson), regular verbs, building blocks (numbers, time, articles, plurals, possessives, this/that, adjectives, prepositions of place), everyday topics (the home, describing people, likes, weather, directions, food, needs) and grammar (questions, negation, past, future, conditionals, pronouns, Dutch word order and separable verbs).
-- **Guided lesson flow**: 1 Introduction (what it is, when and how to use it, exceptions; a comparison with Portuguese in Portuguese mode) → 2 Rules (tables: Subject | Verb, with translations) → 3 Vocabulary (word cards, opposites in pairs, example sentences with audio) → 4 Examples → 5 Practice → final reading test.
-- **Randomised exercises** generated from each lesson: conjugation drills for every subject, gap-fills, correct-or-not sentences, matching, meaning ↔ word, opposites, build the sentence, write, listen and write, speak.
-- **Spaced review**: a mastered lesson comes back after 1, 3, 7, 16 and 35 days.
+- **Over 90 lessons per language**, in a learning path of 11–12 stages. Short word lessons come just before the grammar lessons that use their words (about 1,000 words per language). The last three stages are real errands: at the counter and on the phone; home, work and health; out and about. Topics: first steps (greetings, formal and informal "you", the alphabet and spelling), irregular verbs (one verb per lesson), regular verbs, building blocks (numbers, time, articles, plurals, possessives, this/that, adjectives, prepositions of place), everyday topics (the home, describing people, likes, weather, directions, food, needs) and grammar (questions, negation, past, future, conditionals, pronouns, Dutch word order and separable verbs).
+- **Guided lesson flow**: 1 Vocabulary (word cards, opposites in pairs, example sentences with audio) → 2 Lesson (three sentences to hear first, then the rule, how it is used, tables and traps; less important parts are folded) → 3 Practice (about 15 exercises, then one true sentence of your own) → final test: listen to a text, read it, answer.
+- **Randomised exercises** generated from each lesson: conjugation drills for every subject, gap-fills, correct-or-not sentences, matching, meaning ↔ word, opposites, build the sentence, write, listen and write, numbers by ear, speak.
+- **Sentence drills** (about 240 per language): change a sentence — negative, question, past, future, plural, polite, another word order. Practice mixes them with earlier material.
+- **Fair marking**: another right word order, *tu* or *vous*, *nous* or *on*, *je* or *jij* are accepted when the translation allows them; grammar mistakes are not. When the app can't tell, "My answer means the same" takes the exercise out of the score.
+- **From recognising to recalling**: choose → type from memory → use in a sentence. A missed exercise comes back a few steps later. A lesson is mastered with the reading test passed and at least 60 % of the exercises right the first time.
+- **Quick answers**: about 60 questions people in Belgium really ask, heard without text and answered at once, with your own details. They also close every review.
+- **Sound training** for the sounds that cause misunderstandings (4 per language): tips, then "which one do you hear?".
+- **Checkpoints** at the end of each stage and a final check for A1 and for A2: what you can now do, then a mixed test without choices, quick answers and a short message to write.
+- **Stories** at the end of each stage (32 French, 30 Dutch): listen first with the text hidden, answer, then read along. They use only words already taught.
+- **Role-plays** (20 per language: café, registering at the town hall, police, landlord, job interview…): the app speaks, the learner answers aloud or types, then does it again faster and by ear only. They work in any browser.
+- **Spaced review** for every word, verb and grammar topic: each comes back after 1, 3, 7, 16, 35 and 90 days, sooner when missed.
 - **Quick reference** (all rules and tables, searchable) and a **vocabulary library** (every word, searchable, with audio).
 - Translations in **European Portuguese** or English, switchable in Settings.
 
@@ -35,10 +43,25 @@ content/
   content-home.js     il y a / er is and the home, prepositions of place, weather (both languages)
   content-verbs-fr.js French ‑ir and ‑re verbs, partir/sortir/dormir, voir, lire, écrire
                       (these four add their own OPP / WEX entries with Object.assign, so they load last)
+  content-stage1.js   the very first lessons (both languages)
+  content-wants.js, content-speak.js  je voudrais / ik wil graag, speaking and understanding
+  content-words-fr.js, content-words-nl.js  word lessons (the first one defines W())
+  content-grammar-extra.js imperative (both languages), French y and en, Dutch die / dat
+  content-grammar-a2.js  yesterday (A1), depuis / al, qui / que, futur simple, adverbs, zullen, om te, er, diminutives
+  content-words-a2.js   word lessons of the three errand stages, both languages at once (defines W2())
+  content-numbers.js    numText() and the lists of numbers, prices and times for "numbers by ear"; loads first
+  content-drills.js     sentence drills per lesson: drill(ids, rows)
   content-path.js     the learning path: lesson order and stage headings per language
+  content-stories.js  stories per stage: story(id, stages, title, lines, questions, new words)
+  content-stories-a2.js stories of the errand stages
+  content-roles.js, content-roles-a2.js  role-plays per stage: role(id, stages, title, scene, turns)
+  content-questions.js  quick answers per stage: ask(stages, rows)
+  content-sounds.js     sound training
+  content-cando.js      per stage: what you can do, and the writing task of its checkpoint
+tools/                check.mjs, vocab.mjs (only taught words), audio.mjs
 ```
 
-Load order matters: `content-fr.js` first, `app.js` last (see `index.html`).
+Load order matters: `content-numbers.js` and `content-fr.js` first, `app.js` last (see `index.html`).
 
 ## Adding a lesson
 
@@ -59,14 +82,19 @@ Push an object onto `LESSONS.fr` or `LESSONS.nl` in any content file (or a new o
   r:{t, en, pt, q:[[question, en, pt, [accepted keywords]]]} }
 ```
 
-Exercise pools (conjugation drills, gap-fills, correct-or-not items) are generated automatically from this data.
+`teach:[[word, en, pt]]` (optional) lists forms and small words the lesson also introduces; they appear under its word cards.
+
+Exercise pools (conjugation drills, gap-fills, correct-or-not items) are generated automatically from this data. Sentence drills are written by hand in `content-drills.js` (at least 5 for a lesson that has them); the format of each activity is explained at the top of its file.
 
 Then check the content and record its audio:
 
 ```
 node tools/check.mjs      # format, counts, no Portuguese in English text, no Brazilian forms
+node tools/vocab.mjs      # words used before they are taught (must be 0 everywhere; --json for scripts)
 node tools/audio.mjs      # records the new sentences
 ```
+
+A **word lesson** is one `W(lang, id, title, meaning, rows, reading)` call with 8–20 rows `[word, en, pt, sentence, en, pt]`. The formats of stories and role-plays are explained at the top of their files.
 
 ## Running it
 

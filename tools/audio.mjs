@@ -12,8 +12,8 @@ import {fileURLToPath} from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const files = [...html.matchAll(/<script src="(content\/[^"?]+)(?:\?[^"]*)?"><\/script>/g)].map(m => m[1]);
-const code = files.map(f => fs.readFileSync(path.join(root, f), 'utf8')).join('\n;\n') + '\n;({LESSONS, OPP, WEX});';
-const {LESSONS, OPP, WEX} = vm.runInNewContext(code, {console});
+const code = files.map(f => fs.readFileSync(path.join(root, f), 'utf8')).join('\n;\n') + '\n;({LESSONS, OPP, WEX, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, NUMS, CANDO});';
+const {LESSONS, OPP, WEX, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, NUMS, CANDO} = vm.runInNewContext(code, {console});
 
 // Must stay identical to audioKey() / audioId() in app.js.
 const audioKey = t => String(t).replace(/[«»]/g, '').replace(/\s+/g, ' ').trim();
@@ -41,6 +41,16 @@ for(const lang of ['fr', 'nl']){
     if(L.g){ ['when', 'how', 'watch'].forEach(k => (L.g[k] || []).forEach(p => introEx(p[2]))); (L.g.cmp || []).forEach(p => introEx(p[1])); L.i.forEach(p => introEx(p[2])); }   // intro + rules examples
   }
   Object.values(WEX[lang] || {}).forEach(list => list.forEach(e => add(e[0])));                     // word-card examples
+  STORIES[lang].forEach(S => { S.rows.forEach(r => add(r.t[0])); S.w.forEach(w => add(w[0].replace(/…/g, ''))); });      // stories: line by line, new words
+  ROLES[lang].forEach(R => R.turns.forEach(t => { add(t.say[0]); add(t.model[0]); }));                // role-plays
+  LESSONS[lang].forEach(L => (L.teach || []).forEach(t => Array.isArray(t) && add(t[0])));               // "Also in this lesson"
+  Object.values(DRILLS[lang]).flat().forEach(([task, cue, ans]) => {                                     // drills: the sentence shown and the answer
+    const first = ans.split('|')[0], gap = /___(?:\s*\([^)]*\))?/;
+    if(task === 'gap') add(cue.replace(gap, first)); else { add(cue.replace(/[()]/g, '')); add(first); } });
+  QUESTIONS[lang].forEach(q => { add(q.q[0]); add(q.a[0]); });                                          // quick answers
+  SOUNDS[lang].forEach(S => { S.tips.forEach(t => t[3].forEach(w => add(w[0]))); S.pairs.flat().forEach(w => add(w[0])); S.say.forEach(w => add(w[0])); });
+  Object.values(NUMS[lang]).flat().forEach(n => add(n[0]));                                             // numbers, prices, times
+  Object.values(CANDO).forEach(c => c.write && c.write[lang].model[0] && add(c.write[lang].model[0]));  // model messages
   add(lang === 'fr' ? 'Bonjour, je suis votre voix.' : 'Goeiedag, ik ben je stem.');                // voice test
   const ids = new Map();
   for(const t of texts){

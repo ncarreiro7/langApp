@@ -13,8 +13,8 @@ for(const f of files){                       // one script per file, like the br
   try{ vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx, {filename: f}); }
   catch(e){ console.error(`${f} does not load: ${e.message}\n${(e.stack || '').split('\n').slice(0, 2).join('\n')}`); process.exit(1); }
 }
-const data = vm.runInContext('({LESSONS, OPP, WEX, SUBJ, PATH: typeof PATH === "undefined" ? null : PATH})', ctx);
-const {LESSONS, OPP, SUBJ, PATH} = data;
+const data = vm.runInContext('({LESSONS, OPP, WEX, SUBJ, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, CANDO, NUMS, PATH: typeof PATH === "undefined" ? null : PATH})', ctx);
+const {LESSONS, OPP, SUBJ, PATH, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, CANDO, NUMS} = data;
 const only = new Set(process.argv.slice(2));
 
 const isStr = x => typeof x === 'string' && x.trim() !== '';
@@ -67,9 +67,18 @@ function checkItems(L, where, arr, {min, max, ptOnly = false} = {}){
   });
 }
 
+// Word lessons (content-words-*.js): words, one sentence per word that contains it, and a reading test.
+function checkWords(L, lang){
+  if(!Array.isArray(L.v) || L.v.length < 8 || L.v.length > 20) bad(L, 'a word lesson has 8 to 20 words');
+  L.v.forEach((v, k) => { if(v.length !== 3 || !v.every(isStr)) bad(L, `word ${k+1}: must be [word, en, pt]`); });
+  L.x.forEach((x, k) => { if(x.length !== 3 || !x.every(isStr)) bad(L, `sentence ${k+1} (${L.v[k][0]}): must be [sentence, en, pt]`); else if(BR.test(x[2])) bad(L, `Brazilian Portuguese? "${x[2]}"`); else if(EN_PT.test(x[1].replace(/\bPortug\w+/g, ''))) bad(L, `English text refers to Portuguese: "${x[1]}"`); });
+  const seen = new Set(); L.v.forEach(v => { const k = v[0].toLowerCase(); if(seen.has(k)) bad(L, `"${v[0]}" is listed twice`); seen.add(k); });
+  if(!(L.r && isStr(L.r.t) && isStr(L.r.en) && isStr(L.r.pt) && Array.isArray(L.r.q) && L.r.q.length >= 2 && L.r.q.every(q => q.length === 4))) bad(L, 'reading needs t, en, pt and at least 2 questions of 4 fields');
+}
 for(const lang of ['fr', 'nl']){
   for(const L of LESSONS[lang]){
     if(only.size && !only.has(L.id)) continue;
+    if(L.words){ checkWords(L, lang); continue; }
     // intro
     if(!L.g) bad(L, 'no intro (g)');
     else {
@@ -105,7 +114,7 @@ for(const lang of ['fr', 'nl']){
   }
   // learning path: every lesson exactly once, one level per stage (must match lvl() in app.js)
   if(PATH && PATH[lang]){
-    const OLD_A2 = new Set(['fr-passe','fr-futur','nl-scheidbaar','nl-perfectum']);
+    const OLD_A2 = new Set(['fr-passe','nl-scheidbaar','nl-perfectum']);
     const lvl = L => L.lv || (OLD_A2.has(L.id) ? 'A2' : 'A1');
     const byId = new Map(LESSONS[lang].map(L => [L.id, L])), seen = new Set();
     PATH[lang].forEach(([en, pt, ids]) => {
@@ -117,6 +126,48 @@ for(const lang of ['fr', 'nl']){
   }
   const words = new Set(LESSONS[lang].flatMap(L => L.v.map(v => v[0])));
   Object.keys(OPP[lang] || {}).forEach(k => { if(!words.has(k)) problems.push(`OPP.${lang}: "${k}" is not a vocabulary entry`); });
+}
+
+// Stories and role-plays (content-stories.js, content-roles.js)
+const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+for(const lang of ['fr', 'nl']){
+  const ids = new Set();
+  const three = (S, where, t) => { if(!(Array.isArray(t) && t.length === 3 && t.every(isStr))) return bad(S, `${where}: needs text, en and pt`);
+    if(EN_PT.test(t[1].replace(/\bPortug\w+/g, ''))) bad(S, `${where}: English text refers to Portuguese: "${t[1]}"`); if(BR.test(t[2])) bad(S, `${where}: Brazilian Portuguese? "${t[2]}"`); };
+  for(const S of [...STORIES[lang], ...ROLES[lang]]){
+    if(only.size && !only.has(S.id)) continue;
+    if(ids.has(S.id)) bad(S, 'id used twice'); ids.add(S.id);
+    if(!(PATH[lang][S.st] && isStr(S.t) && pair(S.m))) bad(S, 'needs a title, its translations and a stage that exists in PATH');
+    if(S.rows){
+      S.rows.forEach((r, k) => three(S, `line ${k+1}`, r.t)); S.w.forEach((w, k) => three(S, `new word ${k+1}`, w));
+      if(S.w.length > 5) bad(S, 'at most 5 new words');
+      if(S.q.length < 4) bad(S, 'needs 3 listening questions and at least 1 reading question');
+      S.q.forEach((q, k) => { three(S, `question ${k+1}`, q.q); if(q.o.length !== 3 || !q.o.every(isStr) || new Set(q.o).size !== 3) bad(S, `question ${k+1}: needs 3 different options`); if(!S.rows[q.at]) bad(S, `question ${k+1}: the line with the answer does not exist`); });
+    } else S.turns.forEach((t, k) => {
+      three(S, `turn ${k+1}`, t.say); three(S, `turn ${k+1} answer`, t.model); if(!pair(t.task)) bad(S, `turn ${k+1}: task must be [en, pt]`);
+      const words = norm(t.model[0]).split(' ');
+      if(!t.need.split(' ').every(g => g.split('|').some(x => words.includes(norm(x))))) bad(S, `turn ${k+1}: the model answer "${t.model[0]}" does not contain "${t.need}"`);
+    });
+  }
+}
+
+// Drills, quick answers, sound training, goals and writing tasks
+const TASKS = ['neg','q','past','fut','pl','formal','inf','gap','pron','order','ans','cmp','small','say'];
+const text3 = (who, t) => { if(!(Array.isArray(t) && t.length === 3 && t.every(isStr))) return bad({id:who}, `needs text, en and pt: ${JSON.stringify(t)}`);
+  if(BR.test(t[2])) bad({id:who}, `Brazilian Portuguese? "${t[2]}"`); if(EN_PT.test(t[1].replace(/\bPortug\w+/g, ''))) bad({id:who}, `English text refers to Portuguese: "${t[1]}"`); };
+for(const lang of ['fr', 'nl']){
+  const ids = new Set(LESSONS[lang].map(L => L.id));
+  for(const [id, rows] of Object.entries(DRILLS[lang])){
+    if(!ids.has(id)) bad({id:'DRILLS'}, `no lesson ${id}`);
+    if(rows.length < 5) bad({id}, 'drills: at least 5 rows');
+    if(new Set(rows.map(r => r[0] + r[1])).size !== rows.length) bad({id}, 'drills: the same cue twice');
+    rows.forEach(r => { text3(id + ' drill', [r[2], r[3], r[4]]); if(!TASKS.includes(r[0]) && !/^(start|join):./.test(r[0])) bad({id}, `unknown drill task "${r[0]}"`); const w = (r[0].match(/^(?:start|join):(.+)/) || [])[1]; if(w && !w.split(' … ').every(p => ` ${norm(r[2])} `.includes(p === 'si' ? ' s' : ` ${norm(p)} `))) bad({id}, `drill "${r[1]}": the answer does not use "${w}"`); if((r[0] === 'gap') !== r[1].includes('___')) bad({id}, `drill "${r[1]}": ___ goes with gap`); });
+  }
+  QUESTIONS[lang].forEach(q => { const who = `question "${q.q[0]}"`; text3(who, q.q); text3(who, q.a); if(!PATH[lang][q.st]) bad({id:who}, 'no such stage');
+    if(q.need && !q.need.split(' ').every(g => g.split('|').some(x => norm(q.a[0]).split(' ').includes(norm(x))))) bad({id:who}, `the model answer "${q.a[0]}" does not contain "${q.need}"`); });
+  SOUNDS[lang].forEach(S => { if(!PATH[lang][S.st] || S.pairs.length < 4 || S.say.length < 1) bad(S, 'needs a stage, 4+ pairs and something to say'); S.tips.forEach(t => t[3].forEach(w => text3(S.id, w))); S.pairs.flat().forEach(w => text3(S.id, w)); S.say.forEach(w => text3(S.id, w)); });
+  PATH[lang].forEach(([en]) => { const c = CANDO[en]; if(!c) return bad({id:'CANDO'}, `nothing for stage "${en}"`); if(!c.can.every(pair)) bad({id:'CANDO'}, `${en}: [en, pt] needed`); if(c.write) text3(`writing "${en}"`, c.write[lang].model); });
+  ['n20','n100','eur','time'].forEach(k => { if(!(NUMS[lang][k] || []).length) bad({id:'NUMS'}, `${lang}.${k} is empty`); });
 }
 
 if(problems.length){ console.log(problems.join('\n')); console.log(`\n${problems.length} problem(s)`); process.exit(1); }
