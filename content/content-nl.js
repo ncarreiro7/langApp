@@ -38,7 +38,7 @@ LESSONS.nl = [
  r:{t:"Dag, ik ben Miguel. Ik ben Portugees en ik ben vierendertig jaar. Ana is Belg. We zijn in Antwerpen. Ik ben moe, en Ana is ziek.",
   en:"Hi, I'm Miguel. I'm Portuguese and I'm thirty-four. Ana is Belgian. We are in Antwerp. I'm tired, and Ana is ill.",
   pt:"Olá, sou o Miguel. Sou português e tenho trinta e quatro anos. A Ana é belga. Estamos em Antuérpia. Eu estou cansado e a Ana está doente.",
-  q:[["Hoe oud is Miguel?","How old is Miguel?","Que idade tem o Miguel?",["34","vierendertig"]],["In welke stad zijn ze?","Which city are they in?","Em que cidade estão?",["antwerpen"]],["Hoe is Miguel?","How is Miguel today?","Como está o Miguel hoje?",["moe","blij"]]]}},
+  q:[["Hoe oud is Miguel?","How old is Miguel?","Que idade tem o Miguel?",["34","vierendertig"]],["In welke stad zijn ze?","Which city are they in?","Em que cidade estão?",["antwerpen"]],["Hoe is Miguel?","How is Miguel today?","Como está o Miguel hoje?",["moe"]]]}},
 
 {id:"nl-hebben", u:"Irregular verbs", t:"Hebben", m:["to have","ter"], s:["Family","Família"],
  g:{what:["*Hebben* means \"to have\". It is irregular: *ik heb*, but *hij heeft*.","*Hebben* significa \"ter\". É irregular: *ik heb*, mas *hij heeft*."],

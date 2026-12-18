@@ -1307,54 +1307,119 @@ function lev(a, b){
     for(let j = 1; j <= b.length; j++){ const t = d[j]; d[j] = Math.min(d[j] + 1, d[j-1] + 1, p + (a[i-1] === b[j-1] ? 0 : 1)); p = t; } }
   return d[b.length];
 }
-function answerMatch(raw, keys){
-  const a = norm(spellNums(raw)); if(!a) return null;
-  const forms = keys.flatMap(k => [k, spellNums(k)]).map(k => ({k, n: norm(k)})).filter(x => x.n);
-  if(forms.some(x => a.includes(x.n))) return {fix: ''};
-  const words = a.split(' ');
+const NEG_RE = /\b(niet|geen|niets|nooit|nee|pas|jamais|aucun|aucune|rien|non)\b/;
+const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function negatedIn(text, key){
+  if(/^(ja|oui)$/.test(key) && /\b(nee|non|niet|geen|pas)\b/.test(text)) return true;
+  return new RegExp(`(^| )(niet|geen|niets|nooit|nee|pas|jamais|aucun|aucune|non)( (?:de|d|een|un|une|le|la|les|l|het|du|des|te|erg|heel|tres|du tout)){0,3} ${escRe(key)}`).test(text);
+}
+function keyMatches(a, key){
+  if((' ' + a + ' ').includes(' ' + key + ' ')) return true;
+  if(key.length >= 4 && !/^\d+$/.test(key)){
+    if((' ' + a).includes(' ' + key)) return true;
+    if(lang === 'nl' && key.length >= 5 && (a + ' ').includes(key + ' ')) return true;
+  }
+  return false;
+}
+function answerMatch(raw, keys, ctx = {}){
+  const a = expandSyn(raw); if(!a) return null;
+  const forms = [];
+  for(const k of keys){
+    for(const v of [k, spellNums(k)]){
+      const n = expandSyn(v);
+      if(n && !forms.some(f => f.n === n)) forms.push({k, n});
+    }
+  }
+  const words = a.split(' '), maxW = Math.max(1, ...forms.map(f => f.n.split(' ').length));
+  const refLen = ctx.text ? expandSyn(ctx.text).length : 0;
+  if(words.length > Math.max(12, maxW + 10) || (refLen > 50 && a.length >= refLen * 0.55)) return {tooLong: true};
+  const qNeg = !!(ctx.q && /\b(niet|geen|niets|nooit|ne|n'|pas|rien|jamais)\b/i.test(ctx.q));
+  const keysNeg = forms.some(x => NEG_RE.test(x.n));
+  const textNorm = ctx.text ? expandSyn(ctx.text) : '';
+  const allowNeg = key => qNeg || keysNeg || (textNorm && negatedIn(textNorm, key));
+  for(const x of forms){
+    if(keyMatches(a, x.n) && (allowNeg(x.n) || !negatedIn(a, x.n))) return {fix: ''};
+  }
+  for(const x of forms){
+    for(const grp of (WEQ[lang] || [])){
+      const ns = grp.map(expandSyn);
+      if(!ns.includes(x.n)) continue;
+      for(const alt of ns){
+        if((' ' + a + ' ').includes(' ' + alt + ' ') && (allowNeg(x.n) || !negatedIn(a, alt))) return {fix: ''};
+      }
+    }
+  }
   for(const x of forms){
     const len = x.n.split(' ').length, tol = x.n.length >= 10 ? 2 : x.n.length >= 5 ? 1 : 0;
     if(!tol) continue;
     for(let i = 0; i + len <= words.length; i++){
-      if(lev(words.slice(i, i + len).join(' '), x.n) <= tol) return {fix: /\d/.test(x.k) ? spellNums(x.k) : x.k};
+      const slice = words.slice(i, i + len).join(' ');
+      if(lev(slice, x.n) <= tol){
+        if(!allowNeg(x.n) && negatedIn(a, slice)) continue;
+        return {fix: /\d/.test(x.k) ? spellNums(x.k) : x.k};
+      }
     }
   }
   return null;
 }
 function doRead(s, el){
   const r = s.it, ear = hasAudio() && (pathOf(s.L)?.si ?? 0) > 0;
-  el.innerHTML = `<div class="kind">${ui('Final test · listening and reading','Teste final · ouvir e ler')}</div><div class="prompt">${ear ? ui('Listen, read, then answer in a word or two','Ouve, lê e responde com uma ou duas palavras') : ui('Read, then answer in a word or two','Lê e responde com uma ou duas palavras')}</div>
+  el.innerHTML = `<div class="kind">${ui('Final test · listening and reading','Teste final · ouvir e ler')}</div><div class="prompt">${ear ? ui(`Listen, read, then answer in ${langName()} (a word or two)`,`Ouve, lê e responde em ${langName()} (uma ou duas palavras)`) : ui(`Read, then answer in ${langName()} (a word or two)`,`Lê e responde em ${langName()} (uma ou duas palavras)`)}</div>
    <div class="sub">${ui(`Get ${passMark(r.q.length)} of ${r.q.length} right to master this lesson.`,`Acerta ${passMark(r.q.length)} de ${r.q.length} para dominar esta lição.`)}</div>
    <div class="text"><div class="thd"><span>${ui('Text','Texto')}</span><button class="spk" id="rs" aria-label="Listen">${SPK}</button></div>${ear ? `<div id="lf"><p>${ui('Listen first, without reading. What is it about?','Ouve primeiro, sem ler. De que se trata?')}</p><button type="button" id="showt">${ui('Show the text','Mostrar o texto')}</button></div>` : ''}<div id="rt" class="${ear?'hide':''}">${dialogueHTML(r.t, lang)}</div></div>
    ${trl!=='off' ? `<button class="trbtn hide" id="trb">${ui('Show translation','Mostrar tradução')}</button><div class="trtext text hide" id="trt">${dialogueHTML(trl==='pt'?r.pt:r.en, trl, SPEECH.isScript(r.t))}</div>` : ''}
-   <form class="qs" id="qs">${r.q.map((q,i)=>`<div><label for="q${i}">${esc(q[0])}${trl!=='off'?`<small>${esc(trl==='pt'?q[2]:q[1])}</small>`:''}</label><input id="q${i}" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="r" id="r${i}"></div></div>`).join('')}
-   <button class="pri" id="chk">${ui('Check answers','Verificar respostas')}</button></form>`;
+   <form class="qs" id="qs">${r.q.map((q,i)=>`<div><label for="q${i}">${esc(q[0])}${trl!=='off'?`<small>${esc(trl==='pt'?q[2]:q[1])}</small>`:''}</label><input id="q${i}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('Answer in ','Responde em ')+langName()}"><div class="r" id="r${i}"></div></div>`).join('')}
+   <button class="pri" id="chk" disabled>${ui('Check answers','Verificar respostas')}</button></form>`;
   PLAN = new Map([[r.t, SPEECH.parts(r.t)]]);                      // a dialogue is read by its people, not by one voice
   $('rs').onclick = () => say(r.t);
   $('showt') && ($('showt').onclick = () => { $('lf').remove(); $('rt').classList.remove('hide'); });
   $('trb') && ($('trb').onclick = () => { const t=$('trt'); t.classList.toggle('hide'); $('trb').textContent = t.classList.contains('hide') ? ui('Show translation','Mostrar tradução') : ui('Hide translation','Esconder tradução'); });
+  const inputs = r.q.map((_, i) => $('q'+i));
+  const syncChk = () => { $('chk').disabled = inputs.some(x => !x.value.trim()); };
+  inputs.forEach((inp, i) => {
+    inp.addEventListener('input', syncChk);
+    inp.addEventListener('keydown', e => {
+      if(e.key !== 'Enter') return;
+      const nxt = inputs.slice(i + 1).find(x => !x.value.trim()) || inputs.find(x => !x.value.trim());
+      if(nxt && nxt !== inp){ e.preventDefault(); nxt.focus(); }
+      else if(inputs.some(x => !x.value.trim())){ e.preventDefault(); }
+    });
+  });
+  const renderFinal = (playSfx) => {
+    const got = run.final.got, pass = got >= passMark(r.q.length), fb = $('fb');
+    if(playSfx) sfx(pass ? 'ok' : 'bad');
+    if($('trb')){ $('trb').classList.toggle('hide', !pass); if(!pass) $('trt').classList.remove('hide'); }
+    fb.className = 'fb ' + (pass?'good':'bad');
+    fb.innerHTML = `<div class="msg">${got}/${r.q.length} ${ui('on the reading test','no teste de leitura')}</div>${pass?'':`<div class="why">${ui('The translation is now shown under the text: compare it with each question to see where the answer was.','A tradução aparece agora por baixo do texto: compara-a com cada pergunta para ver onde estava a resposta.')}</div>`}<div class="fbb"><button class="pri" id="cont">${ui('See result','Ver resultado')}</button></div>`;
+    $('cont').onclick = result;
+  };
   $('qs').onsubmit = e => {
     e.preventDefault();
     if(run.final) return;
+    const empty = inputs.find(x => !x.value.trim());
+    if(empty){ empty.focus(); toast(ui('Answer every question first.','Responde primeiro a todas as perguntas.')); return; }
     let got = 0;
     r.q.forEach((q,i) => {
-      const m = answerMatch($('q'+i).value, q[3]), ok = !!m;
+      const m = answerMatch($('q'+i).value, q[3], {q: q[0], text: r.t}), ok = !!(m && !m.tooLong);
       if(ok) got++;
       $('q'+i).disabled = true;
       const accepted = [...new Set(q[3])].join(' / ');
       $('r'+i).innerHTML = ok
         ? `<span style="color:var(--ok);font-weight:600">✓ ${ui('Correct','Certo')}</span>${m.fix ? ` <span class="spellfix">· ${ui('spelling','escreve-se')}: <b>${esc(m.fix)}</b></span>` : ''}`
-        : `<span style="color:var(--red);font-weight:600">✗ ${ui('Expected','Resposta esperada')}: ${esc(accepted)}</span>`;
+        : m && m.tooLong
+          ? `<span style="color:var(--red);font-weight:600">✗ ${ui('Keep it short — answer in a word or two.','Responde de forma curta — uma ou duas palavras.')}</span>`
+          : `<span style="color:var(--red);font-weight:600">✗ ${ui('Expected','Resposta esperada')}: ${esc(accepted)}</span><button type="button" class="trbtn" data-ap="${i}">${ui('My answer means the same','A minha resposta diz o mesmo')}</button>`;
     });
     $('showt') && $('showt').onclick();
     run.final = {got, n:r.q.length};
     $('chk').classList.add('hide');
-    const pass = got >= passMark(r.q.length), fb = $('fb');
-    sfx(pass ? 'ok' : 'bad');
-    if($('trb')){ $('trb').classList.toggle('hide', !pass); if(!pass) $('trt').classList.remove('hide'); }
-    fb.className = 'fb ' + (pass?'good':'bad');
-    fb.innerHTML = `<div class="msg">${got}/${r.q.length} ${ui('on the reading test','no teste de leitura')}</div>${pass?'':`<div class="why">${ui('The translation is now shown under the text: compare it with each question to see where the answer was.','A tradução aparece agora por baixo do texto: compara-a com cada pergunta para ver onde estava a resposta.')}</div>`}<div class="fbb"><button class="pri" id="cont">${ui('See result','Ver resultado')}</button></div>`;
-    $('cont').onclick = result;
+    $('qs').querySelectorAll('button[data-ap]').forEach(b => b.onclick = () => {
+      const i = +b.dataset.ap;
+      $('r'+i).innerHTML = `<span style="color:var(--ok);font-weight:600">✓ ${ui('Accepted','Aceite')}</span>`;
+      run.final.got++;
+      renderFinal(true);
+    });
+    renderFinal(true);
   };
 }
 
