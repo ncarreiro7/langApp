@@ -119,7 +119,7 @@ One page with section links: **What it is → Conjugation / Key forms → When i
 - **Script** (first stages, 2–4 lines): only `Name : « line »` pairs (Dutch `Name: « line »`), shown with the names in a column.
 - **Story:** narration with its verb and a colon, then the line: `Il répond : « Très bien. »`, `Pedro vraagt: « Kom je mee? »`.
 - `dialogueHTML()` does the layout, the dashes, the Dutch ‘ ’ and the French non-breaking spaces. `speech.js` decides what is a script and who says each line: the narrator reads the narration, each person gets their own voice, names before a line are not read. A new speaker's name or job goes in its `NAMES` / `ROLES` (`check.mjs` reports unknown ones). Story speakers are French labels; Dutch stories show `WHO_NL`.
-- Questions test understanding, not spelling. List every reasonable short answer as a keyword.
+- Questions test understanding and short-sentence production (subject + finite verb), not strict spelling. List every reasonable answer keyword in `q[3]` (including affirmative/negative predicate words for yes/no questions).
 
 ## 5. Exercises and feedback
 - *Write it* and *Speak* use only the lesson's own sentences (`b`, `x`), never `WEX`, and offer "Mostrar palavras".

@@ -1298,9 +1298,9 @@ function dialogueHTML(t, lg, script = SPEECH.isScript(t)){          // a transla
   const [q0, q1] = lg === 'fr' ? ['«\u00a0', '\u00a0»'] : lg === 'pt' ? ['«', '»'] : ['‘', '’'];
   return out.map(o => o.d ? (o.who ? `<p class="dl sp"><b class="who">${esc(o.who)}</b><span>${nb(o.s)}</span></p>` : `<p class="dl">${dash}\u00a0${q0}${nb(o.s)}${q1}${o.tag ? ', ' + nb(o.tag) : ''}</p>`) : `<p>${nb(o.s)}</p>`).join('');
 }
-/* Reading-test answers: it's a reading test, not a spelling test. A keyword counts when it appears in the answer,
-   numbers count as digits or words (45 = vijfenveertig), and a small typo still counts (one letter wrong in a word
-   of 5+ letters, two in 10+): then the right spelling is shown. Returns null, or {fix: correct spelling or ''}. */
+/* Reading-test answers: the learner answers in a short target-language sentence (subject + finite verb).
+   A keyword counts when it appears in the answer (numbers as digits or words, small typos tolerated and shown),
+   and obvious pronoun–verb conjugation errors are caught using the course's verb tables. */
 function lev(a, b){
   const d = Array.from({length: b.length + 1}, (_, j) => j);
   for(let i = 1; i <= a.length; i++){ let p = d[0]; d[0] = i;
@@ -1321,6 +1321,146 @@ function keyMatches(a, key){
   }
   return false;
 }
+const V_CLITICS = {
+  nl: new Set(['ik','jij','je','u','hij','zij','ze','het','wij','we','jullie','zich','me','mij','jou','hem','haar','ons','hen','hun','er','niet','geen']),
+  fr: new Set(['je','j','tu','il','elle','on','nous','vous','ils','elles','me','m','te','t','se','s','ne','n','y','en','le','la','les','l','lui','leur','pas','plus','jamais','rien'])
+};
+const V_EXTRA = {
+  nl: 'ben bent is zijn was waren heb hebt heeft hebben had hadden ga gaat gaan ging gingen doe doet doen deed deden wil wilt willen wilde wilden wou kan kunt kunnen kon konden moet moeten moest moesten mag mogen mocht mochten kom komt komen kwam kwamen zie ziet zien zag zagen zeg zegt zeggen zei zeiden weet weten wist wisten neem neemt nemen nam namen geef geeft geven gaf gaven eet eten at aten drink drinkt drinken dronk dronken spreek spreekt spreken sprak spraken lees leest lezen las lazen schrijf schrijft schrijven schreef schreven blijf blijft blijven bleef bleven vind vindt vinden vond vonden houd houdt houden hield hielden kijk kijkt kijken keek keken loop loopt lopen liep liepen slaap slaapt slapen sliep sliepen rijd rijdt rijden reed reden krijg krijgt krijgen kreeg kregen help helpt helpen hielp hielpen breng brengt brengen bracht brachten denk denkt denken dacht dachten koop koopt kopen kocht kochten zoek zoekt zoeken zocht zochten vraag vraagt vragen vroeg vroegen word wordt worden werd werden zal zult zullen zou zouden sta staat staan stond stonden zit zitten zat zaten lig ligt liggen lag lagen laat laten liet lieten begrijp begrijpt begrijpen begreep begrepen versta verstaat verstaan verstond verstonden vergeet vergeten vergat vergaten verlies verliest verliezen verloor verloren kies kiest kiezen koos kozen sla slaat slaan sloeg sloegen heet heten kost kosten duurt duren klopt spijt regent sneeuwt schijnt lijkt betekent antwoordt antwoorden smelt werkt wonen woont spellen spelt betaalt betalen kookt koken belt bellen stuurt sturen vertrekt vertrekken begint beginnen sluit sluiten opent openen eindigt eindigen valt vallen draagt dragen reist reizen volgt volgen gebruikt gebruiken probeert proberen leert leren studeert studeren vertelt vertellen herhaalt herhalen bezoekt bezoeken vult vullen wacht wachten hoopt hopen praat praten luistert luisteren wast wassen mist missen past passen'.split(' '),
+  fr: 'suis es est sommes etes sont etais etait etions etiez etaient serai seras sera serons serez seront serais serait serions seriez seraient ai as a avons avez ont avais avait avions aviez avaient aurai auras aura auront aurais aurait aurions auriez auraient vais vas va allons allez vont allais allait irai iras ira irons irez iront irais irait irions iriez iraient fais fait faisons faites font faisais faisait ferai fera feront ferais ferait veux veut voulons voulez veulent voulais voulait voudrai voudra voudrais voudrait peux peut pouvons pouvez peuvent pouvais pouvait pourrai pourra pourrais pourrait dois doit devons devez doivent devais devait devrai devra devrais devrait faut fallait faudra faudrait pleut neige vaut prends prend prenons prenez prennent prenais prenait prendrais prendrait mets met mettons mettez mettent mettrais mettrait pars part partons partez partent sors sort sortons sortez sortent dors dort dormons dormez dorment vois voit voyons voyez voient voyais voyait verrai verra verrais verrait revois revoit revoyons revoyez revoient lis lit lisons lisez lisent ecris ecrit ecrivons ecrivez ecrivent viens vient venons venez viennent venais venait viendrai viendra viendrais viendrait sais sait savons savez savent savais savait saurai saura saurais saurait connais connait connaissons connaissez connaissent dis dit disons dites disent dirais dirait bois boit buvons buvez boivent ouvre ouvres ouvrons ouvrez ouvrent offre offres offrons offrent suit suivons suivent recois recoit recevons recoivent crois croit croyons croient plait plaisent tiens tient tenons tiennent deviens devient reviens revient cours court meurs meurt nait vit habite habites habitent travaille travailles travaillent demande demandes demandent repond reponds repondent achete achetes achetent coute coutent parle parles parlent cherche cherches cherchent mange manges mangent paie paies paient paye payes payent donne donnes donnent aide aides aident appelle appelles appellent envoie envoies envoient commence commencent finit finissent reste restent arrive arrivent entre entrent porte portent aime aimes aiment prefere preferes preferent deteste detestes detestent pense penses pensent joue jouent regarde regardent ecoute ecoutent attend attendent vend vendent entend entendent comprend comprennent apprend apprennent descend descendent perd perdent rend rendent dure durent ferme ferment trouve trouvent passe passent montre montrent visite visitent raconte racontent repete repetent explique expliquent'.split(' ')
+};
+const S_DET = {
+  nl: new Set(['de','het','een','mijn','jouw','je','uw','zijn','haar','ons','onze','jullie','hun','dit','dat','deze','die','geen','elk','elke','veel','alle']),
+  fr: new Set(['le','la','les','l','un','une','des','du','de','d','au','aux','mon','ma','mes','ton','ta','tes','son','sa','ses','notre','nos','votre','vos','leur','leurs','ce','cet','cette','ces'])
+};
+const S_PREP = {
+  nl: new Set(['met','in','van','op','voor','bij','naar','aan','uit','door','over','zonder','tegen','onder','tussen','achter','naast','tot','om','te','per']),
+  fr: new Set(['a','de','d','dans','sur','sous','avec','sans','chez','pour','par','vers','entre','contre','devant','derriere','avant','apres'])
+};
+const S_CLITIC_LEAD = {
+  nl: new Set(['zich','niet','geen']),
+  fr: new Set(['ne','n','me','m','te','t','se','s','y','en','lui','leur'])
+};
+const NL_IMPERS = new Set(['is','was','wordt','werd','zal','zou','kan','kon','moet','moest','mag','mocht','heeft','had','gaat','ging','doet','deed','kost','duurt','klopt','spijt','regent','sneeuwt','schijnt','lijkt','betekent','werkt','begint','eindigt','blijft','komt','kwam','heet','staat','stond','ligt','lag','zit','zat','valt','viel','hangt','hing','helpt','hielp','maakt','maakte','geeft','gaf','neemt','nam','smaakt','voelt','klinkt','hoort','ziet','bleef']);
+const FR_CE_VERBS = new Set(['est','etait','sera','serait','sont','etaient','seront','va','fait','faut','coute','coutent','depend','marche','suffit','vaut','commence','finit','dure','passe','arrive','reste','semble','parait','veut','peut','doit','a','avait','aura']);
+const VERB_CACHE = {}, AGREE_CACHE = {};
+function verbSet(lg = lang){
+  if(VERB_CACHE[lg]) return VERB_CACHE[lg];
+  const S = new Set(V_EXTRA[lg]);
+  const addNL = inf => {
+    if(!inf.endsWith('en') || inf.length < 4) return;
+    S.add(inf);
+    let st = inf.slice(0, -2);
+    if(/(bb|dd|ff|gg|kk|ll|mm|nn|pp|rr|ss|tt|zz)$/.test(st)) st = st.slice(0, -1);
+    else if(!/(el|en|er|ig)$/.test(st) && /(^|[^aeiou])([aeou])([bcdfghjklmnpqrstvwxz])$/.test(st)) st = st.replace(/([aeou])([bcdfghjklmnpqrstvwxz])$/, '$1$1$2');
+    st = st.replace(/v$/, 'f').replace(/z$/, 's');
+    if(st.length >= 2){ S.add(st); S.add(st.endsWith('t') ? st : st + 't'); S.add(st + 'te'); S.add(st + 'ten'); S.add(st + 'de'); S.add(st + 'den'); }
+  };
+  const addFR = inf => {
+    if(inf.length < 4) return;
+    if(inf.endsWith('er')){
+      const st = inf.slice(0, -2);
+      ['e','es','ons','ez','ent','ais','ait','ions','iez','aient','erai','eras','era','erons','erez','eront','erais','erait'].forEach(e => S.add(st + e));
+      if(st.endsWith('y')){ const s2 = st.slice(0, -1) + 'i'; ['e','es','ent'].forEach(e => S.add(s2 + e)); }
+      if(st.endsWith('g')) S.add(st + 'eons');
+      if(st.endsWith('el') || st.endsWith('et')){ const s2 = st + st.slice(-1); ['e','es','ent'].forEach(e => S.add(s2 + e)); }
+    } else if(inf.endsWith('ir')){
+      const st = inf.slice(0, -2);
+      ['is','it','issons','issez','issent','s','t','ons','ez','ent','issais','issait','issaient','ais','ait','aient','irai','ira','iront'].forEach(e => S.add(st + e));
+    } else if(inf.endsWith('re')){
+      const st = inf.slice(0, -2);
+      if(st.endsWith('d')) S.add(st);
+      ['s','t','ons','ez','ent','ais','ait','aient','rai','ra','ront'].forEach(e => S.add(st + e));
+    }
+  };
+  const cl = V_CLITICS[lg];
+  for(const L of (LESSONS[lg] || [])){
+    for(const c of (L.cs || [])){
+      for(const f of (c.f || [])) for(const part of String(f[0]).split('/')){
+        const ws = norm(part).split(' ').filter(w => w && !cl.has(w));
+        if(ws[0]) S.add(ws[0]);
+      }
+      if(c.v){ const inf = norm(c.v).replace(/^(zich|se|s)\s+/, '').split(' ')[0]; if(lg === 'nl') addNL(inf); else addFR(inf); }
+    }
+    for(const v of (L.v || [])){
+      if(!/^to\s+/i.test(v[1])) continue;
+      const inf = norm(v[0]).replace(/^(zich|se|s)\s+/, '').split(' ')[0];
+      if(lg === 'nl'){ addNL(inf); const sep = inf.match(/^(aan|af|bij|binnen|door|in|mee|na|neer|om|op|over|terug|toe|uit|vast|voor|weg)(.{4,})$/); if(sep && sep[2].endsWith('en')) addNL(sep[2]); }
+      else addFR(inf);
+    }
+  }
+  for(const w of [...S]) if(w.length === 1 && !(lg === 'fr' && w === 'a')) S.delete(w);
+  for(const b of (lg === 'nl' ? ['een','het','dat','dit','met','van','voor','naar','door','over','aan','uit','bij','tot','op','in','de','te','en','of','er','al','nu','ook','nog','wel','niet','geen','ja','nee','om','als','dan','maar','want','dus','hier','daar','waar','wat','wie','hoe'] : ['un','une','le','la','les','de','du','des','au','aux','en','et','ou','ne','ni','ce','ca','se','me','te','je','tu','il','on','si','que','qui','quoi','oui','non','pas','plus','tres','bien','mal','peu','trop','ici','la','avec','pour','sans','dans','sur','sous','chez','par','vers'])) S.delete(b);
+  return (VERB_CACHE[lg] = S);
+}
+function looksLikeSentence(raw, lg = lang){
+  const a = norm(raw);
+  if(!a) return false;
+  if(lg === 'nl' && /\bmaakt niet uit\b/.test(a)) return true;
+  if(lg === 'fr' && (/\bce n est pas grave\b/.test(a) || /\bc est\b/.test(a))) return true;
+  const rawToks = String(raw).toLowerCase().replace(/[^a-z0-9àâäçéèêëîïôöùûüœæ]+/g, ' ').trim().split(' ').filter(Boolean);
+  const words = a.split(' ');
+  const lead = lg === 'nl' ? /^(ja|nee|maar|en|want|omdat|dus)$/ : /^(oui|non|mais|et|car|parce|donc)$/;
+  const start = lead.test(words[0]) ? 1 : 0;
+  const body = words.slice(start), rawBody = rawToks.slice(start);
+  if(body.length < 2) return false;
+  const V = verbSet(lg), D = S_DET[lg], P = S_PREP[lg], CL = S_CLITIC_LEAD[lg];
+  for(let i = 1; i < body.length; i++){
+    const w = body[i], prev = body[i - 1];
+    if(!V.has(w) || P.has(prev)) continue;
+    if(CL.has(prev) && i < 2) continue;
+    if(D.has(prev)){
+      if(lg === 'nl' && (prev === 'het' || prev === 'dat' || prev === 'dit' || prev === 'je' || prev === 'jullie') && (NL_IMPERS.has(w) || prev === 'je' || prev === 'jullie')) return true;
+      if(lg === 'fr' && (prev === 'ce' || prev === 'c' || prev === 'ca') && FR_CE_VERBS.has(w)) return true;
+      continue;
+    }
+    if(lg === 'fr' && w === 'a' && (rawBody[i] === 'à' || (V.has(prev) && prev !== 'y'))) continue;
+    return true;
+  }
+  return false;
+}
+function agreeTable(lg = lang){
+  if(AGREE_CACHE[lg]) return AGREE_CACHE[lg];
+  const byForm = new Map();
+  for(const L of (LESSONS[lg] || [])){
+    for(const c of (L.cs || [])){
+      if(!c.f || c.f.length !== SUBJ[lg].length) continue;
+      const rowForms = c.f.map(f => String(f[0]).split('/').map(p => norm(p)).filter(Boolean));
+      if(rowForms.some(rf => rf.every(x => x.includes(' ')))) continue;
+      const local = new Map();
+      rowForms.forEach((rf, ri) => rf.forEach(form => { if(form.includes(' ')) return; if(!local.has(form)) local.set(form, new Set()); local.get(form).add(ri); }));
+      for(const [form, rows] of local){ if(!byForm.has(form)) byForm.set(form, []); byForm.get(form).push({rows, rowForms}); }
+    }
+  }
+  return (AGREE_CACHE[lg] = byForm);
+}
+const PRON_ROW = {
+  nl: {ik:0, hij:3, het:3, wij:4, we:4, jullie:5},
+  fr: {je:0, j:0, tu:1, il:2, elle:2, on:2, nous:3, vous:4, ils:5, elles:5}
+};
+const CLAUSE_BRK = {
+  nl: new Set(['ja','nee','maar','want','omdat','dus','dat']),
+  fr: new Set(['oui','non','mais','car','donc','que','qu'])
+};
+const NL_CORE_V = new Set(['ben','bent','zijn','heb','hebt','hebben','ga','gaan','doe','doen','wil','wilt','willen','kan','kunt','kunnen','moeten','mogen','kom','komen','zie','zien','zeg','zeggen','weet','weten','neem','nemen','geef','geven']);
+function verbAgreeErr(raw, lg = lang){
+  const words = norm(raw).split(' ').filter(Boolean);
+  const tbl = agreeTable(lg), PR = PRON_ROW[lg], CB = CLAUSE_BRK[lg];
+  for(let i = 0; i + 1 < words.length; i++){
+    const p = words[i], v = words[i + 1];
+    if(!(p in PR) || (i > 0 && !CB.has(words[i - 1]))) continue;
+    const entries = tbl.get(v);
+    if(!entries || !entries.length) continue;
+    const row = PR[p];
+    if(entries.some(e => e.rows.has(row))) continue;
+    if(lg === 'nl' && p === 'het' && !NL_IMPERS.has(v) && !NL_CORE_V.has(v)) continue;
+    const rightForm = entries[0].rowForms[row][0];
+    if(!rightForm || rightForm === v) continue;
+    const subj = lg === 'fr' && row === 0 ? (elides(rightForm) ? "j'" : 'je') : p;
+    return {subj, got: v, right: rightForm};
+  }
+  return null;
+}
 function answerMatch(raw, keys, ctx = {}){
   const a = expandSyn(raw); if(!a) return null;
   const forms = [];
@@ -1332,8 +1472,12 @@ function answerMatch(raw, keys, ctx = {}){
   }
   const words = a.split(' '), maxW = Math.max(1, ...forms.map(f => f.n.split(' ').length));
   const refLen = ctx.text ? expandSyn(ctx.text).length : 0;
-  if(words.length > Math.max(12, maxW + 10) || (refLen > 50 && a.length >= refLen * 0.55)) return {tooLong: true};
+  if(words.length > Math.max(15, maxW + 12) || (words.length >= 10 && refLen > 60 && a.length >= refLen * 0.65)) return {tooLong: true};
   const qNeg = !!(ctx.q && /\b(niet|geen|niets|nooit|ne|n'|pas|rien|jamais)\b/i.test(ctx.q));
+  const keysPosYN = forms.some(x => /^(ja|oui)$/.test(x.n));
+  const keysNegYN = forms.some(x => /^(nee|non)$/.test(x.n));
+  if(keysPosYN && NEG_RE.test(a)) return null;
+  if(keysNegYN && /\b(ja|oui)\b/.test(a)) return null;
   const keysNeg = forms.some(x => NEG_RE.test(x.n));
   const textNorm = ctx.text ? expandSyn(ctx.text) : '';
   const allowNeg = key => qNeg || keysNeg || (textNorm && negatedIn(textNorm, key));
@@ -1364,11 +1508,11 @@ function answerMatch(raw, keys, ctx = {}){
 }
 function doRead(s, el){
   const r = s.it, ear = hasAudio() && (pathOf(s.L)?.si ?? 0) > 0;
-  el.innerHTML = `<div class="kind">${ui('Final test · listening and reading','Teste final · ouvir e ler')}</div><div class="prompt">${ear ? ui(`Listen, read, then answer in ${langName()} (a word or two)`,`Ouve, lê e responde em ${langName()} (uma ou duas palavras)`) : ui(`Read, then answer in ${langName()} (a word or two)`,`Lê e responde em ${langName()} (uma ou duas palavras)`)}</div>
-   <div class="sub">${ui(`Get ${passMark(r.q.length)} of ${r.q.length} right to master this lesson.`,`Acerta ${passMark(r.q.length)} de ${r.q.length} para dominar esta lição.`)}</div>
+  el.innerHTML = `<div class="kind">${ui('Final test · listening and reading','Teste final · ouvir e ler')}</div><div class="prompt">${ear ? ui(`Listen, read, then answer in a short ${langName()} sentence`,`Ouve, lê e responde numa frase curta em ${langName()}`) : ui(`Read, then answer in a short ${langName()} sentence`,`Lê e responde numa frase curta em ${langName()}`)}</div>
+   <div class="sub">${ui(`Use a subject and a verb. Get ${passMark(r.q.length)} of ${r.q.length} right to master this lesson.`,`Usa sujeito e verbo. Acerta ${passMark(r.q.length)} de ${r.q.length} para dominar esta lição.`)}</div>
    <div class="text"><div class="thd"><span>${ui('Text','Texto')}</span><button class="spk" id="rs" aria-label="Listen">${SPK}</button></div>${ear ? `<div id="lf"><p>${ui('Listen first, without reading. What is it about?','Ouve primeiro, sem ler. De que se trata?')}</p><button type="button" id="showt">${ui('Show the text','Mostrar o texto')}</button></div>` : ''}<div id="rt" class="${ear?'hide':''}">${dialogueHTML(r.t, lang)}</div></div>
    ${trl!=='off' ? `<button class="trbtn hide" id="trb">${ui('Show translation','Mostrar tradução')}</button><div class="trtext text hide" id="trt">${dialogueHTML(trl==='pt'?r.pt:r.en, trl, SPEECH.isScript(r.t))}</div>` : ''}
-   <form class="qs" id="qs">${r.q.map((q,i)=>`<div><label for="q${i}">${esc(q[0])}${trl!=='off'?`<small>${esc(trl==='pt'?q[2]:q[1])}</small>`:''}</label><input id="q${i}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('Answer in ','Responde em ')+langName()}"><div class="r" id="r${i}"></div></div>`).join('')}
+   <form class="qs" id="qs">${r.q.map((q,i)=>`<div><label for="q${i}">${esc(q[0])}${trl!=='off'?`<small>${esc(trl==='pt'?q[2]:q[1])}</small>`:''}</label><input id="q${i}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('Write a short sentence in ','Escreve uma frase curta em ')+langName()}"><div class="r" id="r${i}"></div></div>`).join('')}
    <button class="pri" id="chk" disabled>${ui('Check answers','Verificar respostas')}</button></form>`;
   PLAN = new Map([[r.t, SPEECH.parts(r.t)]]);                      // a dialogue is read by its people, not by one voice
   $('rs').onclick = () => say(r.t);
@@ -1376,8 +1520,9 @@ function doRead(s, el){
   $('trb') && ($('trb').onclick = () => { const t=$('trt'); t.classList.toggle('hide'); $('trb').textContent = t.classList.contains('hide') ? ui('Show translation','Mostrar tradução') : ui('Hide translation','Esconder tradução'); });
   const inputs = r.q.map((_, i) => $('q'+i));
   const syncChk = () => { $('chk').disabled = inputs.some(x => !x.value.trim()); };
+  let nudged = false;
   inputs.forEach((inp, i) => {
-    inp.addEventListener('input', syncChk);
+    inp.addEventListener('input', () => { syncChk(); if(!run.final) $('r'+i).innerHTML = ''; });
     inp.addEventListener('keydown', e => {
       if(e.key !== 'Enter') return;
       const nxt = inputs.slice(i + 1).find(x => !x.value.trim()) || inputs.find(x => !x.value.trim());
@@ -1398,17 +1543,43 @@ function doRead(s, el){
     if(run.final) return;
     const empty = inputs.find(x => !x.value.trim());
     if(empty){ empty.focus(); toast(ui('Answer every question first.','Responde primeiro a todas as perguntas.')); return; }
+    if(!nudged){
+      let firstFrag = null;
+      r.q.forEach((q, i) => {
+        const val = inputs[i].value, m = answerMatch(val, q[3], {q: q[0], text: r.t});
+        if(!(m && m.tooLong) && !looksLikeSentence(val)){
+          if(!firstFrag) firstFrag = inputs[i];
+          $('r'+i).innerHTML = `<span style="color:var(--primary);font-weight:500">${ui('Write a short sentence (subject + verb), not just a word.','Escreve uma frase curta (sujeito + verbo), não só uma palavra.')}</span>`;
+        } else {
+          $('r'+i).innerHTML = '';
+        }
+      });
+      if(firstFrag){
+        nudged = true;
+        firstFrag.focus();
+        toast(ui('Answer in a short sentence (subject + verb), then check again.','Responde numa frase curta (sujeito + verbo) e volta a verificar.'));
+        return;
+      }
+    }
     let got = 0;
     r.q.forEach((q,i) => {
-      const m = answerMatch($('q'+i).value, q[3], {q: q[0], text: r.t}), ok = !!(m && !m.tooLong);
+      const val = $('q'+i).value, m = answerMatch(val, q[3], {q: q[0], text: r.t});
+      const sentOk = looksLikeSentence(val), agree = sentOk ? verbAgreeErr(val) : null;
+      const ok = !!(m && !m.tooLong && sentOk && !agree);
       if(ok) got++;
       $('q'+i).disabled = true;
       const accepted = [...new Set(q[3])].join(' / ');
+      const canAppeal = norm(val).split(' ').filter(Boolean).length >= 2;
+      const appealBtn = canAppeal ? `<button type="button" class="trbtn" data-ap="${i}">${ui('My answer means the same','A minha resposta diz o mesmo')}</button>` : '';
       $('r'+i).innerHTML = ok
         ? `<span style="color:var(--ok);font-weight:600">✓ ${ui('Correct','Certo')}</span>${m.fix ? ` <span class="spellfix">· ${ui('spelling','escreve-se')}: <b>${esc(m.fix)}</b></span>` : ''}`
         : m && m.tooLong
-          ? `<span style="color:var(--red);font-weight:600">✗ ${ui('Keep it short — answer in a word or two.','Responde de forma curta — uma ou duas palavras.')}</span>`
-          : `<span style="color:var(--red);font-weight:600">✗ ${ui('Expected','Resposta esperada')}: ${esc(accepted)}</span><button type="button" class="trbtn" data-ap="${i}">${ui('My answer means the same','A minha resposta diz o mesmo')}</button>`;
+          ? `<span style="color:var(--red);font-weight:600">✗ ${ui('Keep it to one short sentence.','Escreve apenas uma frase curta.')}</span>`
+          : !sentOk
+            ? `<span style="color:var(--red);font-weight:600">✗ ${m ? ui('Right idea, but write a short sentence (subject + verb).','A ideia está certa, mas escreve uma frase curta (sujeito + verbo).') : `${ui('Write a short sentence with','Escreve uma frase curta com')}: ${esc(accepted)}`}</span>${appealBtn}`
+            : m && agree
+              ? `<span style="color:var(--red);font-weight:600">✗ ${ui(`Check the verb: with ${agree.subj}, use ${agree.right} (not ${agree.got}).`,`Verifica o verbo: com ${agree.subj}, usa ${agree.right} (não ${agree.got}).`)}</span>${appealBtn}`
+              : `<span style="color:var(--red);font-weight:600">✗ ${ui('Expected a sentence with','Esperava-se uma frase com')}: ${esc(accepted)}</span>${appealBtn}`;
     });
     $('showt') && $('showt').onclick();
     run.final = {got, n:r.q.length};

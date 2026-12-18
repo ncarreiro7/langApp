@@ -456,5 +456,5 @@ LESSONS.nl.push(
  r:{t:"Luís is geen Belg, hij is Portugees. Hij woont niet meer in Lissabon: nu woont hij in Hasselt. Hij spreekt nog niet goed Nederlands. Hij heeft geen auto, dus hij neemt de bus. 's Avonds drinkt hij nooit koffie.",
   en:"Luís isn't Belgian, he's Portuguese. He no longer lives in Lisbon: now he lives in Hasselt. He doesn't speak Dutch well yet. He doesn't have a car, so he takes the bus. He never drinks coffee in the evening.",
   pt:"O Luís não é belga, é português. Já não mora em Lisboa: agora mora em Hasselt. Ainda não fala bem neerlandês. Não tem carro, por isso apanha o autocarro. Nunca bebe café à noite.",
-  q:[["Is Luís een Belg? (ja / nee)","Is Luís Belgian? (ja / nee)","O Luís é belga? (ja / nee)",["nee"]],["Waar woont hij nu?","Where does he live now?","Onde mora agora?",["hasselt"]],["Wat neemt hij om zich te verplaatsen?","What does he take to get around?","O que apanha para se deslocar?",["bus"]]]}}
+  q:[["Is Luís een Belg?","Is Luís Belgian?","O Luís é belga?",["nee","geen","niet","portugees"]],["Waar woont hij nu?","Where does he live now?","Onde mora agora?",["hasselt"]],["Wat neemt hij om zich te verplaatsen?","What does he take to get around?","O que apanha para se deslocar?",["bus"]]]}}
 );

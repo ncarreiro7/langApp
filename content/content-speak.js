@@ -46,7 +46,7 @@ LESSONS.fr.push(
  r:{t:"Pedro : « Bonjour ! Vous parlez anglais ? » La vendeuse : « Non. Je parle français et néerlandais. » Pedro : « Je parle un peu français. Parlez plus lentement, s'il vous plaît. » La vendeuse : « Oui, pas de problème ! »",
   en:"Pedro: 'Hello! Do you speak English?' The shop assistant: 'No. I speak French and Dutch.' Pedro: 'I speak a little French. Speak more slowly, please.' The shop assistant: 'Yes, no problem!'",
   pt:"Pedro: «Bom dia! Fala inglês?» A vendedora: «Não. Falo francês e neerlandês.» Pedro: «Falo um pouco de francês. Fale mais devagar, por favor.» A vendedora: «Sim, não há problema!»",
-  q:[["La vendeuse parle anglais ?","Does the shop assistant speak English?","A vendedora fala inglês?",["non"]],["Pedro demande de parler comment ?","How does Pedro ask her to speak?","Como pede o Pedro que ela fale?",["lentement","plus lentement"]]]},
+  q:[["La vendeuse parle anglais ?","Does the shop assistant speak English?","A vendedora fala inglês?",["non","pas"]],["Pedro demande de parler comment ?","How does Pedro ask her to speak?","Como pede o Pedro que ela fale?",["lentement","plus lentement"]]]},
  teach:["pas de problème"]}
 );
 LESSONS.nl.push(
@@ -96,7 +96,7 @@ LESSONS.nl.push(
  r:{t:"Pedro: « Goeiedag! Spreekt u Engels? » De verkoopster: « Nee, ik spreek Nederlands en Frans. » Pedro: « Ik spreek een beetje Nederlands. Kunt u trager spreken? » De verkoopster: « Ja, geen probleem! »",
   en:"Pedro: 'Hello! Do you speak English?' The shop assistant: 'No, I speak Dutch and French.' Pedro: 'I speak a little Dutch. Can you speak more slowly?' The shop assistant: 'Yes, no problem!'",
   pt:"Pedro: «Bom dia! Fala inglês?» A vendedora: «Não, falo neerlandês e francês.» Pedro: «Falo um pouco de neerlandês. Pode falar mais devagar?» A vendedora: «Sim, não há problema!»",
-  q:[["Spreekt de verkoopster Engels?","Does the shop assistant speak English?","A vendedora fala inglês?",["nee"]],["Wat vraagt Pedro?","What does Pedro ask?","O que pede o Pedro?",["trager"]]]},
+  q:[["Spreekt de verkoopster Engels?","Does the shop assistant speak English?","A vendedora fala inglês?",["nee","geen","niet"]],["Wat vraagt Pedro?","What does Pedro ask?","O que pede o Pedro?",["trager"]]]},
  teach:["geen probleem"]}
 );
 Object.assign(WEX.fr, {

@@ -163,7 +163,7 @@ LESSONS.nl = [
  r:{t:"Rui is in de apotheek. Hij spreekt nog niet goed Nederlands. Hij zegt: 'Goeiedag, kunt u wat trager spreken?' De apotheker herhaalt alles. Rui vraagt: 'Kan ik met de kaart betalen?' 'Ja, dat kan.'",
   en:"Rui is at the pharmacy. He doesn't speak Dutch well yet. He says: 'Hello, can you speak a bit more slowly?' The pharmacist repeats everything. Rui asks: 'Can I pay by card?' 'Yes, you can.'",
   pt:"O Rui está na farmácia. Ainda não fala bem neerlandês. Diz: «Bom dia, pode falar mais devagar?» O farmacêutico repete tudo. O Rui pergunta: «Posso pagar com cartão?» «Sim, pode.»",
-  q:[["Waar is Rui?","Where is Rui?","Onde está o Rui?",["apotheek"]],["Hoe wil Rui betalen?","How does Rui want to pay?","Como quer o Rui pagar?",["kaart"]],["Kan hij met de kaart betalen? (ja / nee)","Can he pay by card? (ja / nee)","Pode pagar com cartão? (ja / nee)",["ja"]]]}},
+  q:[["Waar is Rui?","Where is Rui?","Onde está o Rui?",["apotheek"]],["Hoe wil Rui betalen?","How does Rui want to pay?","Como quer o Rui pagar?",["kaart"]],["Kan hij met de kaart betalen?","Can he pay by card?","Pode pagar com cartão?",["ja","kaart","dat kan"]]]}},
 
 {id:"nl-moeten", u:"Irregular verbs", t:"Moeten", m:["must / to have to","ter de / dever"], s:["Rules & appointments","Regras e marcações"],
  g:{what:["*Moeten* means \"must\" or \"to have to\". Like *kunnen*, it is a helper verb: the other verb goes to the end.","*Moeten* significa \"ter de\" ou \"dever\". Tal como *kunnen*, é um verbo auxiliar: o outro verbo vai para o fim."],

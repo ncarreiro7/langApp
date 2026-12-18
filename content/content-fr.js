@@ -239,7 +239,7 @@ LESSONS.fr = [
  r:{t:"Rui est à la pharmacie. Il ne parle pas bien français. Il dit : « Bonjour, vous pouvez parler plus lentement ? » La pharmacienne répète. Rui demande : « Je peux payer par carte ? » Elle répond : « Oui, vous pouvez. »",
   en:"Rui is at the pharmacy. He doesn't speak French well. He says: 'Hello, can you speak more slowly?' The pharmacist repeats. Rui asks: 'Can I pay by card?' She answers: 'Yes, you can.'",
   pt:"O Rui está na farmácia. Não fala bem francês. Diz: «Bom dia, pode falar mais devagar?» A farmacêutica repete. O Rui pergunta: «Posso pagar com cartão?» Ela responde: «Sim, pode.»",
-  q:[["Où est Rui ?","Where is Rui?","Onde está o Rui?",["pharmacie"]],["Comment veut-il payer ?","How does he want to pay?","Como quer ele pagar?",["carte"]],["Est-ce qu'il peut payer par carte ? (oui / non)","Can he pay by card? (oui / non)","Pode pagar com cartão? (oui / non)",["oui"]]]}},
+  q:[["Où est Rui ?","Where is Rui?","Onde está o Rui?",["pharmacie"]],["Comment veut-il payer ?","How does he want to pay?","Como quer ele pagar?",["carte"]],["Est-ce qu'il peut payer par carte ?","Can he pay by card?","Pode pagar com cartão?",["oui","carte","il peut"]]]}},
 
 {id:"fr-devoir", u:"Irregular verbs", t:"Devoir", m:["must / to have to","ter de / dever"], s:["Rules & appointments","Regras e marcações"],
  g:{what:["*Devoir* means \"must\" or \"to have to\". It is irregular and is followed by another verb in the infinitive.","*Devoir* significa \"ter de\" ou \"dever\". É irregular e vem seguido de outro verbo no infinitivo."],
