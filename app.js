@@ -765,18 +765,19 @@ function mixStep(L){
   return null;
 }
 /* Word lessons: recognise every word first, then recall some of them, then use them in sentences. */
+const singleSent = s => !/\s[—–]\s/.test(s);
 function wordSteps(L){
-  const P0 = pools(L), all = shuffle(L.v), short = shuffle(P0.sent.filter(x => x.own && x.it[0].split(' ').length <= 9)), half = Math.min(6, Math.ceil(all.length/2));
+  const P0 = pools(L), all = shuffle(L.v), short = shuffle(P0.sent.filter(x => x.own && singleSent(x.it[0]) && x.it[0].split(' ').length <= 9)), half = Math.min(6, Math.ceil(all.length/2));
   const typ = all.filter(typeable), word = (k, v) => v && {k, it:v, pool:P0.vocab}, sn = (k, x) => x && {k, it:x.it};
   const fills = choose(L, P0.fill, 3).map(x => x.mk ? x.mk() : {...x});
-  const own = ownStep(L);
+  const endStep = SMP ? ownStep(L) : sn('build', short[4] || short[3]);
   return [{k:'match', v:all.slice(0, half)}, {k:'match', v:all.slice(half, half*2)}, hasAudio() && word('hear', all[half*2] || all[0]), fills[0], word('wtype', typ[0]), sn('build', short[0]),
-    fills[1], word('wtype', typ[2]), hasAudio() && word('hear', all[3]), sn('write', short[1]), fills[2], word('wtype', typ[4]), hasAudio() && sn('dict', short[2]), mixStep(L), sn('say', short[3]), own].filter(Boolean).map(s => ({L, ...s}));
+    fills[1], word('wtype', typ[2]), hasAudio() && word('hear', all[3]), sn('write', short[1]), fills[2], word('wtype', typ[4]), hasAudio() && sn('dict', short[2]), mixStep(L), sn('say', short[3]), endStep].filter(Boolean).map(s => ({L, ...s}));
 }
 function lessonSteps(L, scale=1){
   if(L.words) return wordSteps(L);
   const P = pools(L), hasC = P.conj.length > 0, dr = choose(L, drillsOf(L), hasC ? 2 : 4), nums = hasAudio() ? NUMFOR[L.id] || [] : [];
-  const short = P.sent.filter(s => s.it[0].split(' ').length <= 9 && s.it[1]);
+  const short = P.sent.filter(s => singleSent(s.it[0]) && s.it[0].split(' ').length <= 9 && s.it[1]);
   const mt = [], seenM = new Set();
   shuffle(P.vocab).forEach(v => { const m = trOr(v).toLowerCase(); if(mt.length < 5 && !seenM.has(m)){ seenM.add(m); mt.push(v); } });
   const steps = [{k:'match', v:mt}];
@@ -796,7 +797,9 @@ function lessonSteps(L, scale=1){
   typ[1] && steps.push({k:'wtype', it:typ[1], pool:P.vocab});
   const mix = mixStep(L); mix && steps.push(mix);
   const sp = sw[1] || shuffle(mine)[0]; sp && steps.push({k:'say', it:sp.it});
-  const own = ownStep(L); own && steps.push(own);
+  const b2 = shuffle(mine.filter(x => x !== ss[0] && x.it[0].split(' ').length >= 3))[0] || shuffle(short.filter(x => x !== ss[0]))[0];
+  const endStep = SMP ? ownStep(L) : b2 && {k:'build', it:b2.it};
+  endStep && steps.push(endStep);
   steps.forEach(s => { if(!s.mix) s.L = L; });
   return steps;
 }
@@ -960,7 +963,7 @@ function doFill(s, el){
   });
 }
 function doBuild(s, el){
-  const [target] = s.it, words = target.split(' ');
+  const [target] = s.it, words = target.split(' ').filter(w => w && !/^[—–-]+$/.test(w));
   let order = shuffle(words.map((w,i)=>i)); if(words.length>2 && order.every((x,i)=>x===i)) order.reverse();
   const picked = [];
   el.innerHTML = `<div class="kind">${ui('Build the sentence','Constrói a frase')}</div><div class="prompt">${esc(trOr(s.it))}</div><div class="sub">${ui('Tap the words in the right order','Toca nas palavras pela ordem certa')}</div>
@@ -979,7 +982,7 @@ function doBuild(s, el){
     feedback(ok, ok ? fl(ui('Sentence','Frase'), sent(target, s.it)) : fl(ui('Your order','A tua ordem'), diffHTML(got, target)) + fl(ui('Correct','Correto'), sent(target, s.it)), target);
   };
 }
-const normW = s => s.toLowerCase().replace(/[’`]/g,"'").replace(/[.,!?;:«»"…]/g,' ').replace(/(^|\s)'(?![st]\s)|'(?=\s|$)/g,'$1').replace(/\s+/g,' ').trim();
+const normW = s => s.toLowerCase().replace(/[’`]/g,"'").replace(/[.,!?;:«»"…—–]/g,' ').replace(/(^|\s)'(?![st]\s)|'(?=\s|$)/g,'$1').replace(/\s+/g,' ').trim();
 const grade = (got, target) => normW(got)===normW(target) ? 2 : norm(got)===norm(target) ? 1 : 0;
 function typed(el, s, kind, prompt, sub, extra){
   const target = s.it[0];
@@ -1023,19 +1026,21 @@ function doSay(s, el){
   $('skip').onclick = () => { if(!$('fb').innerHTML){ remember(stepKey(s), true, {soft:true}); next(); } };
   $('chk').onclick = () => {
     if($('fb').innerHTML || !$('sv').value.trim()) return;
-    /* A target word counts when all its parts were heard: "J'apprends" needs "j" and "apprends", "vingt-et-un" three parts. */
-    const parts = x => norm(spellNums(x)).split(' ').filter(Boolean);
+    /* A target word counts when all its parts were heard: "J'apprends" needs "j" and "apprends", "dankjewel" expands to "dank je wel". */
+    const parts = x => expandSyn(x).split(' ').filter(Boolean);
     const got = $('sv').value, pool = parts(got);
+    const exactOk = judge(got, [target]).g >= 1;
     let hits = 0, total = 0;
     const marked = target.split(' ').map(w => {
       const ps = parts(w); if(!ps.length) return esc(w);
       total++;
+      if(exactOk){ hits++; return esc(w); }
       const at = [];
       for(const p of ps){ const i = pool.findIndex((x, j) => x === p && !at.includes(j)); if(i < 0) return `<mark>${esc(w)}</mark>`; at.push(i); }
       at.sort((a, b) => b - a).forEach(i => pool.splice(i, 1)); hits++;
       return esc(w);
     }).join(' ');
-    const ok = hits/total >= .8;
+    const ok = exactOk || hits/total >= .8;
     $('sv').disabled = true; $('chk').classList.add('hide'); $('skip').classList.add('hide');
     feedback(ok, fl(ui('Words recognised','Palavras reconhecidas'), `<b>${hits}/${total}</b>`) + fl(ui('Target (missed words marked)','Objetivo (palavras em falta marcadas)'), marked + (tr(s.it)?`<i> · ${esc(tr(s.it))}</i>`:'')) + fl(ui('We heard','Ouvimos'), esc(got)) + (ok ? '' : `<div class="fl">${ui('Listen to the model, then try saying it again slowly.','Ouve o modelo e volta a dizer devagar.')}</div>`), target);
     if(!ok){                                     // speaking is practice: another go replaces this attempt in the score
@@ -1150,8 +1155,35 @@ function doHear(s, el){
 const artOf = w => (String(w).trim().replace(/[’]/g,"'").match(ART)||[''])[0].trim().toLowerCase();
 const bare = w => String(w).trim().replace(/[’]/g,"'").replace(ART,'');
 const meanings = v => trOr(v).toLowerCase().split(/[,;/]/).map(x => norm(x.replace(/\(.*?\)/g,''))).filter(Boolean);
+const WEQ = {
+  nl: [
+    ['dank u wel','dank je wel','dank u','dank je','dankjewel','dankuwel','bedankt','merci'],
+    ['alstublieft','alsjeblieft'],
+    ['goeiedag','goedendag','hallo','dag'],
+    ['sorry','excuseer','pardon'],
+    ['geen probleem','maakt niet uit'],
+    ['tot ziens','dag']
+  ],
+  fr: [
+    ['merci','merci beaucoup'],
+    ["s'il vous plaît","s'il te plaît"],
+    ['pardon','excusez-moi','excuse-moi'],
+    ['de rien','avec plaisir'],
+    ["ce n'est pas grave",'pas de problème'],
+    ['bonjour','salut']
+  ]
+};
+function isEquivWord(got, v){
+  const g = expandSyn(got), w = expandSyn(v[0]);
+  if(g === w) return true;
+  const cue = trOr(v).toLowerCase(), polite = /\((polite|formal)\)/.test(cue), friends = /\((friends|amigos|a um amigo|informal)\)/.test(cue);
+  if(polite && /\b(je|jij|tu|te|alsjeblieft|excuse moi)\b/.test(g)) return false;
+  if(friends && /\b(u|uw|vous|alstublieft|excusez moi)\b/.test(g)) return false;
+  return (WEQ[lang] || []).some(grp => { const ns = grp.map(expandSyn); return ns.includes(w) && ns.includes(g); });
+}
 function gradeWord(got, v){
   const g = grade(got, v[0]); if(g) return {ok:true, g};
+  if(expandSyn(got) === expandSyn(v[0])) return {ok:true, g:2};
   if(norm(bare(got)) !== norm(bare(v[0]))) return {ok:false};
   const a = artOf(got), b = artOf(v[0]);
   if(!a && b) return {ok:true, g:2, noArt:true};
@@ -1172,8 +1204,8 @@ function doWtype(s, el){
     $('win').disabled = true; $('chk').classList.add('hide'); $('dunno').classList.add('hide');
     const r = got ? gradeWord(got, v) : {ok:false};
     let html = '';
-    const syn = !r.ok && got && !r.art && [...itemIndex().values()].find(x => x.v && x.v[0] !== w && gradeWord(got, x.v).ok && meanings(x.v).some(m => meanings(v).includes(m)));
-    if(syn){ s.soft = true; html = `<div class="fl"><span>${ui('Also right','Também está certo')}</span>${ui('That word has this meaning too. The one asked for here:','Essa palavra também tem este significado. A que se pedia aqui:')}</div>`; }
+    const syn = !r.ok && got && !r.art && (isEquivWord(got, v) || !![...itemIndex().values()].find(x => x.v && x.v[0] !== w && gradeWord(got, x.v).ok && meanings(x.v).some(m => meanings(v).includes(m))));
+    if(syn){ html = `<div class="fl"><span>${ui('Also right','Também está certo')}</span>${ui('That is a valid way to say it. This card also teaches:','Essa também é uma forma certa de dizer. Este cartão também ensina:')}</div>`; }
     else if(r.ok && r.noArt){ s.soft = true; html = `<div class="fl"><span>${ui('Remember the article','Lembra-te do artigo')}</span>${r.typedArt==='een' ? md(ui(`*Een* doesn't show whether it is *de* or *het*: learn it with *${artOf(w)}*. This word comes back tomorrow.`,`*Een* não mostra se é *de* ou *het*: aprende-a com *${artOf(w)}*. Esta palavra volta amanhã.`)) : md(ui(`Learn the noun together with *${artOf(w)}*. This word comes back tomorrow.`,`Aprende o nome juntamente com *${artOf(w)}*. Esta palavra volta amanhã.`))}</div>`; }
     else if(r.ok && r.g===1) html = `<div class="fl"><span>${ui('Almost','Quase')}</span>${ui('Only accents or apostrophes differ. Look closely:','Só diferem acentos ou apóstrofos. Repara:')}</div>`;
     else if(!r.ok && got){
@@ -1712,9 +1744,10 @@ function prepInputs(root){
    A sentence can be right in more than one way: a time phrase may move, tu / vous and nous / on may be swapped when the
    translation does not tell them apart, je = jij, and French has three ways to ask. */
 const SYN = {
-  nl: {jij:'je', jou:'je', jouw:'je', wij:'we', zij:'ze', mij:'me', morgens:'ochtends', goedemorgen:'goeiemorgen', goedendag:'goeiedag', goedenavond:'goeieavond', mijnheer:'meneer', dankuwel:'dank u wel', dankjewel:'dank je wel'},
+  nl: {jij:'je', jou:'je', jouw:'je', wij:'we', zij:'ze', mij:'me', morgens:'ochtends', goedemorgen:'goeiemorgen', goedendag:'goeiedag', goedenavond:'goeieavond', goeienavond:'goeieavond', mijnheer:'meneer', dankuwel:'dank u wel', dankjewel:'dank je wel', danku:'dank u', dankje:'dank je', alstublief:'alstublieft', alsjeblief:'alsjeblieft'},
   fr: {portable:'gsm', cinema:'cinema'}
 };
+const expandSyn = s => norm(spellNums(s)).split(' ').map(w => (SYN[lang] || {})[w] || w).join(' ').replace(/\s+/g, ' ').trim();
 const WDAYS = {fr:'lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche', nl:'maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag'};
 const TIMES = {
   fr: `demain(?: matin| soir| midi)?|hier(?: matin| soir)?|aujourd hui|maintenant|ce (?:soir|matin|week end)|cet(?:te)? (?:apres midi|ete|annee|semaine)|la semaine (?:prochaine|passee)|le (?:${WDAYS.fr}|week end|matin|soir|dimanche)|(?:${WDAYS.fr})(?: matin| soir)?|a (?:midi|minuit)|a [a-z]+ heures?(?: et quart| et demie)?|tous les jours`,
