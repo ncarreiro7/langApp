@@ -132,7 +132,7 @@ One page with section links: **Listen first → What it is → When it's used �
 - **Red only for wrong, green only for right**, always with ✓ / ✗. Blue primary or neutral for everything else. No yellow.
 - **Material Design 3:** colours only through the role tokens at the top of `index.html` (`--primary`, `--pc`, `--sc`, `--tc`, `--c-*`, `--err*`, `--ok*`, with `light-dark()`), never hard-coded hex. Roboto, headlines weight 400, emphasis 500, pill buttons, 12–16 px cards, 28 px sheet corners, state layers.
 - Phone first (about 390 px wide).
-- **Voice:** one fixed voice per language, female, Belgian if available. In dialogues (reading texts, stories) each person speaks with their own voice: the Belgian male voice, or the female one lower or higher (slots in `speech.js`, recorded by `tools/make_audio.py`). No Canadian French, never English pronunciation. Sound plays only when the learner presses a speaker button.
+- **Voice:** one fixed voice per language, female, Belgian if available. In dialogues (reading texts, stories) each person speaks with their own voice: the Belgian male voice, plus real European French voices (`fr-CH-ArianeNeural`, `fr-FR-YvetteNeural`, `fr-FR-YvesNeural`) for French and gentle pitch shifts on the Flemish voices for Dutch (slots in `speech.js`, recorded by `tools/make_audio.py`). No Canadian French, never English pronunciation. Sound plays only when the learner presses a speaker button.
 - **Answer sounds** (`sfx()`, can be turned off): soft, short tones for right, wrong, matched pair and passed. No buzzers, nothing like a game reward.
 
 ## 7. Audio, speech and Claude

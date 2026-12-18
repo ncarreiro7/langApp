@@ -3,9 +3,11 @@
    A text with dialogue is not read by one voice: the narration has the app's usual voice, each person who speaks has
    their own, and names in front of a line ("Pedro : « … »") are not read at all.
    Voices ("slots"), recorded by tools/make_audio.py:
-     ''   the usual female voice (narration, and the first woman when there is no narration)
-     'f2' the same voice, lower      'f3' the same voice, higher
-     'm'  the male voice             'm2' the male voice, lower
+     ''   the usual Belgian female voice (narration, and the first woman when there is no narration)
+     'f2' second female voice (FR: Swiss Ariane; NL: Flemish Dena slightly higher)
+     'f3' third female voice  (FR: French Yvette; NL: Flemish Dena slightly lower)
+     'm'  the Belgian male voice
+     'm2' second male voice   (FR: French Yves; NL: Flemish Arnaud slightly higher)
    The person is found from a label (Ana : « … »), from the sentence before the line (Rui demande : « … »,
    Elle répond : « … »), from the words after it (« … » demande Inge.), or else it is the other person of the
    conversation. Their gender comes from SPEAKERS below: add a name or a job there when a new one speaks. */

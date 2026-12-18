@@ -367,7 +367,7 @@ function audioId(str){                                                          
   return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36);
 }
 // v: the voice of a person in a dialogue (speech.js); '' is the usual voice
-const clipFor = (text, v = '') => { const id = audioId(lang + '|' + (v ? v + '|' : '') + audioKey(text)); return clipSet(lang).has(id) ? `audio/${lang}/${id}.mp3` : null; };
+const clipFor = (text, v = '') => { const id = audioId(lang + '|' + (v ? v + '|' : '') + audioKey(text)); return clipSet(lang).has(id) ? `audio/${lang}/${id}.mp3${v ? '?v=2' : ''}` : null; };
 let player = null;
 const stopSound = () => { try{ player && player.pause(); }catch(e){} try{ speechSynthesis.cancel(); }catch(e){} };
 function clipSay(src, rate){
@@ -408,9 +408,9 @@ function deviceSay(text, rate, v, pitch = 1){
 /* Without a recording, a person in a dialogue gets a male device voice if there is one, and a different pitch. */
 function slotVoice(v, base){
   if(!v) return {v:base, pitch:1};
-  if(v[0] === 'f') return {v:base, pitch: v === 'f2' ? .85 : 1.2};
+  if(v[0] === 'f') return {v:base, pitch: v === 'f2' ? 1.08 : .94};
   const male = devVoices().filter(x => MALE.test(x.name) && !FEMALE.test(x.name)).sort((a,b) => (b.lang.toLowerCase().replace('_','-').endsWith('be') ? 1 : 0) - (a.lang.toLowerCase().replace('_','-').endsWith('be') ? 1 : 0))[0];
-  return male ? {v:male, pitch: v === 'm2' ? .85 : 1} : {v:base, pitch: v === 'm2' ? .6 : .7};
+  return male ? {v:male, pitch: v === 'm2' ? 1.08 : 1} : {v:base, pitch: v === 'm2' ? .82 : .75};
 }
 let ttsState = 'waiting';
 function toast(msg){
