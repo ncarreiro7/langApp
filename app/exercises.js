@@ -1,21 +1,23 @@
-/* Exercise pool generation, step runner, feedback UI, results, and all exercise handlers. */
-const POOLS = {}, REV_OPP = {};
-function revOppMap(){
-  if(REV_OPP[lang]) return REV_OPP[lang];
-  const m = REV_OPP[lang] = new Map();
+/* Exercise pool generation, lesson/review runner, grading UI, feedback, and results. */
+const POOLS = {}, OPP_REV = {};
+function oppRevMap(){
+  if(OPP_REV[lang]) return OPP_REV[lang];
+  const m = OPP_REV[lang] = new Map();
   if(typeof OPP !== 'undefined' && OPP[lang]){
-    for(const [k, v] of Object.entries(OPP[lang])) if(v && v[0]) m.set(v[0], [k, v]);
+    for(const [k, v] of Object.entries(OPP[lang])) if(v && v[0]) m.set(v[0], k);
   }
   return m;
 }
 function pools(L){
-  const key = lang+L.id; if(POOLS[key]) return POOLS[key];
-  const P = {fill:[], conj:[], tf:[], sent:[], vocab: lessonVocab(L)};
-  L.f.forEach((it,i) => P.fill.push({k:'fill', it, id:'f'+i}));
-  L.tf.forEach((it,i) => P.tf.push({k:'tf', it, id:'t'+i}));
+  const key = lang + L.id; if(POOLS[key]) return POOLS[key];
+  const P = {fill:[], conj:[], tf:[], sent:[], vocab:lessonVocab(L)};
+  L.f.forEach((it, i) => P.fill.push({k:'fill', it, id:'f'+i}));
+  L.tf.forEach((it, i) => P.tf.push({k:'tf', it, id:'t'+i}));
   const seenS = new Set();
   const own = new Set([...L.b, ...L.x].map(it => it[0]));
-  [...L.b, ...L.x, ...L.v.flatMap(v => (typeof WEX!=='undefined' && WEX[lang] && WEX[lang][v[0]]) || [])].forEach(it => { if(!seenS.has(it[0])){ seenS.add(it[0]); P.sent.push({it, own: own.has(it[0]), id:'s'+norm(it[0]).slice(0,40)}); } });
+  [...L.b, ...L.x, ...L.v.flatMap(v => (typeof WEX!=='undefined' && WEX[lang] && WEX[lang][v[0]]) || [])].forEach(it => {
+    if(!seenS.has(it[0])){ seenS.add(it[0]); P.sent.push({it, own: own.has(it[0]), id:'s'+norm(it[0]).slice(0,40)}); }
+  });
   const pr = PRON[lang];
   (L.cs||[]).forEach((t, ti) => {
     if(t.f.some(f => f[0].includes('…'))) return;
@@ -27,14 +29,13 @@ function pools(L){
     P.sent.forEach(({it}, si) => {
       const toks = it[0].split(' ');
       toks.forEach((tok, k) => {
-        const c = clean(tok), cl = c.toLowerCase();
-        const row = t.f.findIndex(f => variants(f[0]).some(v => v.toLowerCase() === cl));
+        const c = clean(tok), row = t.f.findIndex(f => variants(f[0]).some(v => v.toLowerCase() === c.toLowerCase()));
         if(row < 0 || c.includes("'")) return;
         const nb = [toks[k-1], toks[k+1]].map(x => x ? clean(x).toLowerCase() : '');
         if(!nb.some(x => pr.includes(x))) return;
         if(lang==='nl' && ['je','jij'].includes(nb[1])) return;   // inversion: -t drops, explained in the lesson itself
         const isCap = c[0] !== c[0].toLowerCase(), fx = x => isCap ? cap(x) : x;
-        const okSet = new Set(t.f.filter(f => variants(f[0]).some(v => v.toLowerCase()===cl)).flatMap(f => variants(f[0])).map(x => x.toLowerCase()));
+        const okSet = new Set(t.f.filter(f => variants(f[0]).some(v => v.toLowerCase()===c.toLowerCase())).flatMap(f => variants(f[0])).map(x => x.toLowerCase()));
         const wrongs = shuffle(forms.filter(x => !okSet.has(x.toLowerCase())));
         if(!wrongs.length) return;
         const blanked = toks.map((x,j) => j===k ? x.replace(c,'___') : x).join(' ');
@@ -48,30 +49,25 @@ function pools(L){
   });
   // vocabulary gaps: blank a lesson word inside any example sentence; distractors are drawn fresh each time
   const vocabByW = new Map(P.vocab.map(v => [v[0], v]));
-  const revOpp = revOppMap();
-  const words = [...new Set(P.vocab.map(v => v[0]).filter(w => !/[\/…]/.test(w)))];
-  const wordMeta = words.map(w => {
-    const v = vocabByW.get(w), opp = (v && oppOf(v)) || revOpp.get(w);
-    const bad = new Set([w.toLowerCase(), ...(opp ? [String(opp[0]).toLowerCase()] : [])]);
-    return {
-      w,
-      wl: w.toLowerCase(),
-      re: new RegExp('(^|[\\s«(])(' + escRe(w) + ')(?=[\\s.,!?;:»)]|$)', 'i'),
-      cand: words.filter(x => !bad.has(x.toLowerCase()))
-    };
+  const revOpp = oppRevMap();
+  const wordSpecs = [...new Set(P.vocab.map(v => v[0]).filter(w => !/[\/…]/.test(w)))].map(w => {
+    const v = vocabByW.get(w), o = v && oppOf(v);
+    const oppW = o ? o[0] : revOpp.get(w);
+    const bad = new Set([w.toLowerCase(), ...(oppW ? [String(oppW).toLowerCase()] : [])]);
+    return {w, wl: w.toLowerCase(), bad, re: new RegExp('(^|[\\s«(])(' + escRe(w) + ')(?=[\\s.,!?;:»)]|$)', 'i')};
   });
   P.sent.forEach(({it}, si) => {
-    const sl = it[0].toLowerCase();
-    wordMeta.forEach(({w, wl, re, cand}) => {
-      if(!sl.includes(wl)) return;
+    const sentLo = it[0].toLowerCase();
+    wordSpecs.forEach(({w, bad, re}) => {
       const m = it[0].match(re); if(!m) return;
-      const others = cand.filter(x => !sl.includes(x.toLowerCase()));
+      const others = wordSpecs.filter(x => !bad.has(x.wl) && !sentLo.includes(x.wl)).map(x => x.w);
       if(others.length < 2) return;
       P.fill.push({k:'fill', id:`w${si}_${w}`, mk: () => ({k:'fill', it:[it[0].replace(re, (all, pre) => pre + '___'), [m[2], ...shuffle(others).slice(0,2).map(x => m[2][0] !== w[0] ? cap(x) : x)], it[1], it[2]], w})});
     });
   });
   return POOLS[key] = P;
 }
+
 function choose(L, arr, n){ return shuffle(arr).slice(0, n); }
 function vocabStep(L, P){
   const w = P.vocab[Math.floor(Math.random()*P.vocab.length)];
@@ -172,14 +168,14 @@ function startReview(){
   run = {mode:'review', ls:gl, steps, i:0, ok:0, n:0, seen:new Set(), gr:{}, missed:[], wrong:[]};
   step();
 }
+
 function step(){
-  clearMic();
   $('seg').classList.add('hide');
-  PLAN = new Map(); sayTok++;
+  PLAN = new Map(); stopPlay();
   const s = run.steps[run.i];
-  const pct = Math.round(run.i/run.steps.length*100);
+  const ratio = run.steps.length ? (run.i/run.steps.length).toFixed(4) : 0;
   app.innerHTML = `<div class="wrap">
-    <div class="ptop"><button class="back" id="quit" aria-label="Close">${CLOSE}</button><div class="bar"><i style="width:${pct}%"></i></div><button class="rulebtn" id="rb">${ui('Rules','Regras')}</button></div>
+    <div class="ptop"><button class="back" id="quit" aria-label="Close">${CLOSE}</button><div class="bar"><i style="transform:scaleX(${ratio})"></i></div><button class="rulebtn" id="rb">${ui('Rules','Regras')}</button></div>
     <div id="stage"></div><div id="fb"></div></div>`;
   $('quit').onclick = home;
   s.L ? $('rb').onclick = () => ruleSheet(s.L) : $('rb').classList.add('hide');
@@ -210,7 +206,7 @@ function feedback(ok, html, extraSay){
   if(!ok) askAgain(s);
   sfx(ok ? 'ok' : 'bad');
   fb.className = 'fb ' + (ok?'good':'bad');
-  fb.innerHTML = `<div class="msg">${ok?ui('Correct!','Certo!'):ui('Not quite','Não é bem assim')}</div>${html?`<div class="why">${html}</div>`:''}
+  fb.innerHTML = `<div class="msg">${ok?ui('Correct','Certo'):ui('Not quite','Não é bem assim')}</div>${html?`<div class="why">${html}</div>`:''}
     <div class="fbb">${ok || !s.L?'':`<button id="fr">${s.L.words ? ui('See the words','Ver as palavras') : ui('Review the rule','Rever a regra')}</button>`}<button class="pri" id="cont">${ui('Continue','Continuar')}</button></div>`;
   bindSay(fb);
   $('fr') && ($('fr').onclick = () => ruleSheet(s.L));
@@ -269,7 +265,7 @@ function plainDone(html){
   bindSay(fb); $('cont').onclick = next; $('cont').focus({preventScroll:true});
 }
 
-/* ---------- INDIVIDUAL EXERCISE RENDERERS ---------- */
+/* ---------- INDIVIDUAL EXERCISES ---------- */
 function doMatch(s, el){
   const v = s.v, right = shuffle(v.map((x,i)=>i));
   let sel = null, left = v.length, miss = 0;
@@ -337,7 +333,7 @@ function typed(el, s, kind, prompt, sub, extra){
   el.innerHTML = `<div class="kind">${kind}</div><div class="prompt">${prompt}</div><div class="sub">${sub}</div>${extra||''}
    <form id="wf"><input class="winp" id="win" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('Type here','Escreve aqui')}">
    ${s.k==='write' || s.k==='drill' ? `<div class="hintbox"><button type="button" id="hint">${ui('Show the words','Mostrar palavras')}</button><div id="hw" class="hw hide">${shuffle(target.split(' ').map(w => w.replace(/[.,!?;:]$/,'')).filter(Boolean)).map(w=>`<span>${esc(w)}</span>`).join('')}</div></div>` : ''}
-   <div style="margin-top:14px"><button class="pri" id="chk">${ui('Check','Verificar')}</button></div></form>`;
+   <div style="margin-top:16px"><button class="pri" id="chk">${ui('Check','Verificar')}</button></div></form>`;
   $('hint') && ($('hint').onclick = () => { $('hw').classList.remove('hide'); $('hint').classList.add('hide'); });
   $('wf').onsubmit = e => {
     e.preventDefault(); if($('fb').innerHTML || !$('win').value.trim()) return;
@@ -350,21 +346,21 @@ function typed(el, s, kind, prompt, sub, extra){
     if(!g && s.k !== 'dict') appealButton(s);
   };
 }
-function doWrite(s, el){ typed(el, s, ui('Write it','Escreve'), esc(trOr(s.it)), ui('Write this sentence in ','Escreve esta frase em ')+langName()+'.'); }
+function doWrite(s, el){ typed(el, s, ui('Write it','Escreve'), esc(trOr(s.it)), ui('Write this sentence in ','Escreve esta frase em ')+langName()); }
 function doDict(s, el){
-  typed(el, s, ui('Listen and write','Ouve e escreve'), ui('Type what you hear','Escreve o que ouves'), ui('Tap play as often as you need.','Carrega no play as vezes que precisares.'),
+  typed(el, s, ui('Listen and write','Ouve e escreve'), ui('Type what you hear','Escreve o que ouves'), ui('Tap play as often as you need','Carrega no play as vezes que precisares'),
     `<div class="row2"><button class="spk big" id="pl" aria-label="Play">${SPK}</button><button id="pls">${ui('Slower','Mais devagar')}</button></div>`);
   $('pl').onclick = () => say(s.it[0]); $('pls').onclick = () => say(s.it[0], .6);
 }
 function doSay(s, el){
   const target = s.it[0];
   el.innerHTML = `<div class="kind">${ui('Speak','Fala')}</div><div class="prompt">${esc(trOr(s.it))}</div>
-   <div class="sub">${ui('Say this sentence out loud in ','Diz esta frase em voz alta em ')+langName()}.</div>
+   <div class="sub">${ui('Say this sentence out loud in ','Diz esta frase em voz alta em ')+langName()}</div>
    <textarea class="winp" id="sv" rows="2" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('What you say appears here','O que disseres aparece aqui')}"></textarea>
    <div class="hintbox"><button type="button" id="hint">${ui('Show the words','Mostrar palavras')}</button><div id="hw" class="hw hide">${shuffle(target.split(' ').map(w => w.replace(/[.,!?;:]$/,'')).filter(Boolean)).map(w=>`<span>${esc(w)}</span>`).join('')}</div></div>
-   <div class="row2" style="margin-top:10px">${micHTML()}<button type="button" id="hear">${ui('Hear a model first','Ouvir um modelo primeiro')}</button></div>
+   <div class="row2" style="margin-top:12px">${micHTML()}<button type="button" id="hear">${ui('Hear a model first','Ouvir um modelo primeiro')}</button></div>
    ${micNote()}
-   <div style="margin-top:14px;display:grid;gap:8px"><button class="pri" id="chk">${ui('Check my speaking','Verificar a minha fala')}</button><button id="skip">${ui("I can't speak right now",'Agora não posso falar')}</button></div>`;
+   <div style="margin-top:16px;display:grid;gap:8px"><button class="pri" id="chk">${ui('Check my speaking','Verificar a minha fala')}</button><button id="skip">${ui("I can't speak right now",'Agora não posso falar')}</button></div>`;
   bindMic($('sv'), $('mic'), target);
   $('hint').onclick = () => { $('hw').classList.remove('hide'); $('hint').classList.add('hide'); };
   $('hear').onclick = () => say(target);
@@ -436,34 +432,12 @@ function doHear(s, el){
     ch => fl(ui('You chose','Escolheste'), `${esc(trOr(ch))} = <b>${esc(ch[0])}</b>`), fl(ui('You heard','Ouviste'), sent(s.it[0], s.it)), s.it[0]);
   $('pl').onclick = () => say(s.it[0]);
 }
-/* O(1) lookup for vocabulary entries matching a typed word (by bare form, normalized form, or expanded synonym). */
-const SYNIX = {};
-function synIndex(){
-  if(SYNIX[lang]) return SYNIX[lang];
-  const m = new Map();
-  for(const x of itemIndex().values()){
-    if(!x.v) continue;
-    for(const k of new Set([norm(x.v[0]), expandSyn(x.v[0])])){
-      const list = m.get(k);
-      if(list) list.push(x); else m.set(k, [x]);
-    }
-  }
-  return SYNIX[lang] = m;
-}
-function wordCandidates(got){
-  const out = new Set();
-  for(const x of (bareIndex().get(norm(bare(got))) || [])) out.add(x);
-  const si = synIndex();
-  for(const x of (si.get(norm(got)) || [])) out.add(x);
-  for(const x of (si.get(expandSyn(got)) || [])) out.add(x);
-  return [...out];
-}
 function doWtype(s, el){
   const v = s.it, w = v[0];
-  el.innerHTML = `<div class="kind">${ui('From memory','De memória')}</div><div class="prompt">${esc(trOr(v))}</div><div class="sub">${ui('Write it in ','Escreve em ')+langName()}${artOf(w) ? ui(', with its article',', com o artigo') : ''}.</div>
+  el.innerHTML = `<div class="kind">${ui('From memory','De memória')}</div><div class="prompt">${esc(trOr(v))}</div><div class="sub">${ui('Write it in ','Escreve em ')+langName()}${artOf(w) ? ui(', with its article',', com o artigo') : ''}</div>
    <form id="wf"><input class="winp" id="win" placeholder="${ui('Type here','Escreve aqui')}">
    <div class="hintbox"><button type="button" id="hint">${ui('Show the first letters','Mostrar as primeiras letras')}</button><div id="hw" class="hw hide"><span>${esc((artOf(w) ? w.slice(0, w.length - bare(w).length) : '') + bare(w).slice(0, bare(w).length > 4 ? 2 : 1))}…</span></div></div>
-   <div style="margin-top:14px;display:grid;gap:8px"><button class="pri" id="chk">${ui('Check','Verificar')}</button><button type="button" id="dunno">${ui("I don't remember",'Não me lembro')}</button></div></form>`;
+   <div style="margin-top:16px;display:grid;gap:8px"><button class="pri" id="chk">${ui('Check','Verificar')}</button><button type="button" id="dunno">${ui("I don't remember",'Não me lembro')}</button></div></form>`;
   $('hint').onclick = () => { $('hw').classList.remove('hide'); $('hint').classList.add('hide'); s.soft = true; };
   const done = got => {
     if($('fb').innerHTML) return;
@@ -472,7 +446,7 @@ function doWtype(s, el){
     let html = '';
     const cands = !r.ok && got && !r.art ? wordCandidates(got) : [];
     const vMean = cands.length ? new Set(meanings(v)) : null;
-    const syn = !r.ok && got && !r.art && (isEquivWord(got, v) || !!cands.find(x => x.v[0] !== w && gradeWord(got, x.v).ok && meanings(x.v).some(m => vMean.has(m))));
+    const syn = !r.ok && got && !r.art && (isEquivWord(got, v) || cands.some(x => x.v[0] !== w && gradeWord(got, x.v).ok && meanings(x.v).some(m => vMean.has(m))));
     if(syn){ html = `<div class="fl"><span>${ui('Also right','Também está certo')}</span>${ui('That is a valid way to say it. This card also teaches:','Essa também é uma forma certa de dizer. Este cartão também ensina:')}</div>`; }
     else if(r.ok && r.noArt){ s.soft = true; html = `<div class="fl"><span>${ui('Remember the article','Lembra-te do artigo')}</span>${r.typedArt==='een' ? md(ui(`*Een* doesn't show whether it is *de* or *het*: learn it with *${artOf(w)}*. This word comes back tomorrow.`,`*Een* não mostra se é *de* ou *het*: aprende-a com *${artOf(w)}*. Esta palavra volta amanhã.`)) : md(ui(`Learn the noun together with *${artOf(w)}*. This word comes back tomorrow.`,`Aprende o nome juntamente com *${artOf(w)}*. Esta palavra volta amanhã.`))}</div>`; }
     else if(r.ok && r.g===1) html = `<div class="fl"><span>${ui('Almost','Quase')}</span>${ui('Only accents or apostrophes differ. Look closely:','Só diferem acentos ou apóstrofos. Repara:')}</div>`;
@@ -519,7 +493,7 @@ function doConjW(s, el){
   const h = conjHead(s), right = s.t.f[s.i][0];
   el.innerHTML = `<div class="kind">${h.kind} · ${ui('write it','escreve')}</div><div class="prompt">${h.prompt}</div><div class="sub">${h.sub}</div>
    <form id="wf"><input class="winp" id="win" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('Type the verb form','Escreve a forma do verbo')}">
-   <div style="margin-top:14px"><button class="pri" id="chk">${ui('Check','Verificar')}</button></div></form>`;
+   <div style="margin-top:16px"><button class="pri" id="chk">${ui('Check','Verificar')}</button></div></form>`;
   $('wf').onsubmit = e => {
     e.preventDefault(); if($('fb').innerHTML || !$('win').value.trim()) return;
     const got = $('win').value.trim(), g = Math.max(...s.mine.map(v => grade(got, v)));
@@ -534,7 +508,7 @@ function doConjW(s, el){
 function doRead(s, el){
   const r = s.it, ear = hasAudio() && (pathOf(s.L)?.si ?? 0) > 0;
   el.innerHTML = `<div class="kind">${ui('Final test · listening and reading','Teste final · ouvir e ler')}</div><div class="prompt">${ear ? ui(`Listen, read, then answer in ${langName()} (a word or two)`,`Ouve, lê e responde em ${langName()} (uma ou duas palavras)`) : ui(`Read, then answer in ${langName()} (a word or two)`,`Lê e responde em ${langName()} (uma ou duas palavras)`)}</div>
-   <div class="sub">${ui(`Get ${passMark(r.q.length)} of ${r.q.length} right to master this lesson.`,`Acerta ${passMark(r.q.length)} de ${r.q.length} para dominar esta lição.`)}</div>
+   <div class="sub">${ui(`Get ${passMark(r.q.length)} of ${r.q.length} right to master this lesson`,`Acerta ${passMark(r.q.length)} de ${r.q.length} para dominar esta lição`)}</div>
    <div class="text"><div class="thd"><span>${ui('Text','Texto')}</span><button class="spk" id="rs" aria-label="Listen">${SPK}</button></div>${ear ? `<div id="lf"><p>${ui('Listen first, without reading. What is it about?','Ouve primeiro, sem ler. De que se trata?')}</p><button type="button" id="showt">${ui('Show the text','Mostrar o texto')}</button></div>` : ''}<div id="rt" class="${ear?'hide':''}">${dialogueHTML(r.t, lang)}</div></div>
    ${trl!=='off' ? `<button class="trbtn hide" id="trb">${ui('Show translation','Mostrar tradução')}</button><div class="trtext text hide" id="trt">${dialogueHTML(trl==='pt'?r.pt:r.en, trl, SPEECH.isScript(r.t))}</div>` : ''}
    <form class="qs" id="qs">${r.q.map((q,i)=>`<div><label for="q${i}">${esc(q[0])}${trl!=='off'?`<small>${esc(trl==='pt'?q[2]:q[1])}</small>`:''}</label><input id="q${i}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('Answer in ','Responde em ')+langName()}"><div class="r" id="r${i}"></div></div>`).join('')}
@@ -574,17 +548,17 @@ function doRead(s, el){
       $('q'+i).disabled = true;
       const accepted = [...new Set(q[3])].join(' / ');
       $('r'+i).innerHTML = ok
-        ? `<span style="color:var(--ok);font-weight:600">✓ ${ui('Correct','Certo')}</span>${m.fix ? ` <span class="spellfix">· ${ui('spelling','escreve-se')}: <b>${esc(m.fix)}</b></span>` : ''}`
+        ? `<span class="fok">✓ ${ui('Correct','Certo')}</span>${m.fix ? ` <span class="spellfix">· ${ui('spelling','escreve-se')}: <b>${esc(m.fix)}</b></span>` : ''}`
         : m && m.tooLong
-          ? `<span style="color:var(--red);font-weight:600">✗ ${ui('Keep it short — answer in a word or two.','Responde de forma curta — uma ou duas palavras.')}</span>`
-          : `<span style="color:var(--red);font-weight:600">✗ ${ui('Expected','Resposta esperada')}: ${esc(accepted)}</span><button type="button" class="trbtn" data-ap="${i}">${ui('My answer means the same','A minha resposta diz o mesmo')}</button>`;
+          ? `<span class="fno">✗ ${ui('Keep it short — answer in a word or two','Responde de forma curta — uma ou duas palavras')}</span>`
+          : `<span class="fno">✗ ${ui('Expected','Resposta esperada')}: ${esc(accepted)}</span><button type="button" class="trbtn" data-ap="${i}">${ui('My answer means the same','A minha resposta diz o mesmo')}</button>`;
     });
     $('showt') && $('showt').onclick();
     run.final = {got, n:r.q.length};
     $('chk').classList.add('hide');
     $('qs').querySelectorAll('button[data-ap]').forEach(b => b.onclick = () => {
       const i = +b.dataset.ap;
-      $('r'+i).innerHTML = `<span style="color:var(--ok);font-weight:600">✓ ${ui('Accepted','Aceite')}</span>`;
+      $('r'+i).innerHTML = `<span class="fok">✓ ${ui('Accepted','Aceite')}</span>`;
       run.final.got++;
       renderFinal(true);
     });
@@ -617,9 +591,9 @@ const numStep = (kind, L) => { const list = NUMS[lang][kind]; return {k:'num', n
 function doNum(s, el){
   const [text, want] = s.num, time = s.kind === 'time', eur = s.kind === 'eur';
   el.innerHTML = `<div class="kind">${ui('Numbers by ear', 'Números de ouvido')}</div><div class="prompt">${time ? ui('What time do you hear?', 'Que horas ouves?') : eur ? ui('What price do you hear?', 'Que preço ouves?') : ui('What number do you hear?', 'Que número ouves?')}</div>
-    <div class="sub">${ui('Type it in digits', 'Escreve em algarismos')}${time ? ': 8:30' : eur ? ': 12,50' : ''}.</div>
+    <div class="sub">${ui('Type it in digits', 'Escreve em algarismos')}${time ? ': 8:30' : eur ? ': 12,50' : ''}</div>
     <div class="row2"><button class="spk big" id="pl" aria-label="Play">${SPK}</button><button id="pls">${ui('Slower', 'Mais devagar')}</button></div>
-    <form id="wf"><input class="winp" id="win" inputmode="decimal" placeholder="${ui('Digits', 'Algarismos')}"><div style="margin-top:14px"><button class="pri" id="chk">${ui('Check', 'Verificar')}</button></div></form>`;
+    <form id="wf"><input class="winp" id="win" inputmode="decimal" placeholder="${ui('Digits', 'Algarismos')}"><div style="margin-top:16px"><button class="pri" id="chk">${ui('Check', 'Verificar')}</button></div></form>`;
   $('pl').onclick = () => say(text); $('pls').onclick = () => say(text, .6);
   $('wf').onsubmit = e => {
     e.preventDefault(); const got = $('win').value.trim(); if($('fb').innerHTML || !got) return;
@@ -628,15 +602,15 @@ function doNum(s, el){
     feedback(ok, (ok ? '' : fl(ui('You wrote', 'Escreveste'), esc(got))) + fl(ui('You heard', 'Ouviste'), sent(text, [text, want, want])), text);
   };
 }
-const ownStep = L => { const v = shuffle(pools(L).vocab.filter(v => !/[…/]/.test(v[0]))).slice(0, 4); return v.length ? {k:'own', words:v, L} : null; };
+const ownStep = L => { const v = shuffle(lessonVocab(L).filter(v => !/[…/]/.test(v[0]))).slice(0, 4); return v.length ? {k:'own', words:v, L} : null; };
 function doOwn(s, el){
   const mine = shuffle(pools(s.L).sent.filter(x => x.own && x.it[1])).slice(0, 2);
   el.innerHTML = `<div class="kind">${ui('Your turn', 'É a tua vez')}</div><div class="prompt">${ui('Say something true about your life', 'Diz uma coisa verdadeira sobre a tua vida')}</div>
     <div class="sub">${ui('One short sentence with one of these words. It is not marked.', 'Uma frase curta com uma destas palavras. Não conta para a nota.')}</div>
     <div class="hw">${s.words.map(v => `<span>${esc(v[0])}${tr(v) ? ` <small>${esc(tr(v))}</small>` : ''}</span>`).join('')}</div>
     <textarea class="winp" id="sv" rows="2" placeholder="${ui('Speak or type', 'Fala ou escreve')}"></textarea>
-    <div class="row2" style="margin-top:10px">${micHTML()}</div>${micNote()}
-    <div style="margin-top:14px;display:grid;gap:8px"><button class="pri" id="chk">${ui('Done', 'Já está')}</button><button id="skip">${ui('Skip', 'Saltar')}</button></div>`;
+    <div class="row2" style="margin-top:12px">${micHTML()}</div>${micNote()}
+    <div style="margin-top:16px;display:grid;gap:8px"><button class="pri" id="chk">${ui('Done', 'Já está')}</button><button id="skip">${ui('Skip', 'Saltar')}</button></div>`;
   bindMic($('sv'), $('mic'));
   $('skip').onclick = next;
   $('chk').onclick = () => {
@@ -663,7 +637,7 @@ function doFree(s, el){
   el.innerHTML = `<div class="kind">${ui('Write a message', 'Escreve uma mensagem')}</div><div class="prompt">${esc(pick(w.task))}</div>
     <ul class="goals">${w.points.map(p => `<li>${esc(pick(p))}</li>`).join('')}</ul>
     <textarea class="winp" id="sv" rows="5" placeholder="${ui('Type here', 'Escreve aqui')}"></textarea>
-    <div style="margin-top:14px;display:grid;gap:8px"><button class="pri" id="chk">${ui('Compare with a model', 'Comparar com um modelo')}</button><button id="skip">${ui('Skip', 'Saltar')}</button></div>`;
+    <div style="margin-top:16px;display:grid;gap:8px"><button class="pri" id="chk">${ui('Compare with a model', 'Comparar com um modelo')}</button><button id="skip">${ui('Skip', 'Saltar')}</button></div>`;
   $('skip').onclick = next;
   $('chk').onclick = () => {
     const got = $('sv').value.trim(); if(!got || $('fb').innerHTML) return;
@@ -679,8 +653,8 @@ function doQA(s, el){
     <div class="row2"><button class="spk big" id="pl" aria-label="Play">${SPK}</button><button id="pls">${ui('Slower', 'Mais devagar')}</button><button id="qt">${ui('Show the text', 'Mostrar o texto')}</button></div>
     <div class="cue hide" id="qx"><b>${esc(q[0])}</b>${tr(q) ? `<small>${esc(tr(q))}</small>` : ''}</div>
     <form id="wf"><input class="winp" id="win" placeholder="${ui('Speak or type your answer', 'Fala ou escreve a resposta')}">
-    <div class="row2" style="margin-top:10px">${micHTML()}</div>${run.i === 0 ? micNote() : ''}
-    <div style="margin-top:14px;display:grid;gap:8px"><button class="pri" id="chk">${ui('Answer', 'Responder')}</button><button type="button" id="dunno">${ui("I don't know what to say", 'Não sei o que dizer')}</button></div></form>`;
+    <div class="row2" style="margin-top:12px">${micHTML()}</div>${run.i === 0 ? micNote() : ''}
+    <div style="margin-top:16px;display:grid;gap:8px"><button class="pri" id="chk">${ui('Answer', 'Responder')}</button><button type="button" id="dunno">${ui("I don't know what to say", 'Não sei o que dizer')}</button></div></form>`;
   bindMic($('win'), $('mic'), a[0]);
   $('pl').onclick = () => say(q[0]); $('pls').onclick = () => say(q[0], .7);
   $('qt').onclick = () => { helped = true; $('qx').classList.remove('hide'); $('qt').classList.add('hide'); };
@@ -705,11 +679,10 @@ function doPair(s, el){
 
 /* ---------- RESULTS ---------- */
 const againSteps = wrong => wrong.map(s => { const n = {...s, again:0}; ['keyOk', 'soft', 'bad', 'from'].forEach(k => delete n[k]); return n; });
-/* After a failed lesson: the missed exercises again, then the lesson's practice once more. */
 function practiseMissed(L, wrong){ run = {mode:'fix', L, steps:againSteps(wrong), i:0, ok:0, n:0, seen:new Set(), wrong:[]}; step(); }
 function result(){
-  clearMic();
   if(run.mode!=='lesson' && run.mode!=='review') return resultMore();
+  clearMic();
   const now = Date.now();
   if(run.mode==='lesson'){
     /* Mastered = the reading test passed and at least 60 % of the exercises right the first time. */
@@ -749,11 +722,11 @@ function result(){
      <div class="btns">${left ? `<button class="pri" id="more">${ui('Another round','Mais uma ronda')}</button>` : ''}<button class="${left?'':'pri'}" id="hm">${ui('Back to lessons','Voltar às lições')}</button></div></div>`;
     $('more') && ($('more').onclick = startReview);
   }
-  save('prog', 'items');
   $('hm').onclick = home;
   window.scrollTo(0,0);
 }
 function resultMore(){
+  clearMic();
   const {mode, ok, n, wrong} = run, pct = n ? Math.round(ok / n * 100) : 100, good = pct >= 75;
   markDay();
   const page = (title, text, btns, extraHTML = '') => {

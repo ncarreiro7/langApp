@@ -1,13 +1,16 @@
-/* Views (home, lesson notes, quick reference, vocabulary library, rule sheet, Claude conversation), HTML renderers, settings & boot. */
+/* Screens (home, lesson notes, quick reference, vocabulary library, rule sheet, Claude conversation),
+   lesson HTML renderers, dialogue layout, settings chrome, and startup boot. */
+
+/* ---------- WORD CARDS & LESSON RENDERERS ---------- */
 const exRow = e => `<div class="exl"><div class="t"><b>${esc(e.t)}</b>${tr([e.t,e.en,e.pt])?`<small>${esc(tr([e.t,e.en,e.pt]))}</small>`:''}</div>${spkBtn(e.t)}</div>`;
 function wordCard(v, extra=''){
-  return `<div class="wcard" data-w="${esc(v[0])}"><div class="wtop"><button class="wopen" aria-expanded="false"><b>${esc(v[0])}</b><small>${esc(trOr(v))}</small>${extra}<span class="wmore">${ui('Examples','Exemplos')} ▾</span></button>${spkBtn(v[0])}</div><div class="wx hide"></div></div>`;
+  return `<div class="wcard" data-w="${esc(v[0])}"><div class="wtop"><button class="wopen" aria-expanded="false"><b>${esc(v[0])}</b><small>${esc(trOr(v))}</small>${extra}<span class="wmore">${ui('Examples','Exemplos')}${CHEV}</span></button>${spkBtn(v[0])}</div><div class="wx hide"></div></div>`;
 }
 function toggleWordCard(card){
   const btn = card.querySelector('.wopen'), box = card.querySelector('.wx'), w = card.dataset.w;
   const open = box.classList.toggle('hide') === false;
   btn.setAttribute('aria-expanded', open);
-  card.querySelector('.wmore').textContent = (open ? ui('Hide','Esconder')+' ▴' : ui('Examples','Exemplos')+' ▾');
+  card.querySelector('.wmore').innerHTML = (open ? ui('Hide','Esconder') : ui('Examples','Exemplos')) + CHEV;
   if(!open || box.dataset.done) return;
   box.dataset.done = 1;
   const ex = examplesFor(w).concat(EXTRA[lang+w]||[]);
@@ -32,21 +35,22 @@ function toggleWordCard(card){
 function bindCards(root){
   bindSay(root);
   root.querySelectorAll('.wcard').forEach(card => {
-    const btn = card.querySelector('.wopen');
-    if(btn) btn.onclick = () => toggleWordCard(card);
+    card.querySelector('.wopen').onclick = () => toggleWordCard(card);
   });
 }
 function vocabCards(list){
   const shown = new Set(), k = w => w.toLowerCase();
+  const byKey = new Map(list.map(x => [k(x[0]), x]));
   return list.map(v => {
     if(shown.has(k(v[0]))) return '';
     shown.add(k(v[0]));
     let o = oppOf(v);
     if(o && shown.has(k(o[0]))) o = null;
-    if(o){ shown.add(k(o[0])); const inList = list.find(x => k(x[0])===k(o[0])); if(inList) o = inList; }
+    if(o){ shown.add(k(o[0])); const inList = byKey.get(k(o[0])); if(inList) o = inList; }
     return o ? `<div class="vpair">${wordCard(v)}<div class="vs">≠ ${ui('opposite','contrário')}</div>${wordCard(o)}</div>` : wordCard(v);
   }).join('');
 }
+
 function verbTable(t){
   return `<div class="vhero"><table class="tbl vtbl"><thead><tr><th>${esc(t.v)}</th><th>${esc(trl==='pt'?t.pt:t.en)}</th></tr></thead>
   <tbody>${t.f.map((f,i) => `<tr><td class="vsj">${cell(subjAt(i, f[0]))}</td><td><span class="vf">${esc(f[0])}</span>${tr(f)?`<small>${esc(tr(f))}</small>`:''}</td></tr>`).join('')}</tbody></table>${elisionNote(t)}</div>`;
@@ -72,29 +76,20 @@ const partsTable = (cols, rows) => {
   const n = cols.length;
   const w = cols.map((c, k) => Math.min(34, Math.max(6, pick(c).length, ...rows.map(r => partW(r[k])))));
   const sum = w.reduce((a, b) => a + b, 0);
-  const colAttr = k => ` class="pc${n < 4 && w[k] <= 14 ? ' nw' : ''}" style="width:${(w[k] / sum * 100).toFixed(1)}%"`;
-  return `<table class="tbl itbl parts${n >= 4 ? ' wide' : ''}"><thead><tr>${cols.map((c,k) => `<th${colAttr(k)}>${esc(pick(c))}</th>`).join('')}<th class="spc"></th></tr></thead>
+  const colStyle = k => ` class="pc${n < 4 && w[k] <= 14 ? ' nw' : ''}" style="width:${(w[k] / sum * 100).toFixed(1)}%"`;
+  return `<table class="tbl itbl parts${n >= 4 ? ' wide' : ''}"><thead><tr>${cols.map((c,k) => `<th${colStyle(k)}>${esc(pick(c))}</th>`).join('')}<th class="spc"></th></tr></thead>
   <tbody>${rows.map(r => `<tr>${r.map((c,k) => `<td class="pc${n < 4 && w[k] <= 14 ? ' nw' : ''}">${partCell(c)}</td>`).join('')}${exSpk(partsText(r))}</tr>`).join('')}</tbody></table>`;
 };
 // An item that starts with a short label ("Arriving: …") shows the label on its own line, then the explanation.
 const itemText = t => { const m = t.match(/^([^:*~]{2,42}):\s+([\s\S]+)$/); return m ? `<div class="ilab">${md(m[1])}</div><div class="itx">${md(cap(m[2]))}</div>` : `<div class="itx">${md(t)}</div>`; };
-// seen (optional Set): examples already shown higher up the same page are left out, so each example appears once.
 const exKey = (e, cols) => norm(cols ? partsText(e) : e[0]);
+const isWordList = ex => ex.length >= 3 && ex.every(e => e[1] !== false && !/[.?!]$/.test(e[0]) && e[0].split(' ').length <= 3);
+const wordGrid = ex => `<div class="wgrid">${ex.map(e => `<div class="wg"><span class="vf">${esc(e[0])}</span><div class="wgb"><small>${esc(tr(e) || '')}</small><button class="spk sm" data-say="${esc(e[0])}" aria-label="Listen">${SPK}</button></div></div>`).join('')}</div>`;
 const introItems = (arr, txt = pick, seen = null) => `<ul class="ilist">${(arr||[]).map(p => { const cmp = typeof p[1] !== 'string', cols = cmp ? null : p[3];
   let ex = (cmp ? p[1] : p[2]) || [];
   if(seen){ ex = ex.filter(e => !seen.has(exKey(e, cols))); ex.forEach(e => seen.add(exKey(e, cols))); }
   return `<li>${itemText(txt(p))}${ex.length ? (cols ? partsTable(cols, ex) : isWordList(ex) ? wordGrid(ex) : exTable(ex)) : ''}</li>`; }).join('')}</ul>`;
-// A list of single words or short forms (numbers, letters…) shows as a compact grid instead of one tall row per entry.
-const isWordList = ex => ex.length >= 3 && ex.every(e => e[1] !== false && !/[.?!]$/.test(e[0]) && e[0].split(' ').length <= 3);
-const wordGrid = ex => `<div class="wgrid">${ex.map(e => `<div class="wg"><span class="vf">${esc(e[0])}</span><div class="wgb"><small>${esc(tr(e) || '')}</small><button class="spk sm" data-say="${esc(e[0])}" aria-label="Listen">${SPK}</button></div></div>`).join('')}</div>`;
-const watchHTML = L => L.g && L.g.watch && L.g.watch.length ? `<div class="watch"><div class="kl">${ui('Watch out','Atenção')}</div>${introItems(L.g.watch)}</div>` : '';
-const cmpHTML = L => trl==='pt' && L.g && L.g.cmp ? `<div class="cmp"><div class="kl">Comparado com o português</div>${introItems(L.g.cmp, p => p[0])}</div>` : '';
 const keyHTML = L => L.g.key && L.g.key.length ? `<dl class="keyp">${L.g.key.map(k => `<div><dt>${esc(trl==='pt' ? k[1] : k[0])}</dt><dd>${k[2].map(x => `<i>${esc(x)}</i>`).join('')}</dd></div>`).join('')}</dl>` : '';
-const introHTML = L => `<div class="keybox"><div class="kl">${ui('What it is','O que é')}</div><p>${md(pick(L.g.what))}</p>${keyHTML(L)}</div>
-  <h3 class="ih">${ui('When to use it','Quando se usa')}</h3>${introItems(L.g.when)}
-  <h3 class="ih">${ui('How it works','Como funciona')}</h3>${introItems(L.g.how)}
-  ${watchHTML(L)}${cmpHTML(L)}`;
-// Forms and small words a lesson also introduces (L.teach entries with a translation), under its cards.
 const moreWords = L => { const t = (L.teach || []).filter(Array.isArray); return t.length ? `<h3>${ui('Also in this lesson','Também nesta lição')}</h3><div class="exs">${t.map(x => `<div class="ex"><div class="t"><b>${esc(x[0])}</b>${tr(x) ? `<small>${esc(tr(x))}</small>` : ''}</div>${spkBtn(x[0])}</div>`).join('')}</div>` : ''; };
 const fullRulesHTML = L => L.words ? `<div class="vcards">${vocabCards(L.v)}</div>` : L.g ? lessonHTML(L) : rulesHTML(L);
 const LSECS = L => [
@@ -107,7 +102,6 @@ const LSECS = L => [
   ['meet', ui('Examples to hear','Exemplos para ouvir')],
   ['cmp', 'Comparado com o português']
 ];
-/* Audio examples (folded on the lesson page so the core table & rule stay front and centre). */
 function meetBody(L){
   const ex = L.x.filter(x => x[0].split(' ').length <= 8 && x[1]).slice(0, 3); if(ex.length < 2) return '';
   return `<p>${ui('Listen and repeat out loud.','Ouve e repete em voz alta.')}</p>${exTable(ex)}`;
@@ -115,7 +109,7 @@ function meetBody(L){
 function lessonHTML(L, withNav = false){
   const g = L.g, seen = new Set(), T = Object.fromEntries(LSECS(L));
   const sec = (id, body, cls = '') => body ? `<section class="lsec ${cls}" id="sec-${id}"><h3 class="ih">${T[id]}</h3>${body}</section>` : '';
-  const fold = (id, body, cls = '') => body ? `<details class="lsec more ${cls}" id="sec-${id}"><summary>${T[id]}</summary>${body}</details>` : '';
+  const fold = (id, body, cls = '') => body ? `<details class="lsec more ${cls}" id="sec-${id}"><summary><span>${T[id]}</span>${CHEV}</summary>${body}</details>` : '';
   const formsBody = (L.cs||[]).map(verbTable).join('') + tables(L).map(genTable).join('');
   const meet = withNav ? meetBody(L) : '';
   const parts = [
@@ -132,6 +126,7 @@ function lessonHTML(L, withNav = false){
   const nav = withNav ? `<nav class="secnav" aria-label="${ui('On this page','Nesta página')}">${present.map(([id,t]) => `<button data-sec="${id}">${t}</button>`).join('')}</nav>` : '';
   return nav + parts.join('');
 }
+
 /* Reading texts written as one paragraph (« » in French and Portuguese, '…' in Dutch and English) are shown with
    dialogue layout: narration stays a paragraph, each spoken line gets its own line with a dash, and a short speaker
    tag right after the quote stays on that line. Only the display changes: audio still uses the original text. */
@@ -177,40 +172,28 @@ function home(){
   let rev;
   const cnt = (n, a, b) => n + ' ' + (n===1 ? a : b);
   if(nDue) rev = `<b>${[dueW.length && cnt(dueW.length, ui('word or verb','palavra ou verbo'), ui('words and verbs','palavras e verbos')), due.length && cnt(due.length, ui('grammar topic','tema de gramática'), ui('grammar topics','temas de gramática'))].filter(Boolean).join(' · ')} ${ui('to review','para rever')}</b><span>${ui('Short rounds, starting with what you are closest to forgetting. What you miss comes back sooner.','Rondas curtas, a começar pelo que estás mais perto de esquecer. O que falhas volta mais cedo.')}</span><button class="pri" id="go-rev">${ui('Start review','Começar revisão')}</button>`;
-  else if(done.length) rev = `<b>${ui('All reviews done','Revisões em dia')}</b><span>${ui('Next review','Próxima revisão')} ${inDays(nextDue)}.</span><button class="sec" id="go-rev">${ui('Practise anyway','Praticar na mesma')}</button>`;
+  else if(done.length) rev = `<b>${ui('All reviews done','Revisões em dia')}</b><span>${ui('Next review','Próxima revisão')} ${inDays(nextDue)}</span><button class="sec" id="go-rev">${ui('Practise anyway','Praticar na mesma')}</button>`;
   else rev = `<b>${ui('Reviews unlock after your first lesson','As revisões começam depois da primeira lição')}</b><span>${ui("Pass a lesson's reading test and it comes back for review on a schedule.",'Passa o teste de leitura de uma lição e ela volta para revisão de forma programada.')}</span>`;
   if(next) rev += `<button class="${nDue?'sec':'pri'}" id="go-next">${progOf(next.id)?ui('Retry','Repetir'):ui('Next lesson','Próxima lição')}: ${esc(next.t)}</button>`;
   const nx = nextExtra();
   if(nx) rev += `<button class="${nDue||next?'sec':'pri'}" id="go-x">${extraKind(nx)}: ${esc(nx.t)}</button>`;
   const shown = homeTab === 'packs' && pls.length ? pls : cls;
-  // Single-pass grouping by unit label
-  const grouped = new Map();
+  // Single-pass grouping by unitLabel
+  const groups = new Map();
   shown.forEach((l, idx) => {
     const u = unitLabel(l);
-    let g = grouped.get(u);
-    if(!g){ g = {si: pathOf(l)?.si, items: []}; grouped.set(u, g); }
+    let g = groups.get(u);
+    if(!g){ g = {u, si: pathOf(l)?.si, items: []}; groups.set(u, g); }
     g.items.push({l, num: idx + 1});
   });
   const tabs = pls.length ? `<div class="htabs" role="tablist" aria-label="${ui('Sections','Secções')}">
     <button role="tab" data-tab="course" aria-selected="${homeTab!=='packs'}">${ui('Course','Curso')} <span>${cls.length}</span></button>
     <button role="tab" data-tab="packs" aria-selected="${homeTab==='packs'}">${ui('Vocabulary packs','Vocabulário')} <span>${pls.length}</span></button>
-  </div>${homeTab==='packs' ? `<p class="packnote">${ui('Optional word packs by theme. Study any pack whenever you want extra vocabulary.','Pacotes opcionais de palavras por tema. Estuda qualquer pacote quando quiseres mais vocabulário.')}</p>` : ''}` : '';
-  const unitSections = [...grouped.entries()].map(([u, g]) => {
-    const rows = g.items.map(({l, num}) => {
-      const p = progOf(l.id);
-      const pill = isDue(l.id) ? `<span class="pill due">${ui('Review','Rever')}</span>` : p?.pass ? `<span class="pill ok">${p.best}/${l.r.q.length}</span>` : p ? `<span class="pill try">${ui('Retry','Repetir')}</span>` : `<span class="pill">${ui('New','Nova')}</span>`;
-      return `<button class="lr${l.words?' wl':''}" data-l="${l.id}"><span class="n">${num}</span><span class="t"><b>${esc(l.t)}</b><small>${l.words ? esc(pick(l.m)) : esc(pick(l.m))+' · '+esc(pick(l.s))}</small></span>${pill}</button>`;
-    }).join('');
-    const xRows = homeTab === 'packs' || g.si == null ? '' : extrasOf(g.si).map(x => {
-      const d = extra[lang][x.id]?.done, best = extra[lang][x.id]?.best;
-      return `<button class="lr" data-x="${x.id}"><span class="n ic">${extraIcon(x)}</span><span class="t"><b>${esc(x.t)}</b><small>${extraKind(x)} · ${esc(pick(x.m))}</small></span>${d?`<span class="pill ok">${x.check ? best+'%' : best+'/'+(x.form ? x.fields.length : x.pairs ? extra[lang][x.id].n||8 : (x.turns||x.q).length)}</span>`:`<span class="pill">${ui('New','Nova')}</span>`}</button>`;
-    }).join('');
-    return `<div class="unit">${esc(u)}</div><div class="ls">${rows}${xRows}</div>`;
-  }).join('');
+  </div>${homeTab==='packs' ? `<p class="packnote">${ui('Optional word packs by theme. Study any pack anytime to grow your vocabulary alongside the course.','Conjuntos de vocabulário opcionais por tema. Podes estudar qualquer um em qualquer altura para alargar o teu vocabulário.')}</p>` : ''}` : '';
   app.innerHTML = `
   <section class="hero"><div class="wrap">
     <h1>${lang==='fr'?'Français':'Nederlands'}</h1>
-    <p>${lang==='fr'?ui('Belgian French: read, write and speak with confidence at A1–A2, ready to start B1.','Francês da Bélgica: ler, escrever e falar com confiança no nível A1–A2, pronto para começar o B1.'):ui('Flemish Dutch: read, write and speak with confidence at A1–A2, ready to start B1.','Neerlandês da Flandres: ler, escrever e falar com confiança no nível A1–A2, pronto para começar o B1.')}</p>
+    <p>${lang==='fr'?ui('Belgian French: read, write and speak with confidence at A1–A2, ready to start B1','Francês da Bélgica: ler, escrever e falar com confiança no nível A1–A2, pronto para começar o B1'):ui('Flemish Dutch: read, write and speak with confidence at A1–A2, ready to start B1','Neerlandês da Flandres: ler, escrever e falar com confiança no nível A1–A2, pronto para começar o B1')}</p>
     <div class="stats">
       <div class="stat"><b>${a1.filter(l=>progOf(l.id)?.pass).length}/${a1.length}</b><span>${ui('A1 lessons mastered','lições A1 dominadas')}</span></div>
       <div class="stat"><b>${a2.filter(l=>progOf(l.id)?.pass).length}/${a2.length}</b><span>${ui('A2 lessons mastered','lições A2 dominadas')}</span></div>
@@ -221,7 +204,12 @@ function home(){
   </div></section>
   <div class="wrap">
     ${tabs}
-    ${unitSections}
+    ${[...groups.values()].map(g => `<div class="unit">${esc(g.u)}</div><div class="ls">${g.items.map(({l, num}) => {
+      const p = progOf(l.id);
+      const pill = isDue(l.id) ? `<span class="pill due">${ui('Review','Rever')}</span>` : p?.pass ? `<span class="pill ok">${p.best}/${l.r.q.length}</span>` : p ? `<span class="pill try">${ui('Retry','Repetir')}</span>` : '';
+      return `<button class="lr${l.words?' wl':''}" data-l="${l.id}"><span class="n">${num}</span><span class="t"><b>${esc(l.t)}</b><small>${l.words ? esc(pick(l.m)) : esc(pick(l.m))+' · '+esc(pick(l.s))}</small></span>${pill}</button>`;
+    }).join('')}${homeTab==='packs' ? '' : extrasOf(g.si).map(x => { const d = extra[lang][x.id]?.done, best = extra[lang][x.id]?.best;
+      return `<button class="lr" data-x="${x.id}"><span class="n ic">${extraIcon(x)}</span><span class="t"><b>${esc(x.t)}</b><small>${extraKind(x)} · ${esc(pick(x.m))}</small></span>${d?`<span class="pill ok">${x.check ? best+'%' : best+'/'+(x.form ? x.fields.length : x.pairs ? extra[lang][x.id].n||8 : (x.turns||x.q).length)}</span>`:''}</button>`; }).join('')}</div>`).join('')}
     <p class="foot">${ui('Progress is saved on this device. Switch FR / NL at the top anytime; each language keeps its own progress.','O progresso fica guardado neste dispositivo. Muda entre FR / NL no topo quando quiseres; cada língua tem o seu progresso.')}</p>
   </div>`;
   app.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { homeTab = b.dataset.tab; store.set('samen3.tab', homeTab); home(); });
@@ -281,15 +269,15 @@ function notes(L, pg=0){
   window.scrollTo(0,0);
 }
 
-/* ---------- QUICK REFERENCE (precomputed search index + lazy <details> rendering) ---------- */
-const REF_INDEX = {};
-function refEntries(){
+/* ---------- QUICK REFERENCE (precomputed search + lazy details body) ---------- */
+const REF_IX = {};
+function refIndex(){
   const ck = lang + '|' + trl;
-  if(REF_INDEX[ck]) return REF_INDEX[ck];
-  return REF_INDEX[ck] = lessons().filter(L => !L.words).map(L => ({
+  if(REF_IX[ck]) return REF_IX[ck];
+  return REF_IX[ck] = lessons().filter(L => !L.words).map(L => ({
     L,
     u: unitLabel(L),
-    hay: norm(L.t+' '+pick(L.m)+' '+L.i.map(pick).join(' ')+' '+(L.g ? [L.g.what, ...(L.g.watch||[])].map(pick).join(' ') : '')+' '+JSON.stringify(L.cs||'')+JSON.stringify(L.tb||''))
+    hay: norm(L.t + ' ' + pick(L.m) + ' ' + L.i.map(pick).join(' ') + ' ' + (L.g ? [L.g.what, ...(L.g.watch||[])].map(pick).join(' ') : '') + ' ' + JSON.stringify(L.cs||'') + JSON.stringify(L.tb||''))
   }));
 }
 function reference(){
@@ -300,60 +288,52 @@ function reference(){
     <input class="search" id="rq" type="search" placeholder="${ui('Search a topic, verb or rule','Procura um tema, verbo ou regra')}" aria-label="Search">
     <div id="rl"></div></div>`;
   $('bk').onclick = home;
-  const entries = refEntries();
-  const rl = $('rl');
+  const all = refIndex(), rl = $('rl');
   rl.addEventListener('toggle', e => {
     const d = e.target;
-    if(!d || d.tagName !== 'DETAILS' || !d.open || d.dataset.built) return;
+    if(!d.open || !d.classList.contains('ref') || d.dataset.built) return;
     d.dataset.built = '1';
     const L = lessonById(d.dataset.id);
+    if(!L) return;
     const body = d.querySelector('.refb');
     body.innerHTML = `${fullRulesHTML(L)}<button class="sec2" data-open="${L.id}">${ui('Open the lesson','Abrir a lição')}</button>`;
     bindSay(body);
+    body.querySelector('[data-open]').onclick = () => notes(L);
   }, true);
-  rl.addEventListener('click', e => {
-    const b = e.target.closest('[data-open]');
-    if(b) notes(lessonById(b.dataset.open));
-  });
   const draw = () => {
     const q = norm($('rq').value);
-    const hits = q ? entries.filter(x => x.hay.includes(q)) : entries;
-    const grouped = new Map();
-    for(const x of hits){
-      const arr = grouped.get(x.u);
-      if(arr) arr.push(x.L); else grouped.set(x.u, [x.L]);
+    const groups = new Map();
+    for(const item of all){
+      if(q && !item.hay.includes(q)) continue;
+      const list = groups.get(item.u);
+      if(list) list.push(item.L); else groups.set(item.u, [item.L]);
     }
-    rl.innerHTML = [...grouped.entries()].map(([u, list]) => `<div class="unit">${esc(u)}</div>${list.map(L => `
-      <details class="ref" data-id="${L.id}"><summary><b>${esc(L.t)}</b><small>${esc(pick(L.m))}</small></summary>
+    rl.innerHTML = [...groups.entries()].map(([u, list]) => `<div class="unit">${esc(u)}</div>${list.map(L => `
+      <details class="ref" data-id="${L.id}"><summary><span class="reft"><b>${esc(L.t)}</b><small>${esc(pick(L.m))}</small></span>${CHEV}</summary>
       <div class="refb"></div></details>`).join('')}`).join('') || `<p>${ui('Nothing found.','Nada encontrado.')}</p>`;
   };
-  let timer = 0;
+  let timer = null;
   $('rq').oninput = () => { clearTimeout(timer); timer = setTimeout(draw, 120); };
   draw();
   window.scrollTo(0,0);
 }
 
-/* ---------- VOCABULARY LIBRARY (precomputed keys + debounced search + chunked render + event delegation) ---------- */
-const VOC_LIST = {};
-function vocabEntries(){
-  if(VOC_LIST[lang]) return VOC_LIST[lang];
+/* ---------- VOCABULARY LIBRARY (precomputed keys + debounce + chunked render + delegation) ---------- */
+const VOC_IX = {};
+const VOC_SORT_ART = /^(le |la |les |l'|un |une |des |de |het |een |the )/i;
+function vocabIndex(){
+  if(VOC_IX[lang]) return VOC_IX[lang];
   const seen = new Set(), words = [];
-  const sortKey = w => norm(w.replace(/^(le |la |les |l'|un |une |des |de |het |een |the )/i,''));
-  const push = (v, L, of) => {
-    const k = v[0].toLowerCase(); if(seen.has(k)) return;
-    seen.add(k);
-    const sk = sortKey(v[0]);
-    words.push({v, L, of, sk, letter: sk[0]?.toUpperCase() || '', qk: norm(v.join(' '))});
-  };
-  lessons().forEach(L => L.v.forEach(v => push(v, L)));
-  lessons().forEach(L => L.v.forEach(v => { const o = oppOf(v); if(o) push(o, L, v); }));
+  const sk = w => norm(w.replace(VOC_SORT_ART, ''));
+  lessons().forEach(L => L.v.forEach(v => { const k = v[0].toLowerCase(); if(!seen.has(k)){ seen.add(k); words.push({v, L, sk: sk(v[0]), qk: norm(v.join(' '))}); } }));
+  lessons().forEach(L => L.v.forEach(v => { const o = oppOf(v); if(o && !seen.has(o[0].toLowerCase())){ seen.add(o[0].toLowerCase()); words.push({v:o, L, of:v, sk: sk(o[0]), qk: norm(o.join(' '))}); } }));
   words.sort((a,b) => a.sk.localeCompare(b.sk));
-  return VOC_LIST[lang] = words;
+  return VOC_IX[lang] = words;
 }
 function vocabLib(){
   stopPlay();
   $('seg').classList.add('hide');
-  const words = vocabEntries();
+  const words = vocabIndex(), PAGE = 80;
   app.innerHTML = `<div class="wrap notes">${topBar(ui('Vocabulary','Vocabulário'))}
     <h1>${ui('Vocabulary library','Biblioteca de vocabulário')}</h1>
     <p class="mean">${words.length} ${ui('words from all lessons','palavras de todas as lições')}</p>
@@ -361,37 +341,38 @@ function vocabLib(){
     <div class="vlist" id="vl"></div></div>`;
   $('bk').onclick = home;
   const vl = $('vl');
-  vl.addEventListener('click', e => {
-    const spk = e.target.closest('[data-say]');
-    if(spk){ if(!spk.onclick) triggerSayBtn(spk); return; }
-    const openBtn = e.target.closest('.wopen');
-    if(openBtn){ toggleWordCard(openBtn.closest('.wcard')); return; }
-    const more = e.target.closest('#vmore');
-    if(more) renderMore();
-  });
-  const BATCH = 100;
-  let current = words, shown = 0, lastLetter = '', hasQuery = false;
-  const cardHTML = w => {
-    const head = !hasQuery && w.letter !== lastLetter ? `<div class="letter">${esc(lastLetter = w.letter)}</div>` : '';
-    return head + wordCard(w.v, `<small class="lsrc">${esc(w.L.t)}</small>`);
-  };
-  function renderMore(){
-    const moreBtn = $('vmore'); if(moreBtn) moreBtn.remove();
-    const slice = current.slice(shown, shown + BATCH);
+  let curList = words, shown = 0, lastLetter = '', curQ = '';
+  const renderBatch = () => {
+    const more = $('vmore'); if(more) more.remove();
+    if(!curList.length){ vl.innerHTML = `<p>${ui('No words found.','Nenhuma palavra encontrada.')}</p>`; return; }
+    const slice = curList.slice(shown, shown + PAGE);
+    const html = slice.map(w => {
+      const L0 = w.sk[0]?.toUpperCase() || '';
+      const head = !curQ && L0 !== lastLetter ? `<div class="letter">${esc(lastLetter = L0)}</div>` : '';
+      return head + wordCard(w.v, `<small class="lsrc">${esc(w.L.t)}</small>`);
+    }).join('');
+    if(shown === 0) vl.innerHTML = html;
+    else vl.insertAdjacentHTML('beforeend', html);
     shown += slice.length;
-    const html = slice.map(cardHTML).join('')
-      + (shown < current.length ? `<button class="morebtn" id="vmore">${ui(`Show more (${current.length - shown} left)`,`Mostrar mais (faltam ${current.length - shown})`)}</button>` : '');
-    vl.insertAdjacentHTML('beforeend', html);
-  }
-  const draw = () => {
-    const q = norm($('vq').value);
-    hasQuery = !!q;
-    current = q ? words.filter(w => w.qk.includes(q)) : words;
-    shown = 0; lastLetter = '';
-    vl.innerHTML = current.length ? '' : `<p>${ui('No words found.','Nenhuma palavra encontrada.')}</p>`;
-    if(current.length) renderMore();
+    if(shown < curList.length){
+      const left = curList.length - shown;
+      vl.insertAdjacentHTML('beforeend', `<button class="morebtn" id="vmore" style="margin-top:8px">${ui(`Show more (${left} left)`,`Mostrar mais (faltam ${left})`)}</button>`);
+      $('vmore').onclick = renderBatch;
+    }
   };
-  let timer = 0;
+  vl.onclick = e => {
+    const sayBtn = e.target.closest('[data-say]');
+    if(sayBtn){ if(!sayBtn.onclick) triggerSayBtn(sayBtn); return; }
+    const openBtn = e.target.closest('.wopen');
+    if(openBtn){ toggleWordCard(openBtn.closest('.wcard')); }
+  };
+  const draw = () => {
+    curQ = norm($('vq').value);
+    curList = curQ ? words.filter(w => w.qk.includes(curQ)) : words;
+    shown = 0; lastLetter = '';
+    renderBatch();
+  };
+  let timer = null;
   $('vq').oninput = () => { clearTimeout(timer); timer = setTimeout(draw, 120); };
   draw();
   window.scrollTo(0,0);
@@ -493,15 +474,17 @@ $('sfx-choice').onclick = e => { const b = e.target.closest('button'); if(!b) re
 $('close-ov').onclick = () => { $('ov').classList.add('hide'); if(!app.querySelector('#stage')) home(); };
 $('ov').onclick = e => { if(e.target.id==='ov') $('close-ov').onclick(); };
 $('reset').onclick = () => {
-  if($('reset').dataset.c){ prog[lang] = {}; items[lang] = {}; extra[lang] = {}; save(); delete $('reset').dataset.c; $('reset').textContent = ui('Progress reset','Progresso reposto'); return; }
+  if($('reset').dataset.c){ prog[lang] = {}; items[lang] = {}; extra[lang] = {}; save('prog', 'items', 'extra'); delete $('reset').dataset.c; $('reset').textContent = ui('Progress reset','Progresso reposto'); return; }
   $('reset').dataset.c = 1; $('reset').textContent = ui('Tap again to confirm','Toca outra vez para confirmar');
 };
 
-/* Incremental input preparation: only inspects newly added element subtrees, skipping our own accent bars. */
 new MutationObserver(muts => {
-  for(const m of muts) for(const n of m.addedNodes){
-    if(n.nodeType === 1 && !n.classList.contains('accents')) prepInputs(n);
+  for(const m of muts){
+    for(const n of m.addedNodes){
+      if(n.nodeType === 1 && !n.classList.contains('accents')) prepInputs(n);
+    }
   }
 }).observe(app, {childList:true, subtree:true});
+
 try{ speechSynthesis.getVoices(); }catch(e){}
 setLang(lang);

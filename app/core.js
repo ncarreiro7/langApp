@@ -17,6 +17,7 @@ const dueIn = n => { const d = new Date(); d.setHours(0,0,0,0); d.setDate(d.getD
 const ICON = d => '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="'+d+'"/></svg>';
 const BACK = ICON('M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z');            // Material arrow_back
 const CLOSE = ICON('M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z'); // Material close
+const CHEV = ICON('M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6z'); // Material expand_more
 const SPK = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg>';
 const ART = /^(le |la |les |l'|un |une |des |du |de la |de |het |een |zich )/i;
 const PRON = {fr:['je','tu','il','elle','on','nous','vous','ils','elles'], nl:['ik','jij','je','u','hij','zij','ze','het','wij','we','jullie']};
@@ -155,7 +156,7 @@ function examplesFor(word){
    The box also decides how it is asked: choose → type → use in a sentence. */
 const wKey = w => 'w:' + String(w).toLowerCase(), cKey = t => 'c:' + t.v.toLowerCase();
 const usable = t => !t.f.some(f => f[0].includes('…')) && new Set(t.f.flatMap(f => variants(f[0]))).size > 1;
-const LVOC = {}, ITEMIX = {}, BAREIX = {};
+const LVOC = {}, ITEMIX = {};
 function lessonVocab(L){
   const key = lang + '|' + L.id;
   if(LVOC[key]) return LVOC[key];
@@ -172,17 +173,6 @@ function itemIndex(){
     (L.cs||[]).filter(usable).forEach(t => { const k = cKey(t); if(!m.has(k)) m.set(k, {key:k, L, t}); });
   });
   return ITEMIX[lang] = m;
-}
-function bareIndex(){
-  if(BAREIX[lang]) return BAREIX[lang];
-  const m = new Map();
-  for(const x of itemIndex().values()){
-    if(!x.v) continue;
-    const k = norm(bare(x.v[0]));
-    const list = m.get(k);
-    if(list) list.push(x); else m.set(k, [x]);
-  }
-  return BAREIX[lang] = m;
 }
 const lessonKeys = L => [...lessonVocab(L).map(v => wKey(v[0])), ...(L.cs||[]).filter(usable).map(cKey)];
 /* Words of mastered lessons enter the schedule; progress saved before this existed continues from the lesson's own box. */

@@ -1,13 +1,14 @@
-/* Stage activities: stories & documents, role-plays, Belgian forms, quick answers, sounds, and checkpoints. */
+/* Stage extras: stories, role-plays, interactive Belgian forms, quick answers, sound training, and checkpoints. */
 const EAR = ICON('M12 1a9 9 0 0 0-9 9v7c0 1.66 1.34 3 3 3h3v-8H5v-2a7 7 0 0 1 14 0v2h-4v8h3c1.66 0 3-1.34 3-3v-7a9 9 0 0 0-9-9z');
 const CHATI = ICON('M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z');
 const FORMI = ICON('M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 14H7v-2h10v2zm0-4H7v-2h10v2zm0-4H7V7h10v2z');
 const TARGET = ICON('M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.5 14.5-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4-7 7z');
 
-const EXTRAS_CACHE = {};
+// Optional activities of a stage, in this order: sound training, stories & documents, role-plays, forms, the checkpoint.
+const EXTRA_CACHE = {};
 function extrasIndex(){
   const ck = lang + '|' + trl;
-  if(EXTRAS_CACHE[ck]) return EXTRAS_CACHE[ck];
+  if(EXTRA_CACHE[ck]) return EXTRA_CACHE[ck];
   const all = [
     ...(typeof SOUNDS!=='undefined' && SOUNDS[lang] || []),
     ...(typeof STORIES!=='undefined' && STORIES[lang] || []),
@@ -21,7 +22,7 @@ function extrasIndex(){
     const list = byStage.get(x.st);
     if(list) list.push(x); else byStage.set(x.st, [x]);
   }
-  return EXTRAS_CACHE[ck] = {all, byStage, byId};
+  return EXTRA_CACHE[ck] = {all, byStage, byId};
 }
 const allExtras = () => extrasIndex().all;
 const extrasOf = si => extrasIndex().byStage.get(si) || [];
@@ -37,10 +38,13 @@ const extraTag = x => `${extraKind(x)} · ${x.st+1}. ${ui(stageOf(x.st)[0], stag
 const earlyNote = x => stageDone(x.st) ? '' : `<div class="hint">${ui('This uses the words of the whole stage. It is easiest after its lessons.','Isto usa as palavras de toda a etapa. É mais fácil depois das lições dela.')}</div>`;
 function setExtra(id, o){ extra[lang][id] = {...extra[lang][id], ...o}; markDay(); }
 
-/* ---------- STORIES AND DOCUMENTS ---------- */
+/* ---------- STORIES ---------- */
 const optionsCard = (q, k) => `<div class="qcard" data-q="${k}"><div class="qq"><b>${esc(q.q[0])}</b>${tr(q.q)?`<small>${esc(tr(q.q))}</small>`:''}</div>
   <div class="opts">${shuffle(q.o.map((o, i) => [o, i])).map(([o, i]) => `<button data-o="${i}">${esc(o)}</button>`).join('')}</div><div class="qr"></div></div>`;
+
+// The story line by line: who speaks, the line, its translation under it (hidden until the line is tapped)
 const storyLines = (S, hidden) => `<div class="lines${hidden ? ' hide' : ''}" id="sl">${S.rows.map((r, i) => `<div class="ln" data-i="${i}"><button class="lnt" aria-expanded="false">${r.who ? `<span class="who">${esc(r.who)}</span>` : ''}<span class="lx">${esc(r.t[0])}</span><small class="hide">${esc(trOr(r.t))}</small></button><button class="spk sm" data-say="${esc(r.t[0])}" aria-label="Listen">${SPK}</button></div>`).join('')}</div>`;
+// Text and translation stay hidden while listening, but one button opens both at any time
 const storyHelp = hidden => {
   const label = hidden
     ? (trl !== 'off' ? ui('Show text and translation','Mostrar texto e tradução') : ui('Show the text','Mostrar o texto'))
@@ -241,8 +245,8 @@ function rolePlay(R, round){
     say(T.say[0], rate);
     $('turn').innerHTML = `<div class="kind">${ui('Your turn','É a tua vez')}</div><div class="task">${esc(pick(T.task))}</div>
       <form id="rf"><input class="winp" id="ra" autocomplete="off" placeholder="${ui('Speak or type your answer','Fala ou escreve a resposta')}">
-      <div class="row2" style="margin-top:10px">${micHTML()}<button type="button" class="micbtn plain" id="sm">${ui('Show an answer','Mostrar uma resposta')}</button></div>${i===0 && round===1 ? micNote() : ''}
-      <button class="pri" id="chk" style="margin-top:10px">${ui('Answer','Responder')}</button></form><div id="rr"></div>`;
+      <div class="row2" style="margin-top:12px">${micHTML()}<button type="button" class="micbtn plain" id="sm">${ui('Show an answer','Mostrar uma resposta')}</button></div>${i===0 && round===1 ? micNote() : ''}
+      <button class="pri" id="chk" style="margin-top:12px">${ui('Answer','Responder')}</button></form><div id="rr"></div>`;
     bindMic($('ra'), $('mic'), model[0]);
     const go = label => { $('rr').insertAdjacentHTML('beforeend', `<div class="fbb"><button class="pri" id="cont">${label || (i+1 < R.turns.length ? ui('Continue','Continuar') : ui('Finish the round','Terminar a ronda'))}</button></div>`); $('cont').onclick = () => turn(i+1); $('cont').focus({preventScroll:true}); bindSay($('rr')); $('rr').scrollIntoView({block:'nearest', behavior:'smooth'}); };
     const lock = () => { $('rf').classList.add('hide'); clearMic(); };
@@ -279,7 +283,7 @@ function rolePlay(R, round){
   window.scrollTo(0,0);
 }
 
-/* ---------- QUICK ANSWERS, SOUNDS, CHECKPOINTS ---------- */
+/* ---------- QUICK ANSWERS (content-questions.js) ---------- */
 const qaAll = () => typeof QUESTIONS !== 'undefined' && QUESTIONS[lang] || [];
 const stageNow = () => { const n = courseLessons().find(l => !progOf(l.id)?.pass); return n ? pathOf(n)?.si ?? 0 : (PATH[lang] || []).length; };
 const qaPool = () => { const now = stageNow(), done = qaAll().filter(q => q.st < now); return done.length ? done : qaAll().filter(q => q.st === 0); };
@@ -300,6 +304,8 @@ function quickAnswers(){
   $('go').onclick = () => { run = {mode:'qa', steps, i:0, ok:0, n:0, wrong:[]}; step(); };
   window.scrollTo(0, 0);
 }
+
+/* ---------- SOUNDS (content-sounds.js) ---------- */
 function soundPage(S){
   stopPlay();
   $('seg').classList.add('hide');
@@ -314,6 +320,8 @@ function soundPage(S){
   };
   window.scrollTo(0, 0);
 }
+
+/* ---------- CHECKPOINTS (content-cando.js) ---------- */
 const cando = si => { const s = stageOf(si); return s && typeof CANDO !== 'undefined' ? CANDO[s[0]] : null; };
 const stageLvl = si => lvl(lessonById(stageOf(si)[2][0]));
 const levelEnd = si => { const n = stageOf(si + 1); return !n || stageLvl(si + 1) !== stageLvl(si); };
