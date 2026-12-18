@@ -322,11 +322,11 @@ const fullRulesHTML = L => L.words ? `<div class="vcards">${vocabCards(L.v)}</di
 const LSECS = L => [
   ['what', ui('What it is','O que é')],
   ['forms', L && L.cs && L.cs.length ? ui('Conjugation','Conjugação') : ui('Key forms','Formas')],
+  ['when', ui("When it's used",'Quando se usa')],
   ['rule', ui('The rule','A regra')],
   ['watch', ui('Watch out','Atenção')],
   ['how', ui('Sentence patterns','Padrões de frase')],
   ['meet', ui('Examples to hear','Exemplos para ouvir')],
-  ['when', ui("When it's used",'Quando se usa')],
   ['cmp', 'Comparado com o português']
 ];
 /* Audio examples (folded on the lesson page so the core table & rule stay front and centre). */
@@ -343,13 +343,13 @@ function lessonHTML(L, withNav = false){
   const parts = [
     `<section class="lsec" id="sec-what"><div class="keybox"><div class="kl">${T.what}</div><p>${md(pick(g.what))}</p>${keyHTML(L)}</div></section>`,
     formsBody ? `<section class="lsec" id="sec-forms">${formsBody}</section>` : '',
+    sec('when', g.when && g.when.length ? introItems(g.when, pick, seen) : ''),
     sec('rule', introItems(L.i, pick, seen)),
     g.watch && g.watch.length ? `<section class="lsec watch" id="sec-watch"><div class="kl">${T.watch}</div>${introItems(g.watch, pick, seen)}</section>` : '',
     withNav ? fold('how', g.how && g.how.length ? introItems(g.how, pick, seen) : '') : sec('how', g.how && g.how.length ? introItems(g.how, pick, seen) : ''),
     meet ? fold('meet', meet) : '',
-    withNav ? fold('when', g.when && g.when.length ? introItems(g.when, pick, seen) : '') : sec('when', g.when && g.when.length ? introItems(g.when, pick, seen) : ''),
     trl==='pt' && g.cmp && g.cmp.length ? (withNav ? fold('cmp', introItems(g.cmp, p => p[0], seen)) : `<section class="lsec cmp" id="sec-cmp"><div class="kl">${T.cmp}</div>${introItems(g.cmp, p => p[0], seen)}</section>`) : ''];
-  const has = {forms: !!formsBody, rule: true, watch: !!(g.watch && g.watch.length), how: !!(g.how && g.how.length), meet: !!meet, when: !!(g.when && g.when.length), cmp: trl==='pt' && !!(g.cmp && g.cmp.length)};
+  const has = {forms: !!formsBody, when: !!(g.when && g.when.length), rule: true, watch: !!(g.watch && g.watch.length), how: !!(g.how && g.how.length), meet: !!meet, cmp: trl==='pt' && !!(g.cmp && g.cmp.length)};
   const present = LSECS(L).filter(([id]) => id!=='what' && has[id]);
   const nav = withNav ? `<nav class="secnav" aria-label="${ui('On this page','Nesta página')}">${present.map(([id,t]) => `<button data-sec="${id}">${t}</button>`).join('')}</nav>` : '';
   return nav + parts.join('');

@@ -89,7 +89,7 @@ Every stage ends with 2–3 stories and usually 1–4 role-plays. They are optio
 - Their sound starts with a button that says so (Play, Start, Continue). This is the only exception to the speaker-button rule in section 6.
 
 ### The lesson page
-One page with section links: **What it is → Conjugation / Key forms → The rule → Watch out**, followed by folded sections (**Sentence patterns**, **Examples to hear**, **When it's used**, **Compared with Portuguese**). Verb tables (`cs`) and key form tables (`tb`) sit prominently right after *What it is* in a highlighted hero card so they stand out. *Examples to hear* shows the first three `x` sentences of up to 8 words, so put clear examples of the rule first in `x`. An example already shown higher up is not repeated, so give each section its own.
+One page with section links: **What it is → Conjugation / Key forms → When it's used → The rule → Watch out**, followed by folded sections (**Sentence patterns**, **Examples to hear**, **Compared with Portuguese**). Verb tables (`cs`) and key form tables (`tb`) sit prominently right after *What it is* in a highlighted hero card so they stand out. *Examples to hear* shows the first three `x` sentences of up to 8 words, so put clear examples of the rule first in `x`. An example already shown higher up is not repeated, so give each section its own.
 
 | Field | Content |
 |---|---|
