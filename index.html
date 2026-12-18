@@ -363,6 +363,23 @@ textarea.winp{resize:vertical;font:inherit;font-size:18px}
 .vchoice button[aria-pressed=true]{background:var(--sc);color:var(--on-sc);font-weight:500}
 .vchoice .vtest{text-align:center;font-weight:500;color:var(--primary);border:1px solid var(--outline)}
 #reset{border-radius:999px;background:transparent;border-color:var(--outline);color:var(--primary)}
+/* interactive Belgian forms */
+.fcard{background:var(--pc);color:var(--on-pc);border-radius:16px;padding:16px;margin:14px 0 20px}
+.fcard dl{margin:10px 0 0;display:grid;gap:6px}
+.fcard dl>div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid color-mix(in srgb,currentColor 16%,transparent);padding-top:6px;font-size:15px}
+.fcard dt{opacity:.82}.fcard dd{margin:0;font-weight:500;text-align:right}
+.fform{display:grid;gap:14px}
+.frow{background:var(--c-low);border-radius:16px;padding:14px 16px}
+.flab{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.flab label{font-size:16px}
+.fpick{display:flex;flex-wrap:wrap;gap:8px}
+.fpick button{min-height:42px;border-radius:999px;padding:0 16px;font-size:15px;background:var(--c-lowest)}
+.fpick button[aria-pressed=true]{background:var(--sc);color:var(--on-sc);border-color:var(--primary)}
+.fpick button.ok{background:var(--ok);color:var(--on-ok);border-color:var(--ok)}
+.fpick button.no{background:var(--err);color:var(--on-err);border-color:var(--err)}
+.fres{margin-top:8px;font-size:14px;color:var(--soft)}
+.fok{color:var(--ok);font-weight:600}.fno{color:var(--err);font-weight:600}
+.ftip{margin-top:4px;font-size:13px;color:var(--soft)}
 /* snackbar */
 #toast{position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto;background:var(--inv);color:var(--on-inv);padding:14px 16px;border-radius:4px;font-size:14px;line-height:20px;z-index:20;box-shadow:var(--e2);opacity:0;transform:translateY(10px);transition:.2s var(--ease);pointer-events:none}#toast.on{opacity:1;transform:none}
 </style>
@@ -400,42 +417,44 @@ textarea.winp{resize:vertical;font:inherit;font-size:18px}
 </div></div>
 
 <div class="ov hide" id="rs-ov"></div>
-<script src="content/content-numbers.js?v=20261218b"></script>
-<script src="content/content-fr.js?v=20261218b"></script>
-<script src="content/content-nl.js?v=20261218b"></script>
-<script src="content/content-topics.js?v=20261218b"></script>
-<script src="content/content-a1.js?v=20261218b"></script>
-<script src="content/content-deixis.js?v=20261218b"></script>
-<script src="content/content-articles.js?v=20261218b"></script>
-<script src="content/content-plural.js?v=20261218b"></script>
-<script src="content/content-a2-fr.js?v=20261218b"></script>
-<script src="content/content-a2-nl.js?v=20261218b"></script>
-<script src="content/content-opposites.js?v=20261218b"></script>
-<script src="content/content-examples.js?v=20261218b"></script>
-<script src="content/content-firststeps.js?v=20261218b"></script>
-<script src="content/content-describe.js?v=20261218b"></script>
-<script src="content/content-home.js?v=20261218b"></script>
-<script src="content/content-verbs-fr.js?v=20261218b"></script>
-<script src="content/content-stage1.js?v=20261218b"></script>
-<script src="content/content-wants.js?v=20261218b"></script>
-<script src="content/content-speak.js?v=20261218b"></script>
-<script src="content/content-words-fr.js?v=20261218b"></script>
-<script src="content/content-words-nl.js?v=20261218b"></script>
-<script src="content/content-grammar-extra.js?v=20261218b"></script>
-<script src="content/content-grammar-a2.js?v=20261218b"></script>
-<script src="content/content-words-a2.js?v=20261218b"></script>
-<script src="content/content-drills.js?v=20261218b"></script>
-<script src="content/content-path.js?v=20261218b"></script>
-<script src="content/content-stories.js?v=20261218b"></script>
-<script src="content/content-stories-a2.js?v=20261218b"></script>
-<script src="content/content-roles.js?v=20261218b"></script>
-<script src="content/content-roles-a2.js?v=20261218b"></script>
-<script src="content/content-questions.js?v=20261218b"></script>
-<script src="content/content-sounds.js?v=20261218b"></script>
-<script src="content/content-cando.js?v=20261218b"></script>
-<script src="audio/index.js?v=20261218b"></script>
-<script src="speech.js?v=20261218b"></script>
-<script src="whisper.js?v=20261218b"></script>
-<script src="app.js?v=20261218b"></script>
+<script src="content/content-numbers.js?v=20261218c"></script>
+<script src="content/content-fr.js?v=20261218c"></script>
+<script src="content/content-nl.js?v=20261218c"></script>
+<script src="content/content-topics.js?v=20261218c"></script>
+<script src="content/content-a1.js?v=20261218c"></script>
+<script src="content/content-deixis.js?v=20261218c"></script>
+<script src="content/content-articles.js?v=20261218c"></script>
+<script src="content/content-plural.js?v=20261218c"></script>
+<script src="content/content-a2-fr.js?v=20261218c"></script>
+<script src="content/content-a2-nl.js?v=20261218c"></script>
+<script src="content/content-opposites.js?v=20261218c"></script>
+<script src="content/content-examples.js?v=20261218c"></script>
+<script src="content/content-firststeps.js?v=20261218c"></script>
+<script src="content/content-describe.js?v=20261218c"></script>
+<script src="content/content-home.js?v=20261218c"></script>
+<script src="content/content-verbs-fr.js?v=20261218c"></script>
+<script src="content/content-stage1.js?v=20261218c"></script>
+<script src="content/content-wants.js?v=20261218c"></script>
+<script src="content/content-speak.js?v=20261218c"></script>
+<script src="content/content-words-fr.js?v=20261218c"></script>
+<script src="content/content-words-nl.js?v=20261218c"></script>
+<script src="content/content-grammar-extra.js?v=20261218c"></script>
+<script src="content/content-grammar-a2.js?v=20261218c"></script>
+<script src="content/content-grammar-plus.js?v=20261218c"></script>
+<script src="content/content-words-a2.js?v=20261218c"></script>
+<script src="content/content-drills.js?v=20261218c"></script>
+<script src="content/content-path.js?v=20261218c"></script>
+<script src="content/content-stories.js?v=20261218c"></script>
+<script src="content/content-stories-a2.js?v=20261218c"></script>
+<script src="content/content-roles.js?v=20261218c"></script>
+<script src="content/content-roles-a2.js?v=20261218c"></script>
+<script src="content/content-questions.js?v=20261218c"></script>
+<script src="content/content-sounds.js?v=20261218c"></script>
+<script src="content/content-forms.js?v=20261218c"></script>
+<script src="content/content-cando.js?v=20261218c"></script>
+<script src="audio/index.js?v=20261218c"></script>
+<script src="speech.js?v=20261218c"></script>
+<script src="whisper.js?v=20261218c"></script>
+<script src="app.js?v=20261218c"></script>
 </body>
 </html>

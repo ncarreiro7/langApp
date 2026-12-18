@@ -13,8 +13,8 @@ for(const f of files){                       // one script per file, like the br
   try{ vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx, {filename: f}); }
   catch(e){ console.error(`${f} does not load: ${e.message}\n${(e.stack || '').split('\n').slice(0, 2).join('\n')}`); process.exit(1); }
 }
-const data = vm.runInContext('({LESSONS, OPP, WEX, SUBJ, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, CANDO, NUMS, PATH: typeof PATH === "undefined" ? null : PATH})', ctx);
-const {LESSONS, OPP, SUBJ, PATH, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, CANDO, NUMS} = data;
+const data = vm.runInContext('({LESSONS, OPP, WEX, SUBJ, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, FORMS: typeof FORMS === "undefined" ? {fr:[],nl:[]} : FORMS, CANDO, NUMS, PATH: typeof PATH === "undefined" ? null : PATH})', ctx);
+const {LESSONS, OPP, SUBJ, PATH, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, FORMS, CANDO, NUMS} = data;
 const only = new Set(process.argv.slice(2));
 
 const isStr = x => typeof x === 'string' && x.trim() !== '';
@@ -166,6 +166,15 @@ for(const lang of ['fr', 'nl']){
   QUESTIONS[lang].forEach(q => { const who = `question "${q.q[0]}"`; text3(who, q.q); text3(who, q.a); if(!PATH[lang][q.st]) bad({id:who}, 'no such stage');
     if(q.need && !q.need.split(' ').every(g => g.split('|').some(x => norm(q.a[0]).split(' ').includes(norm(x))))) bad({id:who}, `the model answer "${q.a[0]}" does not contain "${q.need}"`); });
   SOUNDS[lang].forEach(S => { if(!PATH[lang][S.st] || S.pairs.length < 4 || S.say.length < 1) bad(S, 'needs a stage, 4+ pairs and something to say'); S.tips.forEach(t => t[3].forEach(w => text3(S.id, w))); S.pairs.flat().forEach(w => text3(S.id, w)); S.say.forEach(w => text3(S.id, w)); });
+  (FORMS[lang] || []).forEach(F => {
+    if(!PATH[lang][F.st] || !isStr(F.t) || !pair(F.m) || !pair(F.intro) || !F.card.length || !F.fields.length) bad(F, 'form needs stage, title, meaning, intro, card and fields');
+    F.fields.forEach((f, k) => {
+      if(!isStr(f.lab) || !isStr(f.en) || !isStr(f.pt) || !Array.isArray(f.acc) || !f.acc.length) bad(F, `field ${k+1}: invalid`);
+      if(BR.test(f.pt)) bad(F, `field ${k+1}: Brazilian Portuguese? "${f.pt}"`);
+      if(f.tip){ if(!pair(f.tip)) bad(F, `field ${k+1}: tip must be [en, pt]`); else { if(EN_PT.test(f.tip[0])) bad(F, `field ${k+1}: English tip refers to Portuguese`); if(BR.test(f.tip[1])) bad(F, `field ${k+1}: Brazilian Portuguese in tip`); } }
+      if(f.kind === 'pick' && (!Array.isArray(f.opts) || f.opts.length < 2 || !f.acc.some(a => f.opts.includes(a)))) bad(F, `field ${k+1}: pick options must include an accepted answer`);
+    });
+  });
   PATH[lang].forEach(([en]) => { const c = CANDO[en]; if(!c) return bad({id:'CANDO'}, `nothing for stage "${en}"`); if(!c.can.every(pair)) bad({id:'CANDO'}, `${en}: [en, pt] needed`); if(c.write) text3(`writing "${en}"`, c.write[lang].model); });
   ['n20','n100','eur','time'].forEach(k => { if(!(NUMS[lang][k] || []).length) bad({id:'NUMS'}, `${lang}.${k} is empty`); });
 }

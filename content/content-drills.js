@@ -394,3 +394,91 @@ drill([null,'nl-er'],[
 ["pron",null,null,"Ze werkt (in de bank).","Ze werkt er.","She works there.","Ela trabalha lá."],
 ["pron",null,null,"Ik heb drie (kinderen).","Ik heb er drie.","I have three.","Tenho três."],
 ["pron",null,null,"Ik denk (aan mijn werk).","Ik denk eraan.|Ik denk er aan.","I'm thinking about it.","Penso nisso."]]);
+
+
+/* ───── Extra grammar lessons (content-grammar-plus.js) ───── */
+drill(['fr-cest', null],[
+["gap","___ un bon médecin.","C'est",null,null,"He's a good doctor.","É um bom médico."],
+["gap","Ma voisine ? ___ médecin.","Elle est",null,null,"My neighbour? She's a doctor.","A minha vizinha? É médica."],
+["gap","___ mes collègues de Bruxelles.","Ce sont",null,null,"They're my colleagues from Brussels.","São os meus colegas de Bruxelas."],
+["gap","Le français, ___ facile !","c'est",null,null,"French is easy!","O francês é fácil!"],
+["gap","Mon frère ? ___ grand et gentil.","Il est",null,null,"My brother? He's tall and kind.","O meu irmão? É alto e simpático."],
+["pl","C'est mon ami.","Ce sont mes amis.",null,null,"They're my friends.","São os meus amigos."],
+["neg","C'est un petit magasin.","Ce n'est pas un petit magasin.",null,null,"It's not a small shop.","Não é uma loja pequena."]]);
+
+drill(['fr-ilfaut', null],[
+["gap","___ attendre dix minutes.","Il faut",null,null,"You have to wait ten minutes.","É preciso esperar dez minutos."],
+["neg","Il faut fumer ici.","Il ne faut pas fumer ici.",null,null,"You mustn't smoke here.","Não se pode fumar aqui."],
+["neg","Il faut un rendez-vous.","Il ne faut pas de rendez-vous.",null,null,"You don't need an appointment.","Não é preciso marcação."],
+["gap","Pour la commune, il faut ___ carte d'identité.","une|votre|la",null,null,"For the town hall you need an ID card.","Para a câmara municipal é preciso um cartão de identidade."],
+["start:Il faut","Je dois payer par carte.","Il faut payer par carte.",null,null,"You have to pay by card.","É preciso pagar com cartão."],
+["start:Il faut","Nous devons partir tôt.","Il faut partir tôt.",null,null,"We have to leave early.","É preciso sair cedo."]]);
+
+drill(['fr-toniques', null],[
+["gap","Tu viens avec ___ ? (je)","moi",null,null,"Are you coming with me?","Vens comigo?"],
+["gap","Ce café est pour ___. (tu)","toi",null,null,"This coffee is for you.","Este café é para ti."],
+["gap","Nous mangeons chez ___. (ils)","eux",null,null,"We're eating at their place.","Comemos em casa deles."],
+["gap","Je travaille avec ___. (il)","lui",null,null,"I work with him.","Trabalho com ele."],
+["pron","Je vais au cinéma avec (mes amis).","Je vais au cinéma avec eux.",null,null,"I'm going to the cinema with them.","Vou ao cinema com eles."],
+["pron","Ce document est pour (mon frère).","Ce document est pour lui.",null,null,"This document is for him.","Este documento é para ele."],
+["start:Moi,","J'habite à Liège.","Moi, j'habite à Liège.",null,null,"Me, I live in Liège.","Eu moro em Liège."]]);
+
+drill(['fr-passe-imp', null],[
+["gap","Il ___ quand je suis sorti. (pleuvoir)","pleuvait",null,null,"It was raining when I went out.","Estava a chover quando saí."],
+["gap","Je dormais quand le téléphone ___. (sonner)","a sonné",null,null,"I was sleeping when the phone rang.","Estava a dormir quando o telefone tocou."],
+["gap","Hier, il ___ froid, alors j'ai pris le bus. (faire)","faisait",null,null,"Yesterday it was cold, so I took the bus.","Ontem estava frio, por isso apanhei o autocarro."],
+["gap","Avant, j'___ à Porto. (habiter)","habitais",null,null,"Before, I lived in Porto.","Antes morava no Porto."],
+["gap","J'attendais le bus quand j'___ Marc. (voir)","ai vu",null,null,"I was waiting for the bus when I saw Marc.","Estava à espera do autocarro quando vi o Marc."],
+["join:quand","Je travaillais. Tu as téléphoné.","Je travaillais quand tu as téléphoné.",null,null,"I was working when you phoned.","Estava a trabalhar quando telefonaste."]]);
+
+drill([null, 'nl-spelling'],[
+["pl",null,null,"de straat","de straten|straten","the streets","as ruas"],
+["pl",null,null,"de man","de mannen|mannen","the men","os homens"],
+["pl",null,null,"de boom","de bomen|bomen","the trees","as árvores"],
+["pl",null,null,"het huis","de huizen|huizen","the houses","as casas"],
+["pl",null,null,"de brief","de brieven|brieven","the letters","as cartas"],
+["gap",null,null,"Ik heb een ___ jas. (wit)","witte","I have a white coat.","Tenho um casaco branco."],
+["gap",null,null,"We wonen in een ___ huis. (groot)","groot|grote","We live in a big house.","Moramos numa casa grande."],
+["gap",null,null,"Ik ___ graag met de trein. (reizen)","reis","I like travelling by train.","Gosto de viajar de comboio."]]);
+
+drill([null, 'nl-staan'],[
+["gap",null,null,"De auto ___ voor het huis.","staat","The car is in front of the house.","O carro está em frente à casa."],
+["gap",null,null,"Het boek ___ op de tafel.","ligt","The book is on the table.","O livro está em cima da mesa."],
+["gap",null,null,"Mijn sleutels ___ in mijn tas.","zitten","My keys are in my bag.","As minhas chaves estão na mala."],
+["gap",null,null,"Het adres ___ op de kaart.","staat","The address is on the card.","A morada está no cartão."],
+["gap",null,null,"Mijn jas ___ in de kast.","hangt","My coat is hanging in the cupboard.","O meu casaco está pendurado no armário."],
+["gap",null,null,"Gent ___ in België.","ligt","Ghent is in Belgium.","Gante fica na Bélgica."]]);
+
+drill([null, 'nl-volgorde'],[
+["neg",null,null,"Hij gaat vandaag naar het werk.","Hij gaat vandaag niet naar het werk.","He isn't going to work today.","Hoje ele não vai trabalhar."],
+["neg",null,null,"Ik kan morgen komen.","Ik kan morgen niet komen.","I can't come tomorrow.","Amanhã não posso vir."],
+["start:Morgen",null,null,"Ik ga met de trein naar Gent.","Morgen ga ik met de trein naar Gent.","Tomorrow I'm going to Ghent by train.","Amanhã vou de comboio para Gante."],
+["join:omdat",null,null,"Ik blijf thuis. Ik moet werken.","Ik blijf thuis omdat ik moet werken.|Ik blijf thuis, omdat ik moet werken.","I'm staying home because I have to work.","Fico em casa porque tenho de trabalhar."],
+["join:dat",null,null,"Ze zegt het. Ze kan morgen niet komen.","Ze zegt dat ze morgen niet kan komen.","She says she can't come tomorrow.","Ela diz que amanhã não pode vir."],
+["gap",null,null,"Ik ga ___ naar Brussel. (morgen / met de bus)","morgen met de bus","I'm going to Brussels by bus tomorrow.","Amanhã vou de autocarro para Bruxelas."]]);
+
+drill([null, 'nl-partikels'],[
+["gap",null,null,"Kom ___ binnen!","maar","Come right in!","Entra à vontade!"],
+["gap",null,null,"Kan ik u ___ iets vragen?","even","Can I quickly ask you something?","Posso perguntar-lhe só uma coisa?"],
+["gap",null,null,"Kijk ___ naar deze foto!","eens","Have a look at this photo!","Olha lá para esta foto!"],
+["gap",null,null,"Ik heb geen koffie, maar ik heb ___ thee.","wel","I don't have coffee, but I do have tea.","Não tenho café, mas tenho chá."],
+["gap",null,null,"Je komt morgen ___?","toch","You're coming tomorrow, right?","Vens amanhã, não vens?"],
+["say",null,null,"Ga zitten! (+ maar)","Ga maar zitten!|Ga maar zitten.","Please, have a seat!","Senta-te à vontade!"],
+["say",null,null,"Wacht! (+ even)","Wacht even!|Wacht even.","Wait a moment!","Espera um instante!"]]);
+
+drill([null, 'nl-voorzetsel-v'],[
+["gap",null,null,"Ik wacht ___ de bus.","op","I'm waiting for the bus.","Estou à espera do autocarro."],
+["gap",null,null,"Hij denkt vaak ___ zijn familie.","aan","He often thinks of his family.","Ele pensa muitas vezes na família."],
+["gap",null,null,"We kijken ___ een film.","naar","We're watching a film.","Estamos a ver um filme."],
+["gap",null,null,"Ze praten ___ hun nieuwe job.","over","They're talking about their new job.","Estão a falar do novo emprego."],
+["gap",null,null,"Mijn dochter is bang ___ grote honden.","voor","My daughter is afraid of big dogs.","A minha filha tem medo de cães grandes."],
+["pron",null,null,"Ik wacht (op de trein).","Ik wacht erop.|Ik wacht er op.","I'm waiting for it.","Estou à espera dele."],
+["pron",null,null,"We praten (over het probleem).","We praten erover.|We praten er over.","We're talking about it.","Estamos a falar sobre isso."]]);
+
+drill([null, 'nl-worden'],[
+["gap",null,null,"Uw kaart ___ morgen opgestuurd.","wordt","Your card is being sent tomorrow.","O seu cartão é enviado amanhã."],
+["gap",null,null,"De brieven ___ vandaag bezorgd.","worden","The letters are delivered today.","As cartas são entregues hoje."],
+["gap",null,null,"Mijn fiets ___ gisteren gestolen.","is","My bike was stolen yesterday.","A minha bicicleta foi roubada ontem."],
+["gap",null,null,"Het dossier ___ nu behandeld.","wordt","The file is being processed now.","O processo está a ser tratado agora."],
+["neg",null,null,"De trein wordt afgeschaft.","De trein wordt niet afgeschaft.","The train is not cancelled.","O comboio não foi cancelado."],
+["q",null,null,"De factuur wordt per mail gestuurd.","Wordt de factuur per mail gestuurd?","Is the bill sent by email?","A fatura é enviada por e-mail?"]]);

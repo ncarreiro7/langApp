@@ -125,7 +125,7 @@ One page with section links: **Listen first → What it is → When it's used �
 - *Write it* and *Speak* use only the lesson's own sentences (`b`, `x`), never `WEX`, and offer "Mostrar palavras".
 - **Wrong answers explain:** what was chosen, the right answer, the full sentence with translation, and why (for a verb form, which subject it belongs to), plus "Rever a regra".
 - **`judge()` decides typed sentences.** Right too: another correct word order, *tu / vous* and *nous / on* or *je / u* when the translation doesn't tell them apart. Wrong: a verb form, an ending, an article, mixed polite and informal. One slipped letter inside a word is "almost". The button "My answer means the same" takes an exercise out of the score.
-- Be fair: missing accents count as "almost", a missing article is accepted with a reminder, a wrong article is wrong, another taught word with the same meaning is accepted, and *Speak* never counts as a mistake in the learner's memory.
+- Be fair: missing accents count as "almost", a missing article (or *een* for *de/het*) is accepted with a reminder and returns tomorrow without advancing its review box, a wrong article is wrong, another taught word with the same meaning is accepted, and *Speak* never counts as a mistake in the learner's memory.
 - Answer fields set the target language, switch off autocorrect and have an accent bar.
 
 ## 6. Look and sound
@@ -167,4 +167,4 @@ A level is complete when a learner who has mastered its lessons can do this with
 4. Drills exist for about half of the grammar lessons. The others have verb tables or fixed phrases; check which still need them.
 5. Pronunciation is trained by ear and by saying sentences; nothing tells the learner which sound was wrong.
 6. Outside Claude, free writing and free speaking can only be compared with a model.
-7. No lesson for frequent Dutch verb + preposition pairs (*wachten op, denken aan*), and no French *plus-que-parfait* or *dont*: leave these for B1 unless a text needs them.
+7. No French *plus-que-parfait* or *dont*: leave these for B1 unless a text needs them.

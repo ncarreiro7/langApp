@@ -19769,9 +19769,996 @@
  },
  {
   "lang": "fr",
+  "id": "bl597i40ph",
+  "text": "c'est",
+  "say": "c'est",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1q3y52aowya",
+  "text": "ce sont",
+  "say": "ce sont",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1p7qa5l1pg2",
+  "text": "le métier",
+  "say": "le métier",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "5hoah69hds",
+  "text": "l'idée",
+  "say": "l'idée",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2es7ry335yp",
+  "text": "C'est mon collègue Marc.",
+  "say": "C'est mon collègue Marc.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1bl3d6wwsoc",
+  "text": "Il est belge et très gentil.",
+  "say": "Il est belge et très gentil.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2fxixo7qrsu",
+  "text": "C'est une bonne idée !",
+  "say": "C'est une bonne idée !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "13y6uzzolbs",
+  "text": "Elle est médecin à Bruxelles.",
+  "say": "Elle est médecin à Bruxelles.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "24yh6y7q2nn",
+  "text": "Ce sont des chaussures chères.",
+  "say": "Ce sont des chaussures chères.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "3n4ksvcjlh",
+  "text": "C'est un métier intéressant.",
+  "say": "C'est un métier intéressant.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1nw9t0hhuuv",
+  "text": "C'est un bon médecin.",
+  "say": "C'est un bon médecin.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "18molb3wgqe",
+  "text": "Elle est professeur à Liège.",
+  "say": "Elle est professeur à Liège.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "22bgl7bkzlk",
+  "text": "Ma sœur ? Elle est médecin.",
+  "say": "Ma sœur ? Elle est médecin.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "11253g8ufgl",
+  "text": "Ce sont mes amis de Porto.",
+  "say": "Ce sont mes amis de Porto.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1avi9yh0vx4",
+  "text": "C'est mon voisin.",
+  "say": "C'est mon voisin.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "32k0hw273t",
+  "text": "Il est portugais.",
+  "say": "Il est portugais.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "158sqizm03j",
+  "text": "Le manteau ? Il est rouge.",
+  "say": "Le manteau ? Il est rouge.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "54sd6rjg0l",
+  "text": "c'est + masc.",
+  "say": "c'est + masc.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "267fpb2mwl3",
+  "text": "Le français, c'est facile !",
+  "say": "Le français, c'est facile !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "r042u42as8",
+  "text": "Ana montre une photo à Paul. Elle dit :",
+  "say": "Ana montre une photo à Paul. Elle dit :",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "b05bur3kvd",
+  "text": "Regarde ! C'est mon frère Pedro. Il est professeur à Gand.",
+  "say": "Regarde ! C'est mon frère Pedro. Il est professeur à Gand.",
+  "voice": "f2"
+ },
+ {
+  "lang": "fr",
+  "id": "1jwvfoo2qrh",
+  "text": "Paul demande :",
+  "say": "Paul demande :",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "280v29vxm21",
+  "text": "Et la femme à droite ?",
+  "say": "Et la femme à droite ?",
+  "voice": "m"
+ },
+ {
+  "lang": "fr",
+  "id": "2f9y3ka59xw",
+  "text": "C'est sa femme, Marta. Elle est médecin. C'est un métier très important.",
+  "say": "C'est sa femme, Marta. Elle est médecin. C'est un métier très important.",
+  "voice": "f2"
+ },
+ {
+  "lang": "fr",
+  "id": "1brjom0wyqv",
+  "text": "Paul dit :",
+  "say": "Paul dit :",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "kcuexozpms",
+  "text": "Et les deux enfants ?",
+  "say": "Et les deux enfants ?",
+  "voice": "m"
+ },
+ {
+  "lang": "fr",
+  "id": "11j35rddd9v",
+  "text": "Ana sourit :",
+  "say": "Ana sourit :",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "22a7b5y0ct",
+  "text": "Ce sont mes nièces. Elles sont très drôles !",
+  "say": "Ce sont mes nièces. Elles sont très drôles !",
+  "voice": "f2"
+ },
+ {
+  "lang": "fr",
+  "id": "1xktq02u8fx",
+  "text": "C'est mon collègue.",
+  "say": "C'est mon collègue.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "21lmod573rw",
+  "text": "C'est facile !",
+  "say": "C'est facile !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1dysaxq6tu5",
+  "text": "Il est gentil.",
+  "say": "Il est gentil.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1kizwww3ala",
+  "text": "C'est ma voisine.",
+  "say": "C'est ma voisine.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "ak79df6gvt",
+  "text": "Ce sont mes amis.",
+  "say": "Ce sont mes amis.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2u18b5365r",
+  "text": "Il est belge.",
+  "say": "Il est belge.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1y37x8edza8",
+  "text": "Elle est professeur.",
+  "say": "Elle est professeur.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "rkub91eu12",
+  "text": "Ils sont grands.",
+  "say": "Ils sont grands.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "z4nyctncg7",
+  "text": "C'est un bon professeur.",
+  "say": "C'est un bon professeur.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "20xmxexlmi0",
+  "text": "La Belgique, c'est grand ?",
+  "say": "La Belgique, c'est grand ?",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1j9r3wst9po",
+  "text": "Elle est portugaise. C'est une amie.",
+  "say": "Elle est portugaise. C'est une amie.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "o46z6af9jj",
+  "text": "C'est un petit magasin. Il est cher.",
+  "say": "C'est un petit magasin. Il est cher.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "qkyo0fr6oa",
+  "text": "C'est Julie. Elle est gentille.",
+  "say": "C'est Julie. Elle est gentille.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "uwd8g9s0ba",
+  "text": "il ne faut pas",
+  "say": "il ne faut pas",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2qgm4dvnez",
+  "text": "la règle",
+  "say": "la règle",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "jylrlpihtx",
+  "text": "Il faut attendre dix minutes.",
+  "say": "Il faut attendre dix minutes.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "vfibx80nke",
+  "text": "Il faut une carte d'identité.",
+  "say": "Il faut une carte d'identité.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "153twh8gw3g",
+  "text": "Pour le travail, il faut parler français.",
+  "say": "Pour le travail, il faut parler français.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "24f6vbpgu5s",
+  "text": "Il faut partir tôt demain.",
+  "say": "Il faut partir tôt demain.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1v74e80x2xw",
+  "text": "Il ne faut pas payer maintenant.",
+  "say": "Il ne faut pas payer maintenant.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "13etmkofvaj",
+  "text": "Il faut prendre un rendez-vous.",
+  "say": "Il faut prendre un rendez-vous.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "umr7vvqsoo",
+  "text": "Il ne faut pas fumer dans le train.",
+  "say": "Il ne faut pas fumer dans le train.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "38fbvhc890",
+  "text": "Il faut attendre à la porte.",
+  "say": "Il faut attendre à la porte.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "fht5bkaxhw",
+  "text": "Pour la commune, il faut un document.",
+  "say": "Pour la commune, il faut un document.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "b1c1pbgcif",
+  "text": "Pedro arrive à la commune le matin. Il demande à l'employé :",
+  "say": "Pedro arrive à la commune le matin. Il demande à l'employé :",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1pviwv8lw1h",
+  "text": "Bonjour, monsieur. Qu'est-ce qu'il faut faire ici ?",
+  "say": "Bonjour, monsieur. Qu'est-ce qu'il faut faire ici ?",
+  "voice": "m"
+ },
+ {
+  "lang": "fr",
+  "id": "19i4f5qxn6d",
+  "text": "L'employé répond :",
+  "say": "L'employé répond :",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "52ahvxho2h",
+  "text": "D'abord, il faut prendre un numéro. Ensuite, il faut attendre.",
+  "say": "D'abord, il faut prendre un numéro. Ensuite, il faut attendre.",
+  "voice": "m2"
+ },
+ {
+  "lang": "fr",
+  "id": "10upoikf5ka",
+  "text": "Pedro demande :",
+  "say": "Pedro demande :",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "134fpd0jkwk",
+  "text": "Il faut payer aujourd'hui ?",
+  "say": "Il faut payer aujourd'hui ?",
+  "voice": "m"
+ },
+ {
+  "lang": "fr",
+  "id": "22dk0bhdu6x",
+  "text": "L'employé dit :",
+  "say": "L'employé dit :",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "28g8jagwyne",
+  "text": "Non, il ne faut pas payer. Mais il faut votre carte d'identité et un document avec votre adresse.",
+  "say": "Non, il ne faut pas payer. Mais il faut votre carte d'identité et un document avec votre adresse.",
+  "voice": "m2"
+ },
+ {
+  "lang": "fr",
+  "id": "jphcvrfatw",
+  "text": "Il faut parler français.",
+  "say": "Il faut parler français.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "cen227ra7c",
+  "text": "Il faut un rendez-vous.",
+  "say": "Il faut un rendez-vous.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2esa1az1bal",
+  "text": "Il faut du pain.",
+  "say": "Il faut du pain.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "8bxax8snx3",
+  "text": "Il faut payer par carte.",
+  "say": "Il faut payer par carte.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1z03f4m5qbp",
+  "text": "Il faut prendre le train.",
+  "say": "Il faut prendre le train.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "vyz0us4agg",
+  "text": "Il ne faut pas travailler trop.",
+  "say": "Il ne faut pas travailler trop.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "kqi4wmcz8f",
+  "text": "Il faut dix minutes.",
+  "say": "Il faut dix minutes.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "169p9vr0txq",
+  "text": "Il faut partir tôt.",
+  "say": "Il faut partir tôt.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2bwmk2nqt7q",
+  "text": "Je dois travailler demain.",
+  "say": "Je dois travailler demain.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "29akpbdlfvn",
+  "text": "Il ne faut pas de rendez-vous.",
+  "say": "Il ne faut pas de rendez-vous.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "200lpxdeska",
+  "text": "Il faut payer ici.",
+  "say": "Il faut payer ici.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2e8nfo2zs2i",
+  "text": "Il faut prendre un numéro.",
+  "say": "Il faut prendre un numéro.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1a1kb0smvfi",
+  "text": "Il ne faut pas payer aujourd'hui.",
+  "say": "Il ne faut pas payer aujourd'hui.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2aukfdcx1ta",
+  "text": "toi",
+  "say": "toi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2c4tifps0tt",
+  "text": "lui",
+  "say": "lui",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "20r0go9xwuq",
+  "text": "eux",
+  "say": "eux",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "wde3gy9zvp",
+  "text": "chez moi",
+  "say": "chez moi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "3dz8z7wg46",
+  "text": "Ce document est pour lui.",
+  "say": "Ce document est pour lui.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2fkca7xpqf9",
+  "text": "Nous mangeons chez eux demain.",
+  "say": "Nous mangeons chez eux demain.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "15abd5zy23n",
+  "text": "Moi aussi, j'aime le café !",
+  "say": "Moi aussi, j'aime le café !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "nmgbjppqsm",
+  "text": "Elle parle plus vite que moi.",
+  "say": "Elle parle plus vite que moi.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "nm3hqtsg2m",
+  "text": "Je suis à côté d'elles.",
+  "say": "Je suis à côté d'elles.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "3mpyz9nwq3",
+  "text": "Ce cadeau est pour toi.",
+  "say": "Ce cadeau est pour toi.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "vmm2p9mvw4",
+  "text": "Il habite chez moi depuis un mois.",
+  "say": "Il habite chez moi depuis un mois.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "cri3ywqeew",
+  "text": "Tu veux venir avec moi ?",
+  "say": "Tu veux venir avec moi ?",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1j4ihv3i6v6",
+  "text": "Mes parents ? Je dîne chez eux dimanche.",
+  "say": "Mes parents ? Je dîne chez eux dimanche.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "dxw23r8hnt",
+  "text": "C'est lui qui travaille à la banque.",
+  "say": "C'est lui qui travaille à la banque.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "egbviumnmt",
+  "text": "Samedi soir, Ana téléphone à son frère Pedro. Elle demande :",
+  "say": "Samedi soir, Ana téléphone à son frère Pedro. Elle demande :",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "18odijdkqew",
+  "text": "Tu fais quoi ce soir ? Tu veux venir souper chez moi ?",
+  "say": "Tu fais quoi ce soir ? Tu veux venir souper chez moi ?",
+  "voice": "f2"
+ },
+ {
+  "lang": "fr",
+  "id": "26fm7aisw0q",
+  "text": "Oui ! Mes amis Tom et Luc sont avec moi. Je peux venir avec eux ?",
+  "say": "Oui ! Mes amis Tom et Luc sont avec moi. Je peux venir avec eux ?",
+  "voice": "m"
+ },
+ {
+  "lang": "fr",
+  "id": "14su4es3s1e",
+  "text": "Bien sûr ! J'ai préparé une grande soupe. C'est aussi pour eux.",
+  "say": "Bien sûr ! J'ai préparé une grande soupe. C'est aussi pour eux.",
+  "voice": "f2"
+ },
+ {
+  "lang": "fr",
+  "id": "1jb8eo6i60j",
+  "text": "Pedro rit :",
+  "say": "Pedro rit :",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "m7vu3wwy7n",
+  "text": "Super ! Et Julie ?",
+  "say": "Super ! Et Julie ?",
+  "voice": "m"
+ },
+ {
+  "lang": "fr",
+  "id": "3bxh0lxyc7",
+  "text": "Elle travaille ce soir, mais demain midi nous mangeons chez elle.",
+  "say": "Elle travaille ce soir, mais demain midi nous mangeons chez elle.",
+  "voice": "f2"
+ },
+ {
+  "lang": "fr",
+  "id": "jrueytbgg2",
+  "text": "Qui parle ? — Moi !",
+  "say": "Qui parle ? — Moi !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "tkgb9ao1su",
+  "text": "Elle est plus grande que lui.",
+  "say": "Elle est plus grande que lui.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "4va9d3gvso",
+  "text": "Moi, j'habite à Liège. Et toi ?",
+  "say": "Moi, j'habite à Liège. Et toi ?",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "cfy7mooc5z",
+  "text": "C'est pour moi.",
+  "say": "C'est pour moi.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1nqf8e3fwoj",
+  "text": "Je travaille avec lui.",
+  "say": "Je travaille avec lui.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1t87ajuy5is",
+  "text": "Nous allons chez eux.",
+  "say": "Nous allons chez eux.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "spn5t69msd",
+  "text": "C'est lui qui appelle.",
+  "say": "C'est lui qui appelle.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "22js1vhkdk0",
+  "text": "C'est nous qui payons !",
+  "say": "C'est nous qui payons !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "t45am3udls",
+  "text": "Moi, je travaille ici.",
+  "say": "Moi, je travaille ici.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1h5hpzcv5yw",
+  "text": "Tu veux venir chez moi ce soir ?",
+  "say": "Tu veux venir chez moi ce soir ?",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1hq8krsykdp",
+  "text": "Elle vient avec moi.",
+  "say": "Elle vient avec moi.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1fh69w0ei4a",
+  "text": "Je reste chez toi.",
+  "say": "Je reste chez toi.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "29h88pbba7x",
+  "text": "Sans toi, c'est difficile.",
+  "say": "Sans toi, c'est difficile.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1mgaesl1g2j",
+  "text": "Ce café est pour vous.",
+  "say": "Ce café est pour vous.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "27fen0s1kme",
   "text": "soudain",
   "say": "soudain",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2572zxzqgxk",
+  "text": "pendant que",
+  "say": "pendant que",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2af778esufj",
+  "text": "à ce moment-là",
+  "say": "à ce moment-là",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "25fz5au1hoc",
+  "text": "tout à coup",
+  "say": "tout à coup",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "7vylebu8pm",
+  "text": "Je dormais quand le téléphone a sonné.",
+  "say": "Je dormais quand le téléphone a sonné.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "27g9ypmabju",
+  "text": "J'étais fatigué, alors je suis rentré.",
+  "say": "J'étais fatigué, alors je suis rentré.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "yjnzf5v87m",
+  "text": "D'habitude, je marchais tous les jours.",
+  "say": "D'habitude, je marchais tous les jours.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "226k4d670om",
+  "text": "J'attendais le train quand j'ai vu Paul.",
+  "say": "J'attendais le train quand j'ai vu Paul.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "bech2cxh42",
+  "text": "Soudain, la porte s'est ouverte.",
+  "say": "Soudain, la porte s'est ouverte.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "hwqrgisnf3",
+  "text": "Il faisait beau, alors nous sommes sortis.",
+  "say": "Il faisait beau, alors nous sommes sortis.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "xwanh4voh5",
+  "text": "Je travaillais quand tu as appelé.",
+  "say": "Je travaillais quand tu as appelé.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "13kzxeivhxj",
+  "text": "Je regardais la télé quand Marc est arrivé.",
+  "say": "Je regardais la télé quand Marc est arrivé.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1uyvbyc6oc0",
+  "text": "Hier, il faisait froid, alors j'ai pris le bus.",
+  "say": "Hier, il faisait froid, alors j'ai pris le bus.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "tdg5xf5r0d",
+  "text": "J'attendais le bus quand j'ai vu mon voisin.",
+  "say": "J'attendais le bus quand j'ai vu mon voisin.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1ix2xxpdxag",
+  "text": "Il faisait froid.",
+  "say": "Il faisait froid.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "22u0i1fr150",
+  "text": "J'ai mis mon manteau.",
+  "say": "J'ai mis mon manteau.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "nsjgz2nrfy",
+  "text": "Je travaillais.",
+  "say": "Je travaillais.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "s7iac9cnvt",
+  "text": "Mon chef est arrivé.",
+  "say": "Mon chef est arrivé.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "20jp1mbunc1",
+  "text": "J'avais faim.",
+  "say": "J'avais faim.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1xuo8hvmnl1",
+  "text": "J'ai mangé une gaufre.",
+  "say": "J'ai mangé une gaufre.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "26c8mkygmmd",
+  "text": "L'an passé, j'ai déménagé.",
+  "say": "L'an passé, j'ai déménagé.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "20akrlluxt9",
+  "text": "Dimanche matin, il faisait très beau à Bruges. Ana et Tom marchaient dans le centre. Ils avaient faim et ils cherchaient un petit café. Tout à coup, il a commencé à pleuvoir ! Ils ont couru dans une boulangerie. À l'intérieur, il faisait chaud et ça sentait bon. Pendant qu'ils buvaient un café, la pluie s'est arrêtée. Alors ils sont sortis et ils ont continué leur promenade.",
+  "say": "Dimanche matin, il faisait très beau à Bruges. Ana et Tom marchaient dans le centre. Ils avaient faim et ils cherchaient un petit café. Tout à coup, il a commencé à pleuvoir ! Ils ont couru dans une boulangerie. À l'intérieur, il faisait chaud et ça sentait bon. Pendant qu'ils buvaient un café, la pluie s'est arrêtée. Alors ils sont sortis et ils ont continué leur promenade.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1rku8h0nulp",
+  "text": "Il pleuvait et il faisait froid.",
+  "say": "Il pleuvait et il faisait froid.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "dwmvjweze2",
+  "text": "Avant, je prenais le bus tous les jours.",
+  "say": "Avant, je prenais le bus tous les jours.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "133jten0rq8",
+  "text": "Hier, j'ai pris le train.",
+  "say": "Hier, j'ai pris le train.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "jdn7trcqkb",
+  "text": "Soudain, le téléphone a sonné.",
+  "say": "Soudain, le téléphone a sonné.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1dzar99kd06",
+  "text": "Il pleuvait, alors j'ai pris un taxi.",
+  "say": "Il pleuvait, alors j'ai pris un taxi.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "16kghr1yxrq",
+  "text": "D'habitude, je buvais un café.",
+  "say": "D'habitude, je buvais un café.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1bv1iqs56si",
+  "text": "Ce matin, j'ai bu un thé.",
+  "say": "Ce matin, j'ai bu un thé.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "26c5judl5ss",
+  "text": "Hier, j'ai vu Marc.",
+  "say": "Hier, j'ai vu Marc.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "p1duf0c1xz",
+  "text": "Avant, je voyais Marc souvent.",
+  "say": "Avant, je voyais Marc souvent.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "23z19hhhi3n",
+  "text": "J'étais malade, alors je suis resté au lit.",
+  "say": "J'étais malade, alors je suis resté au lit.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "29kduiv0x1r",
+  "text": "Il faisait beau, alors nous sommes allés au parc.",
+  "say": "Il faisait beau, alors nous sommes allés au parc.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2g0a29empsf",
+  "text": "J'attendais le bus quand j'ai vu Ana.",
+  "say": "J'attendais le bus quand j'ai vu Ana.",
   "voice": ""
  },
  {
@@ -20291,13 +21278,6 @@
   "text": "Oui, j'ai aussi une copie.",
   "say": "Oui, j'ai aussi une copie.",
   "voice": "m2"
- },
- {
-  "lang": "fr",
-  "id": "22dk0bhdu6x",
-  "text": "L'employé dit :",
-  "say": "L'employé dit :",
-  "voice": ""
  },
  {
   "lang": "fr",
@@ -28603,6 +29583,230 @@
  },
  {
   "lang": "fr",
+  "id": "i08gsvgwtf",
+  "text": "Madame Silva, nous avons bien reçu votre demande pour vous inscrire à la commune.",
+  "say": "Madame Silva, nous avons bien reçu votre demande pour vous inscrire à la commune.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1r5odyagyh4",
+  "text": "Votre rendez-vous est le jeudi douze mai à dix heures, au guichet quatre.",
+  "say": "Votre rendez-vous est le jeudi douze mai à dix heures, au guichet quatre.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1rrzrqm6vsy",
+  "text": "Vous devez apporter votre passeport, votre contrat et une copie des deux documents.",
+  "say": "Vous devez apporter votre passeport, votre contrat et une copie des deux documents.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2cvnw59iuzt",
+  "text": "Votre nouvelle carte coûte vingt euros. Vous pouvez payer uniquement par carte de banque.",
+  "say": "Votre nouvelle carte coûte vingt euros. Vous pouvez payer uniquement par carte de banque.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "kgoqejoqu1",
+  "text": "Après votre visite, l'agent de quartier va passer chez vous dans les deux semaines.",
+  "say": "Après votre visite, l'agent de quartier va passer chez vous dans les deux semaines.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "li9qm2ndvq",
+  "text": "Si vous ne pouvez pas venir, merci d'annuler ou de changer le rendez-vous vingt-quatre heures avant sur notre site.",
+  "say": "Si vous ne pouvez pas venir, merci d'annuler ou de changer le rendez-vous vingt-quatre heures avant sur notre site.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "7ayqrfqe8a",
+  "text": "Bien à vous, le service population.",
+  "say": "Bien à vous, le service population.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1xljcdkdwfp",
+  "text": "la demande",
+  "say": "la demande",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1oqhht1i8e9",
+  "text": "uniquement",
+  "say": "uniquement",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1z4gwqz82bl",
+  "text": "le service population",
+  "say": "le service population",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "86kpjt69ev",
+  "text": "bien à vous",
+  "say": "bien à vous",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1djb6yjtd1q",
+  "text": "Chers locataires, le plombier va réparer une fuite importante dans l'immeuble mardi matin.",
+  "say": "Chers locataires, le plombier va réparer une fuite importante dans l'immeuble mardi matin.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1weq23rsyax",
+  "text": "Pour cette raison, il n'y a pas d'eau entre huit heures trente et midi.",
+  "say": "Pour cette raison, il n'y a pas d'eau entre huit heures trente et midi.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "23d3zpynfye",
+  "text": "Merci de fermer tous vos robinets et de ne pas utiliser la machine à laver pendant ces heures.",
+  "say": "Merci de fermer tous vos robinets et de ne pas utiliser la machine à laver pendant ces heures.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "19rlmqv8u6c",
+  "text": "L'ascenseur reste ouvert, mais on va nettoyer l'entrée principale à treize heures.",
+  "say": "L'ascenseur reste ouvert, mais on va nettoyer l'entrée principale à treize heures.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "yy8tbq53iw",
+  "text": "S'il y a un problème après midi, téléphonez au propriétaire au 0475 22 18 90.",
+  "say": "S'il y a un problème après midi, téléphonez au propriétaire au 0475 22 18 90.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "11bceyaowvk",
+  "text": "Merci pour votre compréhension. Le propriétaire.",
+  "say": "Merci pour votre compréhension. Le propriétaire.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1opgzg0p8iz",
+  "text": "chers",
+  "say": "chers",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1okumjmpiqj",
+  "text": "l'immeuble",
+  "say": "l'immeuble",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "jtq1oho4nw",
+  "text": "l'entrée principale",
+  "say": "l'entrée principale",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "20furcswfs5",
+  "text": "la compréhension",
+  "say": "la compréhension",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "ahbp8xwgjx",
+  "text": "Attention s'il vous plaît : le train direct de neuf heures quinze à destination d'Ostende est supprimé.",
+  "say": "Attention s'il vous plaît : le train direct de neuf heures quinze à destination d'Ostende est supprimé.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2miwchn8vh",
+  "text": "Les voyageurs pour Bruges et Ostende peuvent prendre le train de neuf heures trente-cinq sur la voie sept.",
+  "say": "Les voyageurs pour Bruges et Ostende peuvent prendre le train de neuf heures trente-cinq sur la voie sept.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1t6i3pp57ff",
+  "text": "Attention : ce train n'est pas direct. Vous devez changer à Gand.",
+  "say": "Attention : ce train n'est pas direct. Vous devez changer à Gand.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "124tjmea6",
+  "text": "Votre ticket reste valable pour le prochain train, sans frais supplémentaires.",
+  "say": "Votre ticket reste valable pour le prochain train, sans frais supplémentaires.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "pikzsgaefk",
+  "text": "Si le train a un retard de plus d'une heure, vous pouvez demander un remboursement au guichet ou sur l'application.",
+  "say": "Si le train a un retard de plus d'une heure, vous pouvez demander un remboursement au guichet ou sur l'application.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "14pcpxog60o",
+  "text": "Nous nous excusons pour ce problème. Bon voyage !",
+  "say": "Nous nous excusons pour ce problème. Bon voyage !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1panbfjup56",
+  "text": "à destination de",
+  "say": "à destination de",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "94p0oiggz3",
+  "text": "les voyageurs",
+  "say": "les voyageurs",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "288tiidizkm",
+  "text": "supplémentaires",
+  "say": "supplémentaires",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1w6eusmssa6",
+  "text": "le remboursement",
+  "say": "le remboursement",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "gwqly0uqpu",
+  "text": "nous nous excusons",
+  "say": "nous nous excusons",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "wr9xk2s54u",
   "text": "Bonjour !",
   "say": "Bonjour !",
@@ -29880,6 +31084,188 @@
   "id": "ky3krtmb2j",
   "text": "ils partiront",
   "say": "ils partiront",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "otqzoallfd",
+  "text": "sourit",
+  "say": "sourit",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "eiq079gps2",
+  "text": "nièces",
+  "say": "nièces",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "tu83dl01qh",
+  "text": "montre",
+  "say": "montre",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1zdhtgt271l",
+  "text": "faut-il",
+  "say": "faut-il",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2zy3itk805",
+  "text": "cadeau",
+  "say": "cadeau",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1xlroizong6",
+  "text": "souper",
+  "say": "souper",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1ilrbmr3g4w",
+  "text": "préparé",
+  "say": "préparé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "o8th9glppu",
+  "text": "invite",
+  "say": "invite",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "uit0e0lxwk",
+  "text": "prenais",
+  "say": "prenais",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1dptdfepwzd",
+  "text": "buvais",
+  "say": "buvais",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1fxrbkeo8lz",
+  "text": "buvaient",
+  "say": "buvaient",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1iapj4c638b",
+  "text": "avaient",
+  "say": "avaient",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1zszmipb3di",
+  "text": "sonné",
+  "say": "sonné",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "15qe3bzrak",
+  "text": "s'est ouverte",
+  "say": "s'est ouverte",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "xv156vh1xo",
+  "text": "appelé",
+  "say": "appelé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "rzjuhfkpjx",
+  "text": "voyais",
+  "say": "voyais",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2bxtvhzqcdi",
+  "text": "couru",
+  "say": "couru",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "27olk8osehi",
+  "text": "l'intérieur",
+  "say": "l'intérieur",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "x5x7ip2rmb",
+  "text": "sentait",
+  "say": "sentait",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2ag0ghq8xoa",
+  "text": "s'est arrêtée",
+  "say": "s'est arrêtée",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "13hym0hgr0n",
+  "text": "continué",
+  "say": "continué",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "eqnbofg6rd",
+  "text": "promenade",
+  "say": "promenade",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1aanop9u6kz",
+  "text": "déménagé",
+  "say": "déménagé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2bpj0g0nxwf",
+  "text": "an passé",
+  "say": "an passé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "ss04js84uc",
+  "text": "taxi",
+  "say": "taxi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "11y3vdm2nv5",
+  "text": "plu",
+  "say": "plu",
   "voice": ""
  },
  {
@@ -31767,6 +33153,181 @@
  },
  {
   "lang": "fr",
+  "id": "1mh5co1hfn3",
+  "text": "Ma voisine ? Elle est médecin.",
+  "say": "Ma voisine ? Elle est médecin.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1i20a00lwzu",
+  "text": "Ce sont mes collègues de Bruxelles.",
+  "say": "Ce sont mes collègues de Bruxelles.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "24k5lixu3qm",
+  "text": "Mon frère ? Il est grand et gentil.",
+  "say": "Mon frère ? Il est grand et gentil.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "p6u2ex8t7g",
+  "text": "C'est mon ami.",
+  "say": "C'est mon ami.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1sgbhoew3n7",
+  "text": "C'est un petit magasin.",
+  "say": "C'est un petit magasin.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "bi7g0jf087",
+  "text": "Ce n'est pas un petit magasin.",
+  "say": "Ce n'est pas un petit magasin.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2ajzz7m3eb8",
+  "text": "Il faut fumer ici.",
+  "say": "Il faut fumer ici.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "l8ftlcabhg",
+  "text": "Pour la commune, il faut une carte d'identité.",
+  "say": "Pour la commune, il faut une carte d'identité.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "dpo5qe36np",
+  "text": "Je dois payer par carte.",
+  "say": "Je dois payer par carte.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1kiksjptcwm",
+  "text": "Nous devons partir tôt.",
+  "say": "Nous devons partir tôt.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "191dhe7rcm8",
+  "text": "Tu viens avec moi ? (je)",
+  "say": "Tu viens avec moi ? (je)",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "24t29glp5ns",
+  "text": "Ce café est pour toi. (tu)",
+  "say": "Ce café est pour toi. (tu)",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1u9uq20qwvs",
+  "text": "Nous mangeons chez eux. (ils)",
+  "say": "Nous mangeons chez eux. (ils)",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "gn8z2hs9ul",
+  "text": "Je travaille avec lui. (il)",
+  "say": "Je travaille avec lui. (il)",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "h5hqx4jw2c",
+  "text": "Je vais au cinéma avec mes amis.",
+  "say": "Je vais au cinéma avec mes amis.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2errjupt8ua",
+  "text": "Je vais au cinéma avec eux.",
+  "say": "Je vais au cinéma avec eux.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1ssrp8xew7a",
+  "text": "Ce document est pour mon frère.",
+  "say": "Ce document est pour mon frère.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1fspfj4b99a",
+  "text": "Moi, j'habite à Liège.",
+  "say": "Moi, j'habite à Liège.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "25drdhwx4il",
+  "text": "Il pleuvait quand je suis sorti. (pleuvoir)",
+  "say": "Il pleuvait quand je suis sorti. (pleuvoir)",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "mhw3c9jms7",
+  "text": "Je dormais quand le téléphone a sonné. (sonner)",
+  "say": "Je dormais quand le téléphone a sonné. (sonner)",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1u56bkxqe3w",
+  "text": "Hier, il faisait froid, alors j'ai pris le bus. (faire)",
+  "say": "Hier, il faisait froid, alors j'ai pris le bus. (faire)",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "secqpnlarg",
+  "text": "Avant, j'habitais à Porto. (habiter)",
+  "say": "Avant, j'habitais à Porto. (habiter)",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1kwind5genb",
+  "text": "J'attendais le bus quand j'ai vu Marc. (voir)",
+  "say": "J'attendais le bus quand j'ai vu Marc. (voir)",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1jhz0r6tl45",
+  "text": "Je travaillais. Tu as téléphoné.",
+  "say": "Je travaillais. Tu as téléphoné.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "dmhs6nlq9h",
+  "text": "Je travaillais quand tu as téléphoné.",
+  "say": "Je travaillais quand tu as téléphoné.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "1ij4is8upll",
   "text": "D'où venez-vous ?",
   "say": "D'où venez-vous ?",
@@ -32848,6 +34409,104 @@
   "id": "2bmncxlpdye",
   "text": "Ma mère est très fatiguée.",
   "say": "Ma mère est très fatiguée.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1g0kc35yz2u",
+  "text": "Nom",
+  "say": "Nom",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "103t8c6987f",
+  "text": "Prénom",
+  "say": "Prénom",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "28sxz2rmm6q",
+  "text": "Rue et numéro",
+  "say": "Rue et numéro",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1qm8u4r8e88",
+  "text": "Code postal",
+  "say": "Code postal",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "3dd8ofoi55",
+  "text": "Ville",
+  "say": "Ville",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "3721c8mn6",
+  "text": "Numéro de GSM",
+  "say": "Numéro de GSM",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "vs8l831ml",
+  "text": "Niveau",
+  "say": "Niveau",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1sbf2x9jl0t",
+  "text": "Date de naissance",
+  "say": "Date de naissance",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "au86qrd8r3",
+  "text": "Lieu de naissance",
+  "say": "Lieu de naissance",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "lhgjd5b58d",
+  "text": "Nationalité",
+  "say": "Nationalité",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "21235y4jbd0",
+  "text": "État civil",
+  "say": "État civil",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1al83sftna7",
+  "text": "Nouvelle adresse",
+  "say": "Nouvelle adresse",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "hqnaqr77ai",
+  "text": "Code postal et commune",
+  "say": "Code postal et commune",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "uwd7ghhnqw",
+  "text": "Motif de la demande",
+  "say": "Motif de la demande",
   "voice": ""
  },
  {
@@ -52501,6 +54160,1483 @@
  },
  {
   "lang": "nl",
+  "id": "1p2580zu772",
+  "text": "de boom",
+  "say": "de boom",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "sjjlmip9p8",
+  "text": "de maan",
+  "say": "de maan",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2a3og652r5u",
+  "text": "De straten zijn groot.",
+  "say": "De straten zijn groot.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "56fg0lgdum",
+  "text": "De mannen spreken twee talen.",
+  "say": "De mannen spreken twee talen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2dgsnlt0tp7",
+  "text": "Ik woon hier twee weken.",
+  "say": "Ik woon hier twee weken.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1h7ft0j9wd1",
+  "text": "Mijn huis heeft grote kamers.",
+  "say": "Mijn huis heeft grote kamers.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "cgeeri3f7q",
+  "text": "Ik reis graag met de trein.",
+  "say": "Ik reis graag met de trein.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "18rqw0s78tq",
+  "text": "Er zijn twee witte katten buiten.",
+  "say": "Er zijn twee witte katten buiten.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "jxjaaksvtr",
+  "text": "De huizen in de straat zijn oud.",
+  "say": "De huizen in de straat zijn oud.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "28bhjk8xeyb",
+  "text": "Ik schrijf elke week twee brieven.",
+  "say": "Ik schrijf elke week twee brieven.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1udo00m2iny",
+  "text": "Ik spreek twee talen. (de taal)",
+  "say": "Ik spreek twee talen. (de taal)",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "297hw3rywbn",
+  "text": "Er staan twee mannen in het park. (de man)",
+  "say": "Er staan twee mannen in het park. (de man)",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "yxrmzk4aix",
+  "text": "Ik bel morgen mijn zus. (bellen)",
+  "say": "Ik bel morgen mijn zus. (bellen)",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1h0sn9lskaz",
+  "text": "short → 2 cons.",
+  "say": "short → 2 cons.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "8m7ro249g1",
+  "text": "Pedro en Ana lopen door een nieuwe buurt in Gent. Ana zegt:",
+  "say": "Pedro en Ana lopen door een nieuwe buurt in Gent. Ana zegt:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1bw0wb1sepa",
+  "text": "Kijk, de straten zijn breed en er zijn mooie bomen!",
+  "say": "Kijk, de straten zijn breed en er zijn mooie bomen!",
+  "voice": "f2"
+ },
+ {
+  "lang": "nl",
+  "id": "20f556kz0tk",
+  "text": "Pedro kijkt naar de huizen:",
+  "say": "Pedro kijkt naar de huizen:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ke05k38g5h",
+  "text": "Ja, de witte huizen hebben grote kamers.",
+  "say": "Ja, de witte huizen hebben grote kamers.",
+  "voice": "m"
+ },
+ {
+  "lang": "nl",
+  "id": "1d7g7ni2z5p",
+  "text": "Ze zien twee mannen voor een kleine winkel. Ana zegt:",
+  "say": "Ze zien twee mannen voor een kleine winkel. Ana zegt:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "dcmwsl0imp",
+  "text": "We wonen hier nu drie weken en ik vind de buurt al heel leuk.",
+  "say": "We wonen hier nu drie weken en ik vind de buurt al heel leuk.",
+  "voice": "f2"
+ },
+ {
+  "lang": "nl",
+  "id": "bl96walk1i",
+  "text": "een grote straat → grote straten",
+  "say": "een grote straat → grote straten",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2emkc3vvcf6",
+  "text": "man · maan",
+  "say": "man · maan",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "17kmalfhhqa",
+  "text": "mannen · manen",
+  "say": "mannen · manen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1u6xerazxj7",
+  "text": "groot → grote huizen.",
+  "say": "groot → grote huizen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "17egca97cey",
+  "text": "de straat → twee straten.",
+  "say": "de straat → twee straten.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "dylxjotam2",
+  "text": "wonen → ik woon.",
+  "say": "wonen → ik woon.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "19hhglqo64r",
+  "text": "de man → twee mannen.",
+  "say": "de man → twee mannen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "j3vkk9bv2o",
+  "text": "wit → een witte jas.",
+  "say": "wit → een witte jas.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1m85uhx1pm9",
+  "text": "de bus → twee bussen.",
+  "say": "de bus → twee bussen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "rli3eaqj08",
+  "text": "Ik bel morgen.",
+  "say": "Ik bel morgen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "20aka873h0",
+  "text": "een boek → twee boeken",
+  "say": "een boek → twee boeken",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1kbicqvmjp1",
+  "text": "De mannen wonen in grote huizen.",
+  "say": "De mannen wonen in grote huizen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1uxt6uim9hb",
+  "text": "Ik woon in een grote straat.",
+  "say": "Ik woon in een grote straat.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "qb6uef50hu",
+  "text": "Er zijn twee witte katten.",
+  "say": "Er zijn twee witte katten.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "254rsaekgrk",
+  "text": "de lijst",
+  "say": "de lijst",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "tf1e57vwrv",
+  "text": "het bord",
+  "say": "het bord",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "24kxcwvkfkn",
+  "text": "Mijn sleutels zitten in mijn tas.",
+  "say": "Mijn sleutels zitten in mijn tas.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "20de9vejgcq",
+  "text": "Het adres staat op de brief.",
+  "say": "Het adres staat op de brief.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "24mt903da98",
+  "text": "Mijn jas hangt in de kast.",
+  "say": "Mijn jas hangt in de kast.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "19mp22u08ez",
+  "text": "De borden staan op tafel.",
+  "say": "De borden staan op tafel.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "640zzcogm8",
+  "text": "De sleutel ligt naast het bed.",
+  "say": "De sleutel ligt naast het bed.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2asy49uk397",
+  "text": "Mijn gsm zit in mijn tas.",
+  "say": "Mijn gsm zit in mijn tas.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "21g05e0k6iy",
+  "text": "De krant ligt op de tafel.",
+  "say": "De krant ligt op de tafel.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "xukyjxi9is",
+  "text": "Het adres staat op het document.",
+  "say": "Het adres staat op het document.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "3kirn0phns",
+  "text": "De krant ligt op de stoel.",
+  "say": "De krant ligt op de stoel.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1udq1ne32n1",
+  "text": "Het geld zit in de tas.",
+  "say": "Het geld zit in de tas.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1nc27m4y1yf",
+  "text": "De jas hangt in de kast.",
+  "say": "De jas hangt in de kast.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "jpsiaht57h",
+  "text": "Tom zoekt zijn spullen voor het werk. Hij vraagt aan Lotte:",
+  "say": "Tom zoekt zijn spullen voor het werk. Hij vraagt aan Lotte:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "hdhpyffdj",
+  "text": "Waar is mijn gsm?",
+  "say": "Waar is mijn gsm?",
+  "voice": "m"
+ },
+ {
+  "lang": "nl",
+  "id": "1l9y5vl659j",
+  "text": "Lotte zegt:",
+  "say": "Lotte zegt:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "13usmfwjt3t",
+  "text": "Hij ligt op de tafel, naast de krant.",
+  "say": "Hij ligt op de tafel, naast de krant.",
+  "voice": "f2"
+ },
+ {
+  "lang": "nl",
+  "id": "1fhtvrfk8uf",
+  "text": "En mijn sleutels?",
+  "say": "En mijn sleutels?",
+  "voice": "m"
+ },
+ {
+  "lang": "nl",
+  "id": "24rvbxedutb",
+  "text": "Lotte lacht:",
+  "say": "Lotte lacht:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "251piz41wob",
+  "text": "Die zitten in de zak van je jas! En je jas hangt in de kast.",
+  "say": "Die zitten in de zak van je jas! En je jas hangt in de kast.",
+  "voice": "f2"
+ },
+ {
+  "lang": "nl",
+  "id": "24h4iyawdua",
+  "text": "Tom kijkt naar buiten:",
+  "say": "Tom kijkt naar buiten:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "k5hjcw6k9",
+  "text": "Gelukkig, mijn fiets staat nog voor de deur!",
+  "say": "Gelukkig, mijn fiets staat nog voor de deur!",
+  "voice": "m"
+ },
+ {
+  "lang": "nl",
+  "id": "2ayte97668w",
+  "text": "De auto staat buiten.",
+  "say": "De auto staat buiten.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1wp2z62ytuo",
+  "text": "Het adres staat op de kaart.",
+  "say": "Het adres staat op de kaart.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1b0qepi382b",
+  "text": "Gent ligt in België.",
+  "say": "Gent ligt in België.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1qkoyctiirm",
+  "text": "De fles staat in de koelkast.",
+  "say": "De fles staat in de koelkast.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "jw92w7jj20",
+  "text": "De brief ligt op het bed.",
+  "say": "De brief ligt op het bed.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ijjkh3i77e",
+  "text": "De kaart zit in mijn zak.",
+  "say": "De kaart zit in mijn zak.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1xo6xf0xryb",
+  "text": "Mijn jas hangt aan de deur.",
+  "say": "Mijn jas hangt aan de deur.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "36nd23w0wi",
+  "text": "Ik zet het glas op tafel. Nu staat het op tafel.",
+  "say": "Ik zet het glas op tafel. Nu staat het op tafel.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "kd2tfh0w8o",
+  "text": "Mijn naam staat op de lijst.",
+  "say": "Mijn naam staat op de lijst.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1cnx207yo6m",
+  "text": "De fiets staat voor het huis.",
+  "say": "De fiets staat voor het huis.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1mylu0v2cs0",
+  "text": "De stoel staat naast de tafel.",
+  "say": "De stoel staat naast de tafel.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ko3efzp109",
+  "text": "De gsm zit in mijn tas.",
+  "say": "De gsm zit in mijn tas.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1brbs4e3dhn",
+  "text": "de volgorde",
+  "say": "de volgorde",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "qexnfl6ooq",
+  "text": "de manier",
+  "say": "de manier",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "jsex0emcrz",
+  "text": "Ik ga morgen met de trein naar Gent.",
+  "say": "Ik ga morgen met de trein naar Gent.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ygi9g6wnlh",
+  "text": "We eten vanavond samen thuis.",
+  "say": "We eten vanavond samen thuis.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1fxyo5r2qhb",
+  "text": "Hij gaat vandaag niet naar het werk.",
+  "say": "Hij gaat vandaag niet naar het werk.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2dgs3yfhrzb",
+  "text": "Ze spreekt vandaag niet snel.",
+  "say": "Ze spreekt vandaag niet snel.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1v3fpp9dwhd",
+  "text": "Ik denk dat ik morgen kan komen.",
+  "say": "Ik denk dat ik morgen kan komen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1q47hse6jd2",
+  "text": "Hij blijft thuis omdat hij moet werken.",
+  "say": "Hij blijft thuis omdat hij moet werken.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ivqkgzev6h",
+  "text": "Ik ga maandag met de bus naar school.",
+  "say": "Ik ga maandag met de bus naar school.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "uy13325ulp",
+  "text": "Ze zegt dat ze vandaag niet kan komen.",
+  "say": "Ze zegt dat ze vandaag niet kan komen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1m3ncchi30g",
+  "text": "Ik ga morgen met de trein naar Brussel.",
+  "say": "Ik ga morgen met de trein naar Brussel.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "q00v8n4gw2",
+  "text": "Hij gaat vandaag niet naar kantoor.",
+  "say": "Hij gaat vandaag niet naar kantoor.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ifmofttnev",
+  "text": "Ik blijf thuis omdat ik moet werken.",
+  "say": "Ik blijf thuis omdat ik moet werken.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "l30o7ofm1p",
+  "text": "Op maandag 's ochtends schrijft Bram een bericht aan zijn collega Inge:",
+  "say": "Op maandag 's ochtends schrijft Bram een bericht aan zijn collega Inge:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "146bt1fk33i",
+  "text": "Goeiemorgen Inge, ik kom vandaag niet naar kantoor. Ik ben een beetje ziek, en ik denk dat ik thuis moet blijven. Meestal ga ik 's ochtends met de trein naar Brussel, maar vandaag werk ik alleen thuis. Morgen kan ik weer normaal komen.",
+  "say": "Goeiemorgen Inge, ik kom vandaag niet naar kantoor. Ik ben een beetje ziek, en ik denk dat ik thuis moet blijven. Meestal ga ik 's ochtends met de trein naar Brussel, maar vandaag werk ik alleen thuis. Morgen kan ik weer normaal komen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "bxceamqv89",
+  "text": "Inge antwoordt meteen:",
+  "say": "Inge antwoordt meteen:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "17lav40a0sg",
+  "text": "Geen probleem! Rust goed uit.",
+  "say": "Geen probleem! Rust goed uit.",
+  "voice": "f2"
+ },
+ {
+  "lang": "nl",
+  "id": "70ju1i74bc",
+  "text": "Ik blijf thuis omdat ik niet kan komen.",
+  "say": "Ik blijf thuis omdat ik niet kan komen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "13pm1x8rvbu",
+  "text": "Ik ga morgen met de bus naar het werk.",
+  "say": "Ik ga morgen met de bus naar het werk.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1myx7yovd4m",
+  "text": "We eten vanavond samen in de stad.",
+  "say": "We eten vanavond samen in de stad.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "26y6hr06wy6",
+  "text": "Het huis is hier niet duur.",
+  "say": "Het huis is hier niet duur.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1qi7jym00zm",
+  "text": "Ik kom morgen niet naar kantoor.",
+  "say": "Ik kom morgen niet naar kantoor.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "g2y3zd59ze",
+  "text": "Ik kan morgen niet werken.",
+  "say": "Ik kan morgen niet werken.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2cmmq2ydakf",
+  "text": "Ze zegt dat ze morgen moet werken.",
+  "say": "Ze zegt dat ze morgen moet werken.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ok6g56jytb",
+  "text": "Ik ga niet omdat ik geen tijd heb gehad.",
+  "say": "Ik ga niet omdat ik geen tijd heb gehad.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "xwawodlrzu",
+  "text": "Ik ga morgen naar Gent.",
+  "say": "Ik ga morgen naar Gent.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2ekf0l6ecdm",
+  "text": "Ik ga vandaag niet naar het werk.",
+  "say": "Ik ga vandaag niet naar het werk.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1c8zgg31yao",
+  "text": "Hij zegt dat hij kan komen.",
+  "say": "Hij zegt dat hij kan komen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "xxuxj0itx5",
+  "text": "Ze fietst elke dag snel naar school.",
+  "say": "Ze fietst elke dag snel naar school.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "fwxtijc9ny",
+  "text": "Ik reis morgen met de trein naar Antwerpen.",
+  "say": "Ik reis morgen met de trein naar Antwerpen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "fpk7p212p1",
+  "text": "Hij werkt vandaag niet op kantoor.",
+  "say": "Hij werkt vandaag niet op kantoor.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1sswujnlqdz",
+  "text": "kom maar binnen",
+  "say": "kom maar binnen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "196wt7yv79e",
+  "text": "ga maar zitten",
+  "say": "ga maar zitten",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "218sxr15fyl",
+  "text": "kijk eens",
+  "say": "kijk eens",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1egsyoouo69",
+  "text": "jawel",
+  "say": "jawel",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2gmiob6r3iz",
+  "text": "langskomen",
+  "say": "langskomen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "26qsvqjrpd",
+  "text": "Kom maar binnen!",
+  "say": "Kom maar binnen!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1dcmun95noy",
+  "text": "Ga maar zitten, alstublieft.",
+  "say": "Ga maar zitten, alstublieft.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ix4ski7lzl",
+  "text": "Kan ik u even iets vragen?",
+  "say": "Kan ik u even iets vragen?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "224rb93304z",
+  "text": "Kijk eens naar dit formulier.",
+  "say": "Kijk eens naar dit formulier.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1m8d7umboy0",
+  "text": "Je hebt je paspoort toch bij?",
+  "say": "Je hebt je paspoort toch bij?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ey2y06stcv",
+  "text": "Ik heb geen koffie, maar ik heb wel thee.",
+  "say": "Ik heb geen koffie, maar ik heb wel thee.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1grmn2krbun",
+  "text": "Wacht even, ik bel je zo terug.",
+  "say": "Wacht even, ik bel je zo terug.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "24cwnn787pt",
+  "text": "Kom eens langs in het weekend!",
+  "say": "Kom eens langs in het weekend!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1znx96xuyh0",
+  "text": "Mag ik u even iets vragen?",
+  "say": "Mag ik u even iets vragen?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "8ytokegvv4",
+  "text": "Ik heb geen tijd vandaag, maar morgen heb ik wel tijd.",
+  "say": "Ik heb geen tijd vandaag, maar morgen heb ik wel tijd.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1sjqi2xjug3",
+  "text": "Kan ik u even helpen?",
+  "say": "Kan ik u even helpen?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "gqnp3eczt7",
+  "text": "Kijk eens naar die foto.",
+  "say": "Kijk eens naar die foto.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "16wueztnaeb",
+  "text": "Ik heb wel tijd.",
+  "say": "Ik heb wel tijd.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "26nhq1yerzh",
+  "text": "Je komt toch mee?",
+  "say": "Je komt toch mee?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1i1i3xxmgmx",
+  "text": "Ana komt bij de dokter. De secretaresse glimlacht en zegt:",
+  "say": "Ana komt bij de dokter. De secretaresse glimlacht en zegt:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "rl3yf20lat",
+  "text": "Goeiedag! Kom maar binnen en ga maar zitten.",
+  "say": "Goeiedag! Kom maar binnen en ga maar zitten.",
+  "voice": "f2"
+ },
+ {
+  "lang": "nl",
+  "id": "t7p99fspt4",
+  "text": "Kan ik u even iets vragen? Ik heb mijn nieuwe kaart nog niet, maar ik heb wel mijn paspoort bij. Is dat een probleem?",
+  "say": "Kan ik u even iets vragen? Ik heb mijn nieuwe kaart nog niet, maar ik heb wel mijn paspoort bij. Is dat een probleem?",
+  "voice": "f3"
+ },
+ {
+  "lang": "nl",
+  "id": "1gw733s6gbp",
+  "text": "Nee hoor! Geef uw paspoort maar even. Kijk eens, uw afspraak staat al op de lijst. U woont toch in de Kerkstraat?",
+  "say": "Nee hoor! Geef uw paspoort maar even. Kijk eens, uw afspraak staat al op de lijst. U woont toch in de Kerkstraat?",
+  "voice": "f2"
+ },
+ {
+  "lang": "nl",
+  "id": "1sqgz7b91lt",
+  "text": "Ja, klopt. Dank u wel!",
+  "say": "Ja, klopt. Dank u wel!",
+  "voice": "f3"
+ },
+ {
+  "lang": "nl",
+  "id": "2cwah7vx7q6",
+  "text": "Ga maar zitten!",
+  "say": "Ga maar zitten!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1zvoqdvzf8g",
+  "text": "Wacht even, alstublieft.",
+  "say": "Wacht even, alstublieft.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1vo7eaypoh8",
+  "text": "Kom eens langs!",
+  "say": "Kom eens langs!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "29njkwtckbt",
+  "text": "Probeer het eens.",
+  "say": "Probeer het eens.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "258bponxtsv",
+  "text": "Het is koud, maar het is wel mooi.",
+  "say": "Het is koud, maar het is wel mooi.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "6yvn8oo2z7",
+  "text": "Je spreekt toch Nederlands?",
+  "say": "Je spreekt toch Nederlands?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "29b1pyz8xfe",
+  "text": "Mag ik even kijken?",
+  "say": "Mag ik even kijken?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1cezcetxmkf",
+  "text": "Kijk eens hier!",
+  "say": "Kijk eens hier!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "9hrxu6dwot",
+  "text": "We zien elkaar morgen toch?",
+  "say": "We zien elkaar morgen toch?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1oybvfslgl0",
+  "text": "Ga maar door.",
+  "say": "Ga maar door.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1k3vfq0u88i",
+  "text": "Zeg eens, hoe laat is het?",
+  "say": "Zeg eens, hoe laat is het?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "25z23sigr0z",
+  "text": "Ik heb geen auto, maar ik heb wel een fiets.",
+  "say": "Ik heb geen auto, maar ik heb wel een fiets.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "14qrjucxylo",
+  "text": "Wacht eens even!",
+  "say": "Wacht eens even!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1xl5689ardk",
+  "text": "Wacht even, ik kijk even op mijn lijst.",
+  "say": "Wacht even, ik kijk even op mijn lijst.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ifc3xrj507",
+  "text": "Het is duur, maar het is wel goed.",
+  "say": "Het is duur, maar het is wel goed.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1tcu5dbq1ja",
+  "text": "wachten op",
+  "say": "wachten op",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "16empx3v205",
+  "text": "denken aan",
+  "say": "denken aan",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1x589u95ym4",
+  "text": "kijken naar",
+  "say": "kijken naar",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1cckd2tg7r7",
+  "text": "luisteren naar",
+  "say": "luisteren naar",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1fjaaagnsws",
+  "text": "praten over",
+  "say": "praten over",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "jfv4pwtji0",
+  "text": "bang zijn voor",
+  "say": "bang zijn voor",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "evhrqeqbyd",
+  "text": "Ik wacht op de trein naar Brussel.",
+  "say": "Ik wacht op de trein naar Brussel.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1psv7lypfyz",
+  "text": "Hij denkt vaak aan zijn familie.",
+  "say": "Hij denkt vaak aan zijn familie.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ehg6aqg2h4",
+  "text": "We kijken vanavond naar een film.",
+  "say": "We kijken vanavond naar een film.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1lpwstt0udg",
+  "text": "Ik luister graag naar de radio.",
+  "say": "Ik luister graag naar de radio.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1m7yj3aq33l",
+  "text": "Ze praten over het nieuwe werk.",
+  "say": "Ze praten over het nieuwe werk.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "yxs2wx3e1r",
+  "text": "Mijn dochter is bang voor grote honden.",
+  "say": "Mijn dochter is bang voor grote honden.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "xgz0vycr0e",
+  "text": "Ik wacht al twintig minuten op de bus.",
+  "say": "Ik wacht al twintig minuten op de bus.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1supvsg6puj",
+  "text": "We moeten over dit probleem praten.",
+  "say": "We moeten over dit probleem praten.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1br3obzoqni",
+  "text": "Ik wacht op mijn collega.",
+  "say": "Ik wacht op mijn collega.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1zxs4zxu0il",
+  "text": "Ze denkt elke dag aan haar moeder.",
+  "say": "Ze denkt elke dag aan haar moeder.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1nbe41ob7sc",
+  "text": "Luister je graag naar muziek?",
+  "say": "Luister je graag naar muziek?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2clxmc0e6o6",
+  "text": "Na het werk zitten Sofia en Pieter in een café. Ze praten over hun nieuwe job. Sofia zegt:",
+  "say": "Na het werk zitten Sofia en Pieter in een café. Ze praten over hun nieuwe job. Sofia zegt:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "f2appqhcze",
+  "text": "Ik hou van dit werk, maar ik ben soms nog bang voor de telefoon. Ik begrijp nog niet alles.",
+  "say": "Ik hou van dit werk, maar ik ben soms nog bang voor de telefoon. Ik begrijp nog niet alles.",
+  "voice": "f2"
+ },
+ {
+  "lang": "nl",
+  "id": "27n5hz3aihs",
+  "text": "Pieter lacht:",
+  "say": "Pieter lacht:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "lnj1re0awa",
+  "text": "Dat is normaal! Ik luister elke dag naar de radio in het Nederlands. Dat helpt echt.",
+  "say": "Dat is normaal! Ik luister elke dag naar de radio in het Nederlands. Dat helpt echt.",
+  "voice": "m"
+ },
+ {
+  "lang": "nl",
+  "id": "1ppv2otfg8e",
+  "text": "Sofia kijkt op haar horloge:",
+  "say": "Sofia kijkt op haar horloge:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "254u0vbr3xl",
+  "text": "Oei, ik moet gaan! Mijn man wacht op mij aan het station.",
+  "say": "Oei, ik moet gaan! Mijn man wacht op mij aan het station.",
+  "voice": "f2"
+ },
+ {
+  "lang": "nl",
+  "id": "2b28v3h6oi4",
+  "text": "Pieter zegt:",
+  "say": "Pieter zegt:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "85w6v6r2kv",
+  "text": "Groetjes aan hem!",
+  "say": "Groetjes aan hem!",
+  "voice": "m"
+ },
+ {
+  "lang": "nl",
+  "id": "1b25u6bjx8g",
+  "text": "Ik wacht op de trein.",
+  "say": "Ik wacht op de trein.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1gj8vgzoelo",
+  "text": "We praten over het werk.",
+  "say": "We praten over het werk.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ljup9j52c1",
+  "text": "De trein? Ik wacht erop.",
+  "say": "De trein? Ik wacht erop.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "209h9hr8g4b",
+  "text": "Ik wacht op de bus.",
+  "say": "Ik wacht op de bus.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1zm0uv0328j",
+  "text": "Ze denkt aan haar familie.",
+  "say": "Ze denkt aan haar familie.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1s9o2ycc272",
+  "text": "Hij kijkt naar een film.",
+  "say": "Hij kijkt naar een film.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1wqvfy5cli7",
+  "text": "Ik wacht erop.",
+  "say": "Ik wacht erop.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1d4x4j6e8ud",
+  "text": "Ik wacht op hem.",
+  "say": "Ik wacht op hem.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "29pj3wt7ol0",
+  "text": "Ik denk aan haar.",
+  "say": "Ik denk aan haar.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "216l17xtbat",
+  "text": "Waar praat je over?",
+  "say": "Waar praat je over?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "33nkpmitb4",
+  "text": "Ik ben bang voor de hond.",
+  "say": "Ik ben bang voor de hond.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "fz9gpu7dcf",
+  "text": "Ik zoek naar mijn sleutels.",
+  "say": "Ik zoek naar mijn sleutels.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2g71l4kxyxg",
+  "text": "Ik vraag het aan de dokter.",
+  "say": "Ik vraag het aan de dokter.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1lnge2xbva5",
+  "text": "worden",
+  "say": "worden",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2g0w67pjcsm",
+  "text": "het dossier",
+  "say": "het dossier",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "e45mv0yyf1",
+  "text": "opsturen",
+  "say": "opsturen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "27zp0ih9tv6",
+  "text": "behandelen",
+  "say": "behandelen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "16kzqpmhchs",
+  "text": "oplossen",
+  "say": "oplossen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1zdjxddsnsr",
+  "text": "bezorgen",
+  "say": "bezorgen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ds3jd7gbvv",
+  "text": "Uw dossier wordt behandeld.",
+  "say": "Uw dossier wordt behandeld.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "y95czbsnk",
+  "text": "De kaart wordt per post opgestuurd.",
+  "say": "De kaart wordt per post opgestuurd.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "l8gzqfzzga",
+  "text": "De trein naar Gent wordt afgeschaft.",
+  "say": "De trein naar Gent wordt afgeschaft.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ckobzvqemd",
+  "text": "De factuur is al betaald.",
+  "say": "De factuur is al betaald.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "8wkm2g5gtn",
+  "text": "Het probleem wordt morgen opgelost.",
+  "say": "Het probleem wordt morgen opgelost.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ch0370eimp",
+  "text": "De nieuwe brieven worden vandaag bezorgd.",
+  "say": "De nieuwe brieven worden vandaag bezorgd.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2c0vh89yb5i",
+  "text": "Mijn fiets is gisteren gestolen.",
+  "say": "Mijn fiets is gisteren gestolen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "9urmjd2irr",
+  "text": "De winkel wordt om zeven uur gesloten.",
+  "say": "De winkel wordt om zeven uur gesloten.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "191te48qho5",
+  "text": "Uw nieuwe kaart wordt morgen opgestuurd.",
+  "say": "Uw nieuwe kaart wordt morgen opgestuurd.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "b2f2szmduo",
+  "text": "De deuren worden om acht uur geopend.",
+  "say": "De deuren worden om acht uur geopend.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1klrlcsbyun",
+  "text": "Mijn tas is in de trein gestolen.",
+  "say": "Mijn tas is in de trein gestolen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1prhydqtpv7",
+  "text": "Paulo krijgt een brief van de gemeente. In de brief staat:",
+  "say": "Paulo krijgt een brief van de gemeente. In de brief staat:",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "100rt6hs542",
+  "text": "Geachte meneer, uw aanvraag is goed ontvangen. Uw dossier wordt nu behandeld door onze dienst. De nieuwe identiteitskaart wordt binnen twee weken gemaakt. Daarna wordt een code per post naar uw adres opgestuurd. U wordt per mail op de hoogte gehouden.",
+  "say": "Geachte meneer, uw aanvraag is goed ontvangen. Uw dossier wordt nu behandeld door onze dienst. De nieuwe identiteitskaart wordt binnen twee weken gemaakt. Daarna wordt een code per post naar uw adres opgestuurd. U wordt per mail op de hoogte gehouden.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "7r48e3xiik",
+  "text": "Paulo is opgelucht: alles is duidelijk.",
+  "say": "Paulo is opgelucht: alles is duidelijk.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "22ybnh4gefv",
+  "text": "Uw kaart wordt opgestuurd.",
+  "say": "Uw kaart wordt opgestuurd.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "14unvlcc5ne",
+  "text": "De factuur wordt per mail gestuurd.",
+  "say": "De factuur wordt per mail gestuurd.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1cc1dviyc21",
+  "text": "De trein wordt afgeschaft.",
+  "say": "De trein wordt afgeschaft.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "6aacylgtqi",
+  "text": "De winkel wordt om zes uur gesloten.",
+  "say": "De winkel wordt om zes uur gesloten.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "mif593hnbv",
+  "text": "Mijn fiets is gestolen.",
+  "say": "Mijn fiets is gestolen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "171n9wyjs98",
+  "text": "De afspraak is veranderd.",
+  "say": "De afspraak is veranderd.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1xt2x3ahvmq",
+  "text": "Het dossier wordt behandeld.",
+  "say": "Het dossier wordt behandeld.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "195md4brkd",
+  "text": "De brieven worden vandaag gestuurd.",
+  "say": "De brieven worden vandaag gestuurd.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "i55249nw4v",
+  "text": "De deur is gesloten.",
+  "say": "De deur is gesloten.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "u0bdhdi2i6",
+  "text": "De problemen zijn opgelost.",
+  "say": "De problemen zijn opgelost.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "9l78es6jpl",
+  "text": "Het wordt laat.",
+  "say": "Het wordt laat.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "oj64isu2vu",
+  "text": "Het huis wordt verkocht.",
+  "say": "Het huis wordt verkocht.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1xgycrhn33m",
+  "text": "Mijn tas is gestolen.",
+  "say": "Mijn tas is gestolen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1clkfshzgwk",
+  "text": "De kraan wordt morgen gerepareerd.",
+  "say": "De kraan wordt morgen gerepareerd.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2apdqswb4e9",
+  "text": "Het pakje is vandaag bezorgd.",
+  "say": "Het pakje is vandaag bezorgd.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "1yi59ukvo0y",
   "text": "vervolgens",
   "say": "vervolgens",
@@ -55777,13 +58913,6 @@
  },
  {
   "lang": "nl",
-  "id": "jfv4pwtji0",
-  "text": "bang zijn voor",
-  "say": "bang zijn voor",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "1rgltqhunr2",
   "text": "zenuwachtig",
   "say": "zenuwachtig",
@@ -56687,13 +59816,6 @@
  },
  {
   "lang": "nl",
-  "id": "tf1e57vwrv",
-  "text": "het bord",
-  "say": "het bord",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "20efh6vrqkt",
   "text": "de kookpot",
   "say": "de kookpot",
@@ -56900,13 +60022,6 @@
   "id": "8rdtbid7zk",
   "text": "het bos",
   "say": "het bos",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1p2580zu772",
-  "text": "de boom",
-  "say": "de boom",
   "voice": ""
  },
  {
@@ -57229,13 +60344,6 @@
   "id": "24kke8zvnly",
   "text": "het geluk",
   "say": "het geluk",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "16empx3v205",
-  "text": "denken aan",
-  "say": "denken aan",
   "voice": ""
  },
  {
@@ -60943,6 +64051,223 @@
  },
  {
   "lang": "nl",
+  "id": "uc3de4nwu0",
+  "text": "Mevrouw Silva, wij hebben uw aanvraag om u in te schrijven bij de gemeente goed ontvangen.",
+  "say": "Mevrouw Silva, wij hebben uw aanvraag om u in te schrijven bij de gemeente goed ontvangen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2f4fkh7yqrk",
+  "text": "Uw afspraak is op donderdag twaalf mei om tien uur, aan loket vier.",
+  "say": "Uw afspraak is op donderdag twaalf mei om tien uur, aan loket vier.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "145yl1rd5it",
+  "text": "U moet uw paspoort, uw contract en een kopie van de twee documenten meebrengen.",
+  "say": "U moet uw paspoort, uw contract en een kopie van de twee documenten meebrengen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "24vr39qc66d",
+  "text": "Uw nieuwe kaart kost twintig euro. U kunt enkel met de bankkaart betalen.",
+  "say": "Uw nieuwe kaart kost twintig euro. U kunt enkel met de bankkaart betalen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "uf8lqvkilz",
+  "text": "Na uw bezoek komt de wijkagent binnen twee weken bij u thuis langs.",
+  "say": "Na uw bezoek komt de wijkagent binnen twee weken bij u thuis langs.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "6ecrwoq3jt",
+  "text": "Als u niet kunt komen, gelieve de afspraak vierentwintig uur vooraf op onze website te annuleren of te veranderen.",
+  "say": "Als u niet kunt komen, gelieve de afspraak vierentwintig uur vooraf op onze website te annuleren of te veranderen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1xgsdwsz7m",
+  "text": "Met vriendelijke groeten, de dienst bevolking.",
+  "say": "Met vriendelijke groeten, de dienst bevolking.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "byiv9io5j3",
+  "text": "de aanvraag",
+  "say": "de aanvraag",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1bz9xtaiz3h",
+  "text": "de dienst bevolking",
+  "say": "de dienst bevolking",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "fx8ajit1om",
+  "text": "met vriendelijke groeten",
+  "say": "met vriendelijke groeten",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1y2ee3u1a90",
+  "text": "vooraf",
+  "say": "vooraf",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "bdaggnjk9f",
+  "text": "Beste huurders, de loodgieter komt op dinsdag 's ochtends een groot lek in het gebouw repareren.",
+  "say": "Beste huurders, de loodgieter komt op dinsdag 's ochtends een groot lek in het gebouw repareren.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "mil50t7day",
+  "text": "Daarom is er tussen half negen en twaalf uur geen water.",
+  "say": "Daarom is er tussen half negen en twaalf uur geen water.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1gg2tfq05p",
+  "text": "Gelieve alle kranen te sluiten en de wasmachine tijdens deze uren niet te gebruiken.",
+  "say": "Gelieve alle kranen te sluiten en de wasmachine tijdens deze uren niet te gebruiken.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "thn92fa8dz",
+  "text": "De lift blijft open, maar men gaat de hoofdingang om dertien uur poetsen.",
+  "say": "De lift blijft open, maar men gaat de hoofdingang om dertien uur poetsen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "257q2vuxo1w",
+  "text": "Als er een probleem is na twaalf uur, bel de huisbaas op 0475 22 18 90.",
+  "say": "Als er een probleem is na twaalf uur, bel de huisbaas op 0475 22 18 90.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "eska053jqs",
+  "text": "Dank voor uw begrip. De huisbaas.",
+  "say": "Dank voor uw begrip. De huisbaas.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1vho0sfciaz",
+  "text": "beste",
+  "say": "beste",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "hgej05bvh1",
+  "text": "de hoofdingang",
+  "say": "de hoofdingang",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1zhxg4gcfax",
+  "text": "het begrip",
+  "say": "het begrip",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "k5u3tsp34l",
+  "text": "tijdens",
+  "say": "tijdens",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "225eafknqr",
+  "text": "Aandacht alstublieft: de rechtstreekse trein van kwart over negen naar Oostende wordt afgeschaft.",
+  "say": "Aandacht alstublieft: de rechtstreekse trein van kwart over negen naar Oostende wordt afgeschaft.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "14qfwh2egla",
+  "text": "Reizigers naar Brugge en Oostende kunnen de trein van vijf over half tien op spoor zeven nemen.",
+  "say": "Reizigers naar Brugge en Oostende kunnen de trein van vijf over half tien op spoor zeven nemen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "190jek9a5a7",
+  "text": "Opgelet: deze trein is niet rechtstreeks. U moet overstappen in Gent.",
+  "say": "Opgelet: deze trein is niet rechtstreeks. U moet overstappen in Gent.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "vnip7amslh",
+  "text": "Uw ticket blijft geldig voor de volgende trein, zonder extra kosten.",
+  "say": "Uw ticket blijft geldig voor de volgende trein, zonder extra kosten.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1zrokx7c96o",
+  "text": "Bij een vertraging van meer dan een uur kunt u aan het loket of in de app een terugbetaling vragen.",
+  "say": "Bij een vertraging van meer dan een uur kunt u aan het loket of in de app een terugbetaling vragen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ob54e391cp",
+  "text": "Onze excuses voor dit probleem. Goede reis!",
+  "say": "Onze excuses voor dit probleem. Goede reis!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2c53b7fp31a",
+  "text": "de reizigers",
+  "say": "de reizigers",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1fj3eavs432",
+  "text": "extra",
+  "say": "extra",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1nufs2lhrza",
+  "text": "de terugbetaling",
+  "say": "de terugbetaling",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1suhw8szrq2",
+  "text": "onze excuses",
+  "say": "onze excuses",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "2eu9s9agjj7",
   "text": "Goeiedag! Een koffie, alstublieft.",
   "say": "Goeiedag! Een koffie, alstublieft.",
@@ -62206,6 +65531,251 @@
   "id": "1479wxzop7c",
   "text": "in te vullen",
   "say": "in te vullen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1i0vgn65vzr",
+  "text": "schrijf",
+  "say": "schrijf",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "kthbn4tbqv",
+  "text": "lopen",
+  "say": "lopen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1g190qyveve",
+  "text": "door",
+  "say": "door",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2e7jc95kqsf",
+  "text": "buurt",
+  "say": "buurt",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "f4cykhm6tm",
+  "text": "vind",
+  "say": "vind",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ng96k546bj",
+  "text": "spullen",
+  "say": "spullen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1l43knqtzrf",
+  "text": "hangt",
+  "say": "hangt",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2g38gh76f6z",
+  "text": "fietst",
+  "say": "fietst",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "smv95e9z87",
+  "text": "rust goed uit",
+  "say": "rust goed uit",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1tw2zrjzym9",
+  "text": "bericht",
+  "say": "bericht",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "f8l69waurg",
+  "text": "glimlacht",
+  "say": "glimlacht",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1aaa10rut6m",
+  "text": "klopt",
+  "say": "klopt",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "b4xmk4lkc2",
+  "text": "hoor",
+  "say": "hoor",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "cok78w1tnv",
+  "text": "zo",
+  "say": "zo",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ufltr5d2m0",
+  "text": "radio",
+  "say": "radio",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "84c4e3l7xk",
+  "text": "horloge",
+  "say": "horloge",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "14mf56mtnfj",
+  "text": "oei",
+  "say": "oei",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "3xnggx9j83",
+  "text": "groetjes",
+  "say": "groetjes",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "mpne5n00il",
+  "text": "helpt",
+  "say": "helpt",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1mf71t8l26d",
+  "text": "geachte",
+  "say": "geachte",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "hzhi132rrf",
+  "text": "aanvraag",
+  "say": "aanvraag",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1rod345qhy3",
+  "text": "dienst",
+  "say": "dienst",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "j4aergfjc0",
+  "text": "op de hoogte gehouden",
+  "say": "op de hoogte gehouden",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "kir26bxt87",
+  "text": "opgelucht",
+  "say": "opgelucht",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "17ikii4nleq",
+  "text": "duidelijk",
+  "say": "duidelijk",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "27k2o1011ow",
+  "text": "opgestuurd",
+  "say": "opgestuurd",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1m1zjsvsh15",
+  "text": "gestuurd",
+  "say": "gestuurd",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "267s1603s5d",
+  "text": "behandeld",
+  "say": "behandeld",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1xsjx2k4qhi",
+  "text": "veranderd",
+  "say": "veranderd",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "24ix0m88xua",
+  "text": "opgelost",
+  "say": "opgelost",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2awn27775ul",
+  "text": "gerepareerd",
+  "say": "gerepareerd",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "22k8b17oa4h",
+  "text": "bezorgd",
+  "say": "bezorgd",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "s94s9z9w0q",
+  "text": "verkocht",
+  "say": "verkocht",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ha57dh8mil",
+  "text": "geopend",
+  "say": "geopend",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "27utjz2cvk4",
+  "text": "schoongemaakt",
+  "say": "schoongemaakt",
   "voice": ""
  },
  {
@@ -64261,13 +67831,6 @@
  },
  {
   "lang": "nl",
-  "id": "rli3eaqj08",
-  "text": "Ik bel morgen.",
-  "say": "Ik bel morgen.",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "1xmmuigmrlk",
   "text": "Ze is er morgen.",
   "say": "Ze is er morgen.",
@@ -64432,6 +67995,181 @@
   "id": "15biakbiz0z",
   "text": "Ik denk aan mijn werk.",
   "say": "Ik denk aan mijn werk.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1olfn6ic7vt",
+  "text": "de straten",
+  "say": "de straten",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "24o73awlh0q",
+  "text": "de bomen",
+  "say": "de bomen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "28gjz50v3nh",
+  "text": "de brieven",
+  "say": "de brieven",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "11ctc91dgm7",
+  "text": "Ik heb een witte jas. (wit)",
+  "say": "Ik heb een witte jas. (wit)",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "19486rx6vkn",
+  "text": "We wonen in een groot huis. (groot)",
+  "say": "We wonen in een groot huis. (groot)",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "hpwd8lv61v",
+  "text": "Ik reis graag met de trein. (reizen)",
+  "say": "Ik reis graag met de trein. (reizen)",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ooky1gd2hv",
+  "text": "Hij gaat vandaag naar het werk.",
+  "say": "Hij gaat vandaag naar het werk.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1u8lctugzqe",
+  "text": "Morgen ga ik met de trein naar Gent.",
+  "say": "Morgen ga ik met de trein naar Gent.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "9iq6p9yx5p",
+  "text": "Ik blijf thuis. Ik moet werken.",
+  "say": "Ik blijf thuis. Ik moet werken.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "zt25clh5j0",
+  "text": "Ze zegt het. Ze kan morgen niet komen.",
+  "say": "Ze zegt het. Ze kan morgen niet komen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1sl478wxzqg",
+  "text": "Ze zegt dat ze morgen niet kan komen.",
+  "say": "Ze zegt dat ze morgen niet kan komen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "29bccxvbzo2",
+  "text": "Ik ga morgen met de bus naar Brussel. (morgen / met de bus)",
+  "say": "Ik ga morgen met de bus naar Brussel. (morgen, met de bus)",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "l8hnaq37sr",
+  "text": "Kijk eens naar deze foto!",
+  "say": "Kijk eens naar deze foto!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ae75vrzv3m",
+  "text": "Je komt morgen toch?",
+  "say": "Je komt morgen toch?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "a5zpvc5j8r",
+  "text": "Ga zitten! + maar",
+  "say": "Ga zitten! + maar",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1b10fvqghge",
+  "text": "Wacht! + even",
+  "say": "Wacht! + even",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2drqla21chp",
+  "text": "Wacht even!",
+  "say": "Wacht even!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "5v211xgj1f",
+  "text": "We kijken naar een film.",
+  "say": "We kijken naar een film.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "9wt2dn8bhp",
+  "text": "Ze praten over hun nieuwe job.",
+  "say": "Ze praten over hun nieuwe job.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ij7jgq4s4t",
+  "text": "We praten over het probleem.",
+  "say": "We praten over het probleem.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1t0680bhj8z",
+  "text": "Uw kaart wordt morgen opgestuurd.",
+  "say": "Uw kaart wordt morgen opgestuurd.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "k2iuly7qwl",
+  "text": "De brieven worden vandaag bezorgd.",
+  "say": "De brieven worden vandaag bezorgd.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1btnv8eu7ov",
+  "text": "Het dossier wordt nu behandeld.",
+  "say": "Het dossier wordt nu behandeld.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "18ctw82bm1a",
+  "text": "De trein wordt niet afgeschaft.",
+  "say": "De trein wordt niet afgeschaft.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2bvr3onxl2e",
+  "text": "Wordt de factuur per mail gestuurd?",
+  "say": "Wordt de factuur per mail gestuurd?",
   "voice": ""
  },
  {
@@ -65213,13 +68951,6 @@
  },
  {
   "lang": "nl",
-  "id": "2e7jc95kqsf",
-  "text": "buurt",
-  "say": "buurt",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "1tzjdzhwg7u",
   "text": "boek",
   "say": "boek",
@@ -65472,13 +69203,6 @@
  },
  {
   "lang": "nl",
-  "id": "kthbn4tbqv",
-  "text": "lopen",
-  "say": "lopen",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "2b0gom23ydt",
   "text": "ik heb",
   "say": "ik heb",
@@ -65573,6 +69297,104 @@
   "id": "1961cdw9ry6",
   "text": "Wij willen water en wijn.",
   "say": "Wij willen water en wijn.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1xx0m2pqbbk",
+  "text": "Familienaam",
+  "say": "Familienaam",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "9zx97etqj6",
+  "text": "Voornaam",
+  "say": "Voornaam",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2k4r0a8otl",
+  "text": "Straat en nummer",
+  "say": "Straat en nummer",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "22vgj4d722q",
+  "text": "Postcode",
+  "say": "Postcode",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "mbcc2scqam",
+  "text": "Stad",
+  "say": "Stad",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "m97omzmkws",
+  "text": "Gsm-nummer",
+  "say": "Gsm-nummer",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "apv1d9k1pv",
+  "text": "Niveau",
+  "say": "Niveau",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ewp1tz1oyj",
+  "text": "Geboortedatum",
+  "say": "Geboortedatum",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1c2zhrkyxhg",
+  "text": "Geboorteplaats",
+  "say": "Geboorteplaats",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "d9sh99bymf",
+  "text": "Nationaliteit",
+  "say": "Nationaliteit",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2azsfodxve1",
+  "text": "Burgerlijke staat",
+  "say": "Burgerlijke staat",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1299bwy0ac3",
+  "text": "Nieuw adres",
+  "say": "Nieuw adres",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "obt1ephufv",
+  "text": "Postcode en gemeente",
+  "say": "Postcode en gemeente",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1upk7eu0ufz",
+  "text": "Reden van aanvraag",
+  "say": "Reden van aanvraag",
   "voice": ""
  },
  {

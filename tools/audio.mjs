@@ -12,8 +12,8 @@ import {fileURLToPath} from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const files = [...html.matchAll(/<script src="(content\/[^"?]+)(?:\?[^"]*)?"><\/script>/g)].map(m => m[1]);
-const code = [...files, 'speech.js'].map(f => fs.readFileSync(path.join(root, f), 'utf8')).join('\n;\n') + '\n;({LESSONS, OPP, WEX, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, NUMS, CANDO, SPEECH});';
-const {LESSONS, OPP, WEX, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, NUMS, CANDO, SPEECH} = vm.runInNewContext(code, {console});
+const code = [...files, 'speech.js'].map(f => fs.readFileSync(path.join(root, f), 'utf8')).join('\n;\n') + '\n;({LESSONS, OPP, WEX, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, FORMS: typeof FORMS === "undefined" ? {fr:[],nl:[]} : FORMS, NUMS, CANDO, SPEECH});';
+const {LESSONS, OPP, WEX, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, FORMS, NUMS, CANDO, SPEECH} = vm.runInNewContext(code, {console});
 
 // Must stay identical to audioKey() / audioId() / clipFor() in app.js. A voice other than the usual one ('m', 'f2'…, see speech.js)
 // is part of the id: the same line said by two people is two clips.
@@ -50,6 +50,7 @@ for(const lang of ['fr', 'nl']){
     if(task === 'gap') add(cue.replace(gap, first)); else { add(cue.replace(/[()]/g, '')); add(first); } });
   QUESTIONS[lang].forEach(q => { add(q.q[0]); add(q.a[0]); });                                          // quick answers
   SOUNDS[lang].forEach(S => { S.tips.forEach(t => t[3].forEach(w => add(w[0]))); S.pairs.flat().forEach(w => add(w[0])); S.say.forEach(w => add(w[0])); });
+  (FORMS[lang] || []).forEach(F => F.fields.forEach(f => add(f.lab)));                                    // form field labels
   Object.values(NUMS[lang]).flat().forEach(n => add(n[0]));                                             // numbers, prices, times
   Object.values(CANDO).forEach(c => c.write && c.write[lang].model[0] && add(c.write[lang].model[0]));  // model messages
   add(lang === 'fr' ? 'Bonjour, je suis votre voix.' : 'Goeiedag, ik ben je stem.');                // voice test

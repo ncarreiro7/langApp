@@ -49,6 +49,7 @@ content/
   content-words-fr.js, content-words-nl.js  word lessons (the first one defines W())
   content-grammar-extra.js imperative (both languages), French y and en, Dutch die / dat
   content-grammar-a2.js  yesterday (A1), depuis / al, qui / que, futur simple, adverbs, zullen, om te, er, diminutives
+  content-grammar-plus.js extra A1–A2 grammar (c'est/il est, il faut, tonic pronouns, passé composé vs imparfait; Dutch spelling, staan/liggen/zitten, TMP & verb clusters, modal particles, verb+preposition, passive worden)
   content-words-a2.js   word lessons of the three errand stages, both languages at once (defines W2())
   content-numbers.js    numText() and the lists of numbers, prices and times for "numbers by ear"; loads first
   content-drills.js     sentence drills per lesson: drill(ids, rows)
@@ -58,6 +59,7 @@ content/
   content-roles.js, content-roles-a2.js  role-plays per stage: role(id, stages, title, scene, turns)
   content-questions.js  quick answers per stage: ask(stages, rows)
   content-sounds.js     sound training
+  content-forms.js      interactive Belgian forms (course registration, town hall registration)
   content-cando.js      per stage: what you can do, and the writing task of its checkpoint
 tools/                check.mjs, vocab.mjs (only taught words), audio.mjs
 ```

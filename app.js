@@ -537,7 +537,7 @@ function home(){
       const pill = isDue(l.id) ? `<span class="pill due">${ui('Review','Rever')}</span>` : p?.pass ? `<span class="pill ok">${p.best}/${l.r.q.length}</span>` : p ? `<span class="pill try">${ui('Retry','Repetir')}</span>` : `<span class="pill">${ui('New','Nova')}</span>`;
       return `<button class="lr" data-l="${l.id}"><span class="n">${i}</span><span class="t"><b>${esc(l.t)}</b><small>${esc(pick(l.m))} · ${esc(pick(l.s))}</small></span>${pill}</button>`;
     }).join('')}${extrasOf(pathOf(ls.find(l=>unitLabel(l)===u))?.si).map(x => { const d = extra[lang][x.id]?.done, best = extra[lang][x.id]?.best;
-      return `<button class="lr" data-x="${x.id}"><span class="n ic">${extraIcon(x)}</span><span class="t"><b>${esc(x.t)}</b><small>${extraKind(x)} · ${esc(pick(x.m))}</small></span>${d?`<span class="pill ok">${x.check ? best+'%' : best+'/'+(x.pairs ? extra[lang][x.id].n||8 : (x.turns||x.q).length)}</span>`:`<span class="pill">${ui('New','Nova')}</span>`}</button>`; }).join('')}</div>`).join('')}
+      return `<button class="lr" data-x="${x.id}"><span class="n ic">${extraIcon(x)}</span><span class="t"><b>${esc(x.t)}</b><small>${extraKind(x)} · ${esc(pick(x.m))}</small></span>${d?`<span class="pill ok">${x.check ? best+'%' : best+'/'+(x.form ? x.fields.length : x.pairs ? extra[lang][x.id].n||8 : (x.turns||x.q).length)}</span>`:`<span class="pill">${ui('New','Nova')}</span>`}</button>`; }).join('')}</div>`).join('')}
     <p class="foot">${ui('Progress is saved on this device. Switch FR / NL at the top anytime; each language keeps its own progress.','O progresso fica guardado neste dispositivo. Muda entre FR / NL no topo quando quiseres; cada língua tem o seu progresso.')}</p>
   </div>`;
   app.querySelectorAll('[data-l]').forEach(b => b.onclick = () => notes(ls.find(l => l.id===b.dataset.l)));
@@ -1125,9 +1125,11 @@ function gradeWord(got, v){
   const g = grade(got, v[0]); if(g) return {ok:true, g};
   if(norm(bare(got)) !== norm(bare(v[0]))) return {ok:false};
   const a = artOf(got), b = artOf(v[0]);
-  if(!a) return {ok:true, g:2, noArt:true};
-  const same = {un:['le',"l'"], une:['la',"l'"], des:['les'], een:['de','het']};
-  return (same[a]||[]).includes(b) ? {ok:true, g:2, noArt:true} : {ok:false, art:a};
+  if(!a && b) return {ok:true, g:2, noArt:true};
+  const exactGender = {un:['le'], une:['la'], des:['les'], le:['un'], la:['une'], les:['des']};
+  if((exactGender[a]||[]).includes(b)) return {ok:true, g:2};
+  const softSame = {un:["l'"], une:["l'"], een:['de','het']};
+  return (softSame[a]||[]).includes(b) ? {ok:true, g:2, noArt:true, typedArt:a} : {ok:false, art:a};
 }
 function doWtype(s, el){
   const v = s.it, w = v[0];
@@ -1143,7 +1145,7 @@ function doWtype(s, el){
     let html = '';
     const syn = !r.ok && got && !r.art && [...itemIndex().values()].find(x => x.v && x.v[0] !== w && gradeWord(got, x.v).ok && meanings(x.v).some(m => meanings(v).includes(m)));
     if(syn){ s.soft = true; html = `<div class="fl"><span>${ui('Also right','Também está certo')}</span>${ui('That word has this meaning too. The one asked for here:','Essa palavra também tem este significado. A que se pedia aqui:')}</div>`; }
-    else if(r.ok && r.noArt) html = `<div class="fl"><span>${ui('Remember the article','Lembra-te do artigo')}</span>${ui('Learn the noun together with it.','Aprende o nome juntamente com ele.')}</div>`;
+    else if(r.ok && r.noArt){ s.soft = true; html = `<div class="fl"><span>${ui('Remember the article','Lembra-te do artigo')}</span>${r.typedArt==='een' ? md(ui(`*Een* doesn't show whether it is *de* or *het*: learn it with *${artOf(w)}*. This word comes back tomorrow.`,`*Een* não mostra se é *de* ou *het*: aprende-a com *${artOf(w)}*. Esta palavra volta amanhã.`)) : md(ui(`Learn the noun together with *${artOf(w)}*. This word comes back tomorrow.`,`Aprende o nome juntamente com *${artOf(w)}*. Esta palavra volta amanhã.`))}</div>`; }
     else if(r.ok && r.g===1) html = `<div class="fl"><span>${ui('Almost','Quase')}</span>${ui('Only accents or apostrophes differ. Look closely:','Só diferem acentos ou apóstrofos. Repara:')}</div>`;
     else if(!r.ok && got){
       html = fl(ui('You wrote','Escreveste'), `<b>${esc(got)}</b>`);
@@ -1349,14 +1351,15 @@ function result(){
    The sound starts with the button that says so (Play, Start, Continue), never by itself. */
 const EAR = ICON('M12 1a9 9 0 0 0-9 9v7c0 1.66 1.34 3 3 3h3v-8H5v-2a7 7 0 0 1 14 0v2h-4v8h3c1.66 0 3-1.34 3-3v-7a9 9 0 0 0-9-9z');
 const CHATI = ICON('M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z');
+const FORMI = ICON('M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 14H7v-2h10v2zm0-4H7v-2h10v2zm0-4H7V7h10v2z');
 const TARGET = ICON('M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.5 14.5-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4-7 7z');
-// Optional activities of a stage, in this order: sound training, stories, role-plays, the checkpoint.
-const allExtras = () => [...(typeof SOUNDS!=='undefined' && SOUNDS[lang] || []), ...(typeof STORIES!=='undefined' && STORIES[lang] || []), ...(typeof ROLES!=='undefined' && ROLES[lang] || []), ...(typeof PATH!=='undefined' && PATH[lang] || []).map((_, i) => checkOf(i))];
+// Optional activities of a stage, in this order: sound training, stories & documents, role-plays, forms, the checkpoint.
+const allExtras = () => [...(typeof SOUNDS!=='undefined' && SOUNDS[lang] || []), ...(typeof STORIES!=='undefined' && STORIES[lang] || []), ...(typeof ROLES!=='undefined' && ROLES[lang] || []), ...(typeof FORMS!=='undefined' && FORMS[lang] || []), ...(typeof PATH!=='undefined' && PATH[lang] || []).map((_, i) => checkOf(i))];
 const extrasOf = si => allExtras().filter(x => x.st === si);
-const extraKind = x => x.check ? ui('Test','Teste') : x.pairs ? ui('Sounds','Sons') : isRole(x) ? ui('Role-play','Encenação') : ui('Story','História');
-const extraIcon = x => x.check ? TARGET : isRole(x) ? CHATI : EAR;
+const extraKind = x => x.check ? ui('Test','Teste') : x.form ? ui('Form','Formulário') : x.pairs ? ui('Sounds','Sons') : isRole(x) ? ui('Role-play','Encenação') : x.doc ? ui('Document','Documento') : ui('Story','História');
+const extraIcon = x => x.check ? TARGET : x.form ? FORMI : isRole(x) ? CHATI : EAR;
 const isRole = x => !!x.turns;
-const openExtra = x => x.check ? checkPage(x) : x.pairs ? soundPage(x) : isRole(x) ? roleIntro(x) : storyPage(x);
+const openExtra = x => x.check ? checkPage(x) : x.form ? formPage(x) : x.pairs ? soundPage(x) : isRole(x) ? roleIntro(x) : storyPage(x);
 const stageOf = si => typeof PATH!=='undefined' && PATH[lang] ? PATH[lang][si] : null;
 const stageDone = si => { const s = stageOf(si); return !!s && s[2].every(id => P(id)?.pass); };
 const nextExtra = () => { const n = stageOf(0) ? PATH[lang].length : 0; for(let i=0;i<n;i++) if(stageDone(i)){ const x = extrasOf(i).find(x => !extra[lang][x.id]?.done); if(x) return x; } return null; };
@@ -1396,12 +1399,13 @@ function storyPage(S, phase = 0, got = 0){
   const parts = S.parts || (S.parts = SPEECH.rows(S.rows));                // each person in the story has their own voice
   PLAN = new Map(S.rows.map((r, i) => [r.t[0], parts[i]]));
   const labels = [ui('Listen','Ouvir'), ui('Questions','Perguntas'), ui('Read','Ler')], gist = S.q.slice(0,3), detail = S.q.slice(3);
-  const player = `<div class="splay"><button class="spk big" id="pl" aria-label="${ui('Play the story','Ouvir a história')}">${SPK}</button><div><b id="pls">${ui('Play the story','Ouvir a história')}</b><label class="slow"><input type="checkbox" id="slow"> ${ui('More slowly','Mais devagar')}</label></div></div>`;
+  const playLab = S.doc ? ui('Play the text','Ouvir o texto') : ui('Play the story','Ouvir a história');
+  const player = `<div class="splay"><button class="spk big" id="pl" aria-label="${playLab}">${SPK}</button><div><b id="pls">${playLab}</b><label class="slow"><input type="checkbox" id="slow"> ${ui('More slowly','Mais devagar')}</label></div></div>`;
   let body;
   if(phase===0) body = `${earlyNote(S)}
-    ${S.w.length ? `<h3>${ui('New words in this story','Palavras novas nesta história')}</h3><div class="exs">${S.w.map(w => `<div class="ex"><div class="t"><b>${esc(w[0])}</b>${tr(w)?`<small>${md(tr(w))}</small>`:''}</div>${spkBtn(w[0].replace(/…/g,''))}</div>`).join('')}</div>` : ''}
+    ${S.w.length ? `<h3>${S.doc ? ui('New words in this document','Palavras novas neste documento') : ui('New words in this story','Palavras novas nesta história')}</h3><div class="exs">${S.w.map(w => `<div class="ex"><div class="t"><b>${esc(w[0])}</b>${tr(w)?`<small>${md(tr(w))}</small>`:''}</div>${spkBtn(w[0].replace(/…/g,''))}</div>`).join('')}</div>` : ''}
     <h3>${ui('First, just listen','Primeiro, só ouvir')}</h3>
-    <p>${ui("Listen two or three times. You don't need to catch every word: who is it about, where are they, what happens?",'Ouve duas ou três vezes. Não precisas de perceber todas as palavras: de quem se fala, onde estão, o que acontece?')}</p>${player}
+    <p>${S.doc ? ui("Listen once or twice. Catch the key facts: what is it about, when, and what do you have to do?",'Ouve uma ou duas vezes. Apanha os dados principais: do que trata, quando, e o que tens de fazer?') : ui("Listen two or three times. You don't need to catch every word: who is it about, where are they, what happens?",'Ouve duas ou três vezes. Não precisas de perceber todas as palavras: de quem se fala, onde estão, o que acontece?')}</p>${player}
     <p class="sub">${trl !== 'off' ? ui('Lost? Show the text and translation, then listen again without them.','Perdeste-te? Mostra o texto e a tradução e depois ouve outra vez sem eles.') : ui('Lost? Show the text, then listen again without it.','Perdeste-te? Mostra o texto e depois ouve outra vez sem ele.')}</p>${storyHelp(true)}${storyLines(S, true)}`;
   else if(phase===1) body = `<p>${ui('Answer from what you heard. You can listen again.','Responde pelo que ouviste. Podes ouvir outra vez.')}</p>${player}${storyHelp(true)}${storyLines(S, true)}<div class="qcards">${gist.map(optionsCard).join('')}</div>`;
   else body = `<p>${ui('Now read along. Tap a line to see what it means.','Agora lê o texto. Toca numa linha para ver o que significa.')}</p>${player}${storyHelp(false)}${storyLines(S, false)}
@@ -1410,7 +1414,7 @@ function storyPage(S, phase = 0, got = 0){
     <h1>${esc(S.t)}</h1><div class="mean">${esc(pick(S.m))}</div>
     <div class="steps">${labels.map((l, i) => `<button data-ph="${i}" aria-current="${i===phase}" ${i>phase?'disabled':''}><span>${i+1}</span>${l}</button>`).join('')}</div>
     <div class="pg">${body}</div>
-    <div class="dock"><button class="pri" id="nxt">${phase===0 ? ui('Go to the questions','Passar às perguntas') : phase===1 ? ui('Read the story','Ler a história') : ui('Finish','Terminar')}</button></div></div>`;
+    <div class="dock"><button class="pri" id="nxt">${phase===0 ? ui('Go to the questions','Passar às perguntas') : phase===1 ? (S.doc ? ui('Read the document','Ler o documento') : ui('Read the story','Ler a história')) : ui('Finish','Terminar')}</button></div></div>`;
   const qs = phase===1 ? gist : phase===2 ? detail : [];
   let right = 0, answered = 0;
   const ready = () => { $('nxt').disabled = answered < qs.length; };
@@ -1465,12 +1469,88 @@ function storyPage(S, phase = 0, got = 0){
 }
 function extraDone(x, big, small, note){
   const nx = extrasOf(x.st).find(y => !extra[lang][y.id]?.done);
-  app.innerHTML = `<div class="wrap res"><div class="badge won">✓</div><h1>${isRole(x) ? ui('Conversation done','Conversa feita') : ui('Story done','História feita')}</h1>
+  const h = x.form ? ui('Form completed','Formulário preenchido') : isRole(x) ? ui('Conversation done','Conversa feita') : x.doc ? ui('Document done','Documento lido') : ui('Story done','História feita');
+  app.innerHTML = `<div class="wrap res"><div class="badge won">✓</div><h1>${h}</h1>
     <div class="scores one"><div><b>${big}</b><span>${small}</span></div></div><p>${note}</p>
     <div class="btns">${nx ? `<button class="pri" id="nx">${ui('Next','Seguinte')}: ${esc(nx.t)}</button>` : ''}<button id="rp">${ui('Do it again','Fazer outra vez')}</button><button class="${nx?'':'pri'}" id="hm">${ui('Back to lessons','Voltar às lições')}</button></div></div>`;
   nx && ($('nx').onclick = () => openExtra(nx));
   $('rp').onclick = () => openExtra(x);
   $('hm').onclick = home;
+  window.scrollTo(0,0);
+}
+
+/* ---------- INTERACTIVE BELGIAN FORMS (content-forms.js) ---------- */
+function formPage(F){
+  stopPlay();
+  $('seg').classList.add('hide');
+  const picked = {};
+  app.innerHTML = `<div class="wrap notes">${topBar(esc(extraTag(F)))}
+    <h1>${esc(F.t)}</h1><div class="mean">${esc(pick(F.m))}</div>
+    ${earlyNote(F)}
+    <p>${esc(pick(F.intro))}</p>
+    <div class="fcard"><div class="kl">${ui('Profile card','Cartão de dados')}</div>
+      <dl>${F.card.map(([en, pt, val]) => `<div><dt>${esc(ui(en, pt))}</dt><dd>${esc(val)}</dd></div>`).join('')}</dl>
+    </div>
+    <form class="fform" id="ff">${F.fields.map((f, i) => `
+      <div class="frow" id="fr${i}">
+        <div class="flab"><label for="fi${i}"><b>${esc(f.lab)}</b></label>${spkBtn(f.lab)}</div>
+        ${f.kind === 'pick'
+          ? `<div class="fpick" data-i="${i}">${f.opts.map(o => `<button type="button" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>`
+          : `<input class="winp" id="fi${i}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('Fill in here','Preenche aqui')}">`}
+        <div class="fres" id="fe${i}"></div>
+      </div>`).join('')}
+      <div class="dock"><button class="pri" id="chk">${ui('Check form','Verificar formulário')}</button></div>
+    </form>
+    <div id="fsum"></div></div>`;
+  $('bk').onclick = home;
+  bindSay(app);
+  app.querySelectorAll('.fpick button').forEach(b => b.onclick = () => {
+    const box = b.closest('.fpick'), i = +box.dataset.i;
+    if(box.dataset.done) return;
+    picked[i] = b.dataset.v;
+    box.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  });
+  const matchField = (got, acc) => {
+    const ng = norm(got), dg = digitsOf(got);
+    return acc.some(a => norm(a) === ng || (dg.length >= 4 && dg === digitsOf(a)));
+  };
+  $('ff').onsubmit = e => {
+    e.preventDefault();
+    if($('fsum').innerHTML) return;
+    let right = 0;
+    F.fields.forEach((f, i) => {
+      const got = f.kind === 'pick' ? (picked[i] || '') : $('fi'+i).value.trim();
+      const ok = !!got && matchField(got, f.acc);
+      if(ok) right++;
+      if(f.kind === 'pick'){
+        const box = app.querySelector(`.fpick[data-i="${i}"]`);
+        box.dataset.done = 1;
+        box.querySelectorAll('button').forEach(b => {
+          if(f.acc.includes(b.dataset.v)) b.classList.add('ok');
+          else if(b.dataset.v === got && !ok) b.classList.add('no');
+        });
+      } else {
+        $('fi'+i).disabled = true;
+      }
+      const mean = trl === 'off' ? '' : ` · <i>${esc(ui(f.en, f.pt))}</i>`;
+      const tip = f.tip ? `<div class="ftip">${md(pick(f.tip))}</div>` : '';
+      $('fe'+i).innerHTML = (ok
+        ? `<span class="fok">✓ ${ui('Correct','Certo')}</span>${mean}`
+        : `<span class="fno">✗ ${ui('Expected','Esperado')}: <b>${esc(f.acc[0])}</b></span>${mean}`) + tip;
+    });
+    const all = F.fields.length, p = extra[lang][F.id];
+    setExtra(F.id, {done: 1, best: Math.max(p?.best || 0, right)});
+    sfx(right >= passMark(all) ? 'done' : 'bad');
+    $('chk').classList.add('hide');
+    $('fsum').innerHTML = `<div class="fb ${right >= passMark(all) ? 'good' : 'bad'}">
+      <div class="msg">${right}/${all} ${ui('fields right','campos certos')}</div>
+      <div class="why">${right === all ? ui('Every field is right — you can fill in this Belgian form without help.','Todos os campos certos — já consegues preencher este formulário belga sem ajuda.') : ui('Check the meanings and tips under each field, then try once more.','Vê os significados e as dicas por baixo de cada campo e tenta outra vez.')}</div>
+      <div class="fbb"><button id="frp">${ui('Do it again','Fazer outra vez')}</button><button class="pri" id="fhm">${ui('Back to lessons','Voltar às lições')}</button></div>
+    </div>`;
+    $('frp').onclick = () => formPage(F);
+    $('fhm').onclick = home;
+    $('fsum').scrollIntoView({block:'nearest', behavior:'smooth'});
+  };
   window.scrollTo(0,0);
 }
 
