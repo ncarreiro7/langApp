@@ -55,6 +55,7 @@ LESSONS.fr.push(
   q:[["Quel jour est le rendez-vous ?","Which day is the appointment?","Em que dia é a consulta?",["mardi","14"]],["À quelle heure commence-t-elle le travail ?","What time does she start work?","A que horas começa a trabalhar?",["dix","10"]],["Quel jour ne travaille-t-elle pas ?","Which day doesn't she work?","Em que dia não trabalha?",["mercredi"]]]}},
 
 {id:"fr-articles", u:"Building blocks", t:"Les articles et le genre", m:["articles & gender","artigos e género"], s:["Shopping","Compras"],
+ teach:[["j'aime","I like","gosto de"],["je voudrais","I'd like","queria"],["je veux","I want","quero"],["manger","to eat","comer"]],
  g:{what:["Every French noun is masculine or feminine, and the small word before it, the article, shows which. The article also says if you mean a specific thing, any one thing, or some of something.","Cada nome francês é masculino ou feminino, e a palavra pequena antes dele, o artigo, mostra qual. O artigo também diz se falamos de uma coisa concreta, de uma coisa qualquer ou de uma porção de algo."],
     when:[["*Le, la, les* (the): for a specific thing, or for things in general.","*Le, la, les* (o, a, os, as): para uma coisa concreta ou para coisas em geral.",[["La voiture est belge.","The car is Belgian.","O carro é belga."],["J'aime le pain.","I like bread.","Gosto de pão."]]],
       ["*Un, une, des* (a, some): for one or more things you can count.","*Un, une, des* (um, uma, uns, umas): para uma ou mais coisas que se contam.",[["Je voudrais un pain, s'il vous plaît.","I'd like a loaf of bread, please.","Queria um pão, por favor."],["J'achète des œufs.","I'm buying eggs.","Compro ovos."]]],
@@ -224,6 +225,7 @@ LESSONS.nl.push(
  u:"Building blocks",
  t:"De, het en een",
  m:["the & a","o / a e um / uma"],
+ teach:[["de straat","the street","a rua"]],
  s:["Learning a noun with its article","Aprender o nome com o artigo"],
  g:{what:["Dutch has two words for \"the\": *de* and *het*. About two thirds of nouns take de. Many nouns follow a rule; the rest you learn with the noun. \"A\" is always een.","O neerlandês tem duas palavras para «o / a»: *de* e *het*. Cerca de dois terços dos nomes levam de. Muitos seguem uma regra; os outros aprendem-se com o nome. «Um / uma» é sempre een."],
     key:[

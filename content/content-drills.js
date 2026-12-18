@@ -482,3 +482,12 @@ drill([null, 'nl-worden'],[
 ["gap",null,null,"Het dossier ___ nu behandeld.","wordt","The file is being processed now.","O processo está a ser tratado agora."],
 ["neg",null,null,"De trein wordt afgeschaft.","De trein wordt niet afgeschaft.","The train is not cancelled.","O comboio não foi cancelado."],
 ["q",null,null,"De factuur wordt per mail gestuurd.","Wordt de factuur per mail gestuurd?","Is the bill sent by email?","A fatura é enviada por e-mail?"]]);
+
+
+drill(['fr-pardon', 'nl-sorry'],[
+["gap","___, madame !","Excusez-moi|Pardon","___, mevrouw!","Excuseer|Pardon|Sorry","Excuse me, madam!","Com licença, minha senhora!"],
+["gap","Je suis ___, je suis en retard.","désolé|désolée","___, ik ben te laat.","Sorry|Excuseer","I'm sorry, I'm late.","Desculpe, estou atrasado."],
+["gap","Ce n'est pas ___ !","grave","___ niet uit!","Maakt","It doesn't matter!","Não tem mal!"],
+["gap","Pas de ___ !","problème","___ probleem!","Geen","No problem!","Sem problema!"],
+["formal","Excuse-moi !","Excusez-moi !|Excusez-moi.","Sorry!","Excuseer!|Excuseer.|Het spijt me!|Het spijt me.",["Excuse me! (polite)","Excuse me! (polite)"],["Desculpe! (formal)","Com licença! (formal)"]],
+["ans","Je suis désolé, je suis en retard.","Ce n'est pas grave !|Ce n'est pas grave.|Pas de problème !|Pas de problème.","Sorry, ik ben te laat.","Geen probleem!|Geen probleem.|Maakt niet uit!|Maakt niet uit.","No problem! / It doesn't matter!","Sem problema! / Não tem mal!"]]);

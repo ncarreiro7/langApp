@@ -36,7 +36,7 @@ LESSONS.fr = [
  i:[["One verb for lasting facts, states and place: *Je suis belge*, *Je suis fatigué*.","Um só verbo para *ser* e *estar*: *Je suis belge*, *Je suis fatigué*."],
     ["In everyday speech, *on* means \"we\" and takes the *il / elle* form: *On est en retard*.","Na fala do dia a dia, *on* quer dizer «nós» e usa a forma de *il / elle*: *On est en retard*."]],
  cs:[V("être","to be","ser / estar",[["suis","am","sou / estou"],["es","are","és / estás"],["est","is","é / está"],["sommes","are","somos / estamos"],["êtes","are","é / são"],["sont","are","são / estão"]])],
- teach:["froid","faim","j'ai"],
+ teach:["froid","faim","j'ai",["belge","Belgian","belga"],["huit","eight","oito"],["trente","thirty","trinta"],["ans","years (old)","anos"],["j'habite","I live","moro"]],
  v:[["fatigué","tired","cansado"],["content","happy","contente"],["malade","ill","doente"],["portugais","Portuguese","português"],["en retard","late","atrasado"],["ici","here","aqui"],["infirmière","a nurse","enfermeira"]],
  x:[["Je suis portugais.","I'm Portuguese.","Sou português."],["Tu es fatigué ?","Are you tired?","Estás cansado?"],["Elle est infirmière.","She is a nurse.","Ela é enfermeira."],["Nous sommes en retard.","We are late.","Estamos atrasados."],["Vous êtes belge ?","Are you Belgian?","O senhor é belga?"],["Ils sont ici.","They are here.","Eles estão aqui."]],
  b:[["Je suis très content ici.","I'm very happy here.","Estou muito contente aqui."],["Nous sommes en retard.","We are late.","Estamos atrasados."]],
@@ -315,6 +315,7 @@ LESSONS.fr = [
   q:[["Où est João ?","Where is João?","Onde está o João?",["boulangerie"]],["Combien de croissants veut-il ?","How many croissants does he want?","Quantos croissants quer?",["deux","2"]],["Combien ça coûte ?","How much is it?","Quanto custa?",["six","6"]]]}},
 
 {id:"fr-er", u:"Regular verbs", t:"Les verbes en -er", m:["regular -er verbs","verbos regulares em -er"], s:["Work & home","Trabalho e casa"],
+ teach:[["français","French","francês"],["où","where","onde"],["mon","my","o meu"]],
  g:{what:["Most French verbs end in *‑er*. They are regular: learn the pattern once and you can use hundreds of verbs.","A maioria dos verbos franceses termina em *‑er*. São regulares: aprende o modelo uma vez e podes usar centenas de verbos."],
     when:[["To talk about yourself: languages, home, work.","Para falar de ti: línguas, casa, trabalho.",[["Je parle portugais et anglais.","I speak Portuguese and English.","Falo português e inglês."],["Elle habite à Schaerbeek.","She lives in Schaerbeek.","Ela mora em Schaerbeek."]]],
       ["For everyday actions.","Para as ações do dia a dia.",[["Nous mangeons à la maison.","We eat at home.","Comemos em casa."],["Ils cherchent un appartement.","They're looking for a flat.","Eles andam à procura de um apartamento."]]],

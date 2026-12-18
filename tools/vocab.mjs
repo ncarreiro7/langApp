@@ -24,7 +24,7 @@ const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const files = [...html.matchAll(/<script src="(content\/[^"?]+)(?:\?[^"]*)?"><\/script>/g)].map(m => m[1]);
 const ctx = vm.createContext({});
 for(const f of files) vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx, {filename: f});
-const {LESSONS, OPP, WEX, SUBJ, PATH, STORIES, ROLES, DRILLS, QUESTIONS, CANDO} = vm.runInContext('({LESSONS, OPP, WEX, SUBJ, PATH, STORIES, ROLES, DRILLS, QUESTIONS, CANDO})', ctx);
+const {LESSONS, OPP, WEX, SUBJ, PATH, PACKS, STORIES, ROLES, DRILLS, QUESTIONS, CANDO} = vm.runInContext('({LESSONS, OPP, WEX, SUBJ, PATH, PACKS: typeof PACKS === "undefined" ? null : PACKS, STORIES, ROLES, DRILLS, QUESTIONS, CANDO})', ctx);
 
 // Grammar words a beginner meets from the first lesson; everything else must be taught.
 const BASE = {
@@ -121,7 +121,11 @@ for(const lang of ['fr', 'nl']){
   const byId = Object.fromEntries(LESSONS[lang].map(L => [L.id, L]));
   const known = new Set(BASE[lang]);
   for(const [stage, [title, , ids]] of PATH[lang].entries()){
-    for(const id of ids){
+    const enterPacks = (PACKS && PACKS[lang] || []).filter(p => p[3] === stage).flatMap(p => p[2]);
+    const checkPacks = (PACKS && PACKS[lang] || []).filter(p => (p[4] ?? p[3]) === stage).flatMap(p => p[2]);
+    // Companion vocabulary packs enter known words at their start stage and are checked once their companion stages finish.
+    enterPacks.forEach(id => { const L = byId[id]; if(L) teaches(L, lang).forEach(w => known.add(w)); });
+    for(const id of [...ids, ...checkPacks]){
       const L = byId[id]; if(!L) continue;
       teaches(L, lang).forEach(w => known.add(w));
       const miss = new Map();

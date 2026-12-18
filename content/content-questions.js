@@ -8,12 +8,12 @@ const ask = (st, rows) => ['fr','nl'].forEach((l, k) => { if(st[k] == null) retu
 
 ask([0,0],[
 ["Comment vous appelez-vous ?","Hoe heet u?","What's your name?","Como se chama?","Je m'appelle Ana.","Ik heet Ana.","My name is Ana.","Chamo-me Ana.","appelle|suis","heet|ben|naam"],
-["D'où venez-vous ?","Waar komt u vandaan?","Where are you from?","De onde é?","Je viens du Portugal.","Ik kom uit Portugal.","I'm from Portugal.","Sou de Portugal.","viens|suis","kom|ben|uit"],
-["Vous habitez où ?","Waar woont u?","Where do you live?","Onde mora?","J'habite à Bruxelles.","Ik woon in Brussel.","I live in Brussels.","Moro em Bruxelas.","habite|a|en","woon|in"],
 ["Ça va ?","Hoe gaat het?","How are you?","Como está?","Bien, merci. Et vous ?","Goed, dank u. En u?","Fine, thanks. And you?","Bem, obrigado. E o senhor?","bien|va|merci","goed|dank|gaat"],
 ["Un café ?","Een koffie?","A coffee?","Um café?","Oui, s'il vous plaît.","Ja, alstublieft.","Yes, please.","Sim, por favor.","oui|non|merci|plait","ja|nee|graag|bedankt|alstublieft|dank"]]);
 
 ask([1,1],[
+["D'où venez-vous ?","Waar komt u vandaan?","Where are you from?","De onde é?","Je viens du Portugal.","Ik kom uit Portugal.","I'm from Portugal.","Sou de Portugal.","viens|suis","kom|ben|uit"],
+["Vous habitez où ?","Waar woont u?","Where do you live?","Onde mora?","J'habite à Bruxelles.","Ik woon in Brussel.","I live in Brussels.","Moro em Bruxelas.","habite|a|en","woon|in"],
 ["Vous avez des enfants ?","Hebt u kinderen?","Do you have children?","Tem filhos?","Oui, j'ai une fille.","Ja, ik heb een dochter.","Yes, I have a daughter.","Sim, tenho uma filha.","oui|non|ai|pas","ja|nee|heb|geen"],
 ["Vous parlez anglais ?","Spreekt u Engels?","Do you speak English?","Fala inglês?","Oui, un peu.","Ja, een beetje.","Yes, a little.","Sim, um pouco.","oui|non|peu|parle","ja|nee|beetje|spreek"],
 ["Vous travaillez où ?","Waar werkt u?","Where do you work?","Onde trabalha?","Je travaille dans un magasin.","Ik werk in een winkel.","I work in a shop.","Trabalho numa loja.","travaille|dans|a|pas","werk|in|niet"],

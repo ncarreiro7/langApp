@@ -20756,6 +20756,188 @@
  },
  {
   "lang": "fr",
+  "id": "1e6um7pt32b",
+  "text": "excusez-moi",
+  "say": "excusez-moi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "14i82x3soru",
+  "text": "excuse-moi",
+  "say": "excuse-moi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2603fpwc6tc",
+  "text": "je suis désolé",
+  "say": "je suis désolé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2bsek8858t6",
+  "text": "je suis désolée",
+  "say": "je suis désolée",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "7n2arkmmbz",
+  "text": "ce n'est pas grave",
+  "say": "ce n'est pas grave",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "th9auq16d6",
+  "text": "pas de problème",
+  "say": "pas de problème",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2021u85yvtn",
+  "text": "Excusez-moi, madame !",
+  "say": "Excusez-moi, madame !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "kge2afiwvw",
+  "text": "Je suis désolé, je suis en retard.",
+  "say": "Je suis désolé, je suis en retard.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "188xsrybqqa",
+  "text": "Ce n'est pas grave !",
+  "say": "Ce n'est pas grave !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "w6eqkoaqov",
+  "text": "Pardon, monsieur !",
+  "say": "Pardon, monsieur !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "15x6c9mnu6k",
+  "text": "Excuse-moi, Léa !",
+  "say": "Excuse-moi, Léa !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1lwk4na33vs",
+  "text": "Pas de problème, merci !",
+  "say": "Pas de problème, merci !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1cdc4mlkh85",
+  "text": "Excusez-moi, je suis en retard.",
+  "say": "Excusez-moi, je suis en retard.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "ukdvtsazrd",
+  "text": "Ce n'est pas grave, pas de problème.",
+  "say": "Ce n'est pas grave, pas de problème.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1blwvvtkfe1",
+  "text": "Excusez-moi, monsieur !",
+  "say": "Excusez-moi, monsieur !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1dqz1co082v",
+  "text": "Je suis désolée, je suis en retard. (Ana)",
+  "say": "Je suis désolée, je suis en retard. (Ana)",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "25yd53zsnrn",
+  "text": "Bonjour, madame ! Excusez-moi, je suis en retard. Je suis désolé !",
+  "say": "Bonjour, madame ! Excusez-moi, je suis en retard. Je suis désolé !",
+  "voice": "m"
+ },
+ {
+  "lang": "fr",
+  "id": "z3d62qq3kv",
+  "text": "Ce n'est pas grave, Pedro ! Pas de problème.",
+  "say": "Ce n'est pas grave, Pedro ! Pas de problème.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1ao6xmkbhxk",
+  "text": "Merci beaucoup, madame !",
+  "say": "Merci beaucoup, madame !",
+  "voice": "m"
+ },
+ {
+  "lang": "fr",
+  "id": "1ecu8m25wy7",
+  "text": "De rien !",
+  "say": "De rien !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "wdgoxaaalo",
+  "text": "Je suis désolée !",
+  "say": "Je suis désolée !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "117nr6jnay7",
+  "text": "Excusez-moi, madame.",
+  "say": "Excusez-moi, madame.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1sm6ib6ouba",
+  "text": "Excuse-moi, Marc.",
+  "say": "Excuse-moi, Marc.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1aaw2gjr7i8",
+  "text": "Pas de problème !",
+  "say": "Pas de problème !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "bjfk0zh548",
+  "text": "Ana : Je suis désolée !",
+  "say": "Ana : Je suis désolée !",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "780tag0c37",
+  "text": "Excusez-moi, je suis en retard. — Ce n'est pas grave.",
+  "say": "Excusez-moi, je suis en retard. — Ce n'est pas grave.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "10f3lydiem4",
   "text": "parce que",
   "say": "parce que",
@@ -30920,6 +31102,20 @@
  },
  {
   "lang": "fr",
+  "id": "2cf4uw5fgyv",
+  "text": "ans",
+  "say": "ans",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1pka12y7alz",
+  "text": "j'aime",
+  "say": "j'aime",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "2960vzal452",
   "text": "j'habiterais",
   "say": "j'habiterais",
@@ -33321,13 +33517,6 @@
  },
  {
   "lang": "fr",
-  "id": "1ij4is8upll",
-  "text": "D'où venez-vous ?",
-  "say": "D'où venez-vous ?",
-  "voice": ""
- },
- {
-  "lang": "fr",
   "id": "1vtc051btll",
   "text": "Bien, merci. Et vous ?",
   "say": "Bien, merci. Et vous ?",
@@ -33338,6 +33527,13 @@
   "id": "2fhpvgxrefn",
   "text": "Oui, s'il vous plaît.",
   "say": "Oui, s'il vous plaît.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1ij4is8upll",
+  "text": "D'où venez-vous ?",
+  "say": "D'où venez-vous ?",
   "voice": ""
  },
  {
@@ -55630,6 +55826,139 @@
  },
  {
   "lang": "nl",
+  "id": "lguourftqd",
+  "text": "excuseer",
+  "say": "excuseer",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1949e3hvls9",
+  "text": "het spijt me",
+  "say": "het spijt me",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2fejztti844",
+  "text": "geen probleem",
+  "say": "geen probleem",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1tgxr6tmh5a",
+  "text": "maakt niet uit",
+  "say": "maakt niet uit",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "vzjovch2vr",
+  "text": "Excuseer, mevrouw!",
+  "say": "Excuseer, mevrouw!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "lltyhsky56",
+  "text": "Sorry, ik ben te laat.",
+  "say": "Sorry, ik ben te laat.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "tmbo9a9jp4",
+  "text": "Geen probleem!",
+  "say": "Geen probleem!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2aibe1u1hrv",
+  "text": "Het spijt me, meneer.",
+  "say": "Het spijt me, meneer.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ber49p93j4",
+  "text": "Maakt niet uit!",
+  "say": "Maakt niet uit!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1i4zvh9eslq",
+  "text": "Geen probleem, maakt niet uit.",
+  "say": "Geen probleem, maakt niet uit.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "l7v91377j0",
+  "text": "Het spijt me, ik ben te laat.",
+  "say": "Het spijt me, ik ben te laat.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2am5x8jzhic",
+  "text": "Goeiedag, mevrouw! Excuseer, ik ben te laat. Het spijt me!",
+  "say": "Goeiedag, mevrouw! Excuseer, ik ben te laat. Het spijt me!",
+  "voice": "m"
+ },
+ {
+  "lang": "nl",
+  "id": "183btipb3cn",
+  "text": "Geen probleem, Pedro! Maakt niet uit.",
+  "say": "Geen probleem, Pedro! Maakt niet uit.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "275duc940hs",
+  "text": "Dank u wel, mevrouw!",
+  "say": "Dank u wel, mevrouw!",
+  "voice": "m"
+ },
+ {
+  "lang": "nl",
+  "id": "6dx4497ncl",
+  "text": "Excuseer, meneer.",
+  "say": "Excuseer, meneer.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ilx6xa7t6a",
+  "text": "Het spijt me!",
+  "say": "Het spijt me!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "qpfz9c6zjp",
+  "text": "Maakt niet uit.",
+  "say": "Maakt niet uit.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "azbhs80x64",
+  "text": "Het spijt me, mevrouw.",
+  "say": "Het spijt me, mevrouw.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "28gqk3o8od7",
+  "text": "Sorry, ik ben te laat. — Geen probleem!",
+  "say": "Sorry, ik ben te laat. — Geen probleem!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "1yi59ukvo0y",
   "text": "vervolgens",
   "say": "vervolgens",
@@ -65339,6 +65668,27 @@
  },
  {
   "lang": "nl",
+  "id": "jqpwd3swlm",
+  "text": "vierendertig",
+  "say": "vierendertig",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "23ziftmbkhr",
+  "text": "jaar",
+  "say": "jaar",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1d0guoka4yr",
+  "text": "woont",
+  "say": "woont",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "4hpzvxw5zb",
   "text": "betaald",
   "say": "betaald",
@@ -68167,6 +68517,20 @@
  },
  {
   "lang": "nl",
+  "id": "r20xii7knd",
+  "text": "Sorry!",
+  "say": "Sorry!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1nzkr7byels",
+  "text": "Excuseer!",
+  "say": "Excuseer!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "172eei3lbtq",
   "text": "Goed, dank u. En u?",
   "say": "Goed, dank u. En u?",
@@ -69451,13 +69815,6 @@
   "id": "1an1fmkd38g",
   "text": "drieëndertig",
   "say": "drieëndertig",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "jqpwd3swlm",
-  "text": "vierendertig",
-  "say": "vierendertig",
   "voice": ""
  },
  {

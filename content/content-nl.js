@@ -29,7 +29,7 @@ LESSONS.nl = [
  i:[["*Jij* and *u* share *bent*; *wij*, *jullie* and *zij* share *zijn*.","*Jij* e *u* partilham *bent*; *wij*, *jullie* e *zij* partilham *zijn*."],
     ["One verb for lasting facts, states, place and age: *Ik ben Belg*, *Ik ben moe*, *Ik ben dertig jaar*.","Um só verbo para *ser*, *estar*, lugar e idade: *Ik ben Belg*, *Ik ben moe*, *Ik ben dertig jaar*."]],
  cs:[V("zijn","to be","ser / estar",[["ben","am","sou / estou"],["bent","are","és / estás"],["bent","are","é / está"],["is","is","é / está"],["zijn","are","somos / estamos"],["zijn","are","são / estão"],["zijn","are","são / estão"]])],
- teach:["heb","koud","honger","gij","zijt"],
+ teach:["heb","koud","honger","gij","zijt",["in","in","em"],["dertig","thirty","trinta"],["vierendertig","thirty-four","trinta e quatro"],["jaar","year(s)","ano(s)"],["ik woon","I live","moro"],["woont","lives","mora"]],
  v:[["moe","tired","cansado"],["blij","happy","contente"],["ziek","ill","doente"],["Portugees","Portuguese","português"],["te laat","late","atrasado"],["hier","here","aqui"],["verpleegster","a nurse","enfermeira"],["hoe oud bent u?","how old are you?","que idade tem?"]],
  x:[["Ik ben Portugees.","I'm Portuguese.","Sou português."],["Ik ben dertig jaar.","I'm thirty.","Tenho trinta anos."],["Ben je moe?","Are you tired?","Estás cansado?"],["Zij is verpleegster.","She is a nurse.","Ela é enfermeira."],["We zijn te laat.","We're late.","Estamos atrasados."],["Zijn jullie Belgen?","Are you Belgians?","Vocês são belgas?"]],
  b:[["Ik ben moe en ziek.","I'm tired and ill.","Estou cansado e doente."],["Wij zijn te laat.","We are late.","Estamos atrasados."]],
@@ -279,6 +279,7 @@ LESSONS.nl = [
   q:[["In welke stad is het café?","Which city is the café in?","Em que cidade fica o café?",["brugge"]],["Wat drinkt Sara?","What does Sara drink?","O que bebe a Sara?",["thee"]],["Wat vraagt Sara op het einde?","What does Sara ask for at the end?","O que pede a Sara no fim?",["rekening"]]]}},
 
 {id:"nl-regel", u:"Regular verbs", t:"Regelmatige werkwoorden", m:["regular verbs","verbos regulares"], s:["Work & home","Trabalho e casa"],
+ teach:[["waar","where","onde"]],
  g:{what:["Most Dutch verbs are regular: once you know the stem, you can make every present-tense form. There are only three forms.","A maioria dos verbos neerlandeses é regular: sabendo o radical, fazes todas as formas do presente. Há só três formas."],
     when:[["For everyday actions at work and at home.","Para as ações do dia a dia no trabalho e em casa.",[["Wij werken in een ziekenhuis.","We work in a hospital.","Trabalhamos num hospital."],["Wij koken thuis.","We cook at home.","Cozinhamos em casa."]]],
       ["To say where you live and which languages you speak.","Para dizer onde se mora e que línguas se fala.",[["Zij woont in Mechelen.","She lives in Mechelen.","Ela mora em Mechelen."],["Ik spreek Portugees en Engels.","I speak Portuguese and English.","Falo português e inglês."]]],

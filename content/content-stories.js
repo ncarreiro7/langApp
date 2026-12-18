@@ -29,7 +29,7 @@ story('cafe',{fr:0,nl:0},["Un café, s'il vous plaît","Een koffie, alstublieft"
 ["Comment s'appelle le monsieur ?","Hoe heet de meneer?","What is the man's name?","Como se chama o senhor?",["Marc","Paulo","Tom"],3],
 ["Combien de cafés ?","Hoeveel koffies?","How many coffees?","Quantos cafés?",[["un","een"],["deux","twee"],["trois","drie"]],0]]);
 
-story('dou',{fr:0,nl:0},["Je viens du Portugal","Ik kom uit Portugal","I'm from Portugal","Sou de Portugal"],[
+story('dou',{fr:1,nl:1},["Je viens du Portugal","Ik kom uit Portugal","I'm from Portugal","Sou de Portugal"],[
 ["Julie","Bonsoir ! Je m'appelle Julie. Et toi ?","Goeieavond! Ik heet Julie. En jij?","Good evening! My name is Julie. And you?","Boa noite! Chamo-me Julie. E tu?"],
 ["Paulo","Moi, je m'appelle Paulo. Enchanté.","Ik heet Paulo. Aangenaam.","My name is Paulo. Nice to meet you.","Eu chamo-me Paulo. Muito prazer."],
 ["Julie","Enchantée, Paulo. Je suis belge. Et toi ?","Aangenaam, Paulo. Ik ben Belg. En jij?","Nice to meet you, Paulo. I'm Belgian. And you?","Muito prazer, Paulo. Eu sou belga. E tu?"],
@@ -42,7 +42,7 @@ story('dou',{fr:0,nl:0},["Je viens du Portugal","Ik kom uit Portugal","I'm from 
 ["Qu'est-ce que Paulo propose ?","Wat stelt Paulo voor?","What does Paulo offer?","O que oferece o Paulo?",[["un thé","een thee"],["un café","een koffie"],["deux cafés","twee koffies"]],5],
 ["Où habite Paulo ?","Waar woont Paulo?","Where does Paulo live?","Onde mora o Paulo?",[["à Gand","in Gent"],["à Porto","in Porto"],["à Bruxelles","in Brussel"]],5]]);
 
-story('nom',{fr:0,nl:0},["Comment ?","Hoe?","Pardon?","Como?"],[
+story('nom',{fr:1,nl:1},["Comment ?","Hoe?","Pardon?","Como?"],[
 ["Rita","Bonjour, madame.","Goeiemorgen, mevrouw.","Good morning, madam.","Bom dia, minha senhora."],
 ["Sofie","Bonjour ! Le nom, s'il vous plaît ?","Goeiemorgen! De achternaam, alstublieft?","Good morning! Your surname, please?","Bom dia! O apelido, por favor?"],
 ["Rita","Je m'appelle Rita Costa.","Ik heet Rita Costa.","My name is Rita Costa.","Chamo-me Rita Costa."],

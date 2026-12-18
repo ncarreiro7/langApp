@@ -162,20 +162,31 @@ const UPT = {'First steps':'Primeiros passos','Irregular verbs':'Verbos irregula
 const lvl = L => L.lv || (OLD_A2.has(L.id) ? 'A2' : 'A1');
 /* The learning path (content-path.js) sets the order and the stage headings. A lesson missing from it falls back to
    its unit and goes after the path. */
-const PATHIX = {};
+const PATHIX = {}, PACKIX = {};
 const pathOf = L => {
   if(typeof PATH==='undefined' || !PATH[lang]) return null;
   if(!PATHIX[lang]){ const m = PATHIX[lang] = {}; let n = 0; PATH[lang].forEach((st, si) => st[2].forEach(id => m[id] = {n: n++, si, st})); }
   return PATHIX[lang][L.id] || null;
 };
-const unitLabel = L => { const p = pathOf(L); return lvl(L) + ' · ' + (p ? (p.si+1) + '. ' + ui(p.st[0], p.st[1]) : ui(L.u, UPT[L.u]||L.u)); };
+const packOf = L => {
+  if(typeof PACKS==='undefined' || !PACKS[lang]) return null;
+  if(!PACKIX[lang]){ const m = PACKIX[lang] = {}; let n = 0; PACKS[lang].forEach((st, si) => st[2].forEach(id => m[id] = {n: n++, si, st})); }
+  return PACKIX[lang][L.id] || null;
+};
+const unitLabel = L => { const p = pathOf(L); if(p) return lvl(L) + ' · ' + (p.si+1) + '. ' + ui(p.st[0], p.st[1]); const pk = packOf(L); if(pk) return ui(pk.st[0], pk.st[1]); return lvl(L) + ' · ' + ui(L.u, UPT[L.u]||L.u); };
 const SORTED = {};
 const lessons = () => SORTED[lang] || (SORTED[lang] = LESSONS[lang].map((l,i)=>[l,i]).sort((a,b) => {
   const pa = pathOf(a[0]), pb = pathOf(b[0]);
   if(pa && pb) return pa.n - pb.n;
   if(pa || pb) return pa ? -1 : 1;
+  const ka = packOf(a[0]), kb = packOf(b[0]);
+  if(ka && kb) return ka.n - kb.n;
+  if(ka || kb) return ka ? -1 : 1;
   return lvl(a[0]).localeCompare(lvl(b[0])) || UORD.indexOf(a[0].u)-UORD.indexOf(b[0].u) || a[1]-b[1];
 }).map(x=>x[0]));
+const courseLessons = () => lessons().filter(l => !!pathOf(l));
+const packLessons = () => lessons().filter(l => !!packOf(l));
+let homeTab = store.get('samen3.tab', 'course');
 const langName = () => lang==='fr' ? ui('French','francês') : ui('Dutch','neerlandês');
 const P = id => prog[lang][id];
 const isDue = id => { const p = P(id); return p && p.pass && p.due <= Date.now(); };
@@ -515,12 +526,12 @@ const dueItems = () => { const now = Date.now(), ix = itemIndex();
 function home(){
   $('seg').classList.remove('hide');
   seedItems();
-  const ls = lessons();
+  const ls = lessons(), cls = courseLessons(), pls = packLessons();
   const due = ls.filter(l => isDue(l.id)), dueW = dueItems(), nDue = due.length + dueW.length;
   const done = ls.filter(l => P(l.id)?.pass);
-  const next = ls.find(l => !P(l.id)?.pass);
+  const next = cls.find(l => !P(l.id)?.pass);
   const nextDue = [...done.map(l => P(l.id).due), ...Object.values(items[lang]).map(i => i.d)].sort((a,b)=>a-b)[0];
-  const a1 = ls.filter(l=>lvl(l)==='A1'), a2 = ls.filter(l=>lvl(l)==='A2');
+  const a1 = cls.filter(l=>lvl(l)==='A1'), a2 = cls.filter(l=>lvl(l)==='A2');
   let rev;
   const cnt = (n, a, b) => n + ' ' + (n===1 ? a : b);
   if(nDue) rev = `<b>${[dueW.length && cnt(dueW.length, ui('word or verb','palavra ou verbo'), ui('words and verbs','palavras e verbos')), due.length && cnt(due.length, ui('grammar topic','tema de gramática'), ui('grammar topics','temas de gramática'))].filter(Boolean).join(' · ')} ${ui('to review','para rever')}</b><span>${ui('Short rounds, starting with what you are closest to forgetting. What you miss comes back sooner.','Rondas curtas, a começar pelo que estás mais perto de esquecer. O que falhas volta mais cedo.')}</span><button class="pri" id="go-rev">${ui('Start review','Começar revisão')}</button>`;
@@ -529,7 +540,12 @@ function home(){
   if(next) rev += `<button class="${nDue?'sec':'pri'}" id="go-next">${P(next.id)?ui('Retry','Repetir'):ui('Next lesson','Próxima lição')}: ${esc(next.t)}</button>`;
   const nx = nextExtra();
   if(nx) rev += `<button class="${nDue||next?'sec':'pri'}" id="go-x">${extraKind(nx)}: ${esc(nx.t)}</button>`;
-  const units = [...new Set(ls.map(unitLabel))];
+  const shown = homeTab === 'packs' && pls.length ? pls : cls;
+  const units = [...new Set(shown.map(unitLabel))];
+  const tabs = pls.length ? `<div class="htabs" role="tablist" aria-label="${ui('Sections','Secções')}">
+    <button role="tab" data-tab="course" aria-selected="${homeTab!=='packs'}">${ui('Course','Curso')} <span>${cls.length}</span></button>
+    <button role="tab" data-tab="packs" aria-selected="${homeTab==='packs'}">${ui('Vocabulary packs','Vocabulário')} <span>${pls.length}</span></button>
+  </div>${homeTab==='packs' ? `<p class="packnote">${ui('Optional word packs by theme. Study them alongside the course whenever you want; mastered words join your reviews.','Pacotes opcionais de vocabulário por tema. Estuda-os em paralelo com o curso quando quiseres; as palavras dominadas entram nas revisões.')}</p>` : ''}` : '';
   app.innerHTML = `
   <section class="hero"><div class="wrap">
     <h1>${lang==='fr'?'Français':'Nederlands'}</h1>
@@ -543,14 +559,16 @@ function home(){
     <div class="tools"><button id="go-ref"><b>${ui('Quick reference','Consulta rápida')}</b><span>${ui('All rules & tables','Todas as regras e tabelas')}</span></button><button id="go-voc"><b>${ui('Vocabulary','Vocabulário')}</b><span>${ui('Every word, searchable','Todas as palavras, com pesquisa')}</span></button><button id="go-qa" class="wide"><b>${ui('Quick answers','Respostas rápidas')}</b><span>${ui('Hear a question, answer it at once','Ouve uma pergunta e responde logo')}</span></button></div>
   </div></section>
   <div class="wrap">
-    ${units.map(u => `<div class="unit">${esc(u)}</div><div class="ls">${ls.filter(l=>unitLabel(l)===u).map(l => {
-      const p = P(l.id), i = ls.indexOf(l)+1;
+    ${tabs}
+    ${units.map(u => `<div class="unit">${esc(u)}</div><div class="ls">${shown.filter(l=>unitLabel(l)===u).map(l => {
+      const p = P(l.id), i = shown.indexOf(l)+1;
       const pill = isDue(l.id) ? `<span class="pill due">${ui('Review','Rever')}</span>` : p?.pass ? `<span class="pill ok">${p.best}/${l.r.q.length}</span>` : p ? `<span class="pill try">${ui('Retry','Repetir')}</span>` : `<span class="pill">${ui('New','Nova')}</span>`;
-      return `<button class="lr${l.words?' wl':''}" data-l="${l.id}"><span class="n">${i}</span><span class="t"><b>${esc(l.t)}</b><small>${l.words ? ui('Words','Vocabulário')+' · '+esc(pick(l.m)) : esc(pick(l.m))+' · '+esc(pick(l.s))}</small></span>${pill}</button>`;
-    }).join('')}${extrasOf(pathOf(ls.find(l=>unitLabel(l)===u))?.si).map(x => { const d = extra[lang][x.id]?.done, best = extra[lang][x.id]?.best;
+      return `<button class="lr${l.words?' wl':''}" data-l="${l.id}"><span class="n">${i}</span><span class="t"><b>${esc(l.t)}</b><small>${l.words ? esc(pick(l.m)) : esc(pick(l.m))+' · '+esc(pick(l.s))}</small></span>${pill}</button>`;
+    }).join('')}${homeTab==='packs' ? '' : extrasOf(pathOf(shown.find(l=>unitLabel(l)===u))?.si).map(x => { const d = extra[lang][x.id]?.done, best = extra[lang][x.id]?.best;
       return `<button class="lr" data-x="${x.id}"><span class="n ic">${extraIcon(x)}</span><span class="t"><b>${esc(x.t)}</b><small>${extraKind(x)} · ${esc(pick(x.m))}</small></span>${d?`<span class="pill ok">${x.check ? best+'%' : best+'/'+(x.form ? x.fields.length : x.pairs ? extra[lang][x.id].n||8 : (x.turns||x.q).length)}</span>`:`<span class="pill">${ui('New','Nova')}</span>`}</button>`; }).join('')}</div>`).join('')}
     <p class="foot">${ui('Progress is saved on this device. Switch FR / NL at the top anytime; each language keeps its own progress.','O progresso fica guardado neste dispositivo. Muda entre FR / NL no topo quando quiseres; cada língua tem o seu progresso.')}</p>
   </div>`;
+  app.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { homeTab = b.dataset.tab; store.set('samen3.tab', homeTab); home(); });
   app.querySelectorAll('[data-l]').forEach(b => b.onclick = () => notes(ls.find(l => l.id===b.dataset.l)));
   app.querySelectorAll('[data-x]').forEach(b => b.onclick = () => openExtra(allExtras().find(x => x.id===b.dataset.x)));
   $('go-x') && ($('go-x').onclick = () => openExtra(nx));
@@ -1936,7 +1954,7 @@ function doFree(s, el){
 
 /* ---------- 5 QUICK ANSWERS: hear a question, answer it at once (content-questions.js) ---------- */
 const qaAll = () => typeof QUESTIONS !== 'undefined' && QUESTIONS[lang] || [];
-const stageNow = () => { const n = lessons().find(l => !P(l.id)?.pass); return n ? pathOf(n)?.si ?? 0 : (PATH[lang] || []).length; };
+const stageNow = () => { const n = courseLessons().find(l => !P(l.id)?.pass); return n ? pathOf(n)?.si ?? 0 : (PATH[lang] || []).length; };
 const qaPool = () => { const now = stageNow(), done = qaAll().filter(q => q.st < now); return done.length ? done : qaAll().filter(q => q.st === 0); };
 const qaMem = () => (extra[lang].qa = extra[lang].qa || {});
 function qaPick(n, list = qaPool()){           // due first, then new ones, then the ones due soonest

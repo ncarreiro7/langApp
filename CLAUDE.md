@@ -49,7 +49,7 @@ Check every new lesson and feature against these.
 - Markup: `*word*` = target-language word (shown in italics or bold), `~word~` = wrong form (struck through).
 
 ## 4. Learning path and lessons
-The order is in `content/content-path.js`. Every lesson appears there exactly once, after everything it relies on, and a stage has one level only.
+The Course order (grammar, verbs, and situations) is in `PATH` in `content/content-path.js`, while standalone word lessons (`…-w-…`) live in `PACKS` (shown in the *Vocabulary packs* tab on the home screen). Every lesson appears in either `PATH` or `PACKS` exactly once, and each stage/group has one level only.
 
 ### Kinds of lesson
 | | Word lesson (`…-w-…`, `words:true`) | Grammar or topic lesson |

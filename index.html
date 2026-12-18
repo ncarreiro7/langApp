@@ -90,6 +90,13 @@ header .wrap{display:flex;align-items:center;gap:8px;min-height:48px}
 .tools{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .tools button{text-align:left;padding:14px 16px;background:var(--c-low);border:1px solid var(--ov);border-radius:16px;font-weight:400}
 .tools b{display:block;font-size:16px;line-height:24px;font-weight:500}.tools span{font-size:12px;line-height:16px;color:var(--soft);display:block}
+/* Course / Vocabulary packs switcher */
+.htabs{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--outline);border-radius:999px;overflow:hidden;margin:20px 0 4px;background:var(--c-low)}
+.htabs button{border:0;border-radius:0;background:transparent;min-height:44px;font-size:15px;font-weight:500;color:var(--on-sv);display:flex;align-items:center;justify-content:center;gap:6px}
+.htabs button+button{border-left:1px solid var(--outline)}
+.htabs button[aria-selected=true]{background:var(--pc);color:var(--on-pc)}
+.htabs button span{font-size:12px;opacity:.75;font-weight:400}
+.packnote{margin:12px 4px 0;font-size:14px;color:var(--soft)}
 
 /* lesson notes */
 .top{display:flex;align-items:center;gap:4px;padding:8px 0 4px;margin-left:-12px}
@@ -431,44 +438,44 @@ textarea.winp{resize:vertical;font:inherit;font-size:18px}
 </div></div>
 
 <div class="ov hide" id="rs-ov"></div>
-<script src="content/content-numbers.js?v=20261218f"></script>
-<script src="content/content-fr.js?v=20261218f"></script>
-<script src="content/content-nl.js?v=20261218f"></script>
-<script src="content/content-topics.js?v=20261218f"></script>
-<script src="content/content-a1.js?v=20261218f"></script>
-<script src="content/content-deixis.js?v=20261218f"></script>
-<script src="content/content-articles.js?v=20261218f"></script>
-<script src="content/content-plural.js?v=20261218f"></script>
-<script src="content/content-a2-fr.js?v=20261218f"></script>
-<script src="content/content-a2-nl.js?v=20261218f"></script>
-<script src="content/content-opposites.js?v=20261218f"></script>
-<script src="content/content-examples.js?v=20261218f"></script>
-<script src="content/content-firststeps.js?v=20261218f"></script>
-<script src="content/content-describe.js?v=20261218f"></script>
-<script src="content/content-home.js?v=20261218f"></script>
-<script src="content/content-verbs-fr.js?v=20261218f"></script>
-<script src="content/content-stage1.js?v=20261218f"></script>
-<script src="content/content-wants.js?v=20261218f"></script>
-<script src="content/content-speak.js?v=20261218f"></script>
-<script src="content/content-words-fr.js?v=20261218f"></script>
-<script src="content/content-words-nl.js?v=20261218f"></script>
-<script src="content/content-grammar-extra.js?v=20261218f"></script>
-<script src="content/content-grammar-a2.js?v=20261218f"></script>
-<script src="content/content-grammar-plus.js?v=20261218f"></script>
-<script src="content/content-words-a2.js?v=20261218f"></script>
-<script src="content/content-drills.js?v=20261218f"></script>
-<script src="content/content-path.js?v=20261218f"></script>
-<script src="content/content-stories.js?v=20261218f"></script>
-<script src="content/content-stories-a2.js?v=20261218f"></script>
-<script src="content/content-roles.js?v=20261218f"></script>
-<script src="content/content-roles-a2.js?v=20261218f"></script>
-<script src="content/content-questions.js?v=20261218f"></script>
-<script src="content/content-sounds.js?v=20261218f"></script>
-<script src="content/content-forms.js?v=20261218f"></script>
-<script src="content/content-cando.js?v=20261218f"></script>
-<script src="audio/index.js?v=20261218f"></script>
-<script src="speech.js?v=20261218f"></script>
-<script src="whisper.js?v=20261218f"></script>
-<script src="app.js?v=20261218f"></script>
+<script src="content/content-numbers.js?v=20261218g"></script>
+<script src="content/content-fr.js?v=20261218g"></script>
+<script src="content/content-nl.js?v=20261218g"></script>
+<script src="content/content-topics.js?v=20261218g"></script>
+<script src="content/content-a1.js?v=20261218g"></script>
+<script src="content/content-deixis.js?v=20261218g"></script>
+<script src="content/content-articles.js?v=20261218g"></script>
+<script src="content/content-plural.js?v=20261218g"></script>
+<script src="content/content-a2-fr.js?v=20261218g"></script>
+<script src="content/content-a2-nl.js?v=20261218g"></script>
+<script src="content/content-opposites.js?v=20261218g"></script>
+<script src="content/content-examples.js?v=20261218g"></script>
+<script src="content/content-firststeps.js?v=20261218g"></script>
+<script src="content/content-describe.js?v=20261218g"></script>
+<script src="content/content-home.js?v=20261218g"></script>
+<script src="content/content-verbs-fr.js?v=20261218g"></script>
+<script src="content/content-stage1.js?v=20261218g"></script>
+<script src="content/content-wants.js?v=20261218g"></script>
+<script src="content/content-speak.js?v=20261218g"></script>
+<script src="content/content-words-fr.js?v=20261218g"></script>
+<script src="content/content-words-nl.js?v=20261218g"></script>
+<script src="content/content-grammar-extra.js?v=20261218g"></script>
+<script src="content/content-grammar-a2.js?v=20261218g"></script>
+<script src="content/content-grammar-plus.js?v=20261218g"></script>
+<script src="content/content-words-a2.js?v=20261218g"></script>
+<script src="content/content-drills.js?v=20261218g"></script>
+<script src="content/content-path.js?v=20261218g"></script>
+<script src="content/content-stories.js?v=20261218g"></script>
+<script src="content/content-stories-a2.js?v=20261218g"></script>
+<script src="content/content-roles.js?v=20261218g"></script>
+<script src="content/content-roles-a2.js?v=20261218g"></script>
+<script src="content/content-questions.js?v=20261218g"></script>
+<script src="content/content-sounds.js?v=20261218g"></script>
+<script src="content/content-forms.js?v=20261218g"></script>
+<script src="content/content-cando.js?v=20261218g"></script>
+<script src="audio/index.js?v=20261218g"></script>
+<script src="speech.js?v=20261218g"></script>
+<script src="whisper.js?v=20261218g"></script>
+<script src="app.js?v=20261218g"></script>
 </body>
 </html>
