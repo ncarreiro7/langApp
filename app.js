@@ -260,8 +260,7 @@ const subjAt = (i, form) => { const s = SUBJ[lang][i]; return lang==='fr' && i==
 const withSubj = (subj, form) => /'$/.test(subj) ? subj + form : subj + ' ' + form;
 const elisionNote = t => lang==='fr' && t.f[0] && elides(t.f[0][0]) ? `<p class="tnote">${md(ui("*Je* becomes *j'* before a vowel or a silent *h*: *j'ai*, *j'habite*. Before a consonant it stays *je*: *je suis*, *je parle*.","*Je* passa a *j'* antes de vogal ou de *h* mudo: *j'ai*, *j'habite*. Antes de consoante fica *je*: *je suis*, *je parle*."))}</p>` : '';
 function verbTable(t){
-  return `<div class="vhero"><div class="vh-head"><b>${esc(t.v)}</b><span>${esc(trl==='pt'?t.pt:t.en)}</span></div>
-  <table class="tbl vtbl"><thead><tr><th>${ui('Subject','Sujeito')}</th><th>${ui('Verb','Verbo')}</th></tr></thead>
+  return `<div class="vhero"><table class="tbl vtbl"><thead><tr><th>${esc(t.v)}</th><th>${esc(trl==='pt'?t.pt:t.en)}</th></tr></thead>
   <tbody>${t.f.map((f,i) => `<tr><td class="vsj">${cell(subjAt(i, f[0]))}</td><td><span class="vf">${esc(f[0])}</span>${tr(f)?`<small>${esc(tr(f))}</small>`:''}</td></tr>`).join('')}</tbody></table>${elisionNote(t)}</div>`;
 }
 function genTable(t){
