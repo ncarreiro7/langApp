@@ -170,5 +170,18 @@ for(const lang of ['fr', 'nl']){
   ['n20','n100','eur','time'].forEach(k => { if(!(NUMS[lang][k] || []).length) bad({id:'NUMS'}, `${lang}.${k} is empty`); });
 }
 
+// Dialogue voices (speech.js): every person who speaks must be found, or the narrator reads a name, or a man gets a woman's voice
+vm.runInContext(fs.readFileSync(path.join(root, 'speech.js'), 'utf8'), ctx, {filename: 'speech.js'});
+const SPEECH = vm.runInContext('SPEECH', ctx);
+const voiceCheck = (S, parts) => parts.forEach(p => {
+  if(p.who && p.who.startsWith('?')) bad(S, `no one found who says "${p.t.slice(0, 50)}": name the speaker before the line, or add the name to SPEAKERS in speech.js`);
+  else if(p.who && !p.known && /^\p{Lu}[\p{Ll}-]+$/u.test(p.who.replace(/^./, c => c.toUpperCase())) && !/^(bediende|collega|collègue)$/.test(p.who)) bad(S, `"${p.who}" speaks, but speech.js does not know if it is a man or a woman: add it to NAMES there`);
+  if(!p.who && /(^|[.!?»]\s*)\p{Lu}[\p{Ll}-]+\s?:$/u.test(p.t)) bad(S, `the narrator would read the name in "${p.t.slice(-40)}": add it to NAMES in speech.js`);
+});
+for(const lang of ['fr', 'nl']){
+  for(const L of LESSONS[lang]) if((!only.size || only.has(L.id)) && L.r && L.r.t) voiceCheck(L, SPEECH.parts(L.r.t));
+  for(const S of STORIES[lang]) if(!only.size || only.has(S.id)) voiceCheck(S, SPEECH.rows(S.rows).flat());
+}
+
 if(problems.length){ console.log(problems.join('\n')); console.log(`\n${problems.length} problem(s)`); process.exit(1); }
 console.log('Content OK');

@@ -12,10 +12,11 @@ import {fileURLToPath} from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const files = [...html.matchAll(/<script src="(content\/[^"?]+)(?:\?[^"]*)?"><\/script>/g)].map(m => m[1]);
-const code = files.map(f => fs.readFileSync(path.join(root, f), 'utf8')).join('\n;\n') + '\n;({LESSONS, OPP, WEX, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, NUMS, CANDO});';
-const {LESSONS, OPP, WEX, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, NUMS, CANDO} = vm.runInNewContext(code, {console});
+const code = [...files, 'speech.js'].map(f => fs.readFileSync(path.join(root, f), 'utf8')).join('\n;\n') + '\n;({LESSONS, OPP, WEX, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, NUMS, CANDO, SPEECH});';
+const {LESSONS, OPP, WEX, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, NUMS, CANDO, SPEECH} = vm.runInNewContext(code, {console});
 
-// Must stay identical to audioKey() / audioId() in app.js.
+// Must stay identical to audioKey() / audioId() / clipFor() in app.js. A voice other than the usual one ('m', 'f2'…, see speech.js)
+// is part of the id: the same line said by two people is two clips.
 const audioKey = t => String(t).replace(/[«»]/g, '').replace(/\s+/g, ' ').trim();
 function audioId(str){                       // cyrb53, base 36
   let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
@@ -30,18 +31,18 @@ const spoken = t => t.replace(/\s*\/\s*/g, ', ').replace(/…/g, ' ').replace(/\
 const tables = L => (L.tb ? (Array.isArray(L.tb) ? L.tb : [L.tb]) : []);
 const out = [];
 for(const lang of ['fr', 'nl']){
-  const texts = new Set(), add = t => { if(typeof t === 'string' && audioKey(t)) texts.add(audioKey(t)); };
+  const texts = new Map(), add = (t, v = '') => { if(typeof t === 'string' && audioKey(t)) texts.set((v ? v + '|' : '') + audioKey(t), {t: audioKey(t), v}); };
   for(const L of LESSONS[lang]){
     L.v.forEach(v => { add(v[0]); const o = OPP[lang] && OPP[lang][v[0]]; if(o) add(o[0]); });   // word cards, library, opposites
     L.x.forEach(x => add(x[0])); L.b.forEach(b => add(b[0]));                                        // examples, build, write, dictation
     L.f.forEach(f => add(f[0].replace('___', f[1][0])));                                              // gap-fill answers
     tables(L).forEach(t => t.r.forEach(r => r.forEach(c => { if(Array.isArray(c) && /[.?!]$/.test(c[0]) && c[0].includes(' ')) add(c[0]); })));
-    add(L.r.t);                                                                                       // reading text
+    SPEECH.parts(L.r.t).forEach(p => add(p.t, p.v));                                                // reading text: narration and each speaker's lines
     const introEx = list => (list || []).forEach(e => { if(Array.isArray(e[0]) || Array.isArray(e[1])) add(e.map(c => typeof c === 'string' ? c : c[0]).join(' ')); else if(e[1] !== false) add(e[0]); });   // intro examples (part tables joined; not wrong forms)
     if(L.g){ ['when', 'how', 'watch'].forEach(k => (L.g[k] || []).forEach(p => introEx(p[2]))); (L.g.cmp || []).forEach(p => introEx(p[1])); L.i.forEach(p => introEx(p[2])); }   // intro + rules examples
   }
   Object.values(WEX[lang] || {}).forEach(list => list.forEach(e => add(e[0])));                     // word-card examples
-  STORIES[lang].forEach(S => { S.rows.forEach(r => add(r.t[0])); S.w.forEach(w => add(w[0].replace(/…/g, ''))); });      // stories: line by line, new words
+  STORIES[lang].forEach(S => { SPEECH.rows(S.rows).flat().forEach(p => add(p.t, p.v)); S.w.forEach(w => add(w[0].replace(/…/g, ''))); });      // stories: line by line in each speaker's voice, new words
   ROLES[lang].forEach(R => R.turns.forEach(t => { add(t.say[0]); add(t.model[0]); }));                // role-plays
   LESSONS[lang].forEach(L => (L.teach || []).forEach(t => Array.isArray(t) && add(t[0])));               // "Also in this lesson"
   Object.values(DRILLS[lang]).flat().forEach(([task, cue, ans]) => {                                     // drills: the sentence shown and the answer
@@ -53,11 +54,11 @@ for(const lang of ['fr', 'nl']){
   Object.values(CANDO).forEach(c => c.write && c.write[lang].model[0] && add(c.write[lang].model[0]));  // model messages
   add(lang === 'fr' ? 'Bonjour, je suis votre voix.' : 'Goeiedag, ik ben je stem.');                // voice test
   const ids = new Map();
-  for(const t of texts){
-    const id = audioId(lang + '|' + t);
-    if(ids.has(id)) throw new Error(`Hash collision: "${t}" and "${ids.get(id)}"`);
-    ids.set(id, t);
-    out.push({lang, id, text: t, say: spoken(t)});
+  for(const [key, {t, v}] of texts){
+    const id = audioId(lang + '|' + key);
+    if(ids.has(id)) throw new Error(`Hash collision: "${key}" and "${ids.get(id)}"`);
+    ids.set(id, key);
+    out.push({lang, id, text: t, say: spoken(t), voice: v});
   }
   console.log(`${lang}: ${texts.size} texts`);
 }

@@ -13,7 +13,7 @@ A language course for living in Belgium: **Belgian French** and **Flemish Dutch*
 - **Quick answers**: about 60 questions people in Belgium really ask, heard without text and answered at once, with your own details. They also close every review.
 - **Sound training** for the sounds that cause misunderstandings (4 per language): tips, then "which one do you hear?".
 - **Checkpoints** at the end of each stage and a final check for A1 and for A2: what you can now do, then a mixed test without choices, quick answers and a short message to write.
-- **Stories** at the end of each stage (32 French, 30 Dutch): listen first with the text hidden, answer, then read along. They use only words already taught.
+- **Stories** at the end of each stage (32 French, 30 Dutch): listen first with the text hidden (the text and its translation can be opened at any time), answer, then read along. Each person in a story has their own voice. They use only words already taught.
 - **Role-plays** (20 per language: café, registering at the town hall, police, landlord, job interview…): the app speaks, the learner answers aloud or types, then does it again faster and by ear only. They work in any browser.
 - **Spaced review** for every word, verb and grammar topic: each comes back after 1, 3, 7, 16, 35 and 90 days, sooner when missed.
 - **Quick reference** (all rules and tables, searchable) and a **vocabulary library** (every word, searchable, with audio).
@@ -24,6 +24,7 @@ A language course for living in Belgium: **Belgian French** and **Flemish Dutch*
 ```
 index.html            page, styles and settings sheet
 app.js                the app: screens, exercises, review scheduling, audio, speech
+speech.js             who says each line of a reading text or story, and in which voice (also used by tools/audio.mjs)
 whisper.js            on-device speech-to-text for Brave, Opera, Firefox (Whisper via transformers.js)
 coi.js                service worker that lets whisper.js use several CPU cores
 content/
@@ -108,7 +109,9 @@ To publish with **GitHub Pages**: Settings → Pages → Deploy from branch → 
 
 ## Audio
 
-Every word and sentence in the lessons has a pre-recorded clip in `audio/<lang>/<id>.mp3`, spoken by one female Belgian voice per language (French: Charline, `fr-BE`; Dutch: Dena, `nl-BE`). `audio/index.js` lists the clips that exist. Text without a clip (for example Claude's "more examples") falls back to the browser's French/Dutch voice.
+Every word and sentence in the lessons has a pre-recorded clip in `audio/<lang>/<id>.mp3`, spoken by one female Belgian voice per language (French: Charline, `fr-BE`; Dutch: Dena, `nl-BE`). `audio/index.js` lists the clips that exist.
+
+Reading texts and stories with dialogue are not read by one voice. `speech.js` splits them into narration and lines, finds who says each line (`Ana : « … »`, `Rui demande : « … »`, `Elle répond : « … »`, `« … » demande Inge.`) and gives each person a voice: men the male Belgian voice (Gerard / Arnaud), women the female one a little lower or higher than the narrator. Names in front of a line are not read out. Each line is its own clip. When a new name or job speaks, add it to `NAMES` or `ROLES` in `speech.js`; `tools/check.mjs` reports speakers it cannot place. Text without a clip (for example Claude's "more examples") falls back to the browser's French/Dutch voice.
 
 After changing lesson content, record the new text:
 

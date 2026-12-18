@@ -366,7 +366,8 @@ function audioId(str){                                                          
   h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
   return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36);
 }
-const clipFor = text => { const id = audioId(lang + '|' + audioKey(text)); return clipSet(lang).has(id) ? `audio/${lang}/${id}.mp3` : null; };
+// v: the voice of a person in a dialogue (speech.js); '' is the usual voice
+const clipFor = (text, v = '') => { const id = audioId(lang + '|' + (v ? v + '|' : '') + audioKey(text)); return clipSet(lang).has(id) ? `audio/${lang}/${id}.mp3` : null; };
 let player = null;
 const stopSound = () => { try{ player && player.pause(); }catch(e){} try{ speechSynthesis.cancel(); }catch(e){} };
 function clipSay(src, rate){
@@ -395,14 +396,21 @@ function currentVoice(){
   return otherVoice();
 }
 try{ speechSynthesis.onvoiceschanged = () => { if(!$('ov').classList.contains('hide')) drawVoices(); }; speechSynthesis.getVoices(); }catch(e){}
-function deviceSay(text, rate, v){
+function deviceSay(text, rate, v, pitch = 1){
   return new Promise(res => {
     try{
       stopSound(); const s = speechSynthesis;
       const u = new SpeechSynthesisUtterance(text);
-      u.voice = v; u.lang = v.lang; u.rate = rate; u.onend = u.onerror = res; s.speak(u);
+      u.voice = v; u.lang = v.lang; u.rate = rate; u.pitch = pitch; u.onend = u.onerror = res; s.speak(u);
     }catch(e){ res(); }
   });
+}
+/* Without a recording, a person in a dialogue gets a male device voice if there is one, and a different pitch. */
+function slotVoice(v, base){
+  if(!v) return {v:base, pitch:1};
+  if(v[0] === 'f') return {v:base, pitch: v === 'f2' ? .85 : 1.2};
+  const male = devVoices().filter(x => MALE.test(x.name) && !FEMALE.test(x.name)).sort((a,b) => (b.lang.toLowerCase().replace('_','-').endsWith('be') ? 1 : 0) - (a.lang.toLowerCase().replace('_','-').endsWith('be') ? 1 : 0))[0];
+  return male ? {v:male, pitch: v === 'm2' ? .85 : 1} : {v:base, pitch: v === 'm2' ? .6 : .7};
 }
 let ttsState = 'waiting';
 function toast(msg){
@@ -425,11 +433,23 @@ async function claudeSay(clean, rate){
   }
   return false;
 }
+/* A text with dialogue is read by several voices. PLAN holds, for the reading text or story on screen, its parts:
+   [{t, v}] from speech.js. Any button that says such a text plays all its parts, one after the other. */
+let PLAN = new Map(), sayTok = 0;
 async function say(text, rate=.9){
+  const parts = PLAN.get(text), tok = ++sayTok;
+  if(!parts) return sayOne(text, rate);
+  for(let i = 0; i < parts.length; i++){
+    if(i){ await new Promise(r => setTimeout(r, 250)); if(tok !== sayTok) return; }
+    await sayOne(parts[i].t, rate, parts[i].v);
+    if(tok !== sayTok) return;
+  }
+}
+async function sayOne(text, rate=.9, v=''){
   const clean = text.replace(/[«»]/g,'');
   let cv = currentVoice();
-  if(cv && cv.kind === 'clip'){ const src = clipFor(clean); if(src && await clipSay(src, rate)) return; cv = otherVoice(); }
-  if(cv && cv.kind === 'device') return deviceSay(clean, rate, cv.v);
+  if(cv && cv.kind === 'clip'){ const src = clipFor(clean, v); if(src && await clipSay(src, rate)) return; cv = otherVoice(); }
+  if(cv && cv.kind === 'device'){ const d = slotVoice(v, cv.v); return deviceSay(clean, rate, d.v, d.pitch); }
   if(cv && cv.kind === 'claude'){ if(await claudeSay(clean, rate)) return; }
   if(clipSet(lang).size) return toast(ui(`This text has no recording yet, and this browser has no ${langName()} voice. Try Chrome or Safari.`,`Este texto ainda não tem gravação e este navegador não tem voz em ${langName()}. Experimenta o Chrome ou o Safari.`));
   toast(ui(`No ${langName()} voice is available here. Open the page in Chrome or Safari, or in the Claude desktop app.`,`Não há nenhuma voz em ${langName()} disponível aqui. Abre a página no Chrome ou no Safari, ou na app Claude para computador.`));
@@ -799,6 +819,7 @@ function startReview(){
 }
 function step(){
   $('seg').classList.add('hide');
+  PLAN = new Map(); sayTok++;
   const s = run.steps[run.i];
   const pct = Math.round(run.i/run.steps.length*100);
   app.innerHTML = `<div class="wrap">
@@ -1183,14 +1204,12 @@ function doConjW(s, el){
    dialogue layout: narration stays a paragraph, each spoken line gets its own line with a dash, and a short speaker
    tag right after the quote (« … » demande Inge / 'Ik ook!' zegt Lotte / «…», pergunta a Inge / 'Yes!' Paulo answers)
    stays on that line. Only the display changes: audio still uses the original text. */
-function dialogueHTML(t, lg){
+function dialogueHTML(t, lg, script = SPEECH.isScript(t)){          // a translation passes the script flag of its original
   const re = /«\s*((?:[^«»]|«[^«»]*»)+?)\s*»|(^|[\s:(])'(?![st]\s)(\S[\s\S]*?[.?!,…])'(?=[\s.,;:!?)]|$)/g;
   const out = [];
   let who = '';
   // A script ("Pedro : « … » Léa : « … »", nothing else) shows the names in a column. In a story, "Pedro vraagt:"
   // stays part of the narration and the line follows on its own, with a dash and quotation marks.
-  const LABEL = /[\p{Lu}][\p{L}'’ -]{0,30}?\s?:/gu;
-  const script = t.replace(new RegExp(re.source, 'g'), ' ').replace(LABEL, ' ').trim() === '';
   const narr = txt => {
     txt = txt.trim(); if(!txt) return;
     // a speaker label before a line: "Pedro :" / "Mevrouw Peeters:"
@@ -1244,9 +1263,10 @@ function doRead(s, el){
   el.innerHTML = `<div class="kind">${ui('Final test · listening and reading','Teste final · ouvir e ler')}</div><div class="prompt">${ear ? ui('Listen, read, then answer in a word or two','Ouve, lê e responde com uma ou duas palavras') : ui('Read, then answer in a word or two','Lê e responde com uma ou duas palavras')}</div>
    <div class="sub">${ui(`Get ${passMark(r.q.length)} of ${r.q.length} right to master this lesson.`,`Acerta ${passMark(r.q.length)} de ${r.q.length} para dominar esta lição.`)}</div>
    <div class="text"><div class="thd"><span>${ui('Text','Texto')}</span><button class="spk" id="rs" aria-label="Listen">${SPK}</button></div>${ear ? `<div id="lf"><p>${ui('Listen first, without reading. What is it about?','Ouve primeiro, sem ler. De que se trata?')}</p><button type="button" id="showt">${ui('Show the text','Mostrar o texto')}</button></div>` : ''}<div id="rt" class="${ear?'hide':''}">${dialogueHTML(r.t, lang)}</div></div>
-   ${trl!=='off' ? `<button class="trbtn hide" id="trb">${ui('Show translation','Mostrar tradução')}</button><div class="trtext text hide" id="trt">${dialogueHTML(trl==='pt'?r.pt:r.en, trl)}</div>` : ''}
+   ${trl!=='off' ? `<button class="trbtn hide" id="trb">${ui('Show translation','Mostrar tradução')}</button><div class="trtext text hide" id="trt">${dialogueHTML(trl==='pt'?r.pt:r.en, trl, SPEECH.isScript(r.t))}</div>` : ''}
    <form class="qs" id="qs">${r.q.map((q,i)=>`<div><label for="q${i}">${esc(q[0])}${trl!=='off'?`<small>${esc(trl==='pt'?q[2]:q[1])}</small>`:''}</label><input id="q${i}" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="r" id="r${i}"></div></div>`).join('')}
    <button class="pri" id="chk">${ui('Check answers','Verificar respostas')}</button></form>`;
+  PLAN = new Map([[r.t, SPEECH.parts(r.t)]]);                      // a dialogue is read by its people, not by one voice
   $('rs').onclick = () => say(r.t);
   $('showt') && ($('showt').onclick = () => { $('lf').remove(); $('rt').classList.remove('hide'); });
   $('trb') && ($('trb').onclick = () => { const t=$('trt'); t.classList.toggle('hide'); $('trb').textContent = t.classList.contains('hide') ? ui('Show translation','Mostrar tradução') : ui('Hide translation','Esconder tradução'); });
@@ -1345,7 +1365,7 @@ const earlyNote = x => stageDone(x.st) ? '' : `<div class="hint">${ui('This uses
 function setExtra(id, o){ extra[lang][id] = {...extra[lang][id], ...o}; markDay(); }
 
 let playTok = 0;
-const stopPlay = () => { playTok++; stopSound(); };
+const stopPlay = () => { playTok++; sayTok++; stopSound(); };
 async function playLines(rows, rate, onLine){            // one clip after the other; resolves true when it reached the end
   const tok = ++playTok;
   for(let i=0;i<rows.length;i++){
@@ -1361,19 +1381,25 @@ async function playLines(rows, rate, onLine){            // one clip after the o
 const optionsCard = (q, k) => `<div class="qcard" data-q="${k}"><div class="qq"><b>${esc(q.q[0])}</b>${tr(q.q)?`<small>${esc(tr(q.q))}</small>`:''}</div>
   <div class="opts">${shuffle(q.o.map((o, i) => [o, i])).map(([o, i]) => `<button data-o="${i}">${esc(o)}</button>`).join('')}</div><div class="qr"></div></div>`;
 
+// The story line by line: who speaks, the line, its translation under it (hidden until the line is tapped)
+const storyLines = (S, hidden) => `<div class="lines${hidden ? ' hide' : ''}" id="sl">${S.rows.map((r, i) => `<div class="ln" data-i="${i}"><button class="lnt" aria-expanded="false">${r.who ? `<span class="who">${esc(r.who)}</span>` : ''}<span class="lx">${esc(r.t[0])}</span><small class="hide">${esc(trOr(r.t))}</small></button><button class="spk sm" data-say="${esc(r.t[0])}" aria-label="Listen">${SPK}</button></div>`).join('')}</div>`;
+// Text and translation stay hidden while listening, but the learner can open them at any time
+const storyHelp = hidden => `<div class="row2 shelp">${hidden ? `<button class="trbtn" id="stx">${ui('Show the text','Mostrar o texto')}</button>` : ''}${trl !== 'off' ? `<button class="trbtn" id="stt">${ui('Show translation','Mostrar tradução')}</button>` : ''}</div>`;
 function storyPage(S, phase = 0, got = 0){
   stopPlay();
   $('seg').classList.add('hide');
+  const parts = S.parts || (S.parts = SPEECH.rows(S.rows));                // each person in the story has their own voice
+  PLAN = new Map(S.rows.map((r, i) => [r.t[0], parts[i]]));
   const labels = [ui('Listen','Ouvir'), ui('Questions','Perguntas'), ui('Read','Ler')], gist = S.q.slice(0,3), detail = S.q.slice(3);
   const player = `<div class="splay"><button class="spk big" id="pl" aria-label="${ui('Play the story','Ouvir a história')}">${SPK}</button><div><b id="pls">${ui('Play the story','Ouvir a história')}</b><label class="slow"><input type="checkbox" id="slow"> ${ui('More slowly','Mais devagar')}</label></div></div>`;
   let body;
   if(phase===0) body = `${earlyNote(S)}
     ${S.w.length ? `<h3>${ui('New words in this story','Palavras novas nesta história')}</h3><div class="exs">${S.w.map(w => `<div class="ex"><div class="t"><b>${esc(w[0])}</b>${tr(w)?`<small>${md(tr(w))}</small>`:''}</div>${spkBtn(w[0].replace(/…/g,''))}</div>`).join('')}</div>` : ''}
     <h3>${ui('First, just listen','Primeiro, só ouvir')}</h3>
-    <p>${ui("Listen two or three times. You don't need to catch every word: who is it about, where are they, what happens?",'Ouve duas ou três vezes. Não precisas de perceber todas as palavras: de quem se fala, onde estão, o que acontece?')}</p>${player}`;
-  else if(phase===1) body = `<p>${ui('Answer from what you heard. You can listen again.','Responde pelo que ouviste. Podes ouvir outra vez.')}</p>${player}<div class="qcards">${gist.map(optionsCard).join('')}</div>`;
-  else body = `<p>${ui('Now read along. Tap a line to see what it means.','Agora lê o texto. Toca numa linha para ver o que significa.')}</p>${player}
-    <div class="lines">${S.rows.map((r, i) => `<div class="ln" data-i="${i}"><button class="lnt" aria-expanded="false">${r.who ? `<span class="who">${esc(r.who)}</span>` : ''}<span class="lx">${esc(r.t[0])}</span><small class="hide">${esc(trOr(r.t))}</small></button><button class="spk sm" data-say="${esc(r.t[0])}" aria-label="Listen">${SPK}</button></div>`).join('')}</div>
+    <p>${ui("Listen two or three times. You don't need to catch every word: who is it about, where are they, what happens?",'Ouve duas ou três vezes. Não precisas de perceber todas as palavras: de quem se fala, onde estão, o que acontece?')}</p>${player}
+    <p class="sub">${ui('Lost? Open the text or the translation, then listen again without them.','Perdeste-te? Abre o texto ou a tradução e depois ouve outra vez sem eles.')}</p>${storyHelp(true)}${storyLines(S, true)}`;
+  else if(phase===1) body = `<p>${ui('Answer from what you heard. You can listen again.','Responde pelo que ouviste. Podes ouvir outra vez.')}</p>${player}${storyHelp(true)}${storyLines(S, true)}<div class="qcards">${gist.map(optionsCard).join('')}</div>`;
+  else body = `<p>${ui('Now read along. Tap a line to see what it means.','Agora lê o texto. Toca numa linha para ver o que significa.')}</p>${player}${storyHelp(false)}${storyLines(S, false)}
     <h3>${ui('Two more questions','Mais duas perguntas')}</h3><div class="qcards">${detail.map(optionsCard).join('')}</div>`;
   app.innerHTML = `<div class="wrap notes">${topBar(esc(extraTag(S)))}
     <h1>${esc(S.t)}</h1><div class="mean">${esc(pick(S.m))}</div>
@@ -1395,6 +1421,14 @@ function storyPage(S, phase = 0, got = 0){
       bindSay(c); ready();
     }); });
   app.querySelectorAll('.lnt').forEach(b => b.onclick = () => { const h = b.querySelector('small').classList.toggle('hide'); b.setAttribute('aria-expanded', !h); });
+  const showText = on => { $('sl').classList.toggle('hide', !on); $('stx') && ($('stx').textContent = on ? ui('Hide the text','Esconder o texto') : ui('Show the text','Mostrar o texto')); };
+  let trOn = false;
+  $('stx') && ($('stx').onclick = () => { const on = $('sl').classList.contains('hide'); showText(on); if(!on && trOn) $('stt').onclick(); });
+  $('stt') && ($('stt').onclick = () => {
+    trOn = !trOn; if(trOn) showText(true);
+    app.querySelectorAll('#sl .lnt').forEach(b => { b.querySelector('small').classList.toggle('hide', !trOn); b.setAttribute('aria-expanded', trOn); });
+    $('stt').textContent = trOn ? ui('Hide translation','Esconder tradução') : ui('Show translation','Mostrar tradução');
+  });
   let playing = false;
   $('pl').onclick = async () => {
     if(playing){ playing = false; stopPlay(); }
@@ -1712,6 +1746,49 @@ function plainDone(html){
   fb.innerHTML = `<div class="msg">${ui('Compare', 'Compara')}</div><div class="why">${html}</div><div class="fbb"><button class="pri" id="cont">${ui('Continue', 'Continuar')}</button></div>`;
   bindSay(fb); $('cont').onclick = next; $('cont').focus({preventScroll:true});
 }
+/* "Your turn": the sentence must use one of the words offered, in any form: le pain → des pains, travailler → je travaille,
+   aller → je vais (from the verb tables), slapen → ik slaap, opstaan → ik sta op. A slipped letter still counts. */
+const VTAB = {};
+// infinitive → {all: every word of its forms, fixed: words in every row (nodig in "heb … nodig"), which are not the verb}
+const verbTokens = () => VTAB[lang] || (VTAB[lang] = LESSONS[lang].reduce((m, L) => { (L.cs || []).forEach(t => {
+  const k = norm(t.v.replace(/\(.*?\)/g, '')), e = m[k] || (m[k] = {all: new Set(), fixed: null});
+  t.f.forEach(f => { const row = new Set(variants(f[0]).flatMap(x => norm(x).split(' ')).filter(w => (w.length > 1 || w === 'a') && !REFL.test(w)));
+    row.forEach(w => e.all.add(w)); e.fixed = e.fixed ? new Set([...e.fixed].filter(w => row.has(w))) : row; });
+}); return m; }, {}));
+const REFL = /^(me|te|se|nous|vous|zich|mij|je|ons|jullie|m|t|s)$/;
+const NL_PART = /^(op|aan|af|mee|uit|in|terug|weg|binnen|buiten|door|na|over|toe|voor|thuis)(?=[a-z]{4})/;
+function tokenMatcher(k, table){                       // one word: its own forms, the verb table, the stem, or one slipped letter
+  const forms = new Set([k, ...table]), stems = [];
+  const stemOf = w => {
+    if(lang === 'fr'){
+      if(w.length < 5) return w;
+      if(!/(er|ir|re)$/.test(w)) return w.slice(0, -1);
+      const st = w.slice(0, -2);
+      return [st, st.replace(/([ou])y$/, '$1i'), st.replace(/en$/, 'ien')];                                // envoyer → envoie, venir → viens
+    }
+    if(/[aeiou]n$/.test(w) && !/[^aeiou]en$/.test(w)) return w.slice(0, -1).replace(/aa$/, 'a');            // staan → sta, doen → doe
+    if(w.length >= 5 && /en$/.test(w)){
+      const st = w.slice(0, -2), out = [st, st.replace(/(.)\1$/, '$1'), st.replace(/v$/, 'f').replace(/z$/, 's')];   // zitten → zit, blijven → blijf
+      if(/[^aeiou][aeiou][^aeiou]$/.test(st)) out.push(st.replace(/([aeiou])([^aeiou])$/, '$1$1$2').replace(/v$/, 'f').replace(/z$/, 's'));   // slapen → slaap, geven → geef
+      return out;
+    }
+    return [w.length >= 5 ? w.slice(0, -1) : w, w.replace(/([aeiou])\1([^aeiou])$/, '$1$2')];               // de minuut → minuten, de taal → talen
+  };
+  [k, ...(lang === 'nl' && NL_PART.test(k) ? [k.replace(NL_PART, '')] : [])].forEach(w => stems.push(...[stemOf(w)].flat()));
+  return tok => forms.has(tok) || stems.some(st => st.length >= 3 && tok.startsWith(st)) || (k.length >= 5 && lev(tok, k) <= 1 && !lexicon().has(tok));   // pome, not homme
+}
+// A word or phrase is used when each of its main words is there in some form (avoir faim → j'ai faim, nodig hebben → ik heb … nodig)
+function wordMatcher(word){
+  const full = norm(word.replace(/…/g, ' ').replace(/\(.*?\)/g, '').replace(ART, '')).replace(/^(je|tu|il|elle|on|nous|vous|ils|elles|ik|jij|hij|zij|ze|we|wij|jullie|u) (?=\S)/, '');
+  const base = full.replace(/^(se|s|zich) /, '');
+  const tks = base.split(' ').filter(x => x.length >= 3);
+  if(!tks.length){ const all = base.split(' '); return {uses: toks => (' ' + toks.join(' ') + ' ').includes(' ' + base + ' '), mark: tok => all.includes(tok)}; }   // il y a, en
+  const own = k => verbTokens()[k] ? [...verbTokens()[k].all] : null, T = verbTokens()[full] || verbTokens()[base];
+  // houden van: the table is under the whole phrase; only the verb (houden, not van) takes its forms
+  const ms = tks.map(k => tokenMatcher(k, own(k) || (T && (tks.length === 1 || (T.all.has(k) && !T.fixed.has(k))) ? [...T.all].filter(f => f === k || !T.fixed.has(f)) : [])));
+  return {uses: toks => ms.every(m => toks.some(m)), mark: tok => ms.some(m => m(tok))};
+}
+const usesWord = (got, v) => wordMatcher(v[0]).uses(norm(got).split(' '));
 const ownStep = L => { const v = shuffle(pools(L).vocab.filter(v => !/[…/]/.test(v[0]))).slice(0, 4); return v.length ? {k:'own', words:v, L} : null; };
 function doOwn(s, el){
   const mine = shuffle(pools(s.L).sent.filter(x => x.own && x.it[1])).slice(0, 2);
@@ -1725,9 +1802,21 @@ function doOwn(s, el){
   $('skip').onclick = next;
   $('chk').onclick = () => {
     const got = $('sv').value.trim(); if(!got || $('fb').innerHTML) return;
+    // Not marked, but it must be a sentence with one of the words: otherwise say what is missing and let them try again
+    const used = s.words.find(v => usesWord(got, v)), m = used && wordMatcher(used[0]).mark;
+    const rest = used ? norm(got).split(' ').filter(w => !m(w) && !/^(le|la|les|l|un|une|des|du|de|het|een)$/.test(w)) : [];
+    const eg = lang === 'fr' ? '*travailler* → *je travaille*' : '*werken* → *ik werk*';
+    const why = !used ? ui(`Your sentence needs one of the words above. Its ending may change: ${eg}.`, `A tua frase precisa de uma das palavras acima. O fim da palavra pode mudar: ${eg}.`)
+      : !rest.length ? ui(`Good word. Now make a short sentence with *${used[0]}*, not only the word.`, `Boa palavra. Agora faz uma frase curta com *${used[0]}*, não só a palavra.`) : '';
+    if(why){
+      let h = $('ownh'); if(!h){ h = document.createElement('div'); h.id = 'ownh'; h.className = 'hint'; h.setAttribute('role', 'status'); $('sv').after(h); }
+      h.innerHTML = md(why); $('sv').focus(); return;
+    }
+    $('ownh') && $('ownh').remove();
     $('sv').disabled = true; $('chk').classList.add('hide'); $('skip').classList.add('hide');
-    plainDone(fl(ui('Your sentence', 'A tua frase'), esc(got)) + fl(ui('Sentences from this lesson', 'Frases desta lição'), mine.map(x => sent(x.it[0], x.it)).join('')) + `<div class="fl">${ui('Check the verb form, the article and the word order. Then say your sentence out loud once more.', 'Verifica a forma do verbo, o artigo e a ordem das palavras. Depois diz a tua frase em voz alta mais uma vez.')}</div><div id="cf"></div>`);
-    claudeFix($('cf'), got, 'one true sentence about their own life');
+    const marked = got.split(/(\s+)/).map(w => norm(w).split(' ').some(x => x && m(x)) ? `<b>${esc(w)}</b>` : esc(w)).join('');
+    plainDone(fl(ui('Your sentence', 'A tua frase'), marked) + fl(ui('Sentences from this lesson', 'Frases desta lição'), mine.map(x => sent(x.it[0], x.it)).join('')) + `<div class="fl">${ui('Check the verb form, the article and the word order. Then say your sentence out loud once more.', 'Verifica a forma do verbo, o artigo e a ordem das palavras. Depois diz a tua frase em voz alta mais uma vez.')}</div><div id="cf"></div>`);
+    claudeFix($('cf'), got, `one true sentence about their own life, using "${used[0]}"`);
   };
 }
 function doFree(s, el){

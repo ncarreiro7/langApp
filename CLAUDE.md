@@ -64,7 +64,7 @@ The order is in `content/content-path.js`. Every lesson appears there exactly on
 - **Verbs:** one verb, one table (Subject | Verb, a translation under every cell). An irregular verb gets its own lesson. Regular verbs share a lesson, one table per verb. Two or three irregular verbs share a lesson only when learning them together is the point: same pattern (*partir / sortir / dormir*) or easily confused (*savoir / connaître*, *doen / maken*, *weten / kennen*).
 
 ### Passing and reviewing (as built in `app.js`)
-- **Practice** is drawn at random on every run from pools generated from the lesson (`pools()`, `lessonSteps()`, `wordSteps()`); do not avoid what was seen last time. A missed exercise comes back a few steps later, at most twice, and only the first answer counts for the score. After the exercises comes one sentence about the learner's own life (not marked), then the final test: listen with the text hidden (from stage 2 on), read, answer.
+- **Practice** is drawn at random on every run from pools generated from the lesson (`pools()`, `lessonSteps()`, `wordSteps()`); do not avoid what was seen last time. A missed exercise comes back a few steps later, at most twice, and only the first answer counts for the score. After the exercises comes one sentence about the learner's own life (not marked, but it must contain one of the offered words in some form: `wordMatcher()`), then the final test: listen with the text hidden (from stage 2 on), read, answer.
 - **Mastered** = final reading test ≥ 2/3 **and** ≥ 60 % of the exercises right the first time.
 - **Failed:** the first button practises only what was missed; after two failures the app also offers the lesson before.
 - **Reviews are not random:** each word (`w:<word>`) and verb (`c:<verb>`) has its own box in `samen3.items`, due after 1, 3, 7, 16, 35, 90 days. Right when due = one box up; wrong = two boxes down, due tomorrow; a hint, a skip or a failed recording = same box, tomorrow. Higher boxes ask harder: choose → type → use in a sentence. Missed verb persons are asked first. Lessons keep their own box for grammar (gap-fill, drill, sentence). Every review ends with a number by ear and two quick answers.
@@ -83,7 +83,7 @@ None of them blocks the path. Free writing is compared with a model and a checkl
 
 ### Stories and role-plays (`content-stories*.js`, `content-roles*.js`)
 Every stage ends with 2–3 stories and usually 1–4 role-plays. They are optional, never block the path and don't change the memory of words. French and Dutch tell the same scene, so they share the translations.
-- **Story:** 40 words in stage 1, about 80–150 later. Listen with the text hidden → 3 choice questions → read line by line → the remaining questions. Each question points to the line with its answer, shown after every reply. At most 5 new words, listed before listening.
+- **Story:** 40 words in stage 1, about 80–150 later. Listen with the text hidden (*Show the text* and *Show translation* stay available) → 3 choice questions → read line by line → the remaining questions. Each question points to the line with its answer, shown after every reply. At most 5 new words, listed before listening.
 - **Role-play:** 4–5 turns. The task asks, in the learner's language, for exactly the words in `need`; any answer with those words passes. Round 2 is faster, with sound only.
 - Only words *and grammar* taught by the end of the stage (`vocab.mjs` checks the words).
 - Their sound starts with a button that says so (Play, Start, Continue). This is the only exception to the speaker-button rule in section 6.
@@ -118,7 +118,7 @@ One page with section links: **Listen first → What it is → When it's used �
 - One plain string. Put speech inside `« »` in French, Dutch and Portuguese, and `'…'` in English. `'…'` still works in older Dutch texts, but not in new ones: it clashes with *'s* and *'t*.
 - **Script** (first stages, 2–4 lines): only `Name : « line »` pairs (Dutch `Name: « line »`), shown with the names in a column.
 - **Story:** narration with its verb and a colon, then the line: `Il répond : « Très bien. »`, `Pedro vraagt: « Kom je mee? »`.
-- `dialogueHTML()` does the layout, the dashes, the Dutch ‘ ’ and the French non-breaking spaces. Audio reads the original string.
+- `dialogueHTML()` does the layout, the dashes, the Dutch ‘ ’ and the French non-breaking spaces. `speech.js` decides what is a script and who says each line: the narrator reads the narration, each person gets their own voice, names before a line are not read. A new speaker's name or job goes in its `NAMES` / `ROLES` (`check.mjs` reports unknown ones). Story speakers are French labels; Dutch stories show `WHO_NL`.
 - Questions test understanding, not spelling. List every reasonable short answer as a keyword.
 
 ## 5. Exercises and feedback
@@ -132,11 +132,11 @@ One page with section links: **Listen first → What it is → When it's used �
 - **Red only for wrong, green only for right**, always with ✓ / ✗. Blue primary or neutral for everything else. No yellow.
 - **Material Design 3:** colours only through the role tokens at the top of `index.html` (`--primary`, `--pc`, `--sc`, `--tc`, `--c-*`, `--err*`, `--ok*`, with `light-dark()`), never hard-coded hex. Roboto, headlines weight 400, emphasis 500, pill buttons, 12–16 px cards, 28 px sheet corners, state layers.
 - Phone first (about 390 px wide).
-- **Voice:** one fixed voice per language, female, Belgian if available. No Canadian French, never English pronunciation. Sound plays only when the learner presses a speaker button.
+- **Voice:** one fixed voice per language, female, Belgian if available. In dialogues (reading texts, stories) each person speaks with their own voice: the Belgian male voice, or the female one lower or higher (slots in `speech.js`, recorded by `tools/make_audio.py`). No Canadian French, never English pronunciation. Sound plays only when the learner presses a speaker button.
 - **Answer sounds** (`sfx()`, can be turned off): soft, short tones for right, wrong, matched pair and passed. No buzzers, nothing like a game reward.
 
 ## 7. Audio, speech and Claude
-- Speaker buttons try the recorded clip (`audio/<lang>/<id>.mp3`), then the browser voice, then Claude's voice. If the app speaks a new kind of text, add it to `tools/audio.mjs` too. `audioKey` / `audioId` must stay identical in `app.js` and `tools/audio.mjs`.
+- Speaker buttons try the recorded clip (`audio/<lang>/<id>.mp3`), then the browser voice, then Claude's voice. If the app speaks a new kind of text, add it to `tools/audio.mjs` too. `audioKey` / `audioId` (and the voice slot in the id, `clipFor()`) must stay identical in `app.js` and `tools/audio.mjs`. A dialogue on screen is registered in `PLAN`, so every button that says it plays its parts one after the other.
 - **Speak:** Claude's dictation inside Claude; `webDictation()` in Chrome, Edge and Safari; on-device Whisper (`whisper.js`, same interface plus the states `loading`, `transcribing`, `nospeech`, `failed`) in Brave, Opera and Firefox.
 - Whisper gets the target sentence as its prompt, otherwise it mishears even clear speech. The prompt is dropped when the recording never rises above the background, because on noise alone Whisper writes out the prompt. Keep both.
 - `coi.js` adds cross-origin isolation so Whisper can use several cores; it is registered only when Whisper is in use. New cross-origin resources must work under `Cross-Origin-Embedder-Policy: credentialless`.
@@ -162,7 +162,7 @@ A level is complete when a learner who has mastered its lessons can do this with
 **Gaps found on 2026-12-16.** Check that each still exists before working on it, and remove it here when solved. Order = priority.
 1. About 1,000 words per language: enough for a basic A2. A comfortable A2 is nearer 1,500; add word lessons to the three errand stages first.
 2. A2 readings and stories stay under about 140 words. Add announcements, letters from the commune and longer phone calls.
-3. All sound is one voice per language at one speed. Learners also need men's voices, faster speech and regional accents (start with the role-plays).
+3. Reading texts and stories give each speaker a voice (`speech.js`), but role-plays, quick answers and exercises still use one female voice at one speed. Learners also need men's voices there, faster speech and regional accents (start with the role-plays).
 4. Drills exist for about half of the grammar lessons. The others have verb tables or fixed phrases; check which still need them.
 5. Pronunciation is trained by ear and by saying sentences; nothing tells the learner which sound was wrong.
 6. Outside Claude, free writing and free speaking can only be compared with a model.

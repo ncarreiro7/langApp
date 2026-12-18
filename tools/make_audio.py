@@ -1,13 +1,18 @@
 """Records tools/audio-texts.json into audio/<lang>/<id>.mp3 and writes audio/index.js.
 Run through `node tools/audio.mjs`. Needs: pip install edge-tts
-One fixed female Belgian voice per language."""
+One fixed female Belgian voice per language; in dialogues each person has their own voice ("voice" in the item,
+chosen by speech.js): the male Belgian voice, or one of the two Belgian voices a little lower or higher."""
 import asyncio, json, os, sys
 
 import edge_tts
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOICES = {"fr": "fr-BE-CharlineNeural", "nl": "nl-BE-DenaNeural"}
+MALE = {"fr": "fr-BE-GerardNeural", "nl": "nl-BE-ArnaudNeural"}
 RATE = "-10%"          # a little slower than normal speech, for learners
+# voice slot (speech.js) -> (female or male voice, rate, pitch)
+SLOTS = {"": (VOICES, RATE, "+0Hz"), "f2": (VOICES, "-12%", "-30Hz"), "f3": (VOICES, "-8%", "+25Hz"),
+         "m": (MALE, RATE, "+0Hz"), "m2": (MALE, "-8%", "-20Hz")}
 PARALLEL = 6
 
 
@@ -17,7 +22,8 @@ async def record(item, sem, done, total):
         for attempt in range(4):
             try:
                 tmp = dest + ".part"
-                await edge_tts.Communicate(item["say"], VOICES[item["lang"]], rate=RATE).save(tmp)
+                voices, rate, pitch = SLOTS[item.get("voice", "")]
+                await edge_tts.Communicate(item["say"], voices[item["lang"]], rate=rate, pitch=pitch).save(tmp)
                 if os.path.getsize(tmp) < 500:
                     raise RuntimeError("empty audio")
                 os.replace(tmp, dest)

@@ -6,10 +6,14 @@
 //   question: [fr, nl, en, pt, [[right fr, right nl], [wrong, wrong], [wrong, wrong]], row number of the answer (0 = first)]
 //   words (optional, last): [fr, nl, en, pt] at most 5 new words per language, shown before listening. null where not needed.
 //   The first three questions are asked after listening, the others after reading.
+//   speaker: a name, or a French role ("Le serveur"); the Dutch story shows WHO_NL instead. speech.js gives each a voice.
 const STORIES = {fr:[], nl:[]};
+const WHO_NL = {"Le serveur":"De ober", "Le père":"De vader", "La mère":"De moeder", "La dame":"De mevrouw", "L'homme":"De man", "La femme":"De vrouw",
+  "Mme Peeters":"Mevrouw Peeters", "Mme Leroy":"Mevrouw Leroy", "Tous":"Iedereen", "Le médecin":"De dokter", "La lettre":"De brief", "Le mail":"De mail",
+  "Le chef":"De baas", "L'employé":"De bediende", "L'employée":"De bediende", "Le policier":"De politieagent", "Le contrôleur":"De treinbegeleider"};
 const story = (id, at, t, rows, qs, w = []) => ['fr','nl'].forEach((l, k) => { if(at[l] == null) return;
   STORIES[l].push({id: l+'-s-'+id, st: at[l], t: t[k], m: [t[2], t[3]], w: w.filter(x => x[k]).map(x => [x[k], x[2], x[3]]),
-    rows: rows.map(r => ({who: r[0], t: [r[1+k], each(r[3], k), each(r[4], k)]})),
+    rows: rows.map(r => ({who: k && WHO_NL[r[0]] || r[0], sp: r[0], t: [r[1+k], each(r[3], k), each(r[4], k)]})),
     q: qs.map(q => ({q: [q[k], each(q[2], k), each(q[3], k)], o: q[4].map(o => Array.isArray(o) ? o[k] : o), at: q[5]}))}); });
 
 /* ───── Stage 1 · First words ───── */
