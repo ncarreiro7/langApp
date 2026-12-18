@@ -260,16 +260,16 @@ const subjAt = (i, form) => { const s = SUBJ[lang][i]; return lang==='fr' && i==
 const withSubj = (subj, form) => /'$/.test(subj) ? subj + form : subj + ' ' + form;
 const elisionNote = t => lang==='fr' && t.f[0] && elides(t.f[0][0]) ? `<p class="tnote">${md(ui("*Je* becomes *j'* before a vowel or a silent *h*: *j'ai*, *j'habite*. Before a consonant it stays *je*: *je suis*, *je parle*.","*Je* passa a *j'* antes de vogal ou de *h* mudo: *j'ai*, *j'habite*. Antes de consoante fica *je*: *je suis*, *je parle*."))}</p>` : '';
 function verbTable(t){
-  return `<div class="vcap">${esc(t.v)} <small>· ${esc(trl==='pt'?t.pt:t.en)}</small></div>
-  <table class="tbl"><thead><tr><th>${ui('Subject','Sujeito')}</th><th>${ui('Verb','Verbo')}</th></tr></thead>
-  <tbody>${t.f.map((f,i) => `<tr><td>${cell(subjAt(i, f[0]))}</td><td><span class="vf">${esc(f[0])}</span>${tr(f)?`<small>${esc(tr(f))}</small>`:''}</td></tr>`).join('')}</tbody></table>${elisionNote(t)}`;
+  return `<div class="vhero"><div class="vh-head"><b>${esc(t.v)}</b><span>${esc(trl==='pt'?t.pt:t.en)}</span></div>
+  <table class="tbl vtbl"><thead><tr><th>${ui('Subject','Sujeito')}</th><th>${ui('Verb','Verbo')}</th></tr></thead>
+  <tbody>${t.f.map((f,i) => `<tr><td class="vsj">${cell(subjAt(i, f[0]))}</td><td><span class="vf">${esc(f[0])}</span>${tr(f)?`<small>${esc(tr(f))}</small>`:''}</td></tr>`).join('')}</tbody></table>${elisionNote(t)}</div>`;
 }
 function genTable(t){
   // Same look as the other tables: target text emphasised, translation small and grey underneath, a speaker per row.
   const gcell = c => typeof c === 'string' ? `<span class="vf">${esc(c)}</span>` : `<span class="vf">${esc(c[0])}</span>${tr(c) ? `<small>${esc(tr(c))}</small>` : ''}`;
   const txt = c => typeof c === 'string' ? c : c[0];
   const say = r => { const s = r.map(txt).filter(x => x && x !== '—'); const sent = s.filter(x => /[.?!]$/.test(x)); return (sent.length ? sent : s).join(', '); };
-  return `<div class="scroll" style="margin-top:14px"><table class="tbl gen${t.h.length>=4?' wide':''}"><thead><tr>${t.h.map(h=>`<th>${esc(pick(h))}</th>`).join('')}<th class="spc"></th></tr></thead>
+  return `<div class="scroll thero"><table class="tbl gen${t.h.length>=4?' wide':''}"><thead><tr>${t.h.map(h=>`<th>${esc(pick(h))}</th>`).join('')}<th class="spc"></th></tr></thead>
   <tbody>${t.r.map(r=>`<tr>${r.map(c=>`<td>${gcell(c)}</td>`).join('')}${say(r) ? exSpk(say(r)) : '<td class="spc"></td>'}</tr>`).join('')}</tbody></table></div>`;
 }
 // New-format lessons (with L.g) write rules as items like the intro: [en, pt, examples?, cols?]; old ones as paragraphs.
@@ -319,26 +319,38 @@ const introHTML = L => `<div class="keybox"><div class="kl">${ui('What it is','O
 // Forms and small words a lesson also introduces (L.teach entries with a translation), under its cards.
 const moreWords = L => { const t = (L.teach || []).filter(Array.isArray); return t.length ? `<h3>${ui('Also in this lesson','Também nesta lição')}</h3><div class="exs">${t.map(x => `<div class="ex"><div class="t"><b>${esc(x[0])}</b>${tr(x) ? `<small>${esc(tr(x))}</small>` : ''}</div>${spkBtn(x[0])}</div>`).join('')}</div>` : ''; };
 const fullRulesHTML = L => L.words ? `<div class="vcards">${vocabCards(L.v)}</div>` : L.g ? lessonHTML(L) : rulesHTML(L);
-const LSECS = () => [['what', ui('What it is','O que é')], ['when', ui("When it's used",'Quando se usa')], ['how', ui("How it's used",'Como se usa')],
-  ['rule', ui('The rule','A regra')], ['watch', ui('Exceptions and traps','Exceções e armadilhas')], ['cmp', 'Comparado com o português']];
-/* "Listen first": three sentences of the lesson, heard before any rule, with the question to keep in mind. */
-function meetHTML(L){
+const LSECS = L => [
+  ['what', ui('What it is','O que é')],
+  ['forms', L && L.cs && L.cs.length ? ui('Conjugation','Conjugação') : ui('Key forms','Formas')],
+  ['rule', ui('The rule','A regra')],
+  ['watch', ui('Watch out','Atenção')],
+  ['how', ui('Sentence patterns','Padrões de frase')],
+  ['meet', ui('Examples to hear','Exemplos para ouvir')],
+  ['when', ui("When it's used",'Quando se usa')],
+  ['cmp', 'Comparado com o português']
+];
+/* Audio examples (folded on the lesson page so the core table & rule stay front and centre). */
+function meetBody(L){
   const ex = L.x.filter(x => x[0].split(' ').length <= 8 && x[1]).slice(0, 3); if(ex.length < 2) return '';
-  return `<section class="lsec meet"><h3 class="ih">${ui('Listen first','Primeiro, ouve')}</h3><p>${ui('Listen and repeat out loud. What do these sentences have in common?','Ouve e repete em voz alta. O que têm estas frases em comum?')}</p>${exTable(ex)}</section>`;
+  return `<p>${ui('Listen and repeat out loud.','Ouve e repete em voz alta.')}</p>${exTable(ex)}`;
 }
 function lessonHTML(L, withNav = false){
-  const g = L.g, seen = new Set(), T = Object.fromEntries(LSECS());
+  const g = L.g, seen = new Set(), T = Object.fromEntries(LSECS(L));
   const sec = (id, body, cls = '') => body ? `<section class="lsec ${cls}" id="sec-${id}"><h3 class="ih">${T[id]}</h3>${body}</section>` : '';
   const fold = (id, body, cls = '') => body ? `<details class="lsec more ${cls}" id="sec-${id}"><summary>${T[id]}</summary>${body}</details>` : '';
+  const formsBody = (L.cs||[]).map(verbTable).join('') + tables(L).map(genTable).join('');
+  const meet = withNav ? meetBody(L) : '';
   const parts = [
-    withNav ? meetHTML(L) : '',
     `<section class="lsec" id="sec-what"><div class="keybox"><div class="kl">${T.what}</div><p>${md(pick(g.what))}</p>${keyHTML(L)}</div></section>`,
-    withNav ? fold('when', g.when && g.when.length ? introItems(g.when, pick, seen) : '') : sec('when', g.when && g.when.length ? introItems(g.when, pick, seen) : ''),
-    sec('how', g.how && g.how.length ? introItems(g.how, pick, seen) : ''),
-    sec('rule', introItems(L.i, pick, seen) + (L.cs||[]).map(verbTable).join('') + tables(L).map(genTable).join('')),
+    formsBody ? `<section class="lsec" id="sec-forms">${formsBody}</section>` : '',
+    sec('rule', introItems(L.i, pick, seen)),
     g.watch && g.watch.length ? `<section class="lsec watch" id="sec-watch"><div class="kl">${T.watch}</div>${introItems(g.watch, pick, seen)}</section>` : '',
+    withNav ? fold('how', g.how && g.how.length ? introItems(g.how, pick, seen) : '') : sec('how', g.how && g.how.length ? introItems(g.how, pick, seen) : ''),
+    meet ? fold('meet', meet) : '',
+    withNav ? fold('when', g.when && g.when.length ? introItems(g.when, pick, seen) : '') : sec('when', g.when && g.when.length ? introItems(g.when, pick, seen) : ''),
     trl==='pt' && g.cmp && g.cmp.length ? (withNav ? fold('cmp', introItems(g.cmp, p => p[0], seen)) : `<section class="lsec cmp" id="sec-cmp"><div class="kl">${T.cmp}</div>${introItems(g.cmp, p => p[0], seen)}</section>`) : ''];
-  const present = LSECS().filter(([id]) => id!=='what' && (id!=='cmp' || trl==='pt') && (id==='rule' || (g[id] && g[id].length)));
+  const has = {forms: !!formsBody, rule: true, watch: !!(g.watch && g.watch.length), how: !!(g.how && g.how.length), meet: !!meet, when: !!(g.when && g.when.length), cmp: trl==='pt' && !!(g.cmp && g.cmp.length)};
+  const present = LSECS(L).filter(([id]) => id!=='what' && has[id]);
   const nav = withNav ? `<nav class="secnav" aria-label="${ui('On this page','Nesta página')}">${present.map(([id,t]) => `<button data-sec="${id}">${t}</button>`).join('')}</nav>` : '';
   return nav + parts.join('');
 }
@@ -535,7 +547,7 @@ function home(){
     ${units.map(u => `<div class="unit">${esc(u)}</div><div class="ls">${ls.filter(l=>unitLabel(l)===u).map(l => {
       const p = P(l.id), i = ls.indexOf(l)+1;
       const pill = isDue(l.id) ? `<span class="pill due">${ui('Review','Rever')}</span>` : p?.pass ? `<span class="pill ok">${p.best}/${l.r.q.length}</span>` : p ? `<span class="pill try">${ui('Retry','Repetir')}</span>` : `<span class="pill">${ui('New','Nova')}</span>`;
-      return `<button class="lr" data-l="${l.id}"><span class="n">${i}</span><span class="t"><b>${esc(l.t)}</b><small>${esc(pick(l.m))} · ${esc(pick(l.s))}</small></span>${pill}</button>`;
+      return `<button class="lr${l.words?' wl':''}" data-l="${l.id}"><span class="n">${i}</span><span class="t"><b>${esc(l.t)}</b><small>${l.words ? ui('Words','Vocabulário')+' · '+esc(pick(l.m)) : esc(pick(l.m))+' · '+esc(pick(l.s))}</small></span>${pill}</button>`;
     }).join('')}${extrasOf(pathOf(ls.find(l=>unitLabel(l)===u))?.si).map(x => { const d = extra[lang][x.id]?.done, best = extra[lang][x.id]?.best;
       return `<button class="lr" data-x="${x.id}"><span class="n ic">${extraIcon(x)}</span><span class="t"><b>${esc(x.t)}</b><small>${extraKind(x)} · ${esc(pick(x.m))}</small></span>${d?`<span class="pill ok">${x.check ? best+'%' : best+'/'+(x.form ? x.fields.length : x.pairs ? extra[lang][x.id].n||8 : (x.turns||x.q).length)}</span>`:`<span class="pill">${ui('New','Nova')}</span>`}</button>`; }).join('')}</div>`).join('')}
     <p class="foot">${ui('Progress is saved on this device. Switch FR / NL at the top anytime; each language keeps its own progress.','O progresso fica guardado neste dispositivo. Muda entre FR / NL no topo quando quiseres; cada língua tem o seu progresso.')}</p>

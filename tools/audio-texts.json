@@ -246,20 +246,6 @@
  },
  {
   "lang": "fr",
-  "id": "cm38qoswmt",
-  "text": "Je suis belge.",
-  "say": "Je suis belge.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "ei7isdzqjn",
-  "text": "On est en retard.",
-  "say": "On est en retard.",
-  "voice": ""
- },
- {
-  "lang": "fr",
   "id": "1wrsj5ut01n",
   "text": "l'enfant",
   "say": "l'enfant",
@@ -12394,6 +12380,13 @@
   "id": "13uc1j10v3u",
   "text": "Je suis portugais, je viens du Portugal.",
   "say": "Je suis portugais, je viens du Portugal.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "cm38qoswmt",
+  "text": "Je suis belge.",
+  "say": "Je suis belge.",
   "voice": ""
  },
  {
@@ -35883,13 +35876,6 @@
  },
  {
   "lang": "nl",
-  "id": "1tloin3g1i1",
-  "text": "Ik ben Belg.",
-  "say": "Ik ben Belg.",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "g1cpjtd4l9",
   "text": "het kind",
   "say": "het kind",
@@ -46890,6 +46876,13 @@
   "id": "28uj2yykgzi",
   "text": "Ik ben Portugese.",
   "say": "Ik ben Portugese.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1tloin3g1i1",
+  "text": "Ik ben Belg.",
+  "say": "Ik ben Belg.",
   "voice": ""
  },
  {

@@ -80,6 +80,7 @@ header .wrap{display:flex;align-items:center;gap:8px;min-height:48px}
 .lr{display:flex;align-items:center;gap:16px;text-align:left;padding:12px 16px;border-radius:4px;width:100%;border:0;background:var(--c-low);min-height:72px;font-weight:400}
 .ls>.lr:first-child{border-radius:20px 20px 4px 4px}.ls>.lr:last-child{border-radius:4px 4px 20px 20px}.ls>.lr:only-child{border-radius:20px}
 .lr .n{width:40px;height:40px;flex:none;border-radius:50%;background:var(--sc);color:var(--on-sc);display:grid;place-items:center;font-weight:500;font-size:16px}
+.lr.wl .n{background:var(--c-highest);color:var(--on-sv)}
 .lr .t{flex:1}.lr .t b{display:block;font-size:16px;line-height:24px;font-weight:500}.lr .t small{color:var(--soft);font-size:14px;line-height:20px;display:block}
 .pill{font-size:12px;line-height:16px;font-weight:500;padding:4px 10px;border-radius:8px;flex:none;background:var(--c-highest);color:var(--on-sv);letter-spacing:.03em}
 .pill.due{background:var(--tc);color:var(--on-tc)}
@@ -103,6 +104,20 @@ header .wrap{display:flex;align-items:center;gap:8px;min-height:48px}
 .tbl.gen td{vertical-align:top}.tbl.gen .vf{font-size:15px}.tbl.gen .spc{width:44px;padding:4px 6px 4px 0;vertical-align:middle}.tbl.gen .spk.sm{width:36px;min-height:36px}.tbl.gen .spk.sm svg{width:16px;height:16px}
 .tbl .vf{font-weight:500;font-size:17px}
 .vcap{font-size:22px;line-height:28px;font-weight:400;margin:20px 0 8px}.vcap small{color:var(--tr);font-size:16px}
+/* standout hero card for verb conjugation & core grammar tables */
+.vhero{margin:18px 0 8px;border:2px solid var(--primary);border-radius:16px;overflow:hidden;background:var(--c-lowest);box-shadow:var(--e1)}
+.vh-head{background:var(--primary);color:var(--on-primary);padding:12px 16px;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.vh-head b{font-size:20px;font-weight:700;letter-spacing:.01em}.vh-head span{font-size:14px;opacity:.9}
+.vhero .vtbl{border:0;border-radius:0;background:transparent}
+.vhero .vtbl th{background:var(--pc);color:var(--on-pc);font-size:12px;text-transform:uppercase;letter-spacing:.06em;padding:8px 16px}
+.vhero .vtbl td{padding:10px 16px;border-top:1px solid var(--ov)}
+.vhero .vtbl tbody tr:nth-child(even){background:var(--c-low)}
+.vhero .vtbl .vsj{font-weight:500;font-size:15px}
+.vhero .vtbl .vf{font-size:19px;font-weight:700;color:var(--primary)}
+.vhero .tnote{margin:0;padding:10px 16px;border-top:1px solid var(--ov);background:var(--c-low);font-size:13px}
+.thero{margin:16px 0 8px}
+.thero .tbl{border:1.5px solid var(--primary);border-radius:16px;box-shadow:var(--e1)}
+.thero .tbl th{background:var(--pc);color:var(--on-pc)}
 .notes .mean{font-size:16px;color:var(--soft);margin:0 0 16px}
 .trbtn{background:none;border:0;padding:0 12px;margin-left:-12px;font-size:14px;min-height:40px;color:var(--primary);border-radius:999px}
 .trtext{font-size:16px;color:var(--soft);margin:-6px 0 16px}
@@ -417,44 +432,44 @@ textarea.winp{resize:vertical;font:inherit;font-size:18px}
 </div></div>
 
 <div class="ov hide" id="rs-ov"></div>
-<script src="content/content-numbers.js?v=20261218c"></script>
-<script src="content/content-fr.js?v=20261218c"></script>
-<script src="content/content-nl.js?v=20261218c"></script>
-<script src="content/content-topics.js?v=20261218c"></script>
-<script src="content/content-a1.js?v=20261218c"></script>
-<script src="content/content-deixis.js?v=20261218c"></script>
-<script src="content/content-articles.js?v=20261218c"></script>
-<script src="content/content-plural.js?v=20261218c"></script>
-<script src="content/content-a2-fr.js?v=20261218c"></script>
-<script src="content/content-a2-nl.js?v=20261218c"></script>
-<script src="content/content-opposites.js?v=20261218c"></script>
-<script src="content/content-examples.js?v=20261218c"></script>
-<script src="content/content-firststeps.js?v=20261218c"></script>
-<script src="content/content-describe.js?v=20261218c"></script>
-<script src="content/content-home.js?v=20261218c"></script>
-<script src="content/content-verbs-fr.js?v=20261218c"></script>
-<script src="content/content-stage1.js?v=20261218c"></script>
-<script src="content/content-wants.js?v=20261218c"></script>
-<script src="content/content-speak.js?v=20261218c"></script>
-<script src="content/content-words-fr.js?v=20261218c"></script>
-<script src="content/content-words-nl.js?v=20261218c"></script>
-<script src="content/content-grammar-extra.js?v=20261218c"></script>
-<script src="content/content-grammar-a2.js?v=20261218c"></script>
-<script src="content/content-grammar-plus.js?v=20261218c"></script>
-<script src="content/content-words-a2.js?v=20261218c"></script>
-<script src="content/content-drills.js?v=20261218c"></script>
-<script src="content/content-path.js?v=20261218c"></script>
-<script src="content/content-stories.js?v=20261218c"></script>
-<script src="content/content-stories-a2.js?v=20261218c"></script>
-<script src="content/content-roles.js?v=20261218c"></script>
-<script src="content/content-roles-a2.js?v=20261218c"></script>
-<script src="content/content-questions.js?v=20261218c"></script>
-<script src="content/content-sounds.js?v=20261218c"></script>
-<script src="content/content-forms.js?v=20261218c"></script>
-<script src="content/content-cando.js?v=20261218c"></script>
-<script src="audio/index.js?v=20261218c"></script>
-<script src="speech.js?v=20261218c"></script>
-<script src="whisper.js?v=20261218c"></script>
-<script src="app.js?v=20261218c"></script>
+<script src="content/content-numbers.js?v=20261218d"></script>
+<script src="content/content-fr.js?v=20261218d"></script>
+<script src="content/content-nl.js?v=20261218d"></script>
+<script src="content/content-topics.js?v=20261218d"></script>
+<script src="content/content-a1.js?v=20261218d"></script>
+<script src="content/content-deixis.js?v=20261218d"></script>
+<script src="content/content-articles.js?v=20261218d"></script>
+<script src="content/content-plural.js?v=20261218d"></script>
+<script src="content/content-a2-fr.js?v=20261218d"></script>
+<script src="content/content-a2-nl.js?v=20261218d"></script>
+<script src="content/content-opposites.js?v=20261218d"></script>
+<script src="content/content-examples.js?v=20261218d"></script>
+<script src="content/content-firststeps.js?v=20261218d"></script>
+<script src="content/content-describe.js?v=20261218d"></script>
+<script src="content/content-home.js?v=20261218d"></script>
+<script src="content/content-verbs-fr.js?v=20261218d"></script>
+<script src="content/content-stage1.js?v=20261218d"></script>
+<script src="content/content-wants.js?v=20261218d"></script>
+<script src="content/content-speak.js?v=20261218d"></script>
+<script src="content/content-words-fr.js?v=20261218d"></script>
+<script src="content/content-words-nl.js?v=20261218d"></script>
+<script src="content/content-grammar-extra.js?v=20261218d"></script>
+<script src="content/content-grammar-a2.js?v=20261218d"></script>
+<script src="content/content-grammar-plus.js?v=20261218d"></script>
+<script src="content/content-words-a2.js?v=20261218d"></script>
+<script src="content/content-drills.js?v=20261218d"></script>
+<script src="content/content-path.js?v=20261218d"></script>
+<script src="content/content-stories.js?v=20261218d"></script>
+<script src="content/content-stories-a2.js?v=20261218d"></script>
+<script src="content/content-roles.js?v=20261218d"></script>
+<script src="content/content-roles-a2.js?v=20261218d"></script>
+<script src="content/content-questions.js?v=20261218d"></script>
+<script src="content/content-sounds.js?v=20261218d"></script>
+<script src="content/content-forms.js?v=20261218d"></script>
+<script src="content/content-cando.js?v=20261218d"></script>
+<script src="audio/index.js?v=20261218d"></script>
+<script src="speech.js?v=20261218d"></script>
+<script src="whisper.js?v=20261218d"></script>
+<script src="app.js?v=20261218d"></script>
 </body>
 </html>
