@@ -83,7 +83,7 @@ None of them blocks the path. Free writing is compared with a model and a checkl
 
 ### Stories and role-plays (`content-stories*.js`, `content-roles*.js`)
 Every stage ends with 2–3 stories and usually 1–4 role-plays. They are optional, never block the path and don't change the memory of words. French and Dutch tell the same scene, so they share the translations.
-- **Story:** 40 words in stage 1, about 80–150 later. Listen with the text hidden (*Show the text* and *Show translation* stay available) → 3 choice questions → read line by line → the remaining questions. Each question points to the line with its answer, shown after every reply. At most 5 new words, listed before listening.
+- **Story:** 40 words in stage 1, about 80–150 later. Listen with the text hidden (*Show text and translation* stays available) → 3 choice questions → read line by line → the remaining questions. Each question points to the line with its answer, shown after every reply. At most 5 new words, listed before listening.
 - **Role-play:** 4–5 turns. The task asks, in the learner's language, for exactly the words in `need`; any answer with those words passes. Round 2 is faster, with sound only.
 - Only words *and grammar* taught by the end of the stage (`vocab.mjs` checks the words).
 - Their sound starts with a button that says so (Play, Start, Continue). This is the only exception to the speaker-button rule in section 6.

@@ -1383,8 +1383,13 @@ const optionsCard = (q, k) => `<div class="qcard" data-q="${k}"><div class="qq">
 
 // The story line by line: who speaks, the line, its translation under it (hidden until the line is tapped)
 const storyLines = (S, hidden) => `<div class="lines${hidden ? ' hide' : ''}" id="sl">${S.rows.map((r, i) => `<div class="ln" data-i="${i}"><button class="lnt" aria-expanded="false">${r.who ? `<span class="who">${esc(r.who)}</span>` : ''}<span class="lx">${esc(r.t[0])}</span><small class="hide">${esc(trOr(r.t))}</small></button><button class="spk sm" data-say="${esc(r.t[0])}" aria-label="Listen">${SPK}</button></div>`).join('')}</div>`;
-// Text and translation stay hidden while listening, but the learner can open them at any time
-const storyHelp = hidden => `<div class="row2 shelp">${hidden ? `<button class="trbtn" id="stx">${ui('Show the text','Mostrar o texto')}</button>` : ''}${trl !== 'off' ? `<button class="trbtn" id="stt">${ui('Show translation','Mostrar tradução')}</button>` : ''}</div>`;
+// Text and translation stay hidden while listening, but one button opens both at any time
+const storyHelp = hidden => {
+  const label = hidden
+    ? (trl !== 'off' ? ui('Show text and translation','Mostrar texto e tradução') : ui('Show the text','Mostrar o texto'))
+    : (trl !== 'off' ? ui('Show translation','Mostrar tradução') : '');
+  return label ? `<div class="shelp"><button class="trbtn" id="stt" aria-expanded="false">${label}</button></div>` : '';
+};
 function storyPage(S, phase = 0, got = 0){
   stopPlay();
   $('seg').classList.add('hide');
@@ -1397,7 +1402,7 @@ function storyPage(S, phase = 0, got = 0){
     ${S.w.length ? `<h3>${ui('New words in this story','Palavras novas nesta história')}</h3><div class="exs">${S.w.map(w => `<div class="ex"><div class="t"><b>${esc(w[0])}</b>${tr(w)?`<small>${md(tr(w))}</small>`:''}</div>${spkBtn(w[0].replace(/…/g,''))}</div>`).join('')}</div>` : ''}
     <h3>${ui('First, just listen','Primeiro, só ouvir')}</h3>
     <p>${ui("Listen two or three times. You don't need to catch every word: who is it about, where are they, what happens?",'Ouve duas ou três vezes. Não precisas de perceber todas as palavras: de quem se fala, onde estão, o que acontece?')}</p>${player}
-    <p class="sub">${ui('Lost? Open the text or the translation, then listen again without them.','Perdeste-te? Abre o texto ou a tradução e depois ouve outra vez sem eles.')}</p>${storyHelp(true)}${storyLines(S, true)}`;
+    <p class="sub">${trl !== 'off' ? ui('Lost? Show the text and translation, then listen again without them.','Perdeste-te? Mostra o texto e a tradução e depois ouve outra vez sem eles.') : ui('Lost? Show the text, then listen again without it.','Perdeste-te? Mostra o texto e depois ouve outra vez sem ele.')}</p>${storyHelp(true)}${storyLines(S, true)}`;
   else if(phase===1) body = `<p>${ui('Answer from what you heard. You can listen again.','Responde pelo que ouviste. Podes ouvir outra vez.')}</p>${player}${storyHelp(true)}${storyLines(S, true)}<div class="qcards">${gist.map(optionsCard).join('')}</div>`;
   else body = `<p>${ui('Now read along. Tap a line to see what it means.','Agora lê o texto. Toca numa linha para ver o que significa.')}</p>${player}${storyHelp(false)}${storyLines(S, false)}
     <h3>${ui('Two more questions','Mais duas perguntas')}</h3><div class="qcards">${detail.map(optionsCard).join('')}</div>`;
@@ -1421,13 +1426,17 @@ function storyPage(S, phase = 0, got = 0){
       bindSay(c); ready();
     }); });
   app.querySelectorAll('.lnt').forEach(b => b.onclick = () => { const h = b.querySelector('small').classList.toggle('hide'); b.setAttribute('aria-expanded', !h); });
-  const showText = on => { $('sl').classList.toggle('hide', !on); $('stx') && ($('stx').textContent = on ? ui('Hide the text','Esconder o texto') : ui('Show the text','Mostrar o texto')); };
-  let trOn = false;
-  $('stx') && ($('stx').onclick = () => { const on = $('sl').classList.contains('hide'); showText(on); if(!on && trOn) $('stt').onclick(); });
+  let helpOn = false;
   $('stt') && ($('stt').onclick = () => {
-    trOn = !trOn; if(trOn) showText(true);
-    app.querySelectorAll('#sl .lnt').forEach(b => { b.querySelector('small').classList.toggle('hide', !trOn); b.setAttribute('aria-expanded', trOn); });
-    $('stt').textContent = trOn ? ui('Hide translation','Esconder tradução') : ui('Show translation','Mostrar tradução');
+    helpOn = !helpOn;
+    const hidden = phase < 2, withTr = trl !== 'off';
+    if(hidden) $('sl').classList.toggle('hide', !helpOn);
+    if(withTr || !helpOn) app.querySelectorAll('#sl .lnt').forEach(b => { b.querySelector('small').classList.toggle('hide', !helpOn || !withTr); b.setAttribute('aria-expanded', helpOn && withTr); });
+    $('stt').setAttribute('aria-expanded', helpOn);
+    $('stt').textContent = hidden
+      ? (withTr ? (helpOn ? ui('Hide text and translation','Esconder texto e tradução') : ui('Show text and translation','Mostrar texto e tradução'))
+                : (helpOn ? ui('Hide the text','Esconder o texto') : ui('Show the text','Mostrar o texto')))
+      : (helpOn ? ui('Hide translation','Esconder tradução') : ui('Show translation','Mostrar tradução'));
   });
   let playing = false;
   $('pl').onclick = async () => {
