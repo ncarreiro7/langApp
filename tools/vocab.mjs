@@ -1,7 +1,8 @@
 // "Only taught words" check for every lesson, A1 and A2.
-//   node tools/vocab.mjs              summary per lesson, in learning-path order
-//   node tools/vocab.mjs <id> [...]   list the untaught words of these lessons, with the sentence they appear in
-//   node tools/vocab.mjs --strict     exit 1 when a lesson uses an untaught word (used by check.mjs users and CI)
+//   node tools/vocab.mjs                       summary per lesson, in learning-path order
+//   node tools/vocab.mjs <id> [...]            list the untaught words of these lessons, with the sentence they appear in
+//   node tools/vocab.mjs --strict              exit 1 when a lesson uses an untaught word (used by check.mjs users and CI)
+//   node tools/vocab.mjs --taught-before <id>  print prior lessons and all words taught before <id> (saves reading content files)
 //
 // A word counts as taught once a lesson at or before the current one (in PATH order) teaches it through:
 //   - its vocabulary (v) and their opposites (OPP),
@@ -21,7 +22,7 @@ import {fileURLToPath} from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const files = [...html.matchAll(/<script src="(content\/[^"?]+)(?:\?[^"]*)?"><\/script>/g)].map(m => m[1]);
+const files = [...html.matchAll(/<script\b[^>]*\bsrc="(content\/[^"?]+)(?:\?[^"]*)?"[^>]*><\/script>/g)].map(m => m[1]);
 const ctx = vm.createContext({});
 for(const f of files) vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx, {filename: f});
 const {LESSONS, OPP, WEX, SUBJ, PATH, PACKS, STORIES, ROLES, DRILLS, QUESTIONS, CANDO} = vm.runInContext('({LESSONS, OPP, WEX, SUBJ, PATH, PACKS: typeof PACKS === "undefined" ? null : PACKS, STORIES, ROLES, DRILLS, QUESTIONS, CANDO})', ctx);
@@ -114,8 +115,47 @@ function untaught(text, known, lang){
 }
 
 // For scripts: node tools/vocab.mjs --json → [{id, where, sentence, words}]
+// For authoring: node tools/vocab.mjs --taught-before <lesson-id>
+const args = process.argv.slice(2);
+const tbIdx = args.indexOf('--taught-before');
+if(tbIdx >= 0){
+  const targetId = args[tbIdx + 1];
+  if(!targetId){ console.error('Usage: node tools/vocab.mjs --taught-before <lesson-id>'); process.exit(1); }
+  for(const lang of ['fr', 'nl']){
+    const byId = Object.fromEntries(LESSONS[lang].map(L => [L.id, L]));
+    const known = new Set(BASE[lang]);
+    const priorLessons = [];
+    for(const [stage, [title, , ids]] of PATH[lang].entries()){
+      const enterPacks = (PACKS && PACKS[lang] || []).filter(p => p[3] === stage).flatMap(p => p[2]);
+      const checkPacks = (PACKS && PACKS[lang] || []).filter(p => (p[4] ?? p[3]) === stage).flatMap(p => p[2]);
+      enterPacks.forEach(id => { const L = byId[id]; if(L) teaches(L, lang).forEach(w => known.add(w)); });
+      const seq = [...ids, ...checkPacks];
+      for(let i = 0; i < seq.length; i++){
+        const id = seq[i], L = byId[id]; if(!L) continue;
+        if(id === targetId){
+          const prev = priorLessons[priorLessons.length - 1];
+          const nextId = seq[i + 1] || PATH[lang][stage + 1]?.[2]?.[0];
+          const next = nextId && byId[nextId];
+          console.log(`Target: ${id} (${L.t}) — ${lang.toUpperCase()} Stage ${stage + 1}: ${title}`);
+          if(prev) console.log(`Previous: ${prev.id} (${prev.t})`);
+          if(next) console.log(`Next:     ${next.id} (${next.t})`);
+          console.log(`\nPrior lessons (${priorLessons.length}):`);
+          console.log(priorLessons.map(x => `  ${x.id} — ${x.t}`).join('\n'));
+          const sorted = [...known].sort();
+          console.log(`\nWords already taught before ${id} (${sorted.length}):`);
+          console.log(sorted.join(', '));
+          process.exit(0);
+        }
+        teaches(L, lang).forEach(w => known.add(w));
+        priorLessons.push({id, t: L.t});
+      }
+    }
+  }
+  console.error(`Lesson id not found in PATH/PACKS: ${targetId}`);
+  process.exit(1);
+}
 const json = [];
-const args = process.argv.slice(2), strict = args.includes('--strict'), only = new Set(args.filter(a => !a.startsWith('--')));
+const strict = args.includes('--strict'), only = new Set(args.filter(a => !a.startsWith('--')));
 let failing = 0, report = [];
 for(const lang of ['fr', 'nl']){
   const byId = Object.fromEntries(LESSONS[lang].map(L => [L.id, L]));

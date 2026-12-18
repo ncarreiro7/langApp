@@ -11,11 +11,11 @@ import {fileURLToPath} from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const files = [...html.matchAll(/<script src="(content\/[^"?]+)(?:\?[^"]*)?"><\/script>/g)].map(m => m[1]);
+const files = [...html.matchAll(/<script\b[^>]*\bsrc="(content\/[^"?]+)(?:\?[^"]*)?"[^>]*><\/script>/g)].map(m => m[1]);
 const code = [...files, 'speech.js'].map(f => fs.readFileSync(path.join(root, f), 'utf8')).join('\n;\n') + '\n;({LESSONS, OPP, WEX, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, FORMS: typeof FORMS === "undefined" ? {fr:[],nl:[]} : FORMS, NUMS, CANDO, SPEECH});';
 const {LESSONS, OPP, WEX, STORIES, ROLES, DRILLS, QUESTIONS, SOUNDS, FORMS, NUMS, CANDO, SPEECH} = vm.runInNewContext(code, {console});
 
-// Must stay identical to audioKey() / audioId() / clipFor() in app.js. A voice other than the usual one ('m', 'f2'…, see speech.js)
+// Must stay identical to audioKey() / audioId() / clipFor() in app/audio.js. A voice other than the usual one ('m', 'f2'…, see speech.js)
 // is part of the id: the same line said by two people is two clips.
 const audioKey = t => String(t).replace(/[«»]/g, '').replace(/\s+/g, ' ').trim();
 function audioId(str){                       // cyrb53, base 36

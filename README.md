@@ -23,7 +23,13 @@ A language course for living in Belgium: **Belgian French** and **Flemish Dutch*
 
 ```
 index.html            page, styles and settings sheet
-app.js                the app: screens, exercises, review scheduling, audio, speech
+app/
+  core.js             state, storage, lesson catalog, corpus, spaced-repetition memory
+  audio.js            pre-recorded clips, TTS voices, sound effects, speech-to-text, Claude bridges
+  judge.js            fair sentence grading, reading-test matching, role-play & word checks
+  exercises.js        exercise pool generator, step runner, feedback, results, all exercise types
+  extras.js           stories, role-plays, Belgian forms, quick answers, sounds, checkpoints
+  views.js            home, lesson notes, quick reference, vocabulary library, settings, boot
 speech.js             who says each line of a reading text or story, and in which voice (also used by tools/audio.mjs)
 whisper.js            on-device speech-to-text for Brave, Opera, Firefox (Whisper via transformers.js)
 coi.js                service worker that lets whisper.js use several CPU cores
@@ -64,7 +70,7 @@ content/
 tools/                check.mjs, vocab.mjs (only taught words), audio.mjs
 ```
 
-Load order matters: `content-numbers.js` and `content-fr.js` first, `app.js` last (see `index.html`).
+Load order matters: `content-numbers.js` and `content-fr.js` first, `app/core.js` through `app/views.js` last (see `index.html`).
 
 ## Adding a lesson
 
@@ -93,7 +99,8 @@ Then check the content and record its audio:
 
 ```
 node tools/check.mjs      # format, counts, no Portuguese in English text, no Brazilian forms
-node tools/vocab.mjs      # words used before they are taught (must be 0 everywhere; --json for scripts)
+node tools/vocab.mjs                       # words used before they are taught (must be 0 everywhere; --json for scripts)
+node tools/vocab.mjs --taught-before <id>  # list prior lessons and words already taught before <id>
 node tools/audio.mjs      # records the new sentences
 ```
 

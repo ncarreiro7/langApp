@@ -45,7 +45,7 @@ Check every new lesson and feature against these.
 - **Dutch is Flemish:** goeiedag, gsm, frietjes, dagschotel, hebt u, ginder, goesting, job.
 - **English explanations never refer to Portuguese** (no "= não falo", no "unlike Portuguese"). Comparisons go only in the pt strings and in `cmp`. Translating a sentence about a Portuguese person ("I'm Portuguese") is fine.
 - Nouns are always taught **with their article**.
-- French *je / j'*: never show both. `subjAt()` in `app.js` picks one from the verb form, and a note under the table explains *j'*.
+- French *je / j'*: never show both. `subjAt()` in `app/core.js` picks one from the verb form, and a note under the table explains *j'*.
 - Markup: `*word*` = target-language word (shown in italics or bold), `~word~` = wrong form (struck through).
 
 ## 4. Learning path and lessons
@@ -63,7 +63,7 @@ The Course order (grammar, verbs, and situations) is in `PATH` in `content/conte
 - Keep later A1 readings under about 70 words. A2 readings should grow beyond that, towards 120.
 - **Verbs:** one verb, one table (Subject | Verb, a translation under every cell). An irregular verb gets its own lesson. Regular verbs share a lesson, one table per verb. Two or three irregular verbs share a lesson only when learning them together is the point: same pattern (*partir / sortir / dormir*) or easily confused (*savoir / connaître*, *doen / maken*, *weten / kennen*).
 
-### Passing and reviewing (as built in `app.js`)
+### Passing and reviewing (as built in `app/exercises.js` and `app/core.js`)
 - **Practice** is drawn at random on every run from pools generated from the lesson (`pools()`, `lessonSteps()`, `wordSteps()`); do not avoid what was seen last time. A missed exercise comes back a few steps later, at most twice, and only the first answer counts for the score. Outside Claude, practice closes with a second sentence-assembly exercise (`doBuild`) rather than an ungraded free-life sentence (inside Claude, `doOwn` still runs with AI correction), then the final test: listen with the text hidden (from stage 2 on), read, answer.
 - **Mastered** = final reading test ≥ 2/3 **and** ≥ 60 % of the exercises right the first time.
 - **Failed:** the first button practises only what was missed; after two failures the app also offers the lesson before.
@@ -136,14 +136,14 @@ One page with section links: **What it is → Conjugation / Key forms → When i
 - **Answer sounds** (`sfx()`, can be turned off): soft, short tones for right, wrong, matched pair and passed. No buzzers, nothing like a game reward.
 
 ## 7. Audio, speech and Claude
-- Speaker buttons try the recorded clip (`audio/<lang>/<id>.mp3`), then the browser voice, then Claude's voice. If the app speaks a new kind of text, add it to `tools/audio.mjs` too. `audioKey` / `audioId` (and the voice slot in the id, `clipFor()`) must stay identical in `app.js` and `tools/audio.mjs`. A dialogue on screen is registered in `PLAN`, so every button that says it plays its parts one after the other.
+- Speaker buttons try the recorded clip (`audio/<lang>/<id>.mp3`), then the browser voice, then Claude's voice. If the app speaks a new kind of text, add it to `tools/audio.mjs` too. `audioKey` / `audioId` (and the voice slot in the id, `clipFor()`) must stay identical in `app/audio.js` and `tools/audio.mjs`. A dialogue on screen is registered in `PLAN`, so every button that says it plays its parts one after the other.
 - **Speak:** Claude's dictation inside Claude; `webDictation()` in Chrome, Edge and Safari; on-device Whisper (`whisper.js`, same interface plus the states `loading`, `transcribing`, `nospeech`, `failed`) in Brave, Opera and Firefox.
 - Whisper gets the target sentence as its prompt, otherwise it mishears even clear speech. The prompt is dropped when the recording never rises above the background, because on noise alone Whisper writes out the prompt. Keep both.
 - `coi.js` adds cross-origin isolation so Whisper can use several cores; it is registered only when Whisper is in use. New cross-origin resources must work under `Cross-Origin-Embedder-Policy: credentialless`.
 - `window.claude.use('tts' | 'dictation' | 'sample')` exists only inside Claude. Everything needed to learn and pass must work without it.
 
 ## 8. Workflow for every change
-1. Read the lessons before and after it in `PATH`. Know what is already taught.
+1. Run `node tools/vocab.mjs --taught-before <id>` to see prior lessons and taught words (only read adjacent lesson files when you need their exact structure or grammar).
 2. Write or change it, following sections 2–5.
 3. `node tools/check.mjs [ids]`: must print `Content OK`. New fields or lesson kinds get a check there.
 4. `node tools/vocab.mjs <id>`: **0 untaught words** in every lesson you touch, with no new ones in later lessons (`node tools/vocab.mjs` for the summary, `--strict` to exit 1). Teach the word or choose another sentence; don't loosen the tool to hide it. It checks words only (A1 and A2, drills, quick answers, stories, role-plays), so check the grammar yourself.

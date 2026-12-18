@@ -7,7 +7,7 @@ import {fileURLToPath} from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const files = [...html.matchAll(/<script src="(content\/[^"?]+)(?:\?[^"]*)?"><\/script>/g)].map(m => m[1]);
+const files = [...html.matchAll(/<script\b[^>]*\bsrc="(content\/[^"?]+)(?:\?[^"]*)?"[^>]*><\/script>/g)].map(m => m[1]);
 const ctx = vm.createContext({});
 for(const f of files){                       // one script per file, like the browser: errors name the file
   try{ vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx, {filename: f}); }
@@ -112,7 +112,7 @@ for(const lang of ['fr', 'nl']){
     (L.cs || []).forEach(t => { if(t.f.length !== SUBJ[lang].length) bad(L, `verb table ${t.v}: ${t.f.length} forms, needs ${SUBJ[lang].length}`); });
     [...(L.x || []), ...(L.b || [])].forEach(x => { if(BR.test(x[2] || '')) bad(L, `Brazilian Portuguese? "${x[2]}"`); });
   }
-  // learning path + vocabulary packs: every lesson in one of them exactly once, one level per stage/group (must match lvl() in app.js)
+  // learning path + vocabulary packs: every lesson in one of them exactly once, one level per stage/group (must match lvl() in app/core.js)
   if(PATH && PATH[lang]){
     const OLD_A2 = new Set(['fr-passe','nl-scheidbaar','nl-perfectum']);
     const lvl = L => L.lv || (OLD_A2.has(L.id) ? 'A2' : 'A1');

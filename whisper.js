@@ -80,15 +80,19 @@ function whisperDictation(){
   const subs = {partial:new Set(), final:new Set(), state:new Set()};
   const emit = (k, v) => subs[k].forEach(f => { try{ f(v); }catch(e){} });
   const on = k => f => { subs[k].add(f); return () => subs[k].delete(f); };
-  let worker = null, ready = null, pct = null, runs = 0, rec = null;
+  let worker = null, ready = null, pct = null, runs = 0, rec = null, starting = false, cancelled = false;
 
   /* Start the model download (or cache read) once; resolves when it can transcribe. */
   function boot(inWorker){
     return new Promise((resolve, reject) => {
       try{
-        worker = inWorker
-          ? new Worker(URL.createObjectURL(new Blob([`const h = (${whisperEngine})(m => self.postMessage(m)); self.onmessage = e => h(e.data);`], {type:'text/javascript'})), {type:'module'})
-          : whisperInPage();
+        if(inWorker){
+          const url = URL.createObjectURL(new Blob([`const h = (${whisperEngine})(m => self.postMessage(m)); self.onmessage = e => h(e.data);`], {type:'text/javascript'}));
+          worker = new Worker(url, {type:'module'});
+          URL.revokeObjectURL(url);
+        } else {
+          worker = whisperInPage();
+        }
       }catch(e){ reject(e); return; }
       worker.addEventListener('message', ({data}) => {
         if(data.type === 'progress'){ pct = data.pct; if(!rec) emit('state', {state:'loading', pct}); }
@@ -113,13 +117,20 @@ function whisperDictation(){
   function transcribe(audio, language, prompt){
     const id = ++runs;
     return new Promise((resolve, reject) => {
+      const w = worker;
+      const done = (fn, val) => {
+        w.removeEventListener('message', h);
+        w.removeEventListener('error', onErr);
+        fn(val);
+      };
       const h = ({data}) => {
         if(data.id !== id) return;
-        worker.removeEventListener('message', h);
-        data.type === 'text' ? resolve(data.text) : reject(new Error(data.message));
+        data.type === 'text' ? done(resolve, data.text) : done(reject, new Error(data.message));
       };
-      worker.addEventListener('message', h);
-      worker.postMessage({type:'run', id, audio, language: language === 'fr' ? 'french' : 'dutch', code: language === 'fr' ? 'fr' : 'nl', prompt: prompt || ''}, [audio.buffer]);
+      const onErr = e => done(reject, new Error(e && e.message || 'the speech worker stopped'));
+      w.addEventListener('message', h);
+      w.addEventListener('error', onErr);
+      w.postMessage({type:'run', id, audio, language: language === 'fr' ? 'french' : 'dutch', code: language === 'fr' ? 'fr' : 'nl', prompt: prompt || ''}, [audio.buffer]);
     });
   }
 
@@ -133,17 +144,29 @@ function whisperDictation(){
   return {
     kind: 'whisper', model: WHISPER_MODEL,
     onPartial: on('partial'), onFinal: on('final'), onState: on('state'),
-    stop(){ if(rec && rec.state === 'recording') rec.stop(); return Promise.resolve(); },
+    stop(){
+      if(starting) cancelled = true;
+      if(rec && rec.state === 'recording') rec.stop();
+      return Promise.resolve();
+    },
     /* prompt (optional): the sentence the learner is trying to say, given to Whisper as context. It tips unclear
        sounds towards the expected words; a clearly different sentence is still written as it was said. */
     start({language, prompt}){
-      if(rec) return Promise.resolve();
+      if(rec || starting) return Promise.resolve();
+      starting = true; cancelled = false;
       emit('state', {state:'starting'});
       load().catch(() => {});                       // download the model while the learner speaks
       /* Created inside the tap, so the browser lets it run: it measures loudness to stop after a pause. */
       let meter = null;
       try{ meter = new AudioContext(); }catch(e){}
       return md.getUserMedia({audio:{echoCancellation:true, noiseSuppression:true}}).then(stream => {
+        starting = false;
+        if(cancelled){
+          stream.getTracks().forEach(t => t.stop());
+          if(meter) meter.close().catch(()=>{});
+          emit('state', {state:'idle'});
+          return;
+        }
         const chunks = [], r = rec = new MediaRecorder(stream);
         let heard = false, peak = 0, quietSince = 0, timer = null, metered = false;
         const levels = [];
@@ -186,6 +209,7 @@ function whisperDictation(){
         r.start();
         emit('state', {state:'listening'});
       }, e => {
+        starting = false;
         if(meter) meter.close().catch(()=>{});
         emit('state', {state:'idle'});
         console.warn('Samen speech: microphone', e);
