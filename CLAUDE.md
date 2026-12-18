@@ -152,6 +152,7 @@ One page with section links: **Listen first → What it is → When it's used �
 7. Open the app at 390 px and do the changed lesson to the end, in each language affected, in Portuguese and English, with at least one wrong answer.
 8. Read it once as the weakest learner: is there any word, term or step they would not understand?
 9. Update README.md if the structure, the format or the flow changed.
+10. Commit and push verified changes to `main` automatically (no need to ask first).
 
 ## 9. What "A1–A2 done" means
 A level is complete when a learner who has mastered its lessons can do this without help:
