@@ -441,7 +441,6 @@ function doWtype(s, el){
   $('hint').onclick = () => { $('hw').classList.remove('hide'); $('hint').classList.add('hide'); s.soft = true; };
   const done = got => {
     if($('fb').innerHTML) return;
-    $('win').disabled = true; $('chk').classList.add('hide'); $('dunno').classList.add('hide');
     const r = got ? gradeWord(got, v) : {ok:false};
     let html = '';
     const cands = !r.ok && got && !r.art ? wordCandidates(got) : [];
@@ -458,6 +457,7 @@ function doWtype(s, el){
       else if(lev(norm(bare(got)), norm(bare(w))) <= 2) html += fl(ui('Why','Porquê'), ui('Very close: compare the spelling letter by letter.','Muito perto: compara a ortografia letra a letra.'));
     }
     const ex = !r.ok && !syn && examplesFor(w)[0];
+    $('win').disabled = true; $('chk').classList.add('hide'); $('dunno').classList.add('hide');
     feedback(r.ok || !!syn, html + fl(ui('Answer','Resposta'), sent(w, v)) + (ex ? fl(ui('In a sentence','Numa frase'), sent(ex.t, [ex.t, ex.en, ex.pt])) : ''), w);
   };
   $('wf').onsubmit = e => { e.preventDefault(); const got = $('win').value.trim(); if(got) done(got); };

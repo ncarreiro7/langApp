@@ -217,7 +217,7 @@ function prepInputs(root){
     bar.querySelectorAll('button').forEach(b => {
       b.onmousedown = e => e.preventDefault();
       b.onclick = () => { if(el.disabled) return; const st = el.selectionStart ?? el.value.length, en = el.selectionEnd ?? el.value.length;
-        el.value = el.value.slice(0,st) + b.textContent + el.value.slice(en); el.focus(); el.setSelectionRange(st+1, st+1); };
+        el.value = el.value.slice(0,st) + b.textContent + el.value.slice(en); el.dispatchEvent(new Event('input', {bubbles: true})); el.focus(); el.setSelectionRange(st+1, st+1); };
     });
     el.after(bar);
   });

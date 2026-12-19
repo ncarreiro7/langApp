@@ -106,8 +106,8 @@ function bindMic(input, btn, prompt){
     base = ''; input.value = '';                  // a new attempt replaces the last one; pieces of this attempt still join up
     input.dispatchEvent(new Event('input', {bubbles: true}));
     unsubs = [
-      DICT.onPartial(({text}) => { if(!input.isConnected) return; input.value = (base + text).replace(/^\s+/,''); }),
-      DICT.onFinal(({text}) => { if(!input.isConnected) return; base = (base + text).replace(/^\s+/,''); input.value = base; }),
+      DICT.onPartial(({text}) => { if(!input.isConnected) return; input.value = (base + text).replace(/^\s+/,''); input.dispatchEvent(new Event('input', {bubbles: true})); }),
+      DICT.onFinal(({text}) => { if(!input.isConnected) return; base = (base + text).replace(/^\s+/,''); input.value = base; input.dispatchEvent(new Event('input', {bubbles: true})); }),
       DICT.onState(({state, pct}) => {
         if(!btn.isConnected) return;
         on = state === 'listening' || state === 'starting'; busy = state === 'loading' || state === 'transcribing';
@@ -298,5 +298,5 @@ function triggerSayBtn(b){
   Promise.resolve(say(b.dataset.say)).finally(() => { if(sayTok === myTok) b.classList.remove('playing'); });
 }
 const bindSay = root => root.querySelectorAll('[data-say]').forEach(b => b.onclick = () => triggerSayBtn(b));
-const spkBtn = t => `<button class="spk" data-say="${esc(t)}" aria-label="Listen">${SPK}</button>`;
+const spkBtn = t => `<button type="button" class="spk" data-say="${esc(t)}" aria-label="Listen">${SPK}</button>`;
 const topBar = label => `<div class="top"><button class="back" id="bk" aria-label="Back">${BACK}</button><span class="ltag">${label}</span></div>`;
