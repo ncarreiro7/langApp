@@ -2,7 +2,7 @@
 const hasTTS = 'speechSynthesis' in window;
 /* Answer sounds: short tones made with Web Audio (no files, works offline). Off in Settings → samen3.sfx = false.
    The context is unlocked on the first tap, since iOS only allows audio that starts from a user gesture. */
-let sfxOn = store.get('samen3.sfx', true), actx = null;
+let sfxOn = store.get('samen3.sfx', true), autoPlayOn = store.get('samen3.autoplay', true), actx = null;
 const audioCtx = () => { const C = window.AudioContext || window.webkitAudioContext; if(!C) return null; if(!actx) actx = new C(); if(actx.state==='suspended') actx.resume(); return actx; };
 addEventListener('pointerdown', () => { if(sfxOn) audioCtx(); }, {once:true, capture:true});
 function tone(c, f, t, dur, vol, type='sine', f2){
@@ -102,6 +102,7 @@ function bindMic(input, btn, prompt){
   btn.onclick = () => {
     if(!DICT || busy) return;
     if(on){ DICT.stop().catch(()=>{}); return; }
+    stopSound(); document.querySelectorAll('.spk.playing').forEach(x => x.classList.remove('playing'));
     unsubs.forEach(u => { try{ typeof u==='function' && u(); }catch(e){} });
     base = ''; input.value = '';                  // a new attempt replaces the last one; pieces of this attempt still join up
     input.dispatchEvent(new Event('input', {bubbles: true}));
@@ -253,31 +254,33 @@ async function claudeSay(clean, rate){
 /* A text with dialogue is read by several voices. PLAN holds, for the reading text or story on screen, its parts:
    [{t, v}] from speech.js. Any button that says such a text plays all its parts, one after the other. */
 let PLAN = new Map(), sayTok = 0, playTok = 0;
-async function say(text, rate=.9){
+async function say(text, rate=.9, auto=false){
   const parts = PLAN.get(text), tok = ++sayTok;
-  if(!parts) return sayOne(text, rate, '', tok);
+  if(!parts) return sayOne(text, rate, '', tok, auto);
   for(let i = 0; i < parts.length; i++){
     if(i){ await new Promise(r => setTimeout(r, 250)); if(tok !== sayTok) return; }
-    await sayOne(parts[i].t, rate, parts[i].v, tok);
+    await sayOne(parts[i].t, rate, parts[i].v, tok, auto);
     if(tok !== sayTok) return;
   }
 }
-async function sayOne(text, rate=.9, v='', tok=sayTok){
+async function sayOne(text, rate=.9, v='', tok=sayTok, auto=false){
   const clean = text.replace(/[«»]/g,'');
   let cv = currentVoice();
   if(cv && cv.kind === 'clip'){
     const src = clipFor(clean, v);
     if(src && await clipSay(src, rate)) return;
-    if(tok !== sayTok) return;
+    if(tok !== sayTok || auto) return;
     cv = otherVoice();
   }
   if(tok !== sayTok) return;
   if(cv && cv.kind === 'device'){ const d = slotVoice(v, cv.v); return deviceSay(clean, rate, d.v, d.pitch); }
   if(cv && cv.kind === 'claude'){ if(await claudeSay(clean, rate)) return; if(tok !== sayTok) return; }
+  if(auto) return;
   if(clipSet(lang).size) return toast(ui(`This text has no recording yet, and this browser has no ${langName()} voice. Try Chrome or Safari.`,`Este texto ainda não tem gravação e este navegador não tem voz em ${langName()}. Experimenta o Chrome ou o Safari.`));
   toast(ui(`No ${langName()} voice is available here. Open the page in Chrome or Safari, or in the Claude desktop app.`,`Não há nenhuma voz em ${langName()} disponível aqui. Abre a página no Chrome ou no Safari, ou na app Claude para computador.`));
 }
 const hasAudio = () => !!currentVoice();
+const canAutoSay = text => !!(autoPlayOn && text && hasAudio() && clipFor(text));
 const stopPlay = () => { playTok++; sayTok++; stopSound(); clearMic(); };
 async function playLines(rows, rate, onLine){            // one clip after the other; resolves true when it reached the end
   const tok = ++playTok;
@@ -291,12 +294,18 @@ async function playLines(rows, rate, onLine){            // one clip after the o
   onLine && onLine(-1);
   return true;
 }
-function triggerSayBtn(b){
+function playBtn(b, text, rate=.9, auto=false){
   document.querySelectorAll('.spk.playing').forEach(x => x.classList.remove('playing'));
-  b.classList.add('playing');
+  b && b.classList.add('playing');
   const myTok = sayTok + 1;
-  Promise.resolve(say(b.dataset.say)).finally(() => { if(sayTok === myTok) b.classList.remove('playing'); });
+  Promise.resolve(say(text, rate, auto)).finally(() => { if(sayTok === myTok && b) b.classList.remove('playing'); });
 }
+function autoSay(text, btn){
+  if(!canAutoSay(text)) return false;
+  playBtn(btn, text, .9, true);
+  return true;
+}
+function triggerSayBtn(b){ playBtn(b, b.dataset.say); }
 const bindSay = root => root.querySelectorAll('[data-say]').forEach(b => b.onclick = () => triggerSayBtn(b));
 const spkBtn = t => `<button type="button" class="spk" data-say="${esc(t)}" aria-label="Listen">${SPK}</button>`;
 const topBar = label => `<div class="top"><button class="back" id="bk" aria-label="Back">${BACK}</button><span class="ltag">${label}</span></div>`;

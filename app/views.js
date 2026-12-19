@@ -459,6 +459,7 @@ $('l-nl').onclick = () => setLang('nl');
 $('home-btn').onclick = home;
 const drawTr = () => $('tr-choice').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.tr===trl));
 const drawSfx = () => $('sfx-choice').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', (b.dataset.sfx==='1')===sfxOn));
+const drawAuto = () => $('auto-choice').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', (b.dataset.auto==='1')===autoPlayOn));
 function drawVoices(){
   const box = $('voice-choice'); if(!box) return;
   const cur = currentVoice(), opts = (clipSet(lang).size ? [{id:'clip', label: CLIP_VOICE[lang] + ' (' + ui('Belgian, recorded','belga, gravada') + ')', on: cur && cur.kind==='clip'}] : []).concat(devVoices().map(v => ({id:'device:'+v.name, label:v.name.replace(/^(Microsoft|Google) /,'')+' ('+v.lang+')', on: cur && cur.kind==='device' && cur.v.name===v.name})));
@@ -468,9 +469,10 @@ function drawVoices(){
   box.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { voicePref[lang] = b.dataset.v; store.set('samen3.voice', voicePref); drawVoices(); say(lang==='fr' ? 'Bonjour, je suis votre voix.' : 'Goeiedag, ik ben je stem.'); });
   $('vtest') && ($('vtest').onclick = () => say(lang==='fr' ? 'Bonjour, je suis votre voix.' : 'Goeiedag, ik ben je stem.'));
 }
-$('gear').onclick = () => { drawTr(); drawSfx(); drawVoices(); $('reset').textContent = ui('Reset progress for this language','Repor o progresso desta língua'); $('ov').classList.remove('hide'); };
+$('gear').onclick = () => { drawTr(); drawSfx(); drawAuto(); drawVoices(); $('reset').textContent = ui('Reset progress for this language','Repor o progresso desta língua'); $('ov').classList.remove('hide'); };
 $('tr-choice').onclick = e => { const b = e.target.closest('button'); if(!b) return; trl = b.dataset.tr; store.set('samen3.tr', trl); drawTr(); };
 $('sfx-choice').onclick = e => { const b = e.target.closest('button'); if(!b) return; sfxOn = b.dataset.sfx==='1'; store.set('samen3.sfx', sfxOn); drawSfx(); sfx('ok'); };
+$('auto-choice').onclick = e => { const b = e.target.closest('button'); if(!b) return; autoPlayOn = b.dataset.auto==='1'; store.set('samen3.autoplay', autoPlayOn); drawAuto(); };
 $('close-ov').onclick = () => { $('ov').classList.add('hide'); if(!app.querySelector('#stage')) home(); };
 $('ov').onclick = e => { if(e.target.id==='ov') $('close-ov').onclick(); };
 $('reset').onclick = () => {

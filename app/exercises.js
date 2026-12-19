@@ -204,11 +204,16 @@ function feedback(ok, html, extraSay){
     if(!right && key && run.missed && s.k!=='say') run.missed.push(key);
   }
   if(!ok) askAgain(s);
-  sfx(ok ? 'ok' : 'bad');
+  const spoken = ok && canAutoSay(extraSay);
+  if(!spoken) sfx(ok ? 'ok' : 'bad');
   fb.className = 'fb ' + (ok?'good':'bad');
   fb.innerHTML = `<div class="msg">${ok?ui('Correct','Certo'):ui('Not quite','Não é bem assim')}</div>${html?`<div class="why">${html}</div>`:''}
     <div class="fbb">${ok || !s.L?'':`<button id="fr">${s.L.words ? ui('See the words','Ver as palavras') : ui('Review the rule','Rever a regra')}</button>`}<button class="pri" id="cont">${ui('Continue','Continuar')}</button></div>`;
   bindSay(fb);
+  if(spoken){
+    const btn = [...fb.querySelectorAll('[data-say]')].find(b => b.dataset.say === extraSay) || fb.querySelector('[data-say]');
+    autoSay(extraSay, btn);
+  }
   $('fr') && ($('fr').onclick = () => ruleSheet(s.L));
   $('cont').onclick = next;
   $('cont').focus({preventScroll:true});
@@ -217,7 +222,7 @@ function next(){ run.i++; run.i < run.steps.length ? step() : result(); }
 
 // feedback building blocks
 const fl = (label, content) => `<div class="fl"><span>${label}</span>${content}</div>`;
-const sent = (t, it) => `<span class="sline"><span><b>${esc(t)}</b>${it && tr(it) ? `<i> · ${esc(tr(it))}</i>` : ''}</span><button class="spk sm" data-say="${esc(t)}" aria-label="Listen">${SPK}</button></span>`;
+const sent = (t, it) => `<span class="sline"><span><b>${esc(t)}</b>${it && tr(it) ? `<i> · ${esc(tr(it))}</i>` : ''}</span><button type="button" class="spk sm" data-say="${esc(t)}" aria-label="Listen">${SPK}</button></span>`;
 function formInfo(L, form){
   const out = [];
   (L.cs||[]).forEach(t => t.f.forEach((f,i) => { if(f[0].toLowerCase()===String(form).toLowerCase()){ const sj = subjAt(i, f[0]); out.push(sj[0] + (tr(sj) ? ` (${tr(sj)})` : '')); } }));
@@ -238,7 +243,7 @@ function diffHTML(got, target){
 function missedHTML(got, target, it){
   const a = got.trim().split(/\s+/), b = target.split(' '), {mb} = align(a, b);
   const html = b.map((w,i) => mb.has(i) ? esc(w) : `<ins>${esc(w)}</ins>`).join(' ');
-  return `<span class="sline"><span><b>${html}</b>${it && tr(it) ? `<i> · ${esc(tr(it))}</i>` : ''}</span><button class="spk sm" data-say="${esc(target)}" aria-label="Listen">${SPK}</button></span>`;
+  return `<span class="sline"><span><b>${html}</b>${it && tr(it) ? `<i> · ${esc(tr(it))}</i>` : ''}</span><button type="button" class="spk sm" data-say="${esc(target)}" aria-label="Listen">${SPK}</button></span>`;
 }
 /* "My answer means the same": the app can't know every right answer, so the learner may take a typed sentence out of the score. */
 function appealButton(s){
@@ -349,8 +354,9 @@ function typed(el, s, kind, prompt, sub, extra){
 function doWrite(s, el){ typed(el, s, ui('Write it','Escreve'), esc(trOr(s.it)), ui('Write this sentence in ','Escreve esta frase em ')+langName()); }
 function doDict(s, el){
   typed(el, s, ui('Listen and write','Ouve e escreve'), ui('Type what you hear','Escreve o que ouves'), ui('Tap play as often as you need','Carrega no play as vezes que precisares'),
-    `<div class="row2"><button class="spk big" id="pl" aria-label="Play">${SPK}</button><button id="pls">${ui('Slower','Mais devagar')}</button></div>`);
-  $('pl').onclick = () => say(s.it[0]); $('pls').onclick = () => say(s.it[0], .6);
+    `<div class="row2"><button type="button" class="spk big" id="pl" aria-label="Play">${SPK}</button><button type="button" id="pls">${ui('Slower','Mais devagar')}</button></div>`);
+  $('pl').onclick = () => playBtn($('pl'), s.it[0]); $('pls').onclick = () => say(s.it[0], .6);
+  autoSay(s.it[0], $('pl'));
 }
 function doSay(s, el){
   const target = s.it[0];
@@ -383,7 +389,7 @@ function doSay(s, el){
     }).join(' ');
     const ok = exactOk || hits/total >= .8;
     $('sv').disabled = true; $('chk').classList.add('hide'); $('skip').classList.add('hide');
-    feedback(ok, fl(ui('Words recognised','Palavras reconhecidas'), `<b>${hits}/${total}</b>`) + fl(ui('Target (missed words marked)','Objetivo (palavras em falta marcadas)'), marked + (tr(s.it)?`<i> · ${esc(tr(s.it))}</i>`:'')) + fl(ui('We heard','Ouvimos'), esc(got)) + (ok ? '' : `<div class="fl">${ui('Listen to the model, then try saying it again slowly.','Ouve o modelo e volta a dizer devagar.')}</div>`), target);
+    feedback(ok, fl(ui('Words recognised','Palavras reconhecidas'), `<b>${hits}/${total}</b>`) + fl(ui('Target (missed words marked)','Objetivo (palavras em falta marcadas)'), `<span class="sline"><span>${marked}${tr(s.it)?`<i> · ${esc(tr(s.it))}</i>`:''}</span><button type="button" class="spk sm" data-say="${esc(target)}" aria-label="Listen">${SPK}</button></span>`) + fl(ui('We heard','Ouvimos'), esc(got)) + (ok ? '' : `<div class="fl">${ui('Listen to the model, then try saying it again slowly.','Ouve o modelo e volta a dizer devagar.')}</div>`), target);
     if(!ok){                                     // speaking is practice: another go replaces this attempt in the score
       const again = document.createElement('button'); again.id = 'again'; again.textContent = ui('Try again','Tentar outra vez');
       $('cont').before(again);
@@ -405,9 +411,11 @@ function doTF(s, el){
     const ok = (b.dataset.v==='1') === a;
     el.querySelectorAll('.tfb button').forEach(x => x.classList.add((x.dataset.v==='1')===a ? 'ok' : (x===b ? 'no' : 'off')));
     let html = fl(ui('Answer','Resposta'), `<b>${a ? ui('This sentence is correct.','Esta frase está correta.') : ui('This sentence has a mistake.','Esta frase tem um erro.')}</b>`) + fl(ui('Why','Porquê'), esc(why));
+    const sayText = s.tr ? s.tr[0] : (a && clipFor(st) ? st : null);
     if(s.tr) html += fl(ui('Correct sentence','Frase correta'), sent(s.tr[0], s.tr));
+    else if(sayText) html += fl(ui('Sentence','Frase'), sent(sayText));
     if(!ok) html = fl(ui('You said','Disseste'), b.dataset.v==='1' ? ui('correct','correta') : ui('incorrect','errada')) + html;
-    feedback(ok, html);
+    feedback(ok, html, sayText);
   });
 }
 function choiceStep(el, s, kind, prompt, sub, correct, opts, label, fbWrong, fbAll, sayIt){
@@ -424,13 +432,14 @@ function choiceStep(el, s, kind, prompt, sub, correct, opts, label, fbWrong, fbA
 function doMean(s, el){
   const pool = shuffle((s.pool || s.L.v).filter(v => v !== s.it && trOr(v) !== trOr(s.it))).slice(0,3), opts = shuffle([s.it, ...pool]);
   choiceStep(el, s, ui('Vocabulary','Vocabulário')+' · '+esc(s.L.t), `${ui('What does','O que significa')} “${esc(s.it[0])}” ${ui('mean?','?')}`, '', s.it, opts, o => trOr(o),
-    ch => fl(ui('You chose','Escolheste'), `${esc(trOr(ch))} = <b>${esc(ch[0])}</b>`), fl(esc(s.it[0]), esc(trOr(s.it))), s.it[0]);
+    ch => fl(ui('You chose','Escolheste'), `${esc(trOr(ch))} = <b>${esc(ch[0])}</b>`), fl(ui('Answer','Resposta'), sent(s.it[0], s.it)), s.it[0]);
 }
 function doHear(s, el){
   const pool = shuffle((s.pool || s.L.v).filter(v => v[0] !== s.it[0] && trOr(v) !== trOr(s.it))).slice(0,3), opts = shuffle([s.it, ...pool]);
-  choiceStep(el, s, ui('Listen','Ouve'), ui('What do you hear?','O que ouves?'), `<button class="spk big" id="pl" aria-label="Play">${SPK}</button>`, s.it, opts, o => trOr(o),
+  choiceStep(el, s, ui('Listen','Ouve'), ui('What do you hear?','O que ouves?'), `<button type="button" class="spk big" id="pl" aria-label="Play">${SPK}</button>`, s.it, opts, o => trOr(o),
     ch => fl(ui('You chose','Escolheste'), `${esc(trOr(ch))} = <b>${esc(ch[0])}</b>`), fl(ui('You heard','Ouviste'), sent(s.it[0], s.it)), s.it[0]);
-  $('pl').onclick = () => say(s.it[0]);
+  $('pl').onclick = () => playBtn($('pl'), s.it[0]);
+  autoSay(s.it[0], $('pl'));
 }
 function doWtype(s, el){
   const v = s.it, w = v[0];
@@ -472,7 +481,7 @@ function doOpp(s, el){
   const o = oppOf(s.it);
   const pool = shuffle((s.pool || s.L.v).filter(v => v[0] !== o[0] && v[0] !== s.it[0])).slice(0,3), opts = shuffle([o, ...pool]);
   choiceStep(el, s, ui('Opposites','Contrários'), `${ui('What is the opposite of','Qual é o contrário de')} “${esc(s.it[0])}”?`, esc(trOr(s.it)), o, opts, x => x[0],
-    ch => fl(ui('You chose','Escolheste'), `<b>${esc(ch[0])}</b> = ${esc(trOr(ch))}`), fl(ui('Pair','Par'), `<b>${esc(s.it[0])}</b> (${esc(trOr(s.it))}) ≠ <b>${esc(o[0])}</b> (${esc(trOr(o))})`), o[0]);
+    ch => fl(ui('You chose','Escolheste'), `<b>${esc(ch[0])}</b> = ${esc(trOr(ch))}`), fl(ui('Pair','Par'), `<span class="sline"><span><b>${esc(s.it[0])}</b> (${esc(trOr(s.it))}) ≠ <b>${esc(o[0])}</b> (${esc(trOr(o))})</span><button type="button" class="spk sm" data-say="${esc(o[0])}" aria-label="Listen">${SPK}</button></span>`), o[0]);
 }
 function tableHL(t, i){
   return `<table class="tbl mini"><tbody>${t.f.map((f,j) => `<tr class="${j===i?'hl':''}"><td>${cell(subjAt(j, f[0]))}</td><td><span class="vf">${esc(f[0])}</span></td></tr>`).join('')}</tbody></table>${elisionNote(t)}`;
@@ -486,7 +495,7 @@ function doConj(s, el){
   const h = conjHead(s), right = s.mine[Math.floor(Math.random()*s.mine.length)], opts = shuffle([right, ...shuffle(s.others).slice(0,2)]);
   choiceStep(el, s, h.kind, h.prompt, h.sub, right, opts, x => x,
     ch => fl(ui('Why','Porquê'), `<b>${esc(ch)}</b> ${ui('is the form for','é a forma de')} ${esc(subjFor(s.t, ch).join(', '))}.`),
-    fl(ui('Answer','Resposta'), `<b>${esc(withSubj(subjAt(s.i, s.t.f[s.i][0])[0], s.t.f[s.i][0]))}</b>`) + tableHL(s.t, s.i), right);
+    fl(ui('Answer','Resposta'), `<b>${esc(withSubj(subjAt(s.i, s.t.f[s.i][0])[0], s.t.f[s.i][0]))}</b>`) + tableHL(s.t, s.i));
   el.querySelectorAll('.opts button').forEach(b => b.addEventListener('click', () => { const ch = opts[+b.dataset.i]; $('bl').textContent = ch===right ? right+' ✓' : ch+' ✗'; $('bl').classList.add(ch===right?'okb':'nob'); }));
 }
 function doConjW(s, el){
@@ -502,7 +511,7 @@ function doConjW(s, el){
     const info = subjFor(s.t, got);
     feedback(g>0, (g===1 ? `<div class="fl"><span>${ui('Almost','Quase')}</span>${ui('Check the accents.','Verifica os acentos.')}</div>` : '')
       + (g===0 ? fl(ui('You wrote','Escreveste'), `<b>${esc(got)}</b>${info.length ? ' — '+ui('that is the form for ','essa é a forma de ')+esc(info.join(', ')) : ''}`) : '')
-      + fl(ui('Answer','Resposta'), `<b>${esc(withSubj(subjAt(s.i, right)[0], right))}</b>`) + tableHL(s.t, s.i), right);
+      + fl(ui('Answer','Resposta'), `<b>${esc(withSubj(subjAt(s.i, right)[0], right))}</b>`) + tableHL(s.t, s.i));
   };
 }
 function doRead(s, el){
@@ -592,9 +601,10 @@ function doNum(s, el){
   const [text, want] = s.num, time = s.kind === 'time', eur = s.kind === 'eur';
   el.innerHTML = `<div class="kind">${ui('Numbers by ear', 'Números de ouvido')}</div><div class="prompt">${time ? ui('What time do you hear?', 'Que horas ouves?') : eur ? ui('What price do you hear?', 'Que preço ouves?') : ui('What number do you hear?', 'Que número ouves?')}</div>
     <div class="sub">${ui('Type it in digits', 'Escreve em algarismos')}${time ? ': 8:30' : eur ? ': 12,50' : ''}</div>
-    <div class="row2"><button class="spk big" id="pl" aria-label="Play">${SPK}</button><button id="pls">${ui('Slower', 'Mais devagar')}</button></div>
+    <div class="row2"><button type="button" class="spk big" id="pl" aria-label="Play">${SPK}</button><button type="button" id="pls">${ui('Slower', 'Mais devagar')}</button></div>
     <form id="wf"><input class="winp" id="win" inputmode="decimal" placeholder="${ui('Digits', 'Algarismos')}"><div style="margin-top:16px"><button class="pri" id="chk">${ui('Check', 'Verificar')}</button></div></form>`;
-  $('pl').onclick = () => say(text); $('pls').onclick = () => say(text, .6);
+  $('pl').onclick = () => playBtn($('pl'), text); $('pls').onclick = () => say(text, .6);
+  autoSay(text, $('pl'));
   $('wf').onsubmit = e => {
     e.preventDefault(); const got = $('win').value.trim(); if($('fb').innerHTML || !got) return;
     $('win').disabled = true; $('chk').classList.add('hide');
@@ -650,13 +660,14 @@ function doQA(s, el){
   const {q, a, need} = s.qa; let helped = false;
   el.innerHTML = `<div class="kind">${ui('Quick answer', 'Resposta rápida')}</div><div class="prompt">${ui('Listen and answer', 'Ouve e responde')}</div>
     <div class="sub">${ui('A short answer is fine. Use your own details.', 'Uma resposta curta chega. Usa os teus dados.')}</div>
-    <div class="row2"><button class="spk big" id="pl" aria-label="Play">${SPK}</button><button id="pls">${ui('Slower', 'Mais devagar')}</button><button id="qt">${ui('Show the text', 'Mostrar o texto')}</button></div>
+    <div class="row2"><button type="button" class="spk big" id="pl" aria-label="Play">${SPK}</button><button type="button" id="pls">${ui('Slower', 'Mais devagar')}</button><button type="button" id="qt">${ui('Show the text', 'Mostrar o texto')}</button></div>
     <div class="cue hide" id="qx"><b>${esc(q[0])}</b>${tr(q) ? `<small>${esc(tr(q))}</small>` : ''}</div>
     <form id="wf"><input class="winp" id="win" placeholder="${ui('Speak or type your answer', 'Fala ou escreve a resposta')}">
     <div class="row2" style="margin-top:12px">${micHTML()}</div>${run.i === 0 ? micNote() : ''}
     <div style="margin-top:16px;display:grid;gap:8px"><button class="pri" id="chk">${ui('Answer', 'Responder')}</button><button type="button" id="dunno">${ui("I don't know what to say", 'Não sei o que dizer')}</button></div></form>`;
   bindMic($('win'), $('mic'), a[0]);
-  $('pl').onclick = () => say(q[0]); $('pls').onclick = () => say(q[0], .7);
+  $('pl').onclick = () => playBtn($('pl'), q[0]); $('pls').onclick = () => say(q[0], .7);
+  autoSay(q[0], $('pl'));
   $('qt').onclick = () => { helped = true; $('qx').classList.remove('hide'); $('qt').classList.add('hide'); };
   const done = got => {
     if($('fb').innerHTML) return;
@@ -664,7 +675,7 @@ function doQA(s, el){
     const miss = !got ? [''] : need ? roleCheck(got, need) : [], ok = !miss.length;
     const m = qaMem(), x = m[q[0]] || (m[q[0]] = {b:0, d:0});
     if(!s.again && x.d <= Date.now()){ x.b = ok && !helped ? Math.min(x.b + 1, GAPS.length - 1) : Math.max(1, x.b - 1); x.d = dueIn(GAPS[x.b]); save('extra'); }
-    feedback(ok, fl(ui('The question', 'A pergunta'), sent(q[0], q)) + (got ? fl(ui('You said', 'Disseste'), esc(got)) : '') + (got && miss.length ? fl(ui('Use', 'Usa'), miss.map(w => `<b>${esc(w)}</b>`).join(', ')) : '') + fl(ok ? ui('You can also say', 'Também podes dizer') : ui('One good answer', 'Uma boa resposta'), sent(a[0], a)), q[0]);
+    feedback(ok, fl(ui('The question', 'A pergunta'), sent(q[0], q)) + (got ? fl(ui('You said', 'Disseste'), esc(got)) : '') + (got && miss.length ? fl(ui('Use', 'Usa'), miss.map(w => `<b>${esc(w)}</b>`).join(', ')) : '') + fl(ok ? ui('You can also say', 'Também podes dizer') : ui('One good answer', 'Uma boa resposta'), sent(a[0], a)), a[0]);
     if(got && miss.length) appealButton(s);
   };
   $('wf').onsubmit = e => { e.preventDefault(); const got = $('win').value.trim(); if(got) done(got); };
@@ -672,9 +683,10 @@ function doQA(s, el){
 }
 function doPair(s, el){
   const [a, b] = s.p, w = s.p[s.right];
-  choiceStep(el, s, ui('Listen', 'Ouve'), ui('Which one do you hear?', 'Qual é que ouves?'), `<button class="spk big" id="pl" aria-label="Play">${SPK}</button>`, w, [a, b], x => x[0],
+  choiceStep(el, s, ui('Listen', 'Ouve'), ui('Which one do you hear?', 'Qual é que ouves?'), `<button type="button" class="spk big" id="pl" aria-label="Play">${SPK}</button>`, w, [a, b], x => x[0],
     ch => fl(ui('You chose', 'Escolheste'), sent(ch[0], ch)), fl(ui('You heard', 'Ouviste'), sent(w[0], w)), w[0]);
-  $('pl').onclick = () => say(w[0]);
+  $('pl').onclick = () => playBtn($('pl'), w[0]);
+  autoSay(w[0], $('pl'));
 }
 
 /* ---------- RESULTS ---------- */
