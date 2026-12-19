@@ -107,17 +107,17 @@ function meetBody(L){
   return `<p>${ui('Listen and repeat out loud.','Ouve e repete em voz alta.')}</p>${exTable(ex)}`;
 }
 const LESSON_ART = {
-  'fr-salutations':{src:'images/greetings.jpg',b:[['Bonjour !','left:13%;top:15%','br'],['Au revoir !','right:13%;top:16%','bl']]},
-  'nl-begroeten':{src:'images/greetings.jpg',b:[['Goeiedag!','left:13%;top:15%','br'],['Tot ziens!','right:13%;top:16%','bl']]},
-  'fr-nom':{src:'images/name.jpg',b:[["Je m'appelle…",'left:3%;top:12%','br'],['Enchantée !','right:4%;top:12%','bl']]},
-  'nl-naam':{src:'images/name.jpg',b:[['Ik heet…','left:4%;top:12%','br'],['Aangenaam!','right:4%;top:12%','bl']]},
-  'fr-merci':{src:'images/thanks.jpg',b:[['Voilà !','left:34%;top:14%','tl'],['Merci !','right:27%;top:29%','tr']]},
-  'nl-bedankt':{src:'images/thanks.jpg',b:[['Alstublieft!','left:33%;top:14%','tl'],['Dank u!','right:27%;top:29%','tr']]}
+  'fr-salutations':{src:'images/greetings.jpg',b:[['Bonjour !','left:10%;top:12%','br'],['Au revoir !','right:10%;top:13%','bl']]},
+  'nl-begroeten':{src:'images/greetings.jpg',b:[['Goeiedag!','left:10%;top:12%','br'],['Tot ziens!','right:10%;top:13%','bl']]},
+  'fr-nom':{src:'images/name.jpg',b:[["Je m'appelle…",'left:3%;top:10%','br'],['Enchantée !','right:3%;top:10%','bl']]},
+  'nl-naam':{src:'images/name.jpg',b:[['Ik heet…','left:3%;top:10%','br'],['Aangenaam!','right:3%;top:10%','bl']]},
+  'fr-merci':{src:'images/thanks.jpg',b:[['Voilà !','left:31%;top:13%','tl'],['Merci !','right:26%;top:30%','tr']]},
+  'nl-bedankt':{src:'images/thanks.jpg',b:[['Alstublieft!','left:31%;top:13%','tl'],['Dank u!','right:26%;top:30%','tr']]}
 };
 function lessonArtHTML(id){
   const a = LESSON_ART[id]; if(!a) return '';
   const bubbles = (a.b||[]).map(([txt,pos,tail]) => `<span class="lbbl lbbl-${tail}" style="${pos}">${esc(txt)}</span>`).join('');
-  return `<figure class="lart"><img src="${a.src}?v=20261219f" alt="" loading="lazy" decoding="async">${bubbles}</figure>`;
+  return `<figure class="lart"><img src="${a.src}?v=20261219g" alt="" loading="lazy" decoding="async">${bubbles}</figure>`;
 }
 function lessonHTML(L, withNav = false){
   const g = L.g, seen = new Set(), T = Object.fromEntries(LSECS(L));
