@@ -146,6 +146,24 @@ function gradeWord(got, v){
   const softSame = {un:["l'"], une:["l'"], een:['de','het']};
   return (softSame[a]||[]).includes(b) ? {ok:true, g:2, noArt:true, typedArt:a} : {ok:false, art:a};
 }
+const WORDIX = {};
+function wordCandidates(got){
+  if(!WORDIX[lang]){
+    const m = WORDIX[lang] = new Map();
+    const put = (k, x) => { if(!k) return; const l = m.get(k); if(l){ if(!l.includes(x)) l.push(x); } else m.set(k, [x]); };
+    for(const x of itemIndex().values()){
+      if(!x.v) continue;
+      put(norm(bare(x.v[0])), x);
+      put(norm(x.v[0]), x);
+      put(expandSyn(x.v[0]), x);
+    }
+  }
+  const m = WORDIX[lang], seen = new Set(), out = [];
+  for(const k of [norm(bare(got)), norm(got), expandSyn(got)]){
+    for(const x of (m.get(k) || [])){ if(!seen.has(x)){ seen.add(x); out.push(x); } }
+  }
+  return out;
+}
 
 /* ---------- READING TEST & ROLE-PLAY MATCHING ---------- */
 function lev(a, b){
