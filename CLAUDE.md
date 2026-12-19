@@ -56,7 +56,7 @@ The Course order (grammar, verbs, and situations) is in `PATH` in `content/conte
 |---|---|---|
 | Teaches | 8–20 common words on one theme | one rule, verb or situation |
 | File | `content-words-fr.js`, `content-words-nl.js` (`W()`); A2: `content-words-a2.js` (`W2()`, both languages in one row) | other `content/*.js` |
-| Pages | Vocabulary → Practice | Vocabulary → Lesson → Practice |
+| Pages | Vocabulary → Practice | Lesson → Vocabulary → Practice |
 | Needs | one sentence per word that contains it, reading with 2+ questions | the fields below |
 
 - **Stage 1** (*First words*, `content-stage1.js`): eight very short lessons per language: hello & goodbye → my name → please & thank you → where I'm from → where I live → alphabet → numbers 0–20 → numbers 20–1000. About 10 rule points, 40 different words and a 30-word reading at most.

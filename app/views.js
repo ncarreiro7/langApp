@@ -243,10 +243,10 @@ function home(){
 function notes(L, pg=0){
   stopPlay();
   $('seg').classList.add('hide');
-  const labels = L.words ? [ui('Words','Vocabulário')] : L.g ? [ui('Words','Vocabulário'), ui('Lesson','Lição')] : [ui('Intro','Introdução'), ui('Rules','Regras'), ui('Words','Vocabulário'), ui('Examples','Exemplos')], last = labels.length-1;
-  const VOC = L.words || L.g ? 0 : 2;
+  const labels = L.words ? [ui('Words','Vocabulário')] : L.g ? [ui('Lesson','Lição'), ui('Words','Vocabulário')] : [ui('Intro','Introdução'), ui('Rules','Regras'), ui('Words','Vocabulário'), ui('Examples','Exemplos')], last = labels.length-1;
+  const VOC = L.words ? 0 : L.g ? 1 : 2;
   let body = '';
-  if(pg===1 && L.g){
+  if(pg===0 && L.g){
     body = lessonHTML(L, true);
   } else if(pg===VOC){
     body = `<p class="mean">${L.words ? ui('Listen to each word and tap it to see it in a sentence. Say the sentence out loud.','Ouve cada palavra e toca nela para a veres numa frase. Diz a frase em voz alta.') : ui('Tap a word to see it in example sentences. Words with an opposite come in pairs.','Toca numa palavra para a veres em frases de exemplo. As palavras com contrário aparecem em pares.')}</p><div class="vcards">${vocabCards(L.v)}</div>${moreWords(L)}`;
