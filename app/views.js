@@ -107,17 +107,25 @@ function meetBody(L){
   return `<p>${ui('Listen and repeat out loud.','Ouve e repete em voz alta.')}</p>${exTable(ex)}`;
 }
 const LESSON_ART = {
-  'fr-salutations':'images/greetings.jpg','nl-begroeten':'images/greetings.jpg',
-  'fr-nom':'images/name.jpg','nl-naam':'images/name.jpg',
-  'fr-merci':'images/thanks.jpg','nl-bedankt':'images/thanks.jpg'
+  'fr-salutations':{src:'images/greetings.jpg',b:[['Bonjour !','left:13%;top:15%','br'],['Au revoir !','right:13%;top:16%','bl']]},
+  'nl-begroeten':{src:'images/greetings.jpg',b:[['Goeiedag!','left:13%;top:15%','br'],['Tot ziens!','right:13%;top:16%','bl']]},
+  'fr-nom':{src:'images/name.jpg',b:[["Je m'appelle…",'left:3%;top:12%','br'],['Enchantée !','right:4%;top:12%','bl']]},
+  'nl-naam':{src:'images/name.jpg',b:[['Ik heet…','left:4%;top:12%','br'],['Aangenaam!','right:4%;top:12%','bl']]},
+  'fr-merci':{src:'images/thanks.jpg',b:[['Voilà !','left:34%;top:14%','tl'],['Merci !','right:27%;top:29%','tr']]},
+  'nl-bedankt':{src:'images/thanks.jpg',b:[['Alstublieft!','left:33%;top:14%','tl'],['Dank u!','right:27%;top:29%','tr']]}
 };
+function lessonArtHTML(id){
+  const a = LESSON_ART[id]; if(!a) return '';
+  const bubbles = (a.b||[]).map(([txt,pos,tail]) => `<span class="lbbl lbbl-${tail}" style="${pos}">${esc(txt)}</span>`).join('');
+  return `<figure class="lart"><img src="${a.src}?v=20261219f" alt="" loading="lazy" decoding="async">${bubbles}</figure>`;
+}
 function lessonHTML(L, withNav = false){
   const g = L.g, seen = new Set(), T = Object.fromEntries(LSECS(L));
   const sec = (id, body, cls = '') => body ? `<section class="lsec ${cls}" id="sec-${id}"><h3 class="ih">${T[id]}</h3>${body}</section>` : '';
   const fold = (id, body, cls = '') => body ? `<details class="lsec more ${cls}" id="sec-${id}"><summary><span>${T[id]}</span>${CHEV}</summary>${body}</details>` : '';
   const formsBody = (L.cs||[]).map(verbTable).join('') + tables(L).map(genTable).join('');
   const meet = withNav ? meetBody(L) : '';
-  const art = withNav && LESSON_ART[L.id] ? `<figure class="lart"><img src="${LESSON_ART[L.id]}?v=20261219e" alt="" loading="lazy" decoding="async"></figure>` : '';
+  const art = withNav ? lessonArtHTML(L.id) : '';
   const parts = [
     art,
     `<section class="lsec" id="sec-what"><div class="keybox"><div class="kl">${T.what}</div><p>${md(pick(g.what))}</p>${keyHTML(L)}</div></section>`,
