@@ -170,6 +170,10 @@ details.more[open]{padding-bottom:16px}
 .steps button[aria-current=true]{background:var(--sc);color:var(--on-sc);border-color:transparent}
 .steps button[aria-current=true] span{background:var(--primary);color:var(--on-primary)}
 /* intro and rules */
+.lart{margin:0 0 16px;border-radius:16px;overflow:hidden;border:1px solid var(--ov);background:light-dark(#f9f9ff,#dce0e8)}
+.lart img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+:root[data-theme=dark] .lart img{filter:brightness(.88)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .lart img{filter:brightness(.88)}}
 .kl{font-size:13px;line-height:20px;font-weight:500;margin-bottom:8px;letter-spacing:.01em;opacity:.82}
 .keybox{background:var(--pc);color:var(--on-pc);border-radius:16px;padding:16px 20px}
 .keybox p{margin:0;font-size:16px}
@@ -448,49 +452,49 @@ textarea.winp{resize:vertical;font:inherit;font-size:18px}
 </div></div>
 
 <div class="ov hide" id="rs-ov"></div>
-<script defer src="content/content-numbers.js?v=20261219c"></script>
-<script defer src="content/content-fr.js?v=20261219c"></script>
-<script defer src="content/content-nl.js?v=20261219c"></script>
-<script defer src="content/content-topics.js?v=20261219c"></script>
-<script defer src="content/content-a1.js?v=20261219c"></script>
-<script defer src="content/content-deixis.js?v=20261219c"></script>
-<script defer src="content/content-articles.js?v=20261219c"></script>
-<script defer src="content/content-plural.js?v=20261219c"></script>
-<script defer src="content/content-a2-fr.js?v=20261219c"></script>
-<script defer src="content/content-a2-nl.js?v=20261219c"></script>
-<script defer src="content/content-opposites.js?v=20261219c"></script>
-<script defer src="content/content-examples.js?v=20261219c"></script>
-<script defer src="content/content-firststeps.js?v=20261219c"></script>
-<script defer src="content/content-describe.js?v=20261219c"></script>
-<script defer src="content/content-home.js?v=20261219c"></script>
-<script defer src="content/content-verbs-fr.js?v=20261219c"></script>
-<script defer src="content/content-stage1.js?v=20261219c"></script>
-<script defer src="content/content-wants.js?v=20261219c"></script>
-<script defer src="content/content-speak.js?v=20261219c"></script>
-<script defer src="content/content-words-fr.js?v=20261219c"></script>
-<script defer src="content/content-words-nl.js?v=20261219c"></script>
-<script defer src="content/content-grammar-extra.js?v=20261219c"></script>
-<script defer src="content/content-grammar-a2.js?v=20261219c"></script>
-<script defer src="content/content-grammar-plus.js?v=20261219c"></script>
-<script defer src="content/content-words-a2.js?v=20261219c"></script>
-<script defer src="content/content-drills.js?v=20261219c"></script>
-<script defer src="content/content-path.js?v=20261219c"></script>
-<script defer src="content/content-stories.js?v=20261219c"></script>
-<script defer src="content/content-stories-a2.js?v=20261219c"></script>
-<script defer src="content/content-roles.js?v=20261219c"></script>
-<script defer src="content/content-roles-a2.js?v=20261219c"></script>
-<script defer src="content/content-questions.js?v=20261219c"></script>
-<script defer src="content/content-sounds.js?v=20261219c"></script>
-<script defer src="content/content-forms.js?v=20261219c"></script>
-<script defer src="content/content-cando.js?v=20261219c"></script>
-<script defer src="audio/index.js?v=20261219c"></script>
-<script defer src="speech.js?v=20261219c"></script>
-<script defer src="whisper.js?v=20261219c"></script>
-<script defer src="app/core.js?v=20261219c"></script>
-<script defer src="app/audio.js?v=20261219c"></script>
-<script defer src="app/judge.js?v=20261219c"></script>
-<script defer src="app/exercises.js?v=20261219c"></script>
-<script defer src="app/extras.js?v=20261219c"></script>
-<script defer src="app/views.js?v=20261219c"></script>
+<script defer src="content/content-numbers.js?v=20261219d"></script>
+<script defer src="content/content-fr.js?v=20261219d"></script>
+<script defer src="content/content-nl.js?v=20261219d"></script>
+<script defer src="content/content-topics.js?v=20261219d"></script>
+<script defer src="content/content-a1.js?v=20261219d"></script>
+<script defer src="content/content-deixis.js?v=20261219d"></script>
+<script defer src="content/content-articles.js?v=20261219d"></script>
+<script defer src="content/content-plural.js?v=20261219d"></script>
+<script defer src="content/content-a2-fr.js?v=20261219d"></script>
+<script defer src="content/content-a2-nl.js?v=20261219d"></script>
+<script defer src="content/content-opposites.js?v=20261219d"></script>
+<script defer src="content/content-examples.js?v=20261219d"></script>
+<script defer src="content/content-firststeps.js?v=20261219d"></script>
+<script defer src="content/content-describe.js?v=20261219d"></script>
+<script defer src="content/content-home.js?v=20261219d"></script>
+<script defer src="content/content-verbs-fr.js?v=20261219d"></script>
+<script defer src="content/content-stage1.js?v=20261219d"></script>
+<script defer src="content/content-wants.js?v=20261219d"></script>
+<script defer src="content/content-speak.js?v=20261219d"></script>
+<script defer src="content/content-words-fr.js?v=20261219d"></script>
+<script defer src="content/content-words-nl.js?v=20261219d"></script>
+<script defer src="content/content-grammar-extra.js?v=20261219d"></script>
+<script defer src="content/content-grammar-a2.js?v=20261219d"></script>
+<script defer src="content/content-grammar-plus.js?v=20261219d"></script>
+<script defer src="content/content-words-a2.js?v=20261219d"></script>
+<script defer src="content/content-drills.js?v=20261219d"></script>
+<script defer src="content/content-path.js?v=20261219d"></script>
+<script defer src="content/content-stories.js?v=20261219d"></script>
+<script defer src="content/content-stories-a2.js?v=20261219d"></script>
+<script defer src="content/content-roles.js?v=20261219d"></script>
+<script defer src="content/content-roles-a2.js?v=20261219d"></script>
+<script defer src="content/content-questions.js?v=20261219d"></script>
+<script defer src="content/content-sounds.js?v=20261219d"></script>
+<script defer src="content/content-forms.js?v=20261219d"></script>
+<script defer src="content/content-cando.js?v=20261219d"></script>
+<script defer src="audio/index.js?v=20261219d"></script>
+<script defer src="speech.js?v=20261219d"></script>
+<script defer src="whisper.js?v=20261219d"></script>
+<script defer src="app/core.js?v=20261219d"></script>
+<script defer src="app/audio.js?v=20261219d"></script>
+<script defer src="app/judge.js?v=20261219d"></script>
+<script defer src="app/exercises.js?v=20261219d"></script>
+<script defer src="app/extras.js?v=20261219d"></script>
+<script defer src="app/views.js?v=20261219d"></script>
 </body>
 </html>

@@ -106,13 +106,20 @@ function meetBody(L){
   const ex = L.x.filter(x => x[0].split(' ').length <= 8 && x[1]).slice(0, 3); if(ex.length < 2) return '';
   return `<p>${ui('Listen and repeat out loud.','Ouve e repete em voz alta.')}</p>${exTable(ex)}`;
 }
+const LESSON_ART = {
+  'fr-salutations':'images/greetings.jpg','nl-begroeten':'images/greetings.jpg',
+  'fr-nom':'images/name.jpg','nl-naam':'images/name.jpg',
+  'fr-merci':'images/thanks.jpg','nl-bedankt':'images/thanks.jpg'
+};
 function lessonHTML(L, withNav = false){
   const g = L.g, seen = new Set(), T = Object.fromEntries(LSECS(L));
   const sec = (id, body, cls = '') => body ? `<section class="lsec ${cls}" id="sec-${id}"><h3 class="ih">${T[id]}</h3>${body}</section>` : '';
   const fold = (id, body, cls = '') => body ? `<details class="lsec more ${cls}" id="sec-${id}"><summary><span>${T[id]}</span>${CHEV}</summary>${body}</details>` : '';
   const formsBody = (L.cs||[]).map(verbTable).join('') + tables(L).map(genTable).join('');
   const meet = withNav ? meetBody(L) : '';
+  const art = withNav && LESSON_ART[L.id] ? `<figure class="lart"><img src="${LESSON_ART[L.id]}" alt="" loading="lazy" decoding="async"></figure>` : '';
   const parts = [
+    art,
     `<section class="lsec" id="sec-what"><div class="keybox"><div class="kl">${T.what}</div><p>${md(pick(g.what))}</p>${keyHTML(L)}</div></section>`,
     formsBody ? `<section class="lsec" id="sec-forms">${formsBody}</section>` : '',
     sec('when', g.when && g.when.length ? introItems(g.when, pick, seen) : ''),
