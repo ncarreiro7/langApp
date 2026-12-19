@@ -117,7 +117,7 @@ function lessonHTML(L, withNav = false){
   const fold = (id, body, cls = '') => body ? `<details class="lsec more ${cls}" id="sec-${id}"><summary><span>${T[id]}</span>${CHEV}</summary>${body}</details>` : '';
   const formsBody = (L.cs||[]).map(verbTable).join('') + tables(L).map(genTable).join('');
   const meet = withNav ? meetBody(L) : '';
-  const art = withNav && LESSON_ART[L.id] ? `<figure class="lart"><img src="${LESSON_ART[L.id]}" alt="" loading="lazy" decoding="async"></figure>` : '';
+  const art = withNav && LESSON_ART[L.id] ? `<figure class="lart"><img src="${LESSON_ART[L.id]}?v=20261219e" alt="" loading="lazy" decoding="async"></figure>` : '';
   const parts = [
     art,
     `<section class="lsec" id="sec-what"><div class="keybox"><div class="kl">${T.what}</div><p>${md(pick(g.what))}</p>${keyHTML(L)}</div></section>`,
