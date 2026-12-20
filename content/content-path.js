@@ -18,9 +18,9 @@ fr:[
 ],
 nl:[
  ["First words","Primeiras palavras",["nl-begroeten","nl-alfabet","nl-naam","nl-bedankt","nl-sorry","nl-lidwoorden","nl-zijn"]],
- ["Simple sentences","Frases simples",["nl-regel","nl-vragen","nl-afkomst","nl-wilgraag","nl-hebben","nl-kunnen","nl-getallen","nl-getallen2"]],
+ ["Simple sentences","Frases simples",["nl-regel","nl-vragen","nl-afkomst","nl-wilgraag","nl-hebben","nl-kunnen","nl-getallen","nl-getallen2","nl-inversie"]],
  ["Asking and answering","Perguntar e responder",["nl-ontkenning","nl-spreken"]],
- ["People and things","Pessoas e coisas",["nl-bezit","nl-jiju","nl-adjectieven","nl-spelling","nl-meervoud","nl-beschrijven","nl-deze","nl-deeen","nl-inversie"]],
+ ["People and things","Pessoas e coisas",["nl-bezit","nl-jiju","nl-adjectieven","nl-spelling","nl-meervoud","nl-beschrijven","nl-deze","nl-deeen"]],
  ["Daily life","Dia a dia",["nl-gaan","nl-tijd","nl-doenmaken","nl-eten","nl-wederkerend","nl-graag","nl-willen","nl-moeten","nl-mogen","nl-nodig","nl-gisteren"]],
  ["Home and town","Casa e cidade",["nl-huis","nl-voorzetsels","nl-zetten","nl-staan","nl-imperatief","nl-weg","nl-weer"]],
  ["Past and future","Passado e futuro",["nl-perfectum","nl-scheidbaar","nl-komen","nl-weten","nl-zeggen"]],
