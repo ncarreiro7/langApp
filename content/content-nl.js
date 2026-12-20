@@ -411,6 +411,7 @@ LESSONS.nl = [
   q:[["Hoe laat staat Lotte op?","What time does Lotte get up?","A que horas se levanta a Lotte?",["zes","6"]],["Wat neemt ze mee? (één ding)","What does she take along? (one thing)","O que leva ela? (uma coisa)",["laptop","paraplu"]],["In welke stad komt de trein aan?","In which city does the train arrive?","Em que cidade chega o comboio?",["mechelen"]],["Wie rekent af in het café?","Who pays in the café?","Quem paga no café?",["collega"]]]}},
 
 {id:"nl-vragen", u:"Grammar", t:"Vragen stellen", m:["asking questions","fazer perguntas"], s:["Restaurant","Restaurante"],
+ cs:[V("reserveren","to book","reservar",[["reserveer","book","reservo"],["reserveert","book","reservas"],["reserveert","book","reserva"],["reserveert","books","reserva"],["reserveren","book","reservamos"],["reserveren","book","reservam"],["reserveren","book","reservam"]])],
  g:{what:["Dutch makes questions by changing the word order: the verb comes first, or right after a question word.","O neerlandês faz perguntas mudando a ordem das palavras: o verbo vem primeiro, ou logo a seguir a uma palavra interrogativa."],
     when:[["Yes/no questions.","Perguntas de sim/não.",[["Hebt u een tafel voor twee?","Do you have a table for two?","Tem uma mesa para dois?"],["Werk je hier?","Do you work here?","Trabalhas aqui?"]]],
       ["Open questions with a question word.","Perguntas abertas com uma palavra interrogativa.",[["Wat wil je drinken?","What do you want to drink?","O que queres beber?"],["Waar is het toilet?","Where is the toilet?","Onde é a casa de banho?"]]],

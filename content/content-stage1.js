@@ -67,6 +67,7 @@ LESSONS.fr.push(
 
 // 2 ─ My name is
 {id:"fr-nom", u:"First steps", t:"Je m'appelle…", m:["saying your name","dizer o nome"], s:["Meeting someone","Conhecer alguém"],
+ cs:[V("s'appeler","to be called","chamar-se",[["m'appelle","am called","chamo-me"],["t'appelles","are called","chamas-te"],["s'appelle","is called","chama-se"],["nous appelons","are called","chamamo-nos"],["vous appelez","are called","chama-se / chamam-se"],["s'appellent","are called","chamam-se"]])],
  g:{what:["How to say your name, ask someone's name and say \"nice to meet you\".","Como dizer o teu nome, perguntar o nome de alguém e dizer «muito prazer»."],
     key:[["To give your name","Para dizer o nome",["je m'appelle…","je suis…","moi, c'est…"]],
          ["To ask a name","Para perguntar o nome",["comment vous appelez-vous ?","tu t'appelles comment ?"]],
@@ -398,6 +399,7 @@ LESSONS.nl.push(
 
 // 2 ─ My name is
 {id:"nl-naam", u:"First steps", t:"Ik heet…", m:["saying your name","dizer o nome"], s:["Meeting someone","Conhecer alguém"],
+ cs:[V("heten","to be called","chamar-se",[["heet","am called","chamo-me"],["heet","are called","chamas-te"],["heet","are called","chama-se"],["heet","is called","chama-se"],["heten","are called","chamamo-nos"],["heten","are called","chamam-se"],["heten","are called","chamam-se"]])],
  g:{what:["How to say your name, ask someone's name and say \"nice to meet you\".","Como dizer o teu nome, perguntar o nome de alguém e dizer «muito prazer»."],
     key:[["To give your name","Para dizer o nome",["ik heet…","ik ben…","mijn naam is…"]],
          ["To ask a name","Para perguntar o nome",["hoe heet u?","hoe heet je?"]],

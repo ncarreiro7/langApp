@@ -3,6 +3,10 @@
 LESSONS.fr.push(
 {id:"fr-voudrais", u:"Simple sentences", t:"Je voudrais…", m:["I'd like… / I need…","queria… / preciso de…"], s:["Asking for what you want","Pedir o que queres"],
  teach:["trois","euros"],
+ cs:[
+   V("vouloir","to want","querer",[["veux","want","quero"],["veux","want","queres"],["veut","wants","quer"],["voulons","want","queremos"],["voulez","want","quer / querem"],["veulent","want","querem"]]),
+   V("payer","to pay","pagar",[["paye / paie","pay","pago"],["payes / paies","pay","pagas"],["paye / paie","pays","paga"],["payons","pay","pagamos"],["payez","pay","paga / pagam"],["payent / paient","pay","pagam"]])
+ ],
  g:{what:["How to ask politely for a thing or to do something, and how to say you need something. It's what you use in every café, shop and restaurant.","Como pedir com educação uma coisa ou para fazer algo, e como dizer que precisas de alguma coisa. É o que se usa em qualquer café, loja ou restaurante."],
     key:[["I'd like + a thing","Queria + uma coisa",["je voudrais un café","je voudrais l'addition"]],
          ["I'd like to + an action","Queria + uma ação",["je voudrais payer","je voudrais réserver"]],
@@ -51,6 +55,10 @@ LESSONS.fr.push(
 LESSONS.nl.push(
 {id:"nl-wilgraag", u:"Simple sentences", t:"Ik wil graag…", m:["I'd like… / I need…","queria… / preciso de…"], s:["Asking for what you want","Pedir o que queres"],
  teach:["dat","drie","euro"],
+ cs:[
+   V("willen","to want","querer",[["wil","want","quero"],["wilt / wil","want","queres"],["wilt / wil","want","quer"],["wil","wants","quer"],["willen","want","queremos"],["willen","want","querem"],["willen","want","querem"]]),
+   V("betalen","to pay","pagar",[["betaal","pay","pago"],["betaalt","pay","pagas"],["betaalt","pay","paga"],["betaalt","pays","paga"],["betalen","pay","pagamos"],["betalen","pay","pagam"],["betalen","pay","pagam"]])
+ ],
  g:{what:["How to ask politely for a thing or to do something, and how to say you need something. It's what you use in every café, shop and restaurant.","Como pedir com educação uma coisa ou para fazer algo, e como dizer que precisas de alguma coisa. É o que se usa em qualquer café, loja ou restaurante."],
     key:[["I'd like + a thing","Queria + uma coisa",["ik wil graag een koffie","ik had graag de rekening"]],
          ["I'd like to + an action","Queria + uma ação",["ik wil graag betalen","ik wil graag reserveren"]],

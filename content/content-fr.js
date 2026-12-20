@@ -359,6 +359,7 @@ LESSONS.fr = [
 
 {id:"fr-questions", u:"Grammar", t:"Poser des questions", m:["asking questions","fazer perguntas"], s:["Restaurant","Restaurante"],
  teach:["avez","quarante","cinq","euros"],
+ cs:[V("réserver","to book","reservar",[["réserve","book","reservo"],["réserves","book","reservas"],["réserve","books","reserva"],["réservons","book","reservamos"],["réservez","book","reserva / reservam"],["réservent","book","reservam"]])],
  g:{what:["French has three ways to ask a question, from casual to formal. Question words such as *où* (where) and *combien* (how much) ask for details.","O francês tem três formas de fazer perguntas, da mais informal à mais formal. Palavras como *où* (onde) e *combien* (quanto) pedem pormenores."],
     when:[["Yes/no questions in everyday speech.","Perguntas de sim ou não no dia a dia.",[["Vous avez une table pour deux ?","Do you have a table for two?","Tem uma mesa para dois?"],["Tu as faim ?","Are you hungry?","Tens fome?"]]],
       ["To ask for information: where, when, how much.","Para pedir informações: onde, quando, quanto.",[["Où sont les toilettes ?","Where are the toilets?","Onde é a casa de banho?"],["Combien coûte le menu ?","How much is the menu?","Quanto custa o menu?"]]],
