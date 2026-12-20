@@ -360,7 +360,8 @@ LESSONS.nl.push(
  i:[
    ["Morning: *goeiemorgen*. Daytime: *goeiedag*; leaving, *fijne dag*.","Manhã: *goeiemorgen*. Durante o dia: *goeiedag*; ao sair, *fijne dag*.",[["Goeiemorgen, Jan!","Good morning, Jan!","Bom dia, Jan!"]]],
    ["Evening: *goeieavond*; leaving, *fijne avond*. Bedtime: *slaapwel*.","Noite: *goeieavond*; ao sair, *fijne avond*. Antes de dormir: *slaapwel*.",[["Goeieavond, meneer!","Good evening, sir!","Boa noite, senhor!"]]],
-   ["Any time: *hallo* (friends), *dag*, *tot ziens*, *tot morgen*, *tot straks*.","A qualquer hora: *hallo* (amigos), *dag*, *tot ziens*, *tot morgen*, *tot straks*.",[["Dag, tot straks!","Bye, see you later!","Adeus, até logo!"]]]],
+   ["Any time: *hallo* (friends), *dag*, *tot ziens*, *tot morgen*, *tot straks*.","A qualquer hora: *hallo* (amigos), *dag*, *tot ziens*, *tot morgen*, *tot straks*.",[["Dag, tot straks!","Bye, see you later!","Adeus, até logo!"]]],
+   ["*'s* before a part of the day: Dutch writes *'s* (short for old *des*, \"of the\") and adds *‑s* to the word: *'s morgens* (in the morning), *'s avonds* (in the evening), *'s nachts* (at night).","*'s* antes da parte do dia: o holandês escreve *'s* (abreviatura de um antigo *des*) e junta *‑s* à palavra: *'s morgens* (de manhã), *'s avonds* (à noite), *'s nachts* (de noite).",[P("'s morgens","in the morning","de manhã"),P("'s avonds","in the evening","à noite"),P("'s nachts","at night","de noite")]]],
  v:[
    ["goeiemorgen","good morning","bom dia"],
    ["goeiedag","hello (daytime)","bom dia / boa tarde"],
@@ -390,7 +391,7 @@ LESSONS.nl.push(
    ["Tot ziens, fijne avond!",true,"Leaving in the evening: tot ziens, fijne avond.","Ao sair à noite: tot ziens, fijne avond."],
    ["Slaapwel, fijne dag!",false,"Slaapwel is for bedtime and fijne dag for the daytime: they never go together.","Slaapwel é para a hora de dormir e fijne dag para o dia: nunca vão juntos."],
    ["Dag, Jan, tot straks!",true,"Dag is also goodbye in Flanders; tot straks means see you later today.","Na Flandres, dag também é adeus; tot straks quer dizer até logo."]],
- r:{"t":"Tom: « Goeiemorgen, mevrouw Peeters! » Mevrouw Peeters: « Dag, Tom! » Tom: « Tot ziens, mevrouw, fijne dag! » Mevrouw Peeters: « Dag, tot morgen! »","en":"Tom: 'Good morning, Mrs Peeters!' Mrs Peeters: 'Hi, Tom!' Tom: 'Goodbye, madam, have a nice day!' Mrs Peeters: 'Bye, see you tomorrow!'","pt":"Tom: «Bom dia, senhora Peeters!» Senhora Peeters: «Olá, Tom!» Tom: «Adeus, minha senhora, bom dia!» Senhora Peeters: «Adeus, até amanhã!»","q":[["Is het 's morgens of 's avonds?","Is it morning or evening?","É de manhã ou à noite?",["morgens","ochtend"]],["Wanneer zien ze elkaar weer?","When do they meet again?","Quando se voltam a ver?",["morgen"]]]},
+ r:{"t":"Tom: « Goeiemorgen, mevrouw Peeters! » Mevrouw Peeters: « Dag, Tom! » Tom: « Tot ziens, mevrouw, fijne dag! » Mevrouw Peeters: « Dag, tot morgen! »","en":"Tom: 'Good morning, Mrs Peeters!' Mrs Peeters: 'Hi, Tom!' Tom: 'Goodbye, madam, have a nice day!' Mrs Peeters: 'Bye, see you tomorrow!'","pt":"Tom: «Bom dia, senhora Peeters!» Senhora Peeters: «Olá, Tom!» Tom: «Adeus, minha senhora, bom dia!» Senhora Peeters: «Adeus, até amanhã!»","q":[["Is het 's morgens of 's avonds?","Is it morning or evening?","É de manhã ou à noite?",["morgens","morgen","ochtend","'s morgens"]]]},
  teach:["'s morgens","overdag","'s avonds","'s nachts","altijd"]},
 
 // 2 ─ My name is
