@@ -4,7 +4,7 @@
 const PATH = {
 fr:[
  ["First words","Primeiras palavras",["fr-salutations","fr-alphabet","fr-nom","fr-merci","fr-pardon","fr-articles","fr-etre"]],
- ["Simple sentences","Frases simples",["fr-er","fr-questions","fr-origine","fr-voudrais","fr-avoir","fr-pouvoir","fr-nombres","fr-nombres2"]],
+ ["Simple sentences","Frases simples",["fr-er","fr-questions","fr-origine","fr-voudrais","fr-avoir","fr-pouvoir","fr-nombres","fr-nombres2","fr-jours"]],
  ["Asking and answering","Perguntar e responder",["fr-negation","fr-parler"]],
  ["People and things","Pessoas e coisas",["fr-possessifs","fr-tuvous","fr-adjectifs","fr-pluriel","fr-decrire","fr-ce","fr-cest"]],
  ["Daily life","Dia a dia",["fr-aller","fr-faire","fr-heure","fr-pronominaux","fr-manger","fr-aimer","fr-prendre","fr-vouloir","fr-devoir","fr-ilfaut","fr-besoin","fr-hier","fr-futur"]],
@@ -18,7 +18,7 @@ fr:[
 ],
 nl:[
  ["First words","Primeiras palavras",["nl-begroeten","nl-alfabet","nl-naam","nl-bedankt","nl-sorry","nl-lidwoorden","nl-zijn"]],
- ["Simple sentences","Frases simples",["nl-regel","nl-vragen","nl-afkomst","nl-wilgraag","nl-hebben","nl-kunnen","nl-getallen","nl-getallen2","nl-inversie"]],
+ ["Simple sentences","Frases simples",["nl-regel","nl-vragen","nl-afkomst","nl-wilgraag","nl-hebben","nl-kunnen","nl-getallen","nl-getallen2","nl-dagen","nl-inversie"]],
  ["Asking and answering","Perguntar e responder",["nl-ontkenning","nl-spreken"]],
  ["People and things","Pessoas e coisas",["nl-bezit","nl-jiju","nl-adjectieven","nl-spelling","nl-meervoud","nl-beschrijven","nl-deze"]],
  ["Daily life","Dia a dia",["nl-gaan","nl-tijd","nl-doenmaken","nl-eten","nl-wederkerend","nl-graag","nl-willen","nl-moeten","nl-mogen","nl-nodig","nl-gisteren"]],
