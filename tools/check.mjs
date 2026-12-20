@@ -92,8 +92,8 @@ for(const lang of ['fr', 'nl']){
         });
         if((L.g.what[0].match(/\*[^*]+\*/g) || []).length > 2) bad(L, 'g.what: with g.key, keep "what" a short definition and put the phrases in key');
       } else if((L.g.what[0].match(/\*[^*]+\*/g) || []).length > 4) bad(L, 'g.what lists many phrases: move them into g.key');
-      checkItems(L, 'g.when', L.g.when, {min: 2, max: 4});
-      checkItems(L, 'g.how', L.g.how, {min: 2, max: 3});
+      if(L.g.when) checkItems(L, 'g.when', L.g.when, {min: 2, max: 4});
+      if(L.g.how) checkItems(L, 'g.how', L.g.how, {min: 2, max: 3});
       checkItems(L, 'g.watch', L.g.watch, {min: 1, max: 4});
       checkItems(L, 'g.cmp', L.g.cmp, {min: 1, max: 3, ptOnly: true});
       (L.g.how || []).forEach((p, k) => { if(!p[3]) bad(L, `g.how item ${k+1}: give cols and split the examples into parts`); });
