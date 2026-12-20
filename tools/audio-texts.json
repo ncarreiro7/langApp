@@ -47965,6 +47965,27 @@
  },
  {
   "lang": "nl",
+  "id": "1pndh53ldrf",
+  "text": "'s morgens",
+  "say": "'s morgens",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1jqvgdjdgim",
+  "text": "'s avonds",
+  "say": "'s avonds",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1qjgprpsa02",
+  "text": "'s nachts",
+  "say": "'s nachts",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "q911en6k5n",
   "text": "ik heet",
   "say": "ik heet",
