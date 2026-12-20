@@ -21813,6 +21813,181 @@
  },
  {
   "lang": "fr",
+  "id": "oqq72387ln",
+  "text": "Aujourd'hui, c'est lundi.",
+  "say": "Aujourd'hui, c'est lundi.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1453vo0mp65",
+  "text": "Demain, c'est mardi.",
+  "say": "Demain, c'est mardi.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1w6jojjvjqk",
+  "text": "En mai, je suis à Bruxelles.",
+  "say": "En mai, je suis à Bruxelles.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1yoxdjk2kxc",
+  "text": "En août, je suis au Portugal.",
+  "say": "En août, je suis au Portugal.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "xajmhlit74",
+  "text": "Hier, c'est dimanche.",
+  "say": "Hier, c'est dimanche.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1xaty7v42g8",
+  "text": "Aujourd'hui, c'est mercredi.",
+  "say": "Aujourd'hui, c'est mercredi.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "nuen0i3z9s",
+  "text": "Demain, je travaille.",
+  "say": "Demain, je travaille.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "19fvvlcsflx",
+  "text": "En mai, je suis en Belgique.",
+  "say": "En mai, je suis en Belgique.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "s2e127eytc",
+  "text": "lundi, jeudi",
+  "say": "lundi, jeudi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1wfw0cejjly",
+  "text": "mardi, vendredi",
+  "say": "mardi, vendredi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1bcpvwamgrl",
+  "text": "mercredi, samedi",
+  "say": "mercredi, samedi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1k3thy8b3wj",
+  "text": "Aujourd'hui, c'est mercredi. Demain, je travaille à Bruxelles.",
+  "say": "Aujourd'hui, c'est mercredi. Demain, je travaille à Bruxelles.",
+  "voice": "m"
+ },
+ {
+  "lang": "fr",
+  "id": "1xs2cvihhp8",
+  "text": "Et samedi ?",
+  "say": "Et samedi ?",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1wbjm6q59jz",
+  "text": "Samedi, je suis ici. En août, je suis au Portugal !",
+  "say": "Samedi, je suis ici. En août, je suis au Portugal !",
+  "voice": "m"
+ },
+ {
+  "lang": "fr",
+  "id": "381p4tun0c",
+  "text": "Le samedi, je travaille.",
+  "say": "Le samedi, je travaille.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2d5ztbjv17u",
+  "text": "Demain, c'est jeudi.",
+  "say": "Demain, c'est jeudi.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1o4s7pnlbhr",
+  "text": "Hier, c'est mardi.",
+  "say": "Hier, c'est mardi.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1dtp8cxvyoe",
+  "text": "Je suis ici en mai.",
+  "say": "Je suis ici en mai.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "x8y1qvlwhg",
+  "text": "Nous sommes en Belgique.",
+  "say": "Nous sommes en Belgique.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1pj31argxo3",
+  "text": "En janvier.",
+  "say": "En janvier.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1nop55gymrc",
+  "text": "Demain, c'est vendredi.",
+  "say": "Demain, c'est vendredi.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "ucsawcstg7",
+  "text": "En mai, je suis à Lisbonne.",
+  "say": "En mai, je suis à Lisbonne.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1zh2lkpevyf",
+  "text": "lundi, mardi, mercredi",
+  "say": "lundi, mardi, mercredi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1o73ejbkrib",
+  "text": "En octobre, je travaille à Gand.",
+  "say": "En octobre, je travaille à Gand.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "x8kqvkwzl5",
+  "text": "Demain, c'est dimanche.",
+  "say": "Demain, c'est dimanche.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "10f3lydiem4",
   "text": "parce que",
   "say": "parce que",
@@ -31392,13 +31567,6 @@
   "id": "1jco77s191t",
   "text": "J'ai mangé des gaufres.",
   "say": "J'ai mangé des gaufres.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1xs2cvihhp8",
-  "text": "Et samedi ?",
-  "say": "Et samedi ?",
   "voice": ""
  },
  {
@@ -57478,6 +57646,188 @@
  },
  {
   "lang": "nl",
+  "id": "i8ee5lhcdv",
+  "text": "Vandaag is het maandag.",
+  "say": "Vandaag is het maandag.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "151y6q1v5jf",
+  "text": "Morgen is het dinsdag.",
+  "say": "Morgen is het dinsdag.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "i7c7hewiym",
+  "text": "In mei ben ik in Brussel.",
+  "say": "In mei ben ik in Brussel.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ygp0rkzoi7",
+  "text": "In augustus ben ik in Portugal.",
+  "say": "In augustus ben ik in Portugal.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "cqy8w0gaum",
+  "text": "Gisteren was het zondag.",
+  "say": "Gisteren was het zondag.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1fvhord5bf3",
+  "text": "Vandaag is het woensdag.",
+  "say": "Vandaag is het woensdag.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1voxxf8u0j3",
+  "text": "Morgen werk ik thuis.",
+  "say": "Morgen werk ik thuis.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1i6bj6xe6zo",
+  "text": "In mei ben ik in België.",
+  "say": "In mei ben ik in België.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "13rince5g02",
+  "text": "maandag, donderdag",
+  "say": "maandag, donderdag",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "e5e8zubbi",
+  "text": "dinsdag, vrijdag",
+  "say": "dinsdag, vrijdag",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ejls76l2by",
+  "text": "woensdag, zaterdag",
+  "say": "woensdag, zaterdag",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2du8hp4jx94",
+  "text": "Vandaag is het woensdag. Morgen werk ik in Brussel.",
+  "say": "Vandaag is het woensdag. Morgen werk ik in Brussel.",
+  "voice": "m"
+ },
+ {
+  "lang": "nl",
+  "id": "29v16faxdjz",
+  "text": "En zaterdag?",
+  "say": "En zaterdag?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "qcxhllchto",
+  "text": "Op zaterdag ben ik hier. In augustus ben ik in Portugal!",
+  "say": "Op zaterdag ben ik hier. In augustus ben ik in Portugal!",
+  "voice": "m"
+ },
+ {
+  "lang": "nl",
+  "id": "1a4y010ofpc",
+  "text": "Op zaterdag werk ik niet.",
+  "say": "Op zaterdag werk ik niet.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1brcbwl22dw",
+  "text": "Morgen werk ik in Gent.",
+  "say": "Morgen werk ik in Gent.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "4fm0vjwc4v",
+  "text": "Op vrijdag ben ik thuis.",
+  "say": "Op vrijdag ben ik thuis.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "12we48btha1",
+  "text": "Ik werk op dinsdag.",
+  "say": "Ik werk op dinsdag.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1abht7h03ez",
+  "text": "Wij zijn hier in juli.",
+  "say": "Wij zijn hier in juli.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "c9d35rzrqc",
+  "text": "Het is maandag.",
+  "say": "Het is maandag.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1p99hkv5bwz",
+  "text": "Op maandag.",
+  "say": "Op maandag.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1szid3f3haw",
+  "text": "Morgen is het vrijdag.",
+  "say": "Morgen is het vrijdag.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "8yj5k7313d",
+  "text": "In mei ben ik in Lissabon.",
+  "say": "In mei ben ik in Lissabon.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "29yrvzp5m77",
+  "text": "maandag, dinsdag, woensdag",
+  "say": "maandag, dinsdag, woensdag",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "njfme0atnp",
+  "text": "Op vrijdag werk ik in Gent.",
+  "say": "Op vrijdag werk ik in Gent.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "16d2wdcewy3",
+  "text": "Morgen is het zondag.",
+  "say": "Morgen is het zondag.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "1yi59ukvo0y",
   "text": "vervolgens",
   "say": "vervolgens",
@@ -66616,13 +66966,6 @@
   "id": "1uftqfw3f18",
   "text": "Ik heb wafels gegeten.",
   "say": "Ik heb wafels gegeten.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "29v16faxdjz",
-  "text": "En zaterdag?",
-  "say": "En zaterdag?",
   "voice": ""
  },
  {
