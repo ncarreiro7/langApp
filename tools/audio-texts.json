@@ -2374,6 +2374,48 @@
  },
  {
   "lang": "fr",
+  "id": "p39a68uymc",
+  "text": "manger, mangé, j'ai mangé",
+  "say": "manger, mangé, j'ai mangé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "z6l22l4dam",
+  "text": "faire, fait, j'ai fait",
+  "say": "faire, fait, j'ai fait",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "ogpvej3ovi",
+  "text": "prendre, pris, j'ai pris",
+  "say": "prendre, pris, j'ai pris",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1knpwhg810r",
+  "text": "avoir, eu, j'ai eu",
+  "say": "avoir, eu, j'ai eu",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "7j42p485u8",
+  "text": "être, été, j'ai été",
+  "say": "être, été, j'ai été",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1i39ko5ovbz",
+  "text": "aller, allé, je suis allé",
+  "say": "aller, allé, je suis allé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "24rgxhslivz",
   "text": "Lundi matin, au bureau, Karim demande à Inês :",
   "say": "Lundi matin, au bureau, Karim demande à Inês :",
@@ -2601,6 +2643,48 @@
   "id": "ixgtw0nu9j",
   "text": "Je vais prendre le train.",
   "say": "Je vais prendre le train.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "m3uswdce3q",
+  "text": "je, vais travailler",
+  "say": "je, vais travailler",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "vmvf5f6yf2",
+  "text": "tu, vas venir",
+  "say": "tu, vas venir",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "28d0z6wkynt",
+  "text": "il / elle, va partir",
+  "say": "il, elle, va partir",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1b109c4favg",
+  "text": "nous, allons manger",
+  "say": "nous, allons manger",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "19ke1da81lv",
+  "text": "vous, allez voir",
+  "say": "vous, allez voir",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1xxgjr3s13t",
+  "text": "ils / elles, vont rester",
+  "say": "ils, elles, vont rester",
   "voice": ""
  },
  {
@@ -3718,6 +3802,13 @@
  },
  {
   "lang": "fr",
+  "id": "1cgnqhigxk5",
+  "text": "Je parle néerlandais., Je ne parle pas néerlandais.",
+  "say": "Je parle néerlandais., Je ne parle pas néerlandais.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "g4hmktrrcd",
   "text": "Je parle néerlandais.",
   "say": "Je parle néerlandais.",
@@ -3732,9 +3823,23 @@
  },
  {
   "lang": "fr",
+  "id": "6ze4hfr8ik",
+  "text": "J'ai une voiture., Je n'ai pas de voiture.",
+  "say": "J'ai une voiture., Je n'ai pas de voiture.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "249qch40fqk",
   "text": "J'ai une voiture.",
   "say": "J'ai une voiture.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1weqepwnfc4",
+  "text": "Il fume., Il ne fume jamais.",
+  "say": "Il fume., Il ne fume jamais.",
   "voice": ""
  },
  {
@@ -3753,6 +3858,13 @@
  },
  {
   "lang": "fr",
+  "id": "1iogircswoi",
+  "text": "Elle habite ici., Elle n'habite plus ici.",
+  "say": "Elle habite ici., Elle n'habite plus ici.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "1ordo9r3ev",
   "text": "Elle habite ici.",
   "say": "Elle habite ici.",
@@ -3763,6 +3875,13 @@
   "id": "qjcnf1crnk",
   "text": "Elle n'habite plus ici.",
   "say": "Elle n'habite plus ici.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1vdemd8c5jg",
+  "text": "Je comprends tout., Je ne comprends rien.",
+  "say": "Je comprends tout., Je ne comprends rien.",
   "voice": ""
  },
  {
@@ -4015,6 +4134,153 @@
   "id": "17alffw4al8",
   "text": "Il est midi moins le quart.",
   "say": "Il est midi moins le quart.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "19hz23i0gmx",
+  "text": "8:00, huit heures",
+  "say": "8:00, huit heures",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1xyv73ifsbl",
+  "text": "8:10, huit heures dix",
+  "say": "8:10, huit heures dix",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "97dljoadw5",
+  "text": "8:15, huit heures et quart",
+  "say": "8:15, huit heures et quart",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1kuefwywnpq",
+  "text": "8:30, huit heures et demie",
+  "say": "8:30, huit heures et demie",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "mjatpa25sy",
+  "text": "8:45, neuf heures moins le quart",
+  "say": "8:45, neuf heures moins le quart",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1ogy9p5yf25",
+  "text": "12:00, midi",
+  "say": "12:00, midi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2dr22ex3pl9",
+  "text": "14:00, quatorze heures",
+  "say": "14:00, quatorze heures",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "193oqjbdmny",
+  "text": "0:00, minuit",
+  "say": "0:00, minuit",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1j2agp6x39f",
+  "text": "lundi",
+  "say": "lundi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2cs5puqkuwm",
+  "text": "mardi",
+  "say": "mardi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "20cigvhbyn7",
+  "text": "mercredi",
+  "say": "mercredi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "81657eq52k",
+  "text": "jeudi",
+  "say": "jeudi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "d7ao80x2zv",
+  "text": "vendredi",
+  "say": "vendredi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "117vd03f4wh",
+  "text": "samedi",
+  "say": "samedi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1zatpo2bune",
+  "text": "dimanche",
+  "say": "dimanche",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1mpnu6jzpfo",
+  "text": "janvier, juillet",
+  "say": "janvier, juillet",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "13t20e9vyvo",
+  "text": "février, août",
+  "say": "février, août",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "y8t3wjmhks",
+  "text": "mars, septembre",
+  "say": "mars, septembre",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2g8eadlebyw",
+  "text": "avril, octobre",
+  "say": "avril, octobre",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "molm5zit21",
+  "text": "mai, novembre",
+  "say": "mai, novembre",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2agvy5ndt8l",
+  "text": "juin, décembre",
+  "say": "juin, décembre",
   "voice": ""
  },
  {
@@ -4306,6 +4572,27 @@
  },
  {
   "lang": "fr",
+  "id": "tz0iiadkjm",
+  "text": "défini, le / l', la / l', les",
+  "say": "défini, le, l', la, l', les",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1harkkpxdqn",
+  "text": "indéfini, un, une, des",
+  "say": "indéfini, un, une, des",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1wk6ajj3ezj",
+  "text": "partitif, du / de l', de la / de l', des",
+  "say": "partitif, du, de l', de la, de l', des",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "1396k0fi0ud",
   "text": "Pedro est au supermarché. Il prend du pain, du lait et des œufs. Il achète aussi de la viande pour la famille et une bouteille de vin. Pedro met la viande et le pain dans la voiture.",
   "say": "Pedro est au supermarché. Il prend du pain, du lait et des œufs. Il achète aussi de la viande pour la famille et une bouteille de vin. Pedro met la viande et le pain dans la voiture.",
@@ -4582,6 +4869,48 @@
   "id": "sql29tojhx",
   "text": "C'est mon amie Julie.",
   "say": "C'est mon amie Julie.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2fp4cceoa44",
+  "text": "je, mon, ma, mes",
+  "say": "je, mon, ma, mes",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "pb27uo7sdn",
+  "text": "tu, ton, ta, tes",
+  "say": "tu, ton, ta, tes",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1zixgclcbs6",
+  "text": "il / elle, son, sa, ses",
+  "say": "il, elle, son, sa, ses",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "12e3vosrqiq",
+  "text": "nous, notre, notre, nos",
+  "say": "nous, notre, notre, nos",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "uecbvgm2ez",
+  "text": "vous, votre, votre, vos",
+  "say": "vous, votre, votre, vos",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "u1bg0nicbr",
+  "text": "ils / elles, leur, leur, leurs",
+  "say": "ils, elles, leur, leur, leurs",
   "voice": ""
  },
  {
@@ -5132,6 +5461,34 @@
  },
  {
   "lang": "fr",
+  "id": "1vl5bjqdxms",
+  "text": "ce, ce pain",
+  "say": "ce, ce pain",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "21630m3ri1n",
+  "text": "cet, cet hôtel",
+  "say": "cet, cet hôtel",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "lmronqk85l",
+  "text": "cette, cette rue",
+  "say": "cette, cette rue",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "etrdxs15ec",
+  "text": "ces, ces chaussures",
+  "say": "ces, ces chaussures",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "14fb302zm75",
   "text": "Je prends ça.",
   "say": "Je prends ça.",
@@ -5384,6 +5741,27 @@
  },
  {
   "lang": "fr",
+  "id": "1c4d3if7kns",
+  "text": "masculin, le / l', un",
+  "say": "masculin, le, l', un",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "3lykzq8q2m",
+  "text": "féminin, la / l', une",
+  "say": "féminin, la, l', une",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2fx2wmva8yu",
+  "text": "pluriel, les, des",
+  "say": "pluriel, les, des",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "1yt5j1qbfg1",
   "text": "Je parle aux enfants.",
   "say": "Je parle aux enfants.",
@@ -5576,6 +5954,41 @@
   "id": "4169rjjarg",
   "text": "Il y a deux bus dans la rue.",
   "say": "Il y a deux bus dans la rue.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "27iuv8jjehb",
+  "text": "+ s, un livre, des livres",
+  "say": "+ s, un livre, des livres",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1v3a81vv9lv",
+  "text": "-eau / -eu → + x, un gâteau, des gâteaux",
+  "say": "-eau, -eu → + x, un gâteau, des gâteaux",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "16on6565z0x",
+  "text": "-al → -aux, un journal, des journaux",
+  "say": "-al → -aux, un journal, des journaux",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "fc6nkc0byi",
+  "text": "-s / -x / -z, un bus, des bus",
+  "say": "-s, -x, -z, un bus, des bus",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "9p7kkrwvom",
+  "text": "irrégulier, un œil, des yeux",
+  "say": "irrégulier, un œil, des yeux",
   "voice": ""
  },
  {
@@ -7183,6 +7596,55 @@
  },
  {
   "lang": "fr",
+  "id": "z9roowx4q9",
+  "text": "je, me / m', me / m'",
+  "say": "je, me, m', me, m'",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1b180ih0ag6",
+  "text": "tu, te / t', te / t'",
+  "say": "tu, te, t', te, t'",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "18u0u1i8jpy",
+  "text": "il, le / l', lui",
+  "say": "il, le, l', lui",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2agjk6yxfog",
+  "text": "elle, la / l', lui",
+  "say": "elle, la, l', lui",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "27inpawakr0",
+  "text": "nous, nous, nous",
+  "say": "nous, nous, nous",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "152wiqlto6m",
+  "text": "vous, vous, vous",
+  "say": "vous, vous, vous",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "ya4kghxuq3",
+  "text": "ils / elles, les, leur",
+  "say": "ils, elles, les, leur",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "1o21ovhpbll",
   "text": "Le voisin de Bruno part en vacances. Il lui donne ses clés et lui demande :",
   "say": "Le voisin de Bruno part en vacances. Il lui donne ses clés et lui demande :",
@@ -7456,6 +7918,13 @@
  },
  {
   "lang": "fr",
+  "id": "y3s97ty97a",
+  "text": "Salut !, Bonjour, madame.",
+  "say": "Salut !, Bonjour, madame.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "1hpihuv5e0a",
   "text": "Salut !",
   "say": "Salut !",
@@ -7470,9 +7939,37 @@
  },
  {
   "lang": "fr",
+  "id": "226vjhkdyag",
+  "text": "Ça va ?, Comment allez-vous ?",
+  "say": "Ça va ?, Comment allez-vous ?",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "19ivdqni9fr",
+  "text": "Comment tu t'appelles ?, Comment vous appelez-vous ?",
+  "say": "Comment tu t'appelles ?, Comment vous appelez-vous ?",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "jm65l2qwan",
+  "text": "Tu habites où ?, Vous habitez où ?",
+  "say": "Tu habites où ?, Vous habitez où ?",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "14144vgjucb",
   "text": "Vous habitez où ?",
   "say": "Vous habitez où ?",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "vqgsfe162u",
+  "text": "Tu peux répéter ?, Vous pouvez répéter ?",
+  "say": "Tu peux répéter ?, Vous pouvez répéter ?",
   "voice": ""
  },
  {
@@ -7484,9 +7981,23 @@
  },
  {
   "lang": "fr",
+  "id": "153d1shpnl0",
+  "text": "C'est ton GSM ?, C'est votre GSM ?",
+  "say": "C'est ton GSM ?, C'est votre GSM ?",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "1axw8ai5h2t",
   "text": "C'est votre GSM ?",
   "say": "C'est votre GSM ?",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "47mkincmq6",
+  "text": "Aide-moi, s'il te plaît., Aidez-moi, s'il vous plaît.",
+  "say": "Aide-moi, s'il te plaît., Aidez-moi, s'il vous plaît.",
   "voice": ""
  },
  {
@@ -7876,6 +8387,118 @@
  },
  {
   "lang": "fr",
+  "id": "ga5zqhax6t",
+  "text": "+ e, petit, petite, petits / petites",
+  "say": "+ e, petit, petite, petits, petites",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1fzassh7tz6",
+  "text": "‑e → ‑e, rouge, rouge, rouges",
+  "say": "‑e → ‑e, rouge, rouge, rouges",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "124k9yc9efu",
+  "text": "‑eux → ‑euse, heureux, heureuse, heureux / heureuses",
+  "say": "‑eux → ‑euse, heureux, heureuse, heureux, heureuses",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "cfi2jnrh9t",
+  "text": "‑if → ‑ive, sportif, sportive, sportifs / sportives",
+  "say": "‑if → ‑ive, sportif, sportive, sportifs, sportives",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "n558w6rie4",
+  "text": "‑on → ‑onne, bon, bonne, bons / bonnes",
+  "say": "‑on → ‑onne, bon, bonne, bons, bonnes",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1jcigbnqr3h",
+  "text": "‑el → ‑elle, naturel, naturelle, naturels / naturelles",
+  "say": "‑el → ‑elle, naturel, naturelle, naturels, naturelles",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "29mnbyyhseu",
+  "text": "‑er → ‑ère, cher, chère, chers / chères",
+  "say": "‑er → ‑ère, cher, chère, chers, chères",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "208cn55jsrw",
+  "text": "‑en → ‑enne, italien, italienne, italiens / italiennes",
+  "say": "‑en → ‑enne, italien, italienne, italiens, italiennes",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1vfn0dmvz1e",
+  "text": "‑c → ‑che, blanc, blanche, blancs / blanches",
+  "say": "‑c → ‑che, blanc, blanche, blancs, blanches",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "j6xrpiwcpr",
+  "text": "beau, un bel hôtel, belle, beaux / belles",
+  "say": "beau, un bel hôtel, belle, beaux, belles",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "257cqcl3drk",
+  "text": "nouveau, un nouvel ami, nouvelle, nouveaux / nouvelles",
+  "say": "nouveau, un nouvel ami, nouvelle, nouveaux, nouvelles",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "pu7gvuks48",
+  "text": "vieux, un vieil hôtel, vieille, vieux / vieilles",
+  "say": "vieux, un vieil hôtel, vieille, vieux, vieilles",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1e1d524rdij",
+  "text": "un bon restaurant, un restaurant belge",
+  "say": "un bon restaurant, un restaurant belge",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "su7teft8s7",
+  "text": "une petite maison, une maison blanche",
+  "say": "une petite maison, une maison blanche",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "211s8trj1py",
+  "text": "un nouveau GSM, un livre intéressant",
+  "say": "un nouveau GSM, un livre intéressant",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "46pjde1vdd",
+  "text": "une jolie robe, une robe rouge",
+  "say": "une jolie robe, une robe rouge",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "1z5x4j829yj",
   "text": "Lucas a un nouvel appartement à Namur. L'appartement est petit, mais il est très beau. Les murs sont blancs et la cuisine est moderne. Dans le salon, il y a une vieille table en bois et un grand canapé bleu. Lucas aime beaucoup sa nouvelle rue : elle est calme et jolie. Il est très content.",
   "say": "Lucas a un nouvel appartement à Namur. L'appartement est petit, mais il est très beau. Les murs sont blancs et la cuisine est moderne. Dans le salon, il y a une vieille table en bois et un grand canapé bleu. Lucas aime beaucoup sa nouvelle rue : elle est calme et jolie. Il est très content.",
@@ -8243,6 +8866,104 @@
   "id": "23egsnb8krn",
   "text": "Il porte des lunettes.",
   "say": "Il porte des lunettes.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "jokg51e7qm",
+  "text": "grand, grande",
+  "say": "grand, grande",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "221ln0xwin0",
+  "text": "petit, petite",
+  "say": "petit, petite",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2ezy2zxjf3h",
+  "text": "mince, mince",
+  "say": "mince, mince",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1flq2fql5ad",
+  "text": "gentil, gentille",
+  "say": "gentil, gentille",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "5eu1ld61ji",
+  "text": "sérieux, sérieuse",
+  "say": "sérieux, sérieuse",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "289cekv7wh3",
+  "text": "bavard, bavarde",
+  "say": "bavard, bavarde",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1bdv10ot0au",
+  "text": "drôle, drôle",
+  "say": "drôle, drôle",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1pl6b1ipsp9",
+  "text": "timide, timide",
+  "say": "timide, timide",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1u63tyukzx2",
+  "text": "sympa, sympa",
+  "say": "sympa, sympa",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "46bjpotx4y",
+  "text": "bruns, bruns / marron",
+  "say": "bruns, bruns, marron",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "g3yl8888pl",
+  "text": "châtains, bleus",
+  "say": "châtains, bleus",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1hc3g33dncy",
+  "text": "blonds, verts",
+  "say": "blonds, verts",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "of56j2bxmq",
+  "text": "noirs, gris",
+  "say": "noirs, gris",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "99imusg53v",
+  "text": "longs / courts, noirs",
+  "say": "longs, courts, noirs",
   "voice": ""
  },
  {
@@ -8632,6 +9353,13 @@
  },
  {
   "lang": "fr",
+  "id": "1028w1dibca",
+  "text": "J'aime le sport., Moi aussi., Moi, non.",
+  "say": "J'aime le sport., Moi aussi., Moi, non.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "s2xnjseyrk",
   "text": "J'aime le sport.",
   "say": "J'aime le sport.",
@@ -8642,6 +9370,13 @@
   "id": "1vkome61pu6",
   "text": "Moi, non.",
   "say": "Moi, non.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2byhu99gdba",
+  "text": "Je n'aime pas le sport., Moi non plus., Moi, si.",
+  "say": "Je n'aime pas le sport., Moi non plus., Moi, si.",
   "voice": ""
  },
  {
@@ -8989,6 +9724,13 @@
  },
  {
   "lang": "fr",
+  "id": "ygsjztytxc",
+  "text": "Est-ce qu'il y a… ?, Est-ce qu'il y a un ascenseur ?",
+  "say": "Est-ce qu'il y a ?, Est-ce qu'il y a un ascenseur ?",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "1dbeb3td6no",
   "text": "Est-ce qu'il y a… ?",
   "say": "Est-ce qu'il y a ?",
@@ -8999,6 +9741,13 @@
   "id": "13urvgx62hb",
   "text": "Est-ce qu'il y a un ascenseur ?",
   "say": "Est-ce qu'il y a un ascenseur ?",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "23v7l84zof3",
+  "text": "Combien de… il y a ?, Combien de chambres il y a ?",
+  "say": "Combien de il y a ?, Combien de chambres il y a ?",
   "voice": ""
  },
  {
@@ -9311,6 +10060,34 @@
  },
  {
   "lang": "fr",
+  "id": "8v9lbmnddg",
+  "text": "le, du, à côté du lit",
+  "say": "le, du, à côté du lit",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "y3lkztudlx",
+  "text": "la, de la, en face de la gare",
+  "say": "la, de la, en face de la gare",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2ejb506vh4l",
+  "text": "l', de l', près de l'école",
+  "say": "l', de l', près de l'école",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "thraur6ssb",
+  "text": "les, des, près des magasins",
+  "say": "les, des, près des magasins",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "1i79qcz28mr",
   "text": "Emma cherche ses clés dans son appartement à Namur. Elles ne sont pas sur la table de la cuisine. Elles ne sont pas dans son sac. Son ami Hugo regarde sous le canapé et derrière l'armoire. Rien ! Enfin, Emma trouve les clés à côté du lit, sous un livre.",
   "say": "Emma cherche ses clés dans son appartement à Namur. Elles ne sont pas sur la table de la cuisine. Elles ne sont pas dans son sac. Son ami Hugo regarde sous le canapé et derrière l'armoire. Rien ! Enfin, Emma trouve les clés à côté du lit, sous un livre.",
@@ -9601,6 +10378,34 @@
   "id": "1jpzu1xzixx",
   "text": "Il pleut.",
   "say": "Il pleut.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "71wlf851pz",
+  "text": "le printemps, au printemps",
+  "say": "le printemps, au printemps",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1n53cfvtqc1",
+  "text": "l'été, en été",
+  "say": "l'été, en été",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "lqian95l46",
+  "text": "l'automne, en automne",
+  "say": "l'automne, en automne",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "84jgtvz7hu",
+  "text": "l'hiver, en hiver",
+  "say": "l'hiver, en hiver",
   "voice": ""
  },
  {
@@ -12660,6 +13465,209 @@
   "id": "1laqz3d9d0e",
   "text": "é = accent aigu.",
   "say": "é = accent aigu.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1rcbcqgp5l9",
+  "text": "A, a",
+  "say": "A, a",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "mu3ixoyrm3",
+  "text": "B, bé",
+  "say": "B, bé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2bs8phfx2vr",
+  "text": "C, cé",
+  "say": "C, cé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "lprx5qcx1n",
+  "text": "D, dé",
+  "say": "D, dé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "douyokjbjc",
+  "text": "E, e",
+  "say": "E, e",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2dhskf8q7y2",
+  "text": "F, effe",
+  "say": "F, effe",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "xhjeipbn53",
+  "text": "G, gé",
+  "say": "G, gé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1x4ie2u74sx",
+  "text": "H, ache",
+  "say": "H, ache",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "efqv955ytx",
+  "text": "I, i",
+  "say": "I, i",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1xyg7oejbey",
+  "text": "J, ji",
+  "say": "J, ji",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1lp3yqh3zl5",
+  "text": "K, ka",
+  "say": "K, ka",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "r38tvhpy2c",
+  "text": "L, elle",
+  "say": "L, elle",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1kildd143c5",
+  "text": "M, emme",
+  "say": "M, emme",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "28tedn1k840",
+  "text": "N, enne",
+  "say": "N, enne",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1tv3uomd7vp",
+  "text": "O, o",
+  "say": "O, o",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "qmypgbz8h9",
+  "text": "P, pé",
+  "say": "P, pé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1us648edaca",
+  "text": "Q, cu",
+  "say": "Q, cu",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1sw3z5e4n2i",
+  "text": "R, erre",
+  "say": "R, erre",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1latk2x2stu",
+  "text": "S, esse",
+  "say": "S, esse",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1ur2mzx81li",
+  "text": "T, té",
+  "say": "T, té",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1t5671hthkx",
+  "text": "U, u",
+  "say": "U, u",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2dvb6mb0u7x",
+  "text": "V, vé",
+  "say": "V, vé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1xkmfgj7pb4",
+  "text": "W, double vé",
+  "say": "W, double vé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1yzh9bjm25m",
+  "text": "X, ixe",
+  "say": "X, ixe",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "7uh5vijwbv",
+  "text": "Y, i grec",
+  "say": "Y, i grec",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "9f4efqugq5",
+  "text": "Z, zède",
+  "say": "Z, zède",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "4ds2azcan5",
+  "text": "é, accent aigu",
+  "say": "é, accent aigu",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1gukjeiwwee",
+  "text": "è, accent grave",
+  "say": "è, accent grave",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1ppciuy4zm0",
+  "text": "ç, c cédille",
+  "say": "ç, c cédille",
   "voice": ""
  },
  {
@@ -16234,55 +17242,6 @@
  },
  {
   "lang": "fr",
-  "id": "1j2agp6x39f",
-  "text": "lundi",
-  "say": "lundi",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "2cs5puqkuwm",
-  "text": "mardi",
-  "say": "mardi",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "20cigvhbyn7",
-  "text": "mercredi",
-  "say": "mercredi",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "81657eq52k",
-  "text": "jeudi",
-  "say": "jeudi",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "d7ao80x2zv",
-  "text": "vendredi",
-  "say": "vendredi",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "117vd03f4wh",
-  "text": "samedi",
-  "say": "samedi",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1zatpo2bune",
-  "text": "dimanche",
-  "say": "dimanche",
-  "voice": ""
- },
- {
-  "lang": "fr",
   "id": "1j38o9lbn5k",
   "text": "par",
   "say": "par",
@@ -17655,6 +18614,69 @@
  },
  {
   "lang": "fr",
+  "id": "ognrlfcdc5",
+  "text": "tu, écoute",
+  "say": "tu, écoute",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "hd47lnicut",
+  "text": "nous, écoutons",
+  "say": "nous, écoutons",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "c6q0l36rw8",
+  "text": "vous, écoutez",
+  "say": "vous, écoutez",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1gphjplgype",
+  "text": "tu, prends",
+  "say": "tu, prends",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "15xh8965ic9",
+  "text": "nous, prenons",
+  "say": "nous, prenons",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "18vstc0viax",
+  "text": "vous, prenez",
+  "say": "vous, prenez",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "i7517p7e1f",
+  "text": "tu, va",
+  "say": "tu, va",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "lz9yso8g3f",
+  "text": "nous, allons",
+  "say": "nous, allons",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "74636nvhub",
+  "text": "vous, allez",
+  "say": "vous, allez",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "m5wvubd3ph",
   "text": "Rita est malade. Le médecin dit :",
   "say": "Rita est malade. Le médecin dit :",
@@ -18663,6 +19685,48 @@
  },
  {
   "lang": "fr",
+  "id": "zfcmfimw7x",
+  "text": "je travaille, j'ai travaillé",
+  "say": "je travaille, j'ai travaillé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2em77ryxnaa",
+  "text": "je mange, j'ai mangé",
+  "say": "je mange, j'ai mangé",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "110c3jsajq2",
+  "text": "je fais, j'ai fait",
+  "say": "je fais, j'ai fait",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1n14wskzyww",
+  "text": "je vois, j'ai vu",
+  "say": "je vois, j'ai vu",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "20nhfyoh5dh",
+  "text": "je bois, j'ai bu",
+  "say": "je bois, j'ai bu",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "hrlfkev1oz",
+  "text": "je dors, j'ai dormi",
+  "say": "je dors, j'ai dormi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "145g5vph68o",
   "text": "Le soir, Tom demande à Ana :",
   "say": "Le soir, Tom demande à Ana :",
@@ -19314,6 +20378,55 @@
  },
  {
   "lang": "fr",
+  "id": "cgexqwzn1j",
+  "text": "être, il sera",
+  "say": "être, il sera",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "husyhihc1t",
+  "text": "avoir, vous aurez",
+  "say": "avoir, vous aurez",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "a3lmbv5hiw",
+  "text": "aller, j'irai",
+  "say": "aller, j'irai",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1w5da1d93p7",
+  "text": "faire, il fera",
+  "say": "faire, il fera",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "v1gi7u6jd7",
+  "text": "venir, je viendrai",
+  "say": "venir, je viendrai",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "109hstz4z57",
+  "text": "recevoir, vous recevrez",
+  "say": "recevoir, vous recevrez",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "4uc42xnz0z",
+  "text": "pouvoir, vous pourrez",
+  "say": "pouvoir, vous pourrez",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "sh6d3ssui",
   "text": "Rita reçoit un mail de la commune :",
   "say": "Rita reçoit un mail de la commune :",
@@ -19751,6 +20864,13 @@
   "id": "158sqizm03j",
   "text": "Le manteau ? Il est rouge.",
   "say": "Le manteau ? Il est rouge.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1lwgcafsu2a",
+  "text": "c'est + masc., Le français, c'est facile !",
+  "say": "c'est + masc., Le français, c'est facile !",
   "voice": ""
  },
  {
@@ -20245,6 +21365,62 @@
  },
  {
   "lang": "fr",
+  "id": "id6xhqpuwz",
+  "text": "je, moi, avec moi",
+  "say": "je, moi, avec moi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "151k1ttrgg2",
+  "text": "tu, toi, pour toi",
+  "say": "tu, toi, pour toi",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2b1bjko5c3t",
+  "text": "il, lui, chez lui",
+  "say": "il, lui, chez lui",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "cwuz8lhuo3",
+  "text": "elle, elle, avec elle",
+  "say": "elle, elle, avec elle",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "269c0yxlodg",
+  "text": "nous, nous, chez nous",
+  "say": "nous, nous, chez nous",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1fzmptrmztu",
+  "text": "vous, vous, pour vous",
+  "say": "vous, vous, pour vous",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "dhwiczmied",
+  "text": "ils, eux, avec eux",
+  "say": "ils, eux, avec eux",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "y1yz44uo3u",
+  "text": "elles, elles, sans elles",
+  "say": "elles, elles, sans elles",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "egbviumnmt",
   "text": "Samedi soir, Ana téléphone à son frère Pedro. Elle demande :",
   "say": "Samedi soir, Ana téléphone à son frère Pedro. Elle demande :",
@@ -20490,6 +21666,13 @@
  },
  {
   "lang": "fr",
+  "id": "1lxn9irzda0",
+  "text": "Il faisait froid., J'ai mis mon manteau.",
+  "say": "Il faisait froid., J'ai mis mon manteau.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "1ix2xxpdxag",
   "text": "Il faisait froid.",
   "say": "Il faisait froid.",
@@ -20500,6 +21683,13 @@
   "id": "22u0i1fr150",
   "text": "J'ai mis mon manteau.",
   "say": "J'ai mis mon manteau.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "lmuokvqzlm",
+  "text": "Je travaillais., Mon chef est arrivé.",
+  "say": "Je travaillais., Mon chef est arrivé.",
   "voice": ""
  },
  {
@@ -20518,6 +21708,13 @@
  },
  {
   "lang": "fr",
+  "id": "myx4fzmudl",
+  "text": "J'avais faim., J'ai mangé une gaufre.",
+  "say": "J'avais faim., J'ai mangé une gaufre.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "20jp1mbunc1",
   "text": "J'avais faim.",
   "say": "J'avais faim.",
@@ -20528,6 +21725,13 @@
   "id": "1xuo8hvmnl1",
   "text": "J'ai mangé une gaufre.",
   "say": "J'ai mangé une gaufre.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "43zhi3s209",
+  "text": "Avant, j'habitais à Porto., L'an passé, j'ai déménagé.",
+  "say": "Avant, j'habitais à Porto., L'an passé, j'ai déménagé.",
   "voice": ""
  },
  {
@@ -37619,6 +38823,41 @@
  },
  {
   "lang": "nl",
+  "id": "1fu3n4azdfp",
+  "text": "Ik, werk, –, vandaag thuis",
+  "say": "Ik, werk, –, vandaag thuis",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "n3t8a7xh5f",
+  "text": "Vandaag, werk, ik, thuis",
+  "say": "Vandaag, werk, ik, thuis",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "is8d2tfne5",
+  "text": "Morgen, ga, ik, naar Gent",
+  "say": "Morgen, ga, ik, naar Gent",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "bsvzshashn",
+  "text": "In het weekend, doen, wij, boodschappen",
+  "say": "In het weekend, doen, wij, boodschappen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1nxwbt9v6qc",
+  "text": "Om negen uur, begint, de vergadering, –",
+  "say": "Om negen uur, begint, de vergadering, –",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "obrvzxf661",
   "text": "Mijn week is druk. Op maandag werk ik thuis. Op dinsdag ga ik met de trein naar Brussel. Daar heb ik twee vergaderingen. Op woensdag haal ik om drie uur mijn dochter van school. Op vrijdag drinken we na het werk iets met de collega's.",
   "say": "Mijn week is druk. Op maandag werk ik thuis. Op dinsdag ga ik met de trein naar Brussel. Daar heb ik twee vergaderingen. Op woensdag haal ik om drie uur mijn dochter van school. Op vrijdag drinken we na het werk iets met de collega's.",
@@ -37801,6 +39040,13 @@
  },
  {
   "lang": "nl",
+  "id": "1r0z6dqpgd0",
+  "text": "Ik bel je op., Ik moet je opbellen.",
+  "say": "Ik bel je op., Ik moet je opbellen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "1fqzc7bnjtb",
   "text": "Ik bel je op.",
   "say": "Ik bel je op.",
@@ -37811,6 +39057,13 @@
   "id": "jkv6t7vjqz",
   "text": "Ik moet je opbellen.",
   "say": "Ik moet je opbellen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1fthtsl6m8",
+  "text": "Ik neem een jas mee., Ik wil een jas meenemen.",
+  "say": "Ik neem een jas mee., Ik wil een jas meenemen.",
   "voice": ""
  },
  {
@@ -37829,6 +39082,13 @@
  },
  {
   "lang": "nl",
+  "id": "1bridbj2dhs",
+  "text": "De trein komt om 9 uur aan., De trein moet om 9 uur aankomen.",
+  "say": "De trein komt om 9 uur aan., De trein moet om 9 uur aankomen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "18gmyl3vrwy",
   "text": "De trein komt om 9 uur aan.",
   "say": "De trein komt om 9 uur aan.",
@@ -37843,6 +39103,13 @@
  },
  {
   "lang": "nl",
+  "id": "4ern3xhgko",
+  "text": "Wij rekenen af., Wij willen afrekenen.",
+  "say": "Wij rekenen af., Wij willen afrekenen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "darqmbo6ba",
   "text": "Wij rekenen af.",
   "say": "Wij rekenen af.",
@@ -37853,6 +39120,13 @@
   "id": "fwiot0t17y",
   "text": "Wij willen afrekenen.",
   "say": "Wij willen afrekenen.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1f0c0xc1m2r",
+  "text": "U vult het formulier in., U moet het formulier invullen.",
+  "say": "U vult het formulier in., U moet het formulier invullen.",
   "voice": ""
  },
  {
@@ -39698,9 +40972,23 @@
  },
  {
   "lang": "nl",
+  "id": "gqmv0gkse5",
+  "text": "Ik heb een auto., Ik heb geen auto.",
+  "say": "Ik heb een auto., Ik heb geen auto.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "2b6pmoz7l81",
   "text": "Ik heb een auto.",
   "say": "Ik heb een auto.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "jp6ptkremj",
+  "text": "Ik drink koffie., Ik drink geen koffie.",
+  "say": "Ik drink koffie., Ik drink geen koffie.",
   "voice": ""
  },
  {
@@ -39719,6 +41007,13 @@
  },
  {
   "lang": "nl",
+  "id": "1195fiv7zrb",
+  "text": "Ik werk vandaag., Ik werk vandaag niet.",
+  "say": "Ik werk vandaag., Ik werk vandaag niet.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "1o8boyuik4e",
   "text": "Ik werk vandaag.",
   "say": "Ik werk vandaag.",
@@ -39733,9 +41028,23 @@
  },
  {
   "lang": "nl",
+  "id": "2cmmzxezqh",
+  "text": "Het is ver., Het is niet ver.",
+  "say": "Het is ver., Het is niet ver.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "rfkhhdbi2v",
   "text": "Het is ver.",
   "say": "Het is ver.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ycgkcs8u13",
+  "text": "Hij rookt., Hij rookt nooit.",
+  "say": "Hij rookt., Hij rookt nooit.",
   "voice": ""
  },
  {
@@ -39939,6 +41248,153 @@
   "id": "6a5we6psa3",
   "text": "Ik werk op maandag.",
   "say": "Ik werk op maandag.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "7frhhhwvug",
+  "text": "8:00, acht uur",
+  "say": "8:00, acht uur",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "r5tm7m027s",
+  "text": "8:10, tien over acht",
+  "say": "8:10, tien over acht",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "yl28fu9b7m",
+  "text": "8:15, kwart over acht",
+  "say": "8:15, kwart over acht",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "qx1vmzc6sb",
+  "text": "8:30, half negen",
+  "say": "8:30, half negen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1bj2yviz1zu",
+  "text": "8:45, kwart voor negen",
+  "say": "8:45, kwart voor negen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "tt83ul7uk6",
+  "text": "12:00, twaalf uur ('s middags)",
+  "say": "12:00, twaalf uur ('s middags)",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1btyigu3r3g",
+  "text": "14:00, veertien uur / twee uur",
+  "say": "14:00, veertien uur, twee uur",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "hseji0uxmx",
+  "text": "0:00, middernacht",
+  "say": "0:00, middernacht",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1rr7uhccatd",
+  "text": "maandag",
+  "say": "maandag",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "jfppk69yes",
+  "text": "dinsdag",
+  "say": "dinsdag",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "mo6r2f2un4",
+  "text": "woensdag",
+  "say": "woensdag",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "lq9fjnoryj",
+  "text": "donderdag",
+  "say": "donderdag",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1lrsdspjr12",
+  "text": "vrijdag",
+  "say": "vrijdag",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1to7sh8ceyh",
+  "text": "zaterdag",
+  "say": "zaterdag",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1k3644pkobe",
+  "text": "zondag",
+  "say": "zondag",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "5hvifhb1xe",
+  "text": "januari, juli",
+  "say": "januari, juli",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "7dwhq2ku01",
+  "text": "februari, augustus",
+  "say": "februari, augustus",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "274el4xbsbk",
+  "text": "maart, september",
+  "say": "maart, september",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "qsk07rov2",
+  "text": "april, oktober",
+  "say": "april, oktober",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1m02y7i847a",
+  "text": "mei, november",
+  "say": "mei, november",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "pe4ga3wfk2",
+  "text": "juni, december",
+  "say": "juni, december",
   "voice": ""
  },
  {
@@ -40184,6 +41640,41 @@
   "id": "xqkng08zc1",
   "text": "De woning is klein.",
   "say": "De woning is klein.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "kgi01juajl",
+  "text": "de huizen, het meisje",
+  "say": "de huizen, het meisje",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1f202hghgt1",
+  "text": "de vrouw, het eten",
+  "say": "de vrouw, het eten",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "bk1vwuso1k",
+  "text": "de woning, het Nederlands",
+  "say": "de woning, het Nederlands",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "exwwv2cjjk",
+  "text": "de bakkerij, het gesprek",
+  "say": "de bakkerij, het gesprek",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "18zzwh9xfo2",
+  "text": "de stad, het museum",
+  "say": "de stad, het museum",
   "voice": ""
  },
  {
@@ -40597,6 +42088,62 @@
   "id": "5lcrefpi5h",
   "text": "Tom en Lisa wonen bij hun ouders.",
   "say": "Tom en Lisa wonen bij hun ouders.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1g7itlijdy0",
+  "text": "ik, mijn",
+  "say": "ik, mijn",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1z6okzg7r2l",
+  "text": "jij, jouw / je",
+  "say": "jij, jouw, je",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "togpfk2t3z",
+  "text": "u, uw",
+  "say": "u, uw",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "19ms5tbf05l",
+  "text": "hij, zijn",
+  "say": "hij, zijn",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1xs7qgwi7q3",
+  "text": "zij, haar",
+  "say": "zij, haar",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1omzfq63smn",
+  "text": "wij, ons / onze",
+  "say": "wij, ons, onze",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1br5novy74g",
+  "text": "jullie, jullie",
+  "say": "jullie, jullie",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "11pjcx53ahb",
+  "text": "zij, hun",
+  "say": "zij, hun",
   "voice": ""
  },
  {
@@ -41070,6 +42617,34 @@
  },
  {
   "lang": "nl",
+  "id": "1j8agjjwidd",
+  "text": "de-word, deze straat, die straat",
+  "say": "de-word, deze straat, die straat",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1py806ptmfp",
+  "text": "het-word, dit huis, dat huis",
+  "say": "het-word, dit huis, dat huis",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "52l6k2qdf8",
+  "text": "plural, deze huizen, die huizen",
+  "say": "plural, deze huizen, die huizen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "mo02fs59kq",
+  "text": "alone, dit, dat",
+  "say": "alone, dit, dat",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "1t41u4w4xv1",
   "text": "Ik woon hier.",
   "say": "Ik woon hier.",
@@ -41350,6 +42925,34 @@
  },
  {
   "lang": "nl",
+  "id": "1egmsxoxcwk",
+  "text": "de-woord, de hond, een hond",
+  "say": "de-woord, de hond, een hond",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1g8byobk7e7",
+  "text": "het-woord, het boek, een boek",
+  "say": "het-woord, het boek, een boek",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1vdwo6jg3qs",
+  "text": "meervoud, de boeken, boeken",
+  "say": "meervoud, de boeken, boeken",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2bmxibuik97",
+  "text": "ontkenning, –, geen boek",
+  "say": "ontkenning, –, geen boek",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "ndly4gi8lu",
   "text": "Rita heeft een nieuwe job: ze is verpleegster in het ziekenhuis van Hasselt. 's Morgens gaat ze met de bus naar het werk. De bus vertrekt om zeven uur aan het station. 's Middags eet ze met collega's. Ze houdt van koffie, maar niet van thee.",
   "say": "Rita heeft een nieuwe job: ze is verpleegster in het ziekenhuis van Hasselt. 's Morgens gaat ze met de bus naar het werk. De bus vertrekt om zeven uur aan het station. 's Middags eet ze met collega's. Ze houdt van koffie, maar niet van thee.",
@@ -41528,6 +43131,55 @@
   "id": "4mv22t21t8",
   "text": "De huizen zijn oud.",
   "say": "De huizen zijn oud.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "25o6b9pgpw7",
+  "text": "+ en, het boek, de boeken",
+  "say": "+ en, het boek, de boeken",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1n3qdxm1t9r",
+  "text": "+ s, de tafel, de tafels",
+  "say": "+ s, de tafel, de tafels",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1392akql52d",
+  "text": "lange klinker, de straat, de straten",
+  "say": "lange klinker, de straat, de straten",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1kadzxfb5xq",
+  "text": "korte klinker, de kat, de katten",
+  "say": "korte klinker, de kat, de katten",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1zuh4wi12lx",
+  "text": "s → z · f → v, het huis, de huizen",
+  "say": "s → z · f → v, het huis, de huizen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1i6expz1bct",
+  "text": "+ 's, de foto, de foto's",
+  "say": "+ 's, de foto, de foto's",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2ft411doble",
+  "text": "onregelmatig, het kind, de kinderen",
+  "say": "onregelmatig, het kind, de kinderen",
   "voice": ""
  },
  {
@@ -43128,6 +44780,55 @@
  },
  {
   "lang": "nl",
+  "id": "1ojbdxn8l58",
+  "text": "ik, mij / me",
+  "say": "ik, mij, me",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2a6onj6qvj4",
+  "text": "jij, jou / je",
+  "say": "jij, jou, je",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "m44bclw651",
+  "text": "u, u",
+  "say": "u, u",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1mrcmfl40sw",
+  "text": "hij, hem",
+  "say": "hij, hem",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "e76dln4hb4",
+  "text": "het, het",
+  "say": "het, het",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "13cy9tj2p4l",
+  "text": "wij, ons",
+  "say": "wij, ons",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "dfhg6xgpve",
+  "text": "zij, hen / hun / ze",
+  "say": "zij, hen, hun, ze",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "14o0eldmm0c",
   "text": "De buurman van Bruno gaat op vakantie. Hij geeft hem zijn sleutels en vraagt:",
   "say": "De buurman van Bruno gaat op vakantie. Hij geeft hem zijn sleutels en vraagt:",
@@ -43667,9 +45368,23 @@
  },
  {
   "lang": "nl",
+  "id": "1xlctcj4sqc",
+  "text": "Hallo!, Goeiedag, mevrouw.",
+  "say": "Hallo!, Goeiedag, mevrouw.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "7mby70izsi",
   "text": "Goeiedag, mevrouw.",
   "say": "Goeiedag, mevrouw.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2grpexrtui",
+  "text": "Hoe heet je?, Hoe heet u?",
+  "say": "Hoe heet je?, Hoe heet u?",
   "voice": ""
  },
  {
@@ -43681,9 +45396,23 @@
  },
  {
   "lang": "nl",
+  "id": "13o7lwdfz1f",
+  "text": "Waar woon je?, Waar woont u?",
+  "say": "Waar woon je?, Waar woont u?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "nzi88k5e94",
   "text": "Waar woont u?",
   "say": "Waar woont u?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1vvu4c3ikvo",
+  "text": "Heb je tijd?, Hebt u tijd?",
+  "say": "Heb je tijd?, Hebt u tijd?",
   "voice": ""
  },
  {
@@ -43695,9 +45424,23 @@
  },
  {
   "lang": "nl",
+  "id": "dulvwt1tge",
+  "text": "Is dit jouw gsm?, Is dit uw gsm?",
+  "say": "Is dit jouw gsm?, Is dit uw gsm?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "jxu7ofjjul",
   "text": "Is dit uw gsm?",
   "say": "Is dit uw gsm?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1unzdtxmc95",
+  "text": "Dank je wel!, Dank u wel!",
+  "say": "Dank je wel!, Dank u wel!",
   "voice": ""
  },
  {
@@ -43712,6 +45455,13 @@
   "id": "1meqhe1cqn6",
   "text": "Dank u wel!",
   "say": "Dank u wel!",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "u1dw8v5692",
+  "text": "Alsjeblieft., Alstublieft.",
+  "say": "Alsjeblieft., Alstublieft.",
   "voice": ""
  },
  {
@@ -44034,6 +45784,76 @@
   "id": "i2j5q9igoe",
   "text": "Het witte huis is van mijn ouders.",
   "say": "Het witte huis is van mijn ouders.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ve1uxo1xuh",
+  "text": "de-word, de grote auto, een grote auto",
+  "say": "de-word, de grote auto, een grote auto",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1v85i2g2nw3",
+  "text": "het-word, het grote huis, een groot huis",
+  "say": "het-word, het grote huis, een groot huis",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "nwvvidlg37",
+  "text": "plural, de grote huizen, grote huizen",
+  "say": "plural, de grote huizen, grote huizen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1474mqdn1co",
+  "text": "+ e, nieuw, nieuwe",
+  "say": "+ e, nieuw, nieuwe",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2727njeqoek",
+  "text": "oo → o, groot, grote",
+  "say": "oo → o, groot, grote",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1hf71d9e88a",
+  "text": "ee → e, geel, gele",
+  "say": "ee → e, geel, gele",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ayjrv3ge2l",
+  "text": "t → tt, wit, witte",
+  "say": "t → tt, wit, witte",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "9w1c9l6dbx",
+  "text": "f → v, lief, lieve",
+  "say": "f → v, lief, lieve",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "uy6j6br1qk",
+  "text": "s → z, grijs, grijze",
+  "say": "s → z, grijs, grijze",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "xv0c6bgu55",
+  "text": "‑en, houten, houten",
+  "say": "‑en, houten, houten",
   "voice": ""
  },
  {
@@ -45172,6 +46992,13 @@
  },
  {
   "lang": "nl",
+  "id": "1w2yv4czrrw",
+  "text": "Is er…?, Is er een balkon?",
+  "say": "Is er ?, Is er een balkon?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "f5pzzbe4cq",
   "text": "Is er…?",
   "say": "Is er ?",
@@ -45186,6 +47013,13 @@
  },
  {
   "lang": "nl",
+  "id": "27nzjpbn8jp",
+  "text": "Zijn er…?, Zijn er winkels in de buurt?",
+  "say": "Zijn er ?, Zijn er winkels in de buurt?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "gh9j8qepxs",
   "text": "Zijn er…?",
   "say": "Zijn er ?",
@@ -45196,6 +47030,13 @@
   "id": "2as2shhpn5e",
   "text": "Zijn er winkels in de buurt?",
   "say": "Zijn er winkels in de buurt?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "w39il7c4bf",
+  "text": "Hoeveel… zijn er?, Hoeveel slaapkamers zijn er?",
+  "say": "Hoeveel zijn er?, Hoeveel slaapkamers zijn er?",
   "voice": ""
  },
  {
@@ -45847,6 +47688,34 @@
   "id": "1j576x64mot",
   "text": "De zon schijnt.",
   "say": "De zon schijnt.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "3ifglv01j0",
+  "text": "de lente, in de lente",
+  "say": "de lente, in de lente",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "k85kcv1vid",
+  "text": "de zomer, in de zomer",
+  "say": "de zomer, in de zomer",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "19m1si7i2ff",
+  "text": "de herfst, in de herfst",
+  "say": "de herfst, in de herfst",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "hhbckxhrlz",
+  "text": "de winter, in de winter",
+  "say": "de winter, in de winter",
   "voice": ""
  },
  {
@@ -47114,6 +48983,195 @@
   "id": "70has2kebo",
   "text": "Lies: L, I, E, S.",
   "say": "Lies: L, I, E, S.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1p5vwqv71vz",
+  "text": "A, aa",
+  "say": "A, aa",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1q2u7k8qfmj",
+  "text": "B, bee",
+  "say": "B, bee",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "10if81rpjca",
+  "text": "C, cee",
+  "say": "C, cee",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "bhqj6et12e",
+  "text": "D, dee",
+  "say": "D, dee",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "z5dqwsenrc",
+  "text": "E, ee",
+  "say": "E, ee",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "5eggnsb094",
+  "text": "F, ef",
+  "say": "F, ef",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1pqraqj5d3r",
+  "text": "G, gee",
+  "say": "G, gee",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1o5fq3nk1oc",
+  "text": "H, haa",
+  "say": "H, haa",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1sa3g2r3hti",
+  "text": "I, ie",
+  "say": "I, ie",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "o6oq0nka5v",
+  "text": "J, jee",
+  "say": "J, jee",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ntvgvpjwtr",
+  "text": "K, kaa",
+  "say": "K, kaa",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2acc448bx3i",
+  "text": "L, el",
+  "say": "L, el",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ay8hxulz5d",
+  "text": "M, em",
+  "say": "M, em",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "17nha0lbmfh",
+  "text": "N, en",
+  "say": "N, en",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "6f5nicplkj",
+  "text": "O, oo",
+  "say": "O, oo",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2eke6qyvyzr",
+  "text": "P, pee",
+  "say": "P, pee",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1tpori1vl77",
+  "text": "Q, kuu",
+  "say": "Q, kuu",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "w8138aqynf",
+  "text": "R, er",
+  "say": "R, er",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1f27zt4xnx1",
+  "text": "S, es",
+  "say": "S, es",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ovufakei78",
+  "text": "T, tee",
+  "say": "T, tee",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1cjgdhlus18",
+  "text": "U, uu",
+  "say": "U, uu",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "15rgzt48sfx",
+  "text": "V, vee",
+  "say": "V, vee",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "c9320i2zty",
+  "text": "W, wee",
+  "say": "W, wee",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "7d6vhlbiso",
+  "text": "X, iks",
+  "say": "X, iks",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1fmcbhg3tl6",
+  "text": "Y, i-grec",
+  "say": "Y, i-grec",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2futup22ngs",
+  "text": "IJ, lange ij",
+  "say": "IJ, lange ij",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "jt17nh1ypx",
+  "text": "Z, zet",
+  "say": "Z, zet",
   "voice": ""
  },
  {
@@ -50653,55 +52711,6 @@
  },
  {
   "lang": "nl",
-  "id": "1rr7uhccatd",
-  "text": "maandag",
-  "say": "maandag",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "jfppk69yes",
-  "text": "dinsdag",
-  "say": "dinsdag",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "mo6r2f2un4",
-  "text": "woensdag",
-  "say": "woensdag",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "lq9fjnoryj",
-  "text": "donderdag",
-  "say": "donderdag",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1lrsdspjr12",
-  "text": "vrijdag",
-  "say": "vrijdag",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1to7sh8ceyh",
-  "text": "zaterdag",
-  "say": "zaterdag",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1k3644pkobe",
-  "text": "zondag",
-  "say": "zondag",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "28awi2nkr2q",
   "text": "dicht",
   "say": "dicht",
@@ -52151,6 +54160,41 @@
  },
  {
   "lang": "nl",
+  "id": "15xr68weilt",
+  "text": "komen, kom, komt u",
+  "say": "komen, kom, komt u",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1i0taxwpbe6",
+  "text": "gaan, ga, gaat u",
+  "say": "gaan, ga, gaat u",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "23u3wqpmuih",
+  "text": "nemen, neem, neemt u",
+  "say": "nemen, neem, neemt u",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "121x364rsb7",
+  "text": "wachten, wacht, wacht u",
+  "say": "wachten, wacht, wacht u",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "16uqon7sih2",
+  "text": "schrijven, schrijf, schrijft u",
+  "say": "schrijven, schrijf, schrijft u",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "1zgr4jh0jq5",
   "text": "Rita is ziek. De dokter zegt:",
   "say": "Rita is ziek. De dokter zegt:",
@@ -52784,6 +54828,48 @@
   "id": "2giiv9qfvpk",
   "text": "Ik heb de boodschappen gedaan.",
   "say": "Ik heb de boodschappen gedaan.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2a3qn57emqs",
+  "text": "ik werk, ik heb gewerkt",
+  "say": "ik werk, ik heb gewerkt",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "167uv02adn6",
+  "text": "ik eet, ik heb gegeten",
+  "say": "ik eet, ik heb gegeten",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "8rrxpg1fe2",
+  "text": "ik doe, ik heb gedaan",
+  "say": "ik doe, ik heb gedaan",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "wfarpwckyj",
+  "text": "ik zie, ik heb gezien",
+  "say": "ik zie, ik heb gezien",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2g1xbjoyv86",
+  "text": "ik drink, ik heb gedronken",
+  "say": "ik drink, ik heb gedronken",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "104qw8u0puu",
+  "text": "ik koop, ik heb gekocht",
+  "say": "ik koop, ik heb gekocht",
   "voice": ""
  },
  {
@@ -54188,9 +56274,37 @@
  },
  {
   "lang": "nl",
+  "id": "f6mwjvtyi0",
+  "text": "long → 1 vowel, de straat, de straten",
+  "say": "long → 1 vowel, de straat, de straten",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "281o44vfddd",
+  "text": "long → 1 vowel, de boom, de bomen",
+  "say": "long → 1 vowel, de boom, de bomen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "1h0sn9lskaz",
   "text": "short → 2 cons.",
   "say": "short → 2 cons.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1xkjdupeic2",
+  "text": "f ↔ v, de brief, de brieven",
+  "say": "f ↔ v, de brief, de brieven",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "wl4se78tdq",
+  "text": "s ↔ z, het huis, de huizen",
+  "say": "s ↔ z, het huis, de huizen",
   "voice": ""
  },
  {
@@ -55178,6 +57292,69 @@
   "id": "1nbe41ob7sc",
   "text": "Luister je graag naar muziek?",
   "say": "Luister je graag naar muziek?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "xzp7n8h7c",
+  "text": "wachten op, to wait for, erop",
+  "say": "wachten op, to wait for, erop",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1riwc5es9fi",
+  "text": "denken aan, to think of, eraan",
+  "say": "denken aan, to think of, eraan",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "144hfegjb5z",
+  "text": "kijken naar, to look at / watch, ernaar",
+  "say": "kijken naar, to look at, watch, ernaar",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1zqknjmxh7o",
+  "text": "luisteren naar, to listen to, ernaar",
+  "say": "luisteren naar, to listen to, ernaar",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2490535w0ya",
+  "text": "praten over, to talk about, erover",
+  "say": "praten over, to talk about, erover",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "mrhtbfs68q",
+  "text": "vragen aan, to ask (someone)",
+  "say": "vragen aan, to ask (someone)",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1m66ds4psok",
+  "text": "houden van, to love / like, ervan",
+  "say": "houden van, to love, like, ervan",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1nuvq9j7vg4",
+  "text": "bang zijn voor, to be afraid of, ervoor",
+  "say": "bang zijn voor, to be afraid of, ervoor",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1pe0lujckjn",
+  "text": "zoeken naar, to look for, ernaar",
+  "say": "zoeken naar, to look for, ernaar",
   "voice": ""
  },
  {

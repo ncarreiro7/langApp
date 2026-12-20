@@ -36,7 +36,13 @@ for(const lang of ['fr', 'nl']){
     L.v.forEach(v => { add(v[0]); const o = OPP[lang] && OPP[lang][v[0]]; if(o) add(o[0]); });   // word cards, library, opposites
     L.x.forEach(x => add(x[0])); L.b.forEach(b => add(b[0]));                                        // examples, build, write, dictation
     L.f.forEach(f => add(f[0].replace('___', f[1][0])));                                              // gap-fill answers
-    tables(L).forEach(t => t.r.forEach(r => r.forEach(c => { if(Array.isArray(c) && /[.?!]$/.test(c[0]) && c[0].includes(' ')) add(c[0]); })));
+    tables(L).forEach(t => t.r.forEach(r => {
+      const s = r.map(c => typeof c === 'string' ? c : c[0]).filter(x => x && x !== '—');
+      const sent = s.filter(x => /[.?!]$/.test(x));
+      const row = (sent.length ? sent : s).join(', ');
+      if(row) add(row);
+      r.forEach(c => { if(Array.isArray(c) && /[.?!]$/.test(c[0]) && c[0].includes(' ')) add(c[0]); });
+    }));
     SPEECH.parts(L.r.t).forEach(p => add(p.t, p.v));                                                // reading text: narration and each speaker's lines
     const introEx = list => (list || []).forEach(e => { if(Array.isArray(e[0]) || Array.isArray(e[1])) add(e.map(c => typeof c === 'string' ? c : c[0]).join(' ')); else if(e[1] !== false) add(e[0]); });   // intro examples (part tables joined; not wrong forms)
     if(L.g){ ['when', 'how', 'watch'].forEach(k => (L.g[k] || []).forEach(p => introEx(p[2]))); (L.g.cmp || []).forEach(p => introEx(p[1])); L.i.forEach(p => introEx(p[2])); }   // intro + rules examples
