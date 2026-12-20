@@ -13686,69 +13686,6 @@
  },
  {
   "lang": "fr",
-  "id": "vtdmqjgibi",
-  "text": "Ana : A, N, A.",
-  "say": "Ana : A, N, A.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "146mhai1y2r",
-  "text": "Pedro : P, E, D, R, O.",
-  "say": "Pedro : P, E, D, R, O.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "kgqs8p66bu",
-  "text": "u / ou / eu",
-  "say": "u, ou, eu",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "113unxol8gz",
-  "text": "an / on / in",
-  "say": "an, on, in",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "20ao3spmp29",
-  "text": "Ana A, N, A.",
-  "say": "Ana A, N, A.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "12x9m3l46yr",
-  "text": "Pedro P, E, D, R, O.",
-  "say": "Pedro P, E, D, R, O.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1e1yu2ynncx",
-  "text": "Léa L, E accent aigu, A.",
-  "say": "Léa L, E accent aigu, A.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "125fekbliku",
-  "text": "Isabelle avec deux l.",
-  "say": "Isabelle avec deux l.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "ve6m9tuhk1",
-  "text": "Hélène avec un e accent aigu.",
-  "say": "Hélène avec un e accent aigu.",
-  "voice": ""
- },
- {
-  "lang": "fr",
   "id": "1ycr0v2rvtb",
   "text": "Rita : R, I, T, A.",
   "say": "Rita : R, I, T, A.",
@@ -13812,9 +13749,37 @@
  },
  {
   "lang": "fr",
-  "id": "1e5p069pxqx",
-  "text": "Vanessa, avec deux s.",
-  "say": "Vanessa, avec deux s.",
+  "id": "5j4rgkdu09",
+  "text": "enfant",
+  "say": "enfant",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "12pofxv0rlc",
+  "text": "matin",
+  "say": "matin",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "dyomc4ho6l",
+  "text": "café",
+  "say": "café",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1gsfnrp04cc",
+  "text": "mère",
+  "say": "mère",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "19ul8sg6ghq",
+  "text": "rue",
+  "say": "rue",
   "voice": ""
  },
  {
@@ -35288,13 +35253,6 @@
  },
  {
   "lang": "fr",
-  "id": "19ul8sg6ghq",
-  "text": "rue",
-  "say": "rue",
-  "voice": ""
- },
- {
-  "lang": "fr",
   "id": "2a4zpeed1ud",
   "text": "vous",
   "say": "vous",
@@ -35351,13 +35309,6 @@
  },
  {
   "lang": "fr",
-  "id": "5j4rgkdu09",
-  "text": "enfant",
-  "say": "enfant",
-  "voice": ""
- },
- {
-  "lang": "fr",
   "id": "25yhqknloec",
   "text": "France",
   "say": "France",
@@ -35389,13 +35340,6 @@
   "id": "vbi882ww8a",
   "text": "pain",
   "say": "pain",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "12pofxv0rlc",
-  "text": "matin",
-  "say": "matin",
   "voice": ""
  },
  {
@@ -35557,20 +35501,6 @@
   "id": "s10wxedvjc",
   "text": "Vous avez un petit appartement ?",
   "say": "Vous avez un petit appartement ?",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "dyomc4ho6l",
-  "text": "café",
-  "say": "café",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1gsfnrp04cc",
-  "text": "mère",
-  "say": "mère",
   "voice": ""
  },
  {
@@ -49190,20 +49120,6 @@
  },
  {
   "lang": "nl",
-  "id": "1f250xo9eah",
-  "text": "Ana: A, N, A.",
-  "say": "Ana: A, N, A.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "24yn53ua8td",
-  "text": "Pedro: P, E, D, R, O.",
-  "say": "Pedro: P, E, D, R, O.",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "16vwr40u9wr",
   "text": "Gent: G, E, N, T.",
   "say": "Gent: G, E, N, T.",
@@ -49214,41 +49130,6 @@
   "id": "1dbwkt5smz4",
   "text": "Hasselt: H, A, S, S, E, L, T.",
   "say": "Hasselt: H, A, S, S, E, L, T.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1vemq79s06f",
-  "text": "Ana A, N, A.",
-  "say": "Ana A, N, A.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "29hu0krzw07",
-  "text": "Silva S, I, L, V, A.",
-  "say": "Silva S, I, L, V, A.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "20ir6irp9g5",
-  "text": "Hasselt met twee s'en.",
-  "say": "Hasselt met twee s'en.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "fewg44jl98",
-  "text": "Gent met een hoofdletter.",
-  "say": "Gent met een hoofdletter.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "69zpir19it",
-  "text": "Rijkers met een lange ij.",
-  "say": "Rijkers met een lange ij.",
   "voice": ""
  },
  {
@@ -49326,6 +49207,62 @@
   "id": "1bt3jpfp0ei",
   "text": "fijne",
   "say": "fijne",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2a81dpvgz8m",
+  "text": "water",
+  "say": "water",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "19zqmmru4pa",
+  "text": "vader",
+  "say": "vader",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "hyt4aavgno",
+  "text": "uur",
+  "say": "uur",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "o8gsdqqmum",
+  "text": "goed",
+  "say": "goed",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1m5c30cnalv",
+  "text": "deur",
+  "say": "deur",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ttu9h37a3s",
+  "text": "huis",
+  "say": "huis",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "mlttam4zxn",
+  "text": "man",
+  "say": "man",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "njnse3cob4",
+  "text": "naam",
+  "say": "naam",
   "voice": ""
  },
  {
@@ -50467,13 +50404,6 @@
   "id": "17vkrw3y1h9",
   "text": "ook",
   "say": "ook",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "o8gsdqqmum",
-  "text": "goed",
-  "say": "goed",
   "voice": ""
  },
  {
@@ -71149,13 +71079,6 @@
  },
  {
   "lang": "nl",
-  "id": "ttu9h37a3s",
-  "text": "huis",
-  "say": "huis",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "1p934jnkmmu",
   "text": "schoen",
   "say": "schoen",
@@ -71219,23 +71142,9 @@
  },
  {
   "lang": "nl",
-  "id": "hyt4aavgno",
-  "text": "uur",
-  "say": "uur",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "1tzjdzhwg7u",
   "text": "boek",
   "say": "boek",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1m5c30cnalv",
-  "text": "deur",
-  "say": "deur",
   "voice": ""
  },
  {
@@ -71331,13 +71240,6 @@
  },
  {
   "lang": "nl",
-  "id": "mlttam4zxn",
-  "text": "man",
-  "say": "man",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "2dilmu5l46u",
   "text": "bed",
   "say": "bed",
@@ -71348,13 +71250,6 @@
   "id": "1gog790ggtr",
   "text": "bus",
   "say": "bus",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "njnse3cob4",
-  "text": "naam",
-  "say": "naam",
   "voice": ""
  },
  {
@@ -71453,20 +71348,6 @@
   "id": "1qfjjg7g12j",
   "text": "De man heeft geen tijd.",
   "say": "De man heeft geen tijd.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "2a81dpvgz8m",
-  "text": "water",
-  "say": "water",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "19zqmmru4pa",
-  "text": "vader",
-  "say": "vader",
   "voice": ""
  },
  {
