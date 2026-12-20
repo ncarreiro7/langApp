@@ -4719,6 +4719,13 @@
  },
  {
   "lang": "fr",
+  "id": "zi0ic9mxbl",
+  "text": "Il est médecin.",
+  "say": "Il est médecin.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "lkch0g15us",
   "text": "le mari",
   "say": "le mari",
@@ -5653,195 +5660,6 @@
   "id": "98oxzvrus8",
   "text": "C'est trop cher.",
   "say": "C'est trop cher.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "textqel0u6",
-  "text": "le chien",
-  "say": "le chien",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "2d73zbwm78o",
-  "text": "le café",
-  "say": "le café",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "r0tzkkox8o",
-  "text": "les voisins",
-  "say": "les voisins",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "gwok1q3pmg",
-  "text": "J'ai un chien. Le chien s'appelle Max.",
-  "say": "J'ai un chien. Le chien s'appelle Max.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "261095w9x96",
-  "text": "Je vais au marché le samedi.",
-  "say": "Je vais au marché le samedi.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "16fudfimqo6",
-  "text": "J'aime le café, mais je déteste le thé.",
-  "say": "J'aime le café, mais je déteste le thé.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "2fcit05csa1",
-  "text": "Elle est médecin.",
-  "say": "Elle est médecin.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "s0ahgw2307",
-  "text": "Le prix du pain est de trois euros.",
-  "say": "Le prix du pain est de trois euros.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "18nvbcmm3np",
-  "text": "Nous avons des voisins sympas.",
-  "say": "Nous avons des voisins sympas.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "qicagouhub",
-  "text": "Il est médecin à Liège.",
-  "say": "Il est médecin à Liège.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "dlcdlxglkw",
-  "text": "J'aime le chocolat belge.",
-  "say": "J'aime le chocolat belge.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "2afj40et0v7",
-  "text": "J'ai un chien et deux chats.",
-  "say": "J'ai un chien et deux chats.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1c4d3if7kns",
-  "text": "masculin, le / l', un",
-  "say": "masculin, le, l', un",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "3lykzq8q2m",
-  "text": "féminin, la / l', une",
-  "say": "féminin, la, l', une",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "2fx2wmva8yu",
-  "text": "pluriel, les, des",
-  "say": "pluriel, les, des",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1yt5j1qbfg1",
-  "text": "Je parle aux enfants.",
-  "say": "Je parle aux enfants.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "l4ljs7lkhz",
-  "text": "Le prix du pain.",
-  "say": "Le prix du pain.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "2cd86jqn3r2",
-  "text": "La maison des voisins.",
-  "say": "La maison des voisins.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1a8985yd1qt",
-  "text": "Rita a un nouveau travail : elle est infirmière à l'hôpital de Namur. Le matin, elle va au travail en bus. Le bus part de la gare à sept heures. À midi, elle mange avec des collègues. Elle aime le café belge, mais pas le thé.",
-  "say": "Rita a un nouveau travail : elle est infirmière à l'hôpital de Namur. Le matin, elle va au travail en bus. Le bus part de la gare à sept heures. À midi, elle mange avec des collègues. Elle aime le café belge, mais pas le thé.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "esu59vy5tr",
-  "text": "Le chien s'appelle Max.",
-  "say": "Le chien s'appelle Max.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "175z98kuky3",
-  "text": "Le chocolat belge est bon.",
-  "say": "Le chocolat belge est bon.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "263qxmwbdov",
-  "text": "Je cherche une pharmacie.",
-  "say": "Je cherche une pharmacie.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1ax0v4zdnv1",
-  "text": "Nous avons des voisins.",
-  "say": "Nous avons des voisins.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "546o04v0km",
-  "text": "Je vais à l'hôpital.",
-  "say": "Je vais à l'hôpital.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "zi0ic9mxbl",
-  "text": "Il est médecin.",
-  "say": "Il est médecin.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "24wynm109ie",
-  "text": "J'ai des enfants.",
-  "say": "J'ai des enfants.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "17vanz5ajwc",
-  "text": "Je n'aime pas le thé.",
-  "say": "Je n'aime pas le thé.",
   "voice": ""
  },
  {
@@ -15226,6 +15044,13 @@
  },
  {
   "lang": "fr",
+  "id": "textqel0u6",
+  "text": "le chien",
+  "say": "le chien",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "3jpxtggchj",
   "text": "les gens",
   "say": "les gens",
@@ -20815,6 +20640,13 @@
   "id": "1avi9yh0vx4",
   "text": "C'est mon voisin.",
   "say": "C'est mon voisin.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2fcit05csa1",
+  "text": "Elle est médecin.",
+  "say": "Elle est médecin.",
   "voice": ""
  },
  {
@@ -33202,6 +33034,48 @@
  },
  {
   "lang": "fr",
+  "id": "1mh5co1hfn3",
+  "text": "Ma voisine ? Elle est médecin.",
+  "say": "Ma voisine ? Elle est médecin.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1i20a00lwzu",
+  "text": "Ce sont mes collègues de Bruxelles.",
+  "say": "Ce sont mes collègues de Bruxelles.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "24k5lixu3qm",
+  "text": "Mon frère ? Il est grand et gentil.",
+  "say": "Mon frère ? Il est grand et gentil.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "p6u2ex8t7g",
+  "text": "C'est mon ami.",
+  "say": "C'est mon ami.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1sgbhoew3n7",
+  "text": "C'est un petit magasin.",
+  "say": "C'est un petit magasin.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "bi7g0jf087",
+  "text": "Ce n'est pas un petit magasin.",
+  "say": "Ce n'est pas un petit magasin.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "1oux8f0dxna",
   "text": "8:30",
   "say": "8:30",
@@ -34381,48 +34255,6 @@
   "id": "1jd6f6pj3zc",
   "text": "Je cherche actuellement un appartement. (actuel)",
   "say": "Je cherche actuellement un appartement. (actuel)",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1mh5co1hfn3",
-  "text": "Ma voisine ? Elle est médecin.",
-  "say": "Ma voisine ? Elle est médecin.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1i20a00lwzu",
-  "text": "Ce sont mes collègues de Bruxelles.",
-  "say": "Ce sont mes collègues de Bruxelles.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "24k5lixu3qm",
-  "text": "Mon frère ? Il est grand et gentil.",
-  "say": "Mon frère ? Il est grand et gentil.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "p6u2ex8t7g",
-  "text": "C'est mon ami.",
-  "say": "C'est mon ami.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1sgbhoew3n7",
-  "text": "C'est un petit magasin.",
-  "say": "C'est un petit magasin.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "bi7g0jf087",
-  "text": "Ce n'est pas un petit magasin.",
-  "say": "Ce n'est pas un petit magasin.",
   "voice": ""
  },
  {
@@ -42764,216 +42596,6 @@
  },
  {
   "lang": "nl",
-  "id": "19tl0p3zlnd",
-  "text": "de koffie",
-  "say": "de koffie",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1whme9afwp7",
-  "text": "de buren",
-  "say": "de buren",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "28oa9rpf71e",
-  "text": "houden van",
-  "say": "houden van",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "i3u6n7nhgy",
-  "text": "een hekel hebben aan",
-  "say": "een hekel hebben aan",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "f3wvb36jl0",
-  "text": "lezen",
-  "say": "lezen",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "qzmnx4sxel",
-  "text": "de job",
-  "say": "de job",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1fe8v38ya3c",
-  "text": "Ik heb een hond. De hond heet Max.",
-  "say": "Ik heb een hond. De hond heet Max.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1iqa2m7hvrz",
-  "text": "Ik koop boeken voor de kinderen.",
-  "say": "Ik koop boeken voor de kinderen.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "c7gg21bx6y",
-  "text": "Ik hou van koffie.",
-  "say": "Ik hou van koffie.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "9c31y1r2bd",
-  "text": "Zij is dokter.",
-  "say": "Zij is dokter.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1r7q0t3k7ak",
-  "text": "Het boek ligt op de tafel.",
-  "say": "Het boek ligt op de tafel.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "lopd69dop",
-  "text": "We hebben leuke buren.",
-  "say": "We hebben leuke buren.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "fwfrja8hft",
-  "text": "Hij is dokter in Gent.",
-  "say": "Hij is dokter in Gent.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1ahmnmnybf3",
-  "text": "Ik heb een hond en twee katten.",
-  "say": "Ik heb een hond en twee katten.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "wndlvww295",
-  "text": "Het boek is interessant.",
-  "say": "Het boek is interessant.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1egmsxoxcwk",
-  "text": "de-woord, de hond, een hond",
-  "say": "de-woord, de hond, een hond",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1g8byobk7e7",
-  "text": "het-woord, het boek, een boek",
-  "say": "het-woord, het boek, een boek",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1vdwo6jg3qs",
-  "text": "meervoud, de boeken, boeken",
-  "say": "meervoud, de boeken, boeken",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "2bmxibuik97",
-  "text": "ontkenning, –, geen boek",
-  "say": "ontkenning, –, geen boek",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "ndly4gi8lu",
-  "text": "Rita heeft een nieuwe job: ze is verpleegster in het ziekenhuis van Hasselt. 's Morgens gaat ze met de bus naar het werk. De bus vertrekt om zeven uur aan het station. 's Middags eet ze met collega's. Ze houdt van koffie, maar niet van thee.",
-  "say": "Rita heeft een nieuwe job: ze is verpleegster in het ziekenhuis van Hasselt. 's Morgens gaat ze met de bus naar het werk. De bus vertrekt om zeven uur aan het station. 's Middags eet ze met collega's. Ze houdt van koffie, maar niet van thee.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "m1ysdvvt1q",
-  "text": "Ik heb een hond.",
-  "say": "Ik heb een hond.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "s6d4cb8ckl",
-  "text": "De hond heet Max.",
-  "say": "De hond heet Max.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "bvj8azti1r",
-  "text": "Ik lees het boek.",
-  "say": "Ik lees het boek.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "28uc88rgl6j",
-  "text": "Ik lees de boeken.",
-  "say": "Ik lees de boeken.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "lj54h56gnf",
-  "text": "Ik koop een boek.",
-  "say": "Ik koop een boek.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "lgtrcs5drg",
-  "text": "Hij drinkt geen koffie.",
-  "say": "Hij drinkt geen koffie.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "2e7dgyic2ja",
-  "text": "Hij is dokter.",
-  "say": "Hij is dokter.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "bie4ao52qb",
-  "text": "Ik heb boeken.",
-  "say": "Ik heb boeken.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1g57tizrhz6",
-  "text": "Ik koop boeken.",
-  "say": "Ik koop boeken.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1missnrrvvr",
-  "text": "De boeken liggen op de tafel.",
-  "say": "De boeken liggen op de tafel.",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "223x0ei3npm",
   "text": "de kat",
   "say": "de kat",
@@ -46411,6 +46033,20 @@
  },
  {
   "lang": "nl",
+  "id": "28oa9rpf71e",
+  "text": "houden van",
+  "say": "houden van",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "i3u6n7nhgy",
+  "text": "een hekel hebben aan",
+  "say": "een hekel hebben aan",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "1x5rzhwcysr",
   "text": "leuk vinden",
   "say": "leuk vinden",
@@ -47408,6 +47044,13 @@
   "id": "25lbi7dwcjj",
   "text": "Het park is tegenover het huis.",
   "say": "Het park is tegenover het huis.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1r7q0t3k7ak",
+  "text": "Het boek ligt op de tafel.",
+  "say": "Het boek ligt op de tafel.",
   "voice": ""
  },
  {
@@ -50698,6 +50341,13 @@
   "id": "6iytsqrinr",
   "text": "het café",
   "say": "het café",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1whme9afwp7",
+  "text": "de buren",
+  "say": "de buren",
   "voice": ""
  },
  {
@@ -67572,6 +67222,20 @@
  },
  {
   "lang": "nl",
+  "id": "f3wvb36jl0",
+  "text": "lezen",
+  "say": "lezen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "qzmnx4sxel",
+  "text": "de job",
+  "say": "de job",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "2bi15w7q55l",
   "text": "hij kwam",
   "say": "hij kwam",
@@ -70130,6 +69794,13 @@
   "id": "1sm3o0nao9z",
   "text": "het boompje",
   "say": "het boompje",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "19tl0p3zlnd",
+  "text": "de koffie",
+  "say": "de koffie",
   "voice": ""
  },
  {
