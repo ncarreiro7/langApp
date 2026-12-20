@@ -8,7 +8,7 @@ const role = (id, at, t, scene, turns) => ['fr','nl'].forEach((l, k) => { if(at[
   ROLES[l].push({id: l+'-r-'+id, st: at[l], t: t[k], m: [t[2], t[3]], scene,
     turns: turns.map(x => ({say: [x[k], each(x[2], k), each(x[3], k)], task: [x[4], x[5]], model: [x[6+k], each(x[8], k), each(x[9], k)], need: x[10+k]}))}); });
 
-role('cafe',{fr:0,nl:0},["Au café","In het café","At the café","No café"],["You're in a café in Brussels. Order a coffee.","Estás num café em Bruxelas. Pede um café."],[
+role('cafe',{fr:1,nl:1},["Au café","In het café","At the café","No café"],["You're in a café in Brussels. Order a coffee.","Estás num café em Bruxelas. Pede um café."],[
 ["Bonjour !","Goeiedag!","Hello!","Bom dia!","Say hello and ask for a coffee, politely.","Cumprimenta e pede um café, com delicadeza.","Bonjour ! Un café, s'il vous plaît.","Goeiedag! Een koffie, alstublieft.","Hello! A coffee, please.","Bom dia! Um café, por favor.","café plaît","koffie alstublieft"],
 ["Voilà. Ça fait trois euros.","Alstublieft. Dat is drie euro.","Here you are. That's three euros.","Aqui está. São três euros.","Give the money and say thank you.","Dá o dinheiro e agradece.","Voilà, merci.","Alstublieft, dank u wel.","Here you are, thank you.","Aqui tem, obrigado.","merci","dank|merci"],
 ["De rien. Je m'appelle Marc. Et vous ?","Graag gedaan. Ik heet Marc. En u?","You're welcome. My name is Marc. And you?","De nada. Chamo-me Marc. E o senhor?","Say your name.","Diz o teu nome.","Je m'appelle Ana. Enchantée !","Ik heet Ana. Aangenaam!","My name is Ana. Nice to meet you!","Chamo-me Ana. Muito prazer!","appelle|suis","heet|ben"],

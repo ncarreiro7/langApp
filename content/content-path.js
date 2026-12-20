@@ -3,11 +3,11 @@
 // without blocking core grammar. Every lesson appears in either PATH or PACKS exactly once (tools/check.mjs checks this).
 const PATH = {
 fr:[
- ["First words","Primeiras palavras",["fr-salutations","fr-nom","fr-merci","fr-etre","fr-alphabet","fr-nombres","fr-nombres2","fr-articles","fr-pardon"]],
- ["Simple sentences","Frases simples",["fr-er","fr-origine","fr-habiter","fr-voudrais","fr-avoir"]],
- ["Asking and answering","Perguntar e responder",["fr-questions","fr-negation","fr-parler"]],
+ ["First words","Primeiras palavras",["fr-salutations","fr-alphabet","fr-nom","fr-merci","fr-pardon","fr-articles","fr-etre"]],
+ ["Simple sentences","Frases simples",["fr-er","fr-questions","fr-origine","fr-voudrais","fr-avoir","fr-pouvoir","fr-nombres","fr-nombres2"]],
+ ["Asking and answering","Perguntar e responder",["fr-negation","fr-parler"]],
  ["People and things","Pessoas e coisas",["fr-possessifs","fr-tuvous","fr-adjectifs","fr-pluriel","fr-decrire","fr-ce","fr-leun","fr-cest"]],
- ["Daily life","Dia a dia",["fr-aller","fr-faire","fr-heure","fr-pronominaux","fr-manger","fr-aimer","fr-prendre","fr-vouloir","fr-pouvoir","fr-devoir","fr-ilfaut","fr-besoin","fr-hier","fr-futur"]],
+ ["Daily life","Dia a dia",["fr-aller","fr-faire","fr-heure","fr-pronominaux","fr-manger","fr-aimer","fr-prendre","fr-vouloir","fr-devoir","fr-ilfaut","fr-besoin","fr-hier","fr-futur"]],
  ["Home and town","Casa e cidade",["fr-maison","fr-prepositions","fr-mettre","fr-imperatif","fr-directions","fr-meteo"]],
  ["More verbs","Mais verbos",["fr-ir","fr-re","fr-partir","fr-voir","fr-lire","fr-ecrire"]],
  ["Past and future","Passado e futuro",["fr-passe","fr-imparfait","fr-passe-imp","fr-venir","fr-savoir","fr-dire"]],
@@ -17,11 +17,11 @@ fr:[
  ["Out and about","Lá fora",["fr-adverbes"]]
 ],
 nl:[
- ["First words","Primeiras palavras",["nl-begroeten","nl-naam","nl-bedankt","nl-zijn","nl-alfabet","nl-getallen","nl-getallen2","nl-lidwoorden","nl-sorry"]],
- ["Simple sentences","Frases simples",["nl-regel","nl-afkomst","nl-wonen","nl-wilgraag","nl-hebben"]],
- ["Asking and answering","Perguntar e responder",["nl-vragen","nl-ontkenning","nl-spreken"]],
+ ["First words","Primeiras palavras",["nl-begroeten","nl-alfabet","nl-naam","nl-bedankt","nl-sorry","nl-lidwoorden","nl-zijn"]],
+ ["Simple sentences","Frases simples",["nl-regel","nl-vragen","nl-afkomst","nl-wilgraag","nl-hebben","nl-kunnen","nl-getallen","nl-getallen2"]],
+ ["Asking and answering","Perguntar e responder",["nl-ontkenning","nl-spreken"]],
  ["People and things","Pessoas e coisas",["nl-bezit","nl-jiju","nl-adjectieven","nl-spelling","nl-meervoud","nl-beschrijven","nl-deze","nl-deeen","nl-inversie"]],
- ["Daily life","Dia a dia",["nl-gaan","nl-tijd","nl-doenmaken","nl-eten","nl-wederkerend","nl-graag","nl-willen","nl-kunnen","nl-moeten","nl-mogen","nl-nodig","nl-gisteren"]],
+ ["Daily life","Dia a dia",["nl-gaan","nl-tijd","nl-doenmaken","nl-eten","nl-wederkerend","nl-graag","nl-willen","nl-moeten","nl-mogen","nl-nodig","nl-gisteren"]],
  ["Home and town","Casa e cidade",["nl-huis","nl-voorzetsels","nl-zetten","nl-staan","nl-imperatief","nl-weg","nl-weer"]],
  ["Past and future","Passado e futuro",["nl-perfectum","nl-scheidbaar","nl-komen","nl-weten","nl-zeggen"]],
  ["Going further","Ir mais longe",["nl-vergelijken","nl-pronomen","nl-bijzin","nl-volgorde","nl-diedat","nl-als","nl-imperfectum"]],

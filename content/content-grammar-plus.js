@@ -329,6 +329,7 @@ LESSONS.nl.push(
 
 LESSONS.fr.push(
 {id:"fr-pardon", lv:"A1", u:"First steps", t:"Pardon, excusez-moi !", m:["sorry & excuse me","desculpe e com licença"], s:["Apologising and getting attention","Pedir desculpa e chamar a atenção"],
+ teach:[["en retard","late","atrasado"]],
  g:{what:["Everyday phrases to get past someone, ask politely for attention or say you are sorry.","Expressões do dia a dia para pedir passagem, chamar a atenção com delicadeza ou pedir desculpa."],
   key:[["Getting attention / passing by","Chamar a atenção / passar",["pardon","excusez-moi","excuse-moi"]],
        ["Saying sorry","Pedir desculpa",["je suis désolé","je suis désolée","pardon"]],
@@ -358,6 +359,7 @@ LESSONS.fr.push(
 
 LESSONS.nl.push(
 {id:"nl-sorry", lv:"A1", u:"First steps", t:"Sorry, excuseer!", m:["sorry & excuse me","desculpa e com licença"], s:["Apologising and getting attention","Pedir desculpa e chamar a atenção"],
+ teach:[["te laat","late","atrasado"]],
  g:{what:["Everyday Flemish phrases to get past someone, get attention politely or say you are sorry.","Expressões flamengas do dia a dia para pedir passagem, chamar a atenção com delicadeza ou pedir desculpa."],
   key:[["Getting attention / passing by","Chamar a atenção / passar",["excuseer","pardon","sorry"]],
        ["Saying sorry","Pedir desculpa",["sorry","het spijt me"]],

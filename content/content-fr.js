@@ -77,7 +77,7 @@ LESSONS.fr = [
  i:[["Irregular: learn all six forms above by heart (*ai, as, a, avons, avez, ont*).","Irregular: aprende de cor as seis formas acima (*ai, as, a, avons, avez, ont*)."],
     ["Also used for age, hunger, thirst and cold: *J'ai trente ans*, *J'ai faim*.","Também se usa para idade, fome, sede e frio: *J'ai trente ans*, *J'ai faim*."]],
  cs:[V("avoir","to have","ter",[["ai","have","tenho"],["as","have","tens"],["a","has","tem"],["avons","have","temos"],["avez","have","tem / têm"],["ont","have","têm"]])],
- teach:["mangé"],
+ teach:["mangé","cinq"],
  v:[["l'enfant","child","a criança / o filho"],["le frère","brother","o irmão"],["la sœur","sister","a irmã"],["avoir faim","to be hungry","ter fome"],["avoir soif","to be thirsty","ter sede"],["avoir froid","to be cold","ter frio"],["mon fils","my son","o meu filho"],["ma fille","my daughter","a minha filha"],["vous avez quel âge ?","how old are you?","que idade tem?"]],
  x:[["J'ai trente-deux ans.","I'm 32.","Tenho trinta e dois anos."],["Tu as faim ?","Are you hungry?","Tens fome?"],["Il a deux sœurs.","He has two sisters.","Ele tem duas irmãs."],["Nous avons un chat.","We have a cat.","Temos um gato."],["Vous avez des enfants ?","Do you have children?","Tem filhos?"],["Ils ont froid.","They are cold.","Eles têm frio."]],
  b:[["J'ai un frère et une sœur.","I have a brother and a sister.","Tenho um irmão e uma irmã."],["Vous avez soif ?","Are you thirsty?","Tem sede?"]],
@@ -358,6 +358,7 @@ LESSONS.fr = [
   q:[["Où habite Marta ?","Where does Marta live?","Onde mora a Marta?",["ixelles"]],["Où travaille son copain ?","Where does her boyfriend work?","Onde trabalha o namorado dela?",["banque"]],["Quelle langue parlent-ils à la maison ?","What language do they speak at home?","Que língua falam em casa?",["portugais"]]]}},
 
 {id:"fr-questions", u:"Grammar", t:"Poser des questions", m:["asking questions","fazer perguntas"], s:["Restaurant","Restaurante"],
+ teach:["avez","quarante","cinq","euros"],
  g:{what:["French has three ways to ask a question, from casual to formal. Question words such as *où* (where) and *combien* (how much) ask for details.","O francês tem três formas de fazer perguntas, da mais informal à mais formal. Palavras como *où* (onde) e *combien* (quanto) pedem pormenores."],
     when:[["Yes/no questions in everyday speech.","Perguntas de sim ou não no dia a dia.",[["Vous avez une table pour deux ?","Do you have a table for two?","Tem uma mesa para dois?"],["Tu as faim ?","Are you hungry?","Tens fome?"]]],
       ["To ask for information: where, when, how much.","Para pedir informações: onde, quando, quanto.",[["Où sont les toilettes ?","Where are the toilets?","Onde é a casa de banho?"],["Combien coûte le menu ?","How much is the menu?","Quanto custa o menu?"]]],

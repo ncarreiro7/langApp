@@ -115,8 +115,6 @@ const LESSON_ART = {
   'nl-bedankt':{src:'images/thanks.jpg',b:[['Alstublieft!','left:6%;top:6%','br'],['Dank u!','right:7%;top:6%','bl']]},
   'fr-origine':{src:'images/origin.jpg',b:[['Je viens du Portugal !','left:5%;top:8%','br'],['Moi, de Belgique.','right:6%;top:10%','bl']]},
   'nl-afkomst':{src:'images/origin.jpg',b:[['Ik kom uit Portugal!','left:5%;top:8%','br'],['Ik uit België.','right:6%;top:10%','bl']]},
-  'fr-habiter':{src:'images/live.jpg',b:[['Tu habites où ?','left:4%;top:22%','br'],["J'habite ici !",'right:4%;top:20%','bl']]},
-  'nl-wonen':{src:'images/live.jpg',b:[['Waar woon je?','left:4%;top:22%','br'],['Ik woon hier!','right:4%;top:20%','bl']]},
   'fr-pardon':{src:'images/pardon.jpg',b:[['Excusez-moi !','left:6%;top:7%','br'],['Pas de problème !','right:5%;top:7%','bl']]},
   'nl-sorry':{src:'images/pardon.jpg',b:[['Excuseer!','left:8%;top:7%','br'],['Geen probleem!','right:6%;top:7%','bl']]},
   'fr-nombres':{src:'images/numbers.jpg',b:[['Deux cafés !','left:6%;top:10%','br'],['Deux euros !','right:6%;top:11%','bl']]},
@@ -125,7 +123,7 @@ const LESSON_ART = {
 function lessonArtHTML(id){
   const a = LESSON_ART[id]; if(!a) return '';
   const bubbles = (a.b||[]).map(([txt,pos,tail]) => `<span class="lbbl lbbl-${tail}" style="${pos}">${esc(txt)}</span>`).join('');
-  return `<figure class="lart"><img src="${a.src}?v=20261219j" alt="" loading="lazy" decoding="async">${bubbles}</figure>`;
+  return `<figure class="lart"><img src="${a.src}?v=20261220a" alt="" loading="lazy" decoding="async">${bubbles}</figure>`;
 }
 function lessonHTML(L, withNav = false){
   const g = L.g, seen = new Set(), T = Object.fromEntries(LSECS(L));
@@ -278,6 +276,7 @@ function notes(L, pg=0){
     <div class="mean">${esc(pick(L.m))}</div>
     <div class="steps">${labels.map((l,i)=>`<button data-pg="${i}" aria-current="${i===pg}"><span>${i+1}</span>${l}</button>`).join('')}<button id="jump"><span>${labels.length+1}</span>${ui('Practice','Prática')}</button></div>
     <div class="pg">${body}</div>
+    ${(()=>{const sid={'fr-alphabet':'fr-s-u','nl-alfabet':'nl-s-g'}[L.id]; const s=sid && typeof SOUNDS!=='undefined' && (SOUNDS[lang]||[]).find(x=>x.id===sid); return s && pg===0 ? `<button class="talkbtn" id="gosnd"><b>${esc(s.t)} · ${ui('Sound training','Treino de sons')}</b><span>${esc(pick(s.m))}</span></button>` : '';})()}
     <button class="talkbtn ${SMP?'':'hide'}" id="talk"><b>${ui('Conversation with Claude','Conversa com o Claude')}</b><span>${ui('Practise this topic in a short role-play, by voice or text','Pratica este tema numa pequena encenação, por voz ou texto')}</span></button>
     <div class="dock two">${pg>0?`<button id="prev">${ui('Back','Anterior')}</button>`:''}<button class="pri" id="nxt">${pg<last?ui('Next','Seguinte')+': '+labels[pg+1]:(progOf(L.id)?.pass?ui('Practise again','Praticar outra vez'):ui('Start practice','Começar a prática'))}</button></div>
   </div>`;
@@ -286,6 +285,7 @@ function notes(L, pg=0){
   $('jump').onclick = () => startLesson(L);
   app.querySelectorAll('[data-sec]').forEach(b => b.onclick = () => { const t = $('sec-'+b.dataset.sec); if(t && t.tagName==='DETAILS') t.open = true; t && t.scrollIntoView({behavior:'smooth', block:'start'}); });
   $('talk').onclick = () => talk(L);
+  if($('gosnd')) $('gosnd').onclick = () => { const sid={'fr-alphabet':'fr-s-u','nl-alfabet':'nl-s-g'}[L.id]; const s=(SOUNDS[lang]||[]).find(x=>x.id===sid); if(s) soundPage(s); };
   $('prev') && ($('prev').onclick = () => notes(L, pg-1));
   $('nxt').onclick = () => pg<last ? notes(L, pg+1) : startLesson(L);
   bindCards(app);

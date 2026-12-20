@@ -17,7 +17,7 @@ const story = (id, at, t, rows, qs, w = []) => ['fr','nl'].forEach((l, k) => { i
     q: qs.map(q => ({q: [q[k], each(q[2], k), each(q[3], k)], o: q[4].map(o => Array.isArray(o) ? o[k] : o), at: q[5]}))}); });
 
 /* ───── Stage 1 · First words ───── */
-story('cafe',{fr:0,nl:0},["Un café, s'il vous plaît","Een koffie, alstublieft","A coffee, please","Um café, por favor"],[
+story('cafe',{fr:1,nl:1},["Un café, s'il vous plaît","Een koffie, alstublieft","A coffee, please","Um café, por favor"],[
 ["Ana","Bonjour, monsieur ! Un café, s'il vous plaît.","Goeiedag, meneer! Een koffie, alstublieft.","Hello, sir! A coffee, please.","Bom dia, senhor! Um café, por favor."],
 ["Marc","Voilà, madame. Ça fait trois euros.","Alstublieft, mevrouw. Dat is drie euro.","Here you are, madam. That's three euros.","Aqui está, minha senhora. São três euros."],
 ["Ana","Trois euros, voilà. Merci beaucoup.","Drie euro, alstublieft. Dank u wel.","Three euros, here you are. Thank you very much.","Três euros, aqui tem. Muito obrigada."],

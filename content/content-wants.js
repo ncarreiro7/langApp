@@ -2,6 +2,7 @@
 // Stage 2, right after the articles lesson. Only words taught so far (tools/vocab.mjs).
 LESSONS.fr.push(
 {id:"fr-voudrais", u:"Simple sentences", t:"Je voudrais…", m:["I'd like… / I need…","queria… / preciso de…"], s:["Asking for what you want","Pedir o que queres"],
+ teach:["trois","euros"],
  g:{what:["How to ask politely for a thing or to do something, and how to say you need something. It's what you use in every café, shop and restaurant.","Como pedir com educação uma coisa ou para fazer algo, e como dizer que precisas de alguma coisa. É o que se usa em qualquer café, loja ou restaurante."],
     key:[["I'd like + a thing","Queria + uma coisa",["je voudrais un café","je voudrais l'addition"]],
          ["I'd like to + an action","Queria + uma ação",["je voudrais payer","je voudrais réserver"]],
@@ -49,6 +50,7 @@ LESSONS.fr.push(
 );
 LESSONS.nl.push(
 {id:"nl-wilgraag", u:"Simple sentences", t:"Ik wil graag…", m:["I'd like… / I need…","queria… / preciso de…"], s:["Asking for what you want","Pedir o que queres"],
+ teach:["dat","drie","euro"],
  g:{what:["How to ask politely for a thing or to do something, and how to say you need something. It's what you use in every café, shop and restaurant.","Como pedir com educação uma coisa ou para fazer algo, e como dizer que precisas de alguma coisa. É o que se usa em qualquer café, loja ou restaurante."],
     key:[["I'd like + a thing","Queria + uma coisa",["ik wil graag een koffie","ik had graag de rekening"]],
          ["I'd like to + an action","Queria + uma ação",["ik wil graag betalen","ik wil graag reserveren"]],

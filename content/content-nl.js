@@ -41,6 +41,7 @@ LESSONS.nl = [
   q:[["Hoe oud is Miguel?","How old is Miguel?","Que idade tem o Miguel?",["34","vierendertig"]],["In welke stad zijn ze?","Which city are they in?","Em que cidade estão?",["antwerpen"]],["Hoe is Miguel?","How is Miguel today?","Como está o Miguel hoje?",["moe"]]]}},
 
 {id:"nl-hebben", u:"Irregular verbs", t:"Hebben", m:["to have","ter"], s:["Family","Família"],
+ teach:["acht"],
  g:{what:["*Hebben* means \"to have\". It is irregular: *ik heb*, but *hij heeft*.","*Hebben* significa \"ter\". É irregular: *ik heb*, mas *hij heeft*."],
     when:[["To talk about family, pets and things you have.","Para falar da família, dos animais e das coisas que se tem.",[["Ik heb twee kinderen.","I have two children.","Tenho dois filhos."],["We hebben een hond.","We have a dog.","Temos um cão."]]],
       ["To say you are hungry or thirsty.","Para dizer que se tem fome ou sede.",[["Ik heb honger.","I'm hungry.","Tenho fome."],["Heb je dorst?","Are you thirsty?","Tens sede?"]]],
@@ -126,6 +127,7 @@ LESSONS.nl = [
   q:[["Hoe gaat Paulo naar het werk?","How does Paulo get to work?","Como vai o Paulo para o trabalho?",["trein"]],["Wanneer gaan ze naar de markt?","When do they go to the market?","Quando vão ao mercado?",["zaterdag"]],["Waar gaan ze vanavond naartoe?","Where are they going tonight?","Aonde vão esta noite?",["film","cinema"]]]}},
 
 {id:"nl-kunnen", u:"Irregular verbs", t:"Kunnen", m:["can / to be able to","poder"], s:["Asking for help","Pedir ajuda"],
+ teach:["dat","zwemmen","alles"],
  g:{what:["*Kunnen* means \"can\" or \"to be able to\". It is a helper verb: another verb usually follows, at the end of the sentence.","*Kunnen* significa \"poder\" ou \"ser capaz de\". É um verbo auxiliar: normalmente vem acompanhado de outro verbo, no fim da frase."],
     when:[["To ask for help politely.","Para pedir ajuda com educação.",[["Kunt u mij helpen?","Can you help me?","Pode ajudar-me?"],["Kunt u dat herhalen?","Can you repeat that?","Pode repetir?"]]],
       ["To ask whether something is possible.","Para perguntar se algo é possível.",[["Kan ik met de kaart betalen?","Can I pay by card?","Posso pagar com cartão?"],["Ja, dat kan.","Yes, that's possible.","Sim, pode."]]],
@@ -444,7 +446,7 @@ LESSONS.nl = [
    [["hoeveel","how much","quanto"],["Hoeveel kost dat?","How much is that?","Quanto custa?"]],
    [["hoe","how","como"],["Hoe heet je?","What's your name?","Como te chamas?"]],
    [["waarom","why","porque"],["Waarom is het gesloten?","Why is it closed?","Porque está fechado?"]]]},
- teach:["raadt","aan"],
+ teach:["raadt","aan","wil","betalen","dat","hebt","vijfenveertig","euro"],
  v:[["de rekening","the bill","a conta"],["de kaart","the menu","a ementa"],["de dagschotel","dish of the day","o prato do dia"],["plat water","still water","água sem gás"],["reserveren","to book","reservar"],["de tafel","table","a mesa"],["aanraden","to recommend","recomendar"],["het menu","the set menu","o menu"],["de vis","the fish","o peixe"]],
  x:[["Hebt u een tafel voor twee?","Do you have a table for two?","Tem uma mesa para dois?"],["Wat raadt u aan?","What do you recommend?","O que recomenda?"],["Hoeveel kost de dagschotel?","How much is the dish of the day?","Quanto custa o prato do dia?"],["Hebt u de kaart in het Engels?","Do you have the menu in English?","Tem a ementa em inglês?"],["De rekening, alstublieft.","The bill, please.","A conta, por favor."]],
  b:[["Kan ik een tafel reserveren?","Can I book a table?","Posso reservar uma mesa?"],["Waar is het toilet?","Where is the toilet?","Onde é a casa de banho?"]],
