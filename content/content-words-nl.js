@@ -41,9 +41,9 @@ W('nl','nl-w-mensen',"Familie en mensen",["family and people","a família e as p
 ["de klant","the customer","o cliente","De klant is in het café.","The customer is in the café.","O cliente está no café."],
 ["het café","the café, the pub","o café (lugar)","Het café is goed.","The café is good.","O café é bom."],
 ["de buren","the neighbours","os vizinhos","De buren zijn hier.","The neighbours are here.","Os vizinhos estão aqui."]],
-{t:"Rita is verpleegster. Zij is in Gent met de familie. De vader is leraar en de moeder is dokter. De buurman is een vriend van Rita. Hij is ober in een café.",
-en:"Rita is a nurse. She is in Ghent with her family. The father is a teacher and the mother is a doctor. The neighbour is a friend of Rita's. He's a waiter in a café.",
-pt:"A Rita é enfermeira. Está em Gante com a família. O pai é professor e a mãe é médica. O vizinho é um amigo da Rita. É empregado de mesa num café.",
+{t:"Rita is dokter. Zij is in Gent met de familie. De vader is leraar en de moeder is ook dokter. De buurman is een vriend van Rita. Hij is ober in een café.",
+en:"Rita is a doctor. She is in Ghent with her family. The father is a teacher and the mother is also a doctor. The neighbour is a friend of Rita's. He's a waiter in a café.",
+pt:"A Rita é médica. Está em Gante com a família. O pai é professor e a mãe também é médica. O vizinho é um amigo da Rita. É empregado de mesa num café.",
 q:[["Wie is leraar?","Who is a teacher?","Quem é professor?",["vader"]],["Wie is ober?","Who is a waiter?","Quem é empregado de mesa?",["buurman","vriend"]]]});
 
 W('nl','nl-w-eten',"Eten en drinken",["food and drink","comida e bebida"],[
@@ -76,7 +76,7 @@ W('nl','nl-w-stad',"In de stad",["places in town","lugares na cidade"],[
 ["de winkel","the shop","a loja","De winkel is in de Kerkstraat.","The shop is in Kerkstraat.","A loja fica na Kerkstraat."],
 ["de supermarkt","the supermarket","o supermercado","De supermarkt is groot.","The supermarket is big.","O supermercado é grande."],
 ["de bakker","the baker, the bakery","o padeiro, a padaria","Het brood van de bakker is lekker.","The baker's bread is tasty.","O pão do padeiro é bom."],
-["de apotheek","the chemist's","a farmácia","De verpleegster is in de apotheek.","The nurse is at the chemist's.","A enfermeira está na farmácia."],
+["de apotheek","the chemist's","a farmácia","De dokter is in de apotheek.","The doctor is at the chemist's.","O médico está na farmácia."],
 ["de bank","the bank","o banco","Waar is de bank, alstublieft?","Where is the bank, please?","Onde fica o banco, por favor?"],
 ["de post","the post office, the post","os correios","Waar is de post?","Where is the post office?","Onde ficam os correios?"],
 ["op","on, at","em, em cima de","Het zout is op de tafel.","The salt is on the table.","O sal está em cima da mesa."],
@@ -214,9 +214,9 @@ W('nl','nl-w-kleuren',"Kleuren en eigenschappen",["colours and describing words"
 ["leuk","nice, fun","giro, divertido","Het park is leuk voor de kinderen.","The park is fun for the children.","O parque é divertido para as crianças."],
 ["duur","expensive","caro","Het appartement is duur.","The flat is expensive.","O apartamento é caro."],
 ["rustig","quiet, calm","calmo","De straat is heel rustig.","The street is very quiet.","A rua é muito calma."]],
-{t:"De buurvrouw van Paulo is jong, lang en blond. De deur van het huis is blauw en de tuin is heel groen. Zij is verpleegster. Het werk is soms moeilijk, maar ook heel interessant.",
-en:"Paulo's neighbour is young, tall and blonde. The door of the house is blue and the garden is very green. She's a nurse. The work is sometimes difficult, but also very interesting.",
-pt:"A vizinha do Paulo é jovem, alta e loura. A porta da casa é azul e o jardim é muito verde. É enfermeira. O trabalho às vezes é difícil, mas também muito interessante.",
+{t:"De buurvrouw van Paulo is jong, lang en blond. De deur van het huis is blauw en de tuin is heel groen. Zij is dokter. Het werk is soms moeilijk, maar ook heel interessant.",
+en:"Paulo's neighbour is young, tall and blonde. The door of the house is blue and the garden is very green. She's a doctor. The work is sometimes difficult, but also very interesting.",
+pt:"A vizinha do Paulo é jovem, alta e loura. A porta da casa é azul e o jardim é muito verde. É médica. O trabalho às vezes é difícil, mas também muito interessante.",
 q:[["Welke kleur heeft de deur?","What colour is the door?","De que cor é a porta?",["blauw"]],["Hoe is het werk?","What is the work like?","Como é o trabalho?",["interessant","moeilijk"]]]});
 
 W('nl','nl-w-dagen',"Dagen en momenten",["days and parts of the day","os dias e as partes do dia"],[
