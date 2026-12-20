@@ -47251,16 +47251,23 @@
  },
  {
   "lang": "nl",
-  "id": "11ewo1o9suv",
-  "text": "ij / ei",
-  "say": "ij, ei",
+  "id": "j92dfizgu7",
+  "text": "nacht",
+  "say": "nacht",
   "voice": ""
  },
  {
   "lang": "nl",
-  "id": "ph1zqyimp1",
-  "text": "g, ch, h",
-  "say": "g, ch, h",
+  "id": "ikke2vgt43",
+  "text": "school",
+  "say": "school",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1bt3jpfp0ei",
+  "text": "fijne",
+  "say": "fijne",
   "voice": ""
  },
  {
@@ -68972,13 +68979,6 @@
  },
  {
   "lang": "nl",
-  "id": "ikke2vgt43",
-  "text": "school",
-  "say": "school",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "1p934jnkmmu",
   "text": "schoen",
   "say": "schoen",
@@ -69003,13 +69003,6 @@
   "id": "udhveccef3",
   "text": "haan",
   "say": "haan",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "j92dfizgu7",
-  "text": "nacht",
-  "say": "nacht",
   "voice": ""
  },
  {
