@@ -337,7 +337,7 @@ W('nl','nl-w-werk',"Op het werk",["at work and official papers","no trabalho e p
 ["tot","until, as far as","até","De bus rijdt tot het station.","The bus goes as far as the station.","O autocarro vai até à estação."],
 ["open","open","aberto","De bank is open in de ochtend.","The bank is open in the morning.","O banco está aberto de manhã."],
 ["het project","the project","o projeto","Het project begint in maart.","The project starts in March.","O projeto começa em março."],
-["de les","the class, the lesson","a aula","De les Nederlands is op dinsdag.","The Dutch class is on Tuesday.","A aula de neerlandês é à terça-feira."],
+["de les","the class, the lesson","a aula","De les Nederlands is op dinsdag.","The Dutch class is on Tuesday.","A aula de holandês é à terça-feira."],
 ["schrijven","to write","escrever","Ik schrijf mijn naam op de deur.","I write my name on the door.","Escrevo o meu nome na porta."],
 ["de mail","the email","o e-mail","Ik schrijf een mail naar de baas.","I'm writing an email to the boss.","Escrevo um e-mail ao chefe."],
 ["het document","the document","o documento","Het document ligt op de tafel.","The document is on the table.","O documento está em cima da mesa."],

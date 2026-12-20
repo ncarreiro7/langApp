@@ -61,7 +61,7 @@ LESSONS.fr.push(
 
 LESSONS.nl.push(
 {id:"nl-jiju", u:"First steps", t:"Jij of u?", m:["formal & informal 'you'","tratamento formal e informal"], s:["Polite or familiar","Formal ou informal"],
- g:{what:["Dutch has two words for \"you\": *jij* (or *je*) for people you know well, *u* to be polite. In Flanders *u* is used a lot.","O neerlandês tem duas palavras para \"tu / você\": *jij* (ou *je*) para pessoas que conheces bem, *u* para ser educado. Na Flandres usa-se muito o *u*."],
+ g:{what:["Dutch has two words for \"you\": *jij* (or *je*) for people you know well, *u* to be polite. In Flanders *u* is used a lot.","O holandês tem duas palavras para \"tu / você\": *jij* (ou *je*) para pessoas que conheces bem, *u* para ser educado. Na Flandres usa-se muito o *u*."],
     when:[["*U*: strangers, shops, offices, older people, the doctor.","*U*: desconhecidos, lojas, serviços, pessoas mais velhas, o médico.",[["Wat wenst u?","What would you like?","O que deseja?"],["Hebt u een afspraak?","Do you have an appointment?","Tem consulta marcada?"]]],
       ["*Jij / je*: friends, family, children, colleagues.","*Jij / je*: amigos, família, crianças, colegas.",[["Kom je vanavond?","Are you coming tonight?","Vens esta noite?"],["Heb jij een broer?","Do you have a brother?","Tens um irmão?"]]],
       ["In Flanders, *u* is used more than in the Netherlands, sometimes even with grandparents or parents-in-law.","Na Flandres usa-se *u* mais do que nos Países Baixos, às vezes até com os avós ou os sogros.",[["Oma, wilt u koffie?","Grandma, would you like coffee?","Avó, quer café?"]]],
@@ -91,7 +91,7 @@ LESSONS.nl.push(
       ["Tal como em Portugal, na Flandres trata-se muita gente por *u*, mais do que nos Países Baixos.",[["Mevrouw, hebt u een pen?","Madam, do you have a pen?","Minha senhora, tem uma caneta?"]]],
       ["*Jullie* = *vocês* (informal); *u* serve para uma ou várias pessoas.",[["Hebben jullie honger?","Are you hungry?","Vocês têm fome?"]]]]},
  i:[["*Jij* (stressed) or *je* (unstressed): one person you know well.","*Jij* (com ênfase) ou *je* (sem ênfase): uma pessoa que conheces bem.",[["Jij bent mijn vriend.","You're my friend.","Tu és meu amigo."],["Ben je moe?","Are you tired?","Estás cansado?"]]],
-    ["*U* + verb with ‑t: to be polite, to one person or more.","*U* + verbo com ‑t: para ser educado, com uma ou mais pessoas.",[["U spreekt goed Nederlands.","You speak Dutch well.","O senhor fala bem neerlandês."]]],
+    ["*U* + verb with ‑t: to be polite, to one person or more.","*U* + verbo com ‑t: para ser educado, com uma ou mais pessoas.",[["U spreekt goed Nederlands.","You speak Dutch well.","O senhor fala bem holandês."]]],
     ["In a question the verb comes first: *Spreekt u…?* keeps the ‑t, *Spreek je…?* drops it.","Numa pergunta o verbo vem primeiro: *Spreekt u…?* mantém o ‑t, *Spreek je…?* perde-o.",[["Spreekt u Frans?","Do you speak French?","Fala francês?"],["Spreek je Engels?","Do you speak English?","Falas inglês?"]]],
     ["\"Your\": *uw* (polite), *jouw* or *je* (informal).","\"Teu / seu\": *uw* (formal), *jouw* ou *je* (informal).",[["Uw naam, alstublieft?","Your name, please?","O seu nome, por favor?"],["Is dat je auto?","Is that your car?","Esse carro é teu?"]]],
     ["*Alstublieft / dank u* with *u*; *alsjeblieft / dank je* with *jij*.","*Alstublieft / dank u* com *u*; *alsjeblieft / dank je* com *jij*.",[["Dank je, Tom!","Thanks, Tom!","Obrigado, Tom!"]]],

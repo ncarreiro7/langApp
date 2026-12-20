@@ -214,7 +214,7 @@ function home(){
   app.innerHTML = `
   <section class="hero"><div class="wrap">
     <h1>${lang==='fr'?'Français':'Nederlands'}</h1>
-    <p>${lang==='fr'?ui('Belgian French: read, write and speak with confidence at A1–A2, ready to start B1','Francês da Bélgica: ler, escrever e falar com confiança no nível A1–A2, pronto para começar o B1'):ui('Flemish Dutch: read, write and speak with confidence at A1–A2, ready to start B1','Neerlandês da Flandres: ler, escrever e falar com confiança no nível A1–A2, pronto para começar o B1')}</p>
+    <p>${lang==='fr'?ui('Belgian French: read, write and speak with confidence at A1–A2, ready to start B1','Francês da Bélgica: ler, escrever e falar com confiança no nível A1–A2, pronto para começar o B1'):ui('Flemish Dutch: read, write and speak with confidence at A1–A2, ready to start B1','Holandês da Flandres: ler, escrever e falar com confiança no nível A1–A2, pronto para começar o B1')}</p>
     <div class="stats">
       <div class="stat"><b>${a1.filter(l=>progOf(l.id)?.pass).length}/${a1.length}</b><span>${ui('A1 lessons mastered','lições A1 dominadas')}</span></div>
       <div class="stat"><b>${a2.filter(l=>progOf(l.id)?.pass).length}/${a2.length}</b><span>${ui('A2 lessons mastered','lições A2 dominadas')}</span></div>

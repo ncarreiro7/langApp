@@ -63,7 +63,7 @@ const pick = p => trl==='pt' ? p[1] : p[0];
 const ui = (en, pt) => trl==='pt' ? pt : en;
 const cell = c => typeof c==='string' ? esc(c) : esc(c[0]) + (tr(c) ? `<small>${esc(tr(c))}</small>` : '');
 const passMark = n => Math.ceil(n*2/3);
-const langName = () => lang==='fr' ? ui('French','francês') : ui('Dutch','neerlandês');
+const langName = () => lang==='fr' ? ui('French','francês') : ui('Dutch','holandês');
 
 // One lesson per id: if a file is loaded twice or an old copy lingers, the last definition wins.
 for(const l of Object.keys(LESSONS)){
@@ -74,7 +74,7 @@ for(const l of Object.keys(LESSONS)){
 
 const OLD_A2 = new Set(['fr-passe','nl-scheidbaar','nl-perfectum']);
 const UORD = ['First steps','Irregular verbs','Regular verbs','Building blocks','Everyday topics','Grammar','Dutch specials'];
-const UPT = {'First steps':'Primeiros passos','Irregular verbs':'Verbos irregulares','Regular verbs':'Verbos regulares','Building blocks':'Bases da língua','Everyday topics':'Situações do dia a dia','Grammar':'Gramática','Dutch specials':'Particularidades do neerlandês'};
+const UPT = {'First steps':'Primeiros passos','Irregular verbs':'Verbos irregulares','Regular verbs':'Verbos regulares','Building blocks':'Bases da língua','Everyday topics':'Situações do dia a dia','Grammar':'Gramática','Dutch specials':'Particularidades do holandês'};
 const lvl = L => L.lv || (OLD_A2.has(L.id) ? 'A2' : 'A1');
 
 /* The learning path (content-path.js) sets the order and the stage headings. A lesson missing from it falls back to

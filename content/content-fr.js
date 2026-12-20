@@ -179,7 +179,7 @@ LESSONS.fr = [
       ["*Apprendre* (to learn) and *comprendre* (to understand) work the same way.","*Apprendre* (aprender) e *comprendre* (compreender) funcionam da mesma maneira.",
         [[["Nous","we","nós"],["apprenons","learn","aprendemos"],["le français.","French","francês"]],
          [["Tu","you","tu"],["comprends","understand","compreendes"],["la question ?","the question","a pergunta"]],
-         [["Ils","they","eles"],["comprennent","understand","compreendem"],["le néerlandais.","Dutch","neerlandês"]]],
+         [["Ils","they","eles"],["comprennent","understand","compreendem"],["le néerlandais.","Dutch","holandês"]]],
         [["Subject","Sujeito"],["Verb","Verbo"],["What","O quê"]]]],
     watch:[["The plural has one *n* with *nous* and *vous*, but two with *ils / elles*.","No plural, *nous* e *vous* têm um *n*, mas *ils / elles* têm dois.",[["Ils prennent le tram.","They take the tram.","Eles apanham o elétrico."],["Ils prenent le tram.",false]]],
       ["*Je* and *tu* end in *‑ds*; *il / elle* ends in *‑d*, with no *t*.","*Je* e *tu* terminam em *‑ds*; *il / elle* termina em *‑d*, sem *t*.",[["Je comprends.","I understand.","Compreendo."],["Je comprend.",false],["Il comprend.","He understands.","Ele compreende."]]],

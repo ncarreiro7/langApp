@@ -26,7 +26,7 @@ ask([2,2],[
 ["Vous fumez ?","Rookt u?","Do you smoke?","Fuma?","Non, je ne fume pas.","Nee, ik rook niet.","No, I don't smoke.","Não, não fumo.","oui|non|fume|jamais","ja|nee|rook|nooit"],
 ["De l'eau plate ou pétillante ?","Plat of bruisend water?","Still or sparkling water?","Água sem gás ou com gás?","De l'eau plate, s'il vous plaît.","Plat water, alstublieft.","Still water, please.","Água sem gás, por favor.","plate|petillante","plat|bruisend"],
 ["Vous parlez français ?",null,"Do you speak French?","Fala francês?","Un peu. Parlez lentement, s'il vous plaît.",null,"A little. Speak slowly, please.","Um pouco. Fale devagar, por favor.","oui|non|peu|lentement|parle",""],
-[null,"Spreekt u Nederlands?","Do you speak Dutch?","Fala neerlandês?",null,"Een beetje. Kunt u trager spreken?","A little. Can you speak more slowly?","Um pouco. Pode falar mais devagar?","","ja|nee|beetje|trager|spreek"]]);
+[null,"Spreekt u Nederlands?","Do you speak Dutch?","Fala holandês?",null,"Een beetje. Kunt u trager spreken?","A little. Can you speak more slowly?","Um pouco. Pode falar mais devagar?","","ja|nee|beetje|trager|spreek"]]);
 
 ask([3,3],[
 ["Quel est votre numéro de GSM ?","Wat is uw gsm-nummer?","What's your mobile number?","Qual é o seu número de telemóvel?","C'est le 0470 12 34 56.","Het is 0470 12 34 56.","It's 0470 12 34 56.","É o 0470 12 34 56.","",""],
@@ -56,7 +56,7 @@ ask([5,5],[
 ["Qu'est-ce que vous allez faire demain ?","Wat gaat u morgen doen?","What are you going to do tomorrow?","O que vai fazer amanhã?","Demain, je vais travailler.","Morgen ga ik werken.","Tomorrow I'm going to work.","Amanhã vou trabalhar.","vais|rien|allons","ga|niets|gaan|werk"]]);
 
 ask([7,6],[
-["Pourquoi apprenez-vous le français ?","Waarom leert u Nederlands?",["Why are you learning French?","Why are you learning Dutch?"],["Porque está a aprender francês?","Porque está a aprender neerlandês?"],"Je veux travailler ici.","Ik wil hier werken.","I want to work here.","Quero trabalhar aqui.","",""],
+["Pourquoi apprenez-vous le français ?","Waarom leert u Nederlands?",["Why are you learning French?","Why are you learning Dutch?"],["Porque está a aprender francês?","Porque está a aprender holandês?"],"Je veux travailler ici.","Ik wil hier werken.","I want to work here.","Quero trabalhar aqui.","",""],
 ["Vous avez passé un bon week-end ?","Hebt u een goed weekend gehad?","Did you have a good weekend?","Teve um bom fim de semana?","Oui, je suis allé à Gand.","Ja, ik ben naar Gent gegaan.","Yes, I went to Ghent.","Sim, fui a Gante.","oui|non|ai|suis","ja|nee|heb|ben"],
 ["Vous savez conduire ?","Kunt u autorijden?","Can you drive?","Sabe conduzir?","Oui, mais je n'ai pas de voiture.","Ja, maar ik heb geen auto.","Yes, but I don't have a car.","Sim, mas não tenho carro.","oui|non|sais","ja|nee|kan"],
 ["Quelle est votre adresse, s'il vous plaît ?","Wat is uw adres, alstublieft?","What's your address, please?","Qual é a sua morada, por favor?","J'habite rue de la Gare, numéro douze.","Ik woon in de Kerkstraat, nummer twaalf.",["I live at number twelve, rue de la Gare.","I live at number twelve, Kerkstraat."],["Moro na rue de la Gare, número doze.","Moro na Kerkstraat, número doze."],"",""]]);

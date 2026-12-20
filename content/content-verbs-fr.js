@@ -36,7 +36,7 @@ LESSONS.fr.push(
  tf:[["Nous finons à cinq heures.",false,"In the plural, add ‑iss‑: nous finissons.","No plural junta-se ‑iss‑: nous finissons."],["Tu choisis le vin ?",true,"Tu → ‑is: tu choisis.","Tu → ‑is: tu choisis."],["J'ai fini mon travail.",true,"Passé composé: avoir + participle in ‑i.","Passé composé: avoir + particípio em ‑i."]],
  r:{t:"Inès travaille dans une banque à Namur. Elle finit à cinq heures. Après le travail, elle fait les courses au supermarché. Elle choisit des légumes et du fromage. Le soir, elle réfléchit à son examen de néerlandais. Elle veut réussir !",
   en:"Inès works in a bank in Namur. She finishes at five. After work she does the shopping at the supermarket. She chooses vegetables and cheese. In the evening she thinks about her Dutch exam. She wants to pass!",
-  pt:"A Inès trabalha num banco em Namur. Acaba às cinco. Depois do trabalho, faz as compras no supermercado. Escolhe legumes e queijo. À noite, pensa no exame de neerlandês. Quer passar!",
+  pt:"A Inès trabalha num banco em Namur. Acaba às cinco. Depois do trabalho, faz as compras no supermercado. Escolhe legumes e queijo. À noite, pensa no exame de holandês. Quer passar!",
   q:[["À quelle heure finit Inès ?","What time does Inès finish?","A que horas acaba a Inès?",["cinq","5"]],["Qu'est-ce qu'elle choisit ?","What does she choose?","O que escolhe ela?",["legumes","fromage"]],["À quoi réfléchit-elle le soir ?","What does she think about in the evening?","Em que pensa ela à noite?",["examen","neerlandais"]]]}},
 
 {id:"fr-re", u:"Regular verbs", t:"Les verbes en ‑re (attendre)", m:["regular ‑re verbs","verbos regulares em ‑re"], s:["Waiting & shopping","Esperas e compras"],

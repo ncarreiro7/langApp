@@ -86,7 +86,7 @@ LESSONS.nl.push(
       ["The verb of the action goes to the very end, after everything else.","O verbo da ação vai para o fim, depois de tudo o resto.",[P("Ik wil graag hier betalen.","I'd like to pay here.","Queria pagar aqui."),["Ik wil graag betalen hier.",false]]],
       ["*Nodig* goes at the end too.","*Nodig* também vai para o fim.",[P("Ik heb water nodig.","I need water.","Preciso de água."),["Ik heb nodig water.",false]]]],
     cmp:[["*Ik wil graag* = «queria»; à letra, «quero com gosto».",[P("Ik wil graag een broodje.","I'd like a roll.","Queria uma sandes.")]],
-      ["Em português o verbo fica junto do «queria»; em neerlandês vai para o fim da frase.",[P("Ik wil graag hier bestellen.","I'd like to order here.","Queria pedir aqui.")]]]},
+      ["Em português o verbo fica junto do «queria»; em holandês vai para o fim da frase.",[P("Ik wil graag hier bestellen.","I'd like to order here.","Queria pedir aqui.")]]]},
  i:[["*Ik wil graag* / *ik had graag* + thing: I'd like.","*Ik wil graag* / *ik had graag* + coisa: queria.",[P("Ik had graag een koffie.","I'd like a coffee.","Queria um café.")]],
     ["*Ik wil graag* + … + verb at the end: I'd like to.","*Ik wil graag* + … + verbo no fim: queria (fazer).",[P("Ik wil graag bestellen.","I'd like to order.","Queria pedir.")]],
     ["*Ik heb* + thing + *nodig*: I need.","*Ik heb* + coisa + *nodig*: preciso de.",[P("Ik heb een tafel nodig.","I need a table.","Preciso de uma mesa.")]]],

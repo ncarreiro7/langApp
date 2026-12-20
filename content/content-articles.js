@@ -68,7 +68,7 @@ LESSONS.nl.push(
       ["\"Not a\" is *geen*, not *niet een*.","\"Não… um\" diz-se *geen*, e não *niet een*.",[["Ik heb geen auto.","I don't have a car.","Não tenho carro."]]]],
     cmp:[["A lógica é a do português: *de / het* = o / a; *een* = um / uma.",[["Ik heb een hond. De hond heet Max.","I have a dog. The dog is called Max.","Tenho um cão. O cão chama-se Max."]]],
       ["*De* e *het* não correspondem a masculino e feminino: *het station* é «a estação», *de hond* é «o cão».",[["Het station is ginder.","The station is over there.","A estação fica ali."]]],
-      ["Para gostos gerais, o neerlandês não usa artigo, como o português.",[["Ik hou van koffie.","I like coffee.","Gosto de café."]]]]},
+      ["Para gostos gerais, o holandês não usa artigo, como o português.",[["Ik hou van koffie.","I like coffee.","Gosto de café."]]]]},
  i:[["*de / het* (the): a specific, known thing. *een* (a): any one, new information.","*de / het* = o / a (algo concreto, já conhecido); *een* = um / uma (um qualquer, informação nova). A lógica é a do português.",[["Ik heb een hond. De hond heet Max.","I have a dog. The dog is called Max.","Tenho um cão. O cão chama-se Max."]]],
     ["The plural indefinite has *no article*: *een boek* → *boeken*.","O plural indefinido *não leva artigo*: *een boek* → *boeken* (livros).",[["Ik koop boeken.","I'm buying books.","Compro livros."]]],
     ["The plural definite is always *de*: *het boek* → *de boeken*.","O plural definido é sempre *de*: *het boek* → *de boeken*.",[["De boeken liggen op de tafel.","The books are on the table.","Os livros estão em cima da mesa."]]],

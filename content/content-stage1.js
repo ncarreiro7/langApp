@@ -420,7 +420,7 @@ LESSONS.nl.push(
       ["Return the question: *en u?* (polite), *en jij?* (friends).","Para devolver a pergunta: *en u?* (formal), *en jij?* (amigos).",[P("Ik heet Tom, en jij?","My name is Tom, and you?","Chamo-me Tom, e tu?")]],
       ["Use *is* with *mijn naam*, and *heet* with *ik*. Don't mix them.","Usa *is* com *mijn naam* e *heet* com *ik*. Não os mistures.",[P("Mijn naam is Ana.","My name is Ana.","O meu nome é Ana."),["Mijn naam heet Ana.",false]]]],
     cmp:[["*Ik heet* = «chamo-me»; *ik ben* = «sou».",[P("Ik heet Nuno.","My name is Nuno.","Chamo-me Nuno.")]],
-      ["Em português dizemos «sou o Pedro», com artigo; em neerlandês o nome vai sem artigo.",[P("Ik ben Pedro.","I'm Pedro.","Sou o Pedro.")]]]},
+      ["Em português dizemos «sou o Pedro», com artigo; em holandês o nome vai sem artigo.",[P("Ik ben Pedro.","I'm Pedro.","Sou o Pedro.")]]]},
  i:[["*Ik heet* + name: my name is. *Ik ben* + name: I'm.","*Ik heet* + nome: chamo-me. *Ik ben* + nome: sou.",[P("Ik heet Tom.","My name is Tom.","Chamo-me Tom.")]],
     ["*Aangenaam*: nice to meet you.","*Aangenaam*: muito prazer.",[P("Aangenaam, meneer.","Nice to meet you, sir.","Muito prazer, senhor.")]],
     ["Asking: *hoe heet u?* (polite), *hoe heet je?* (friends).","Para perguntar: *hoe heet u?* (formal), *hoe heet je?* (amigos).",[P("Hoe heet u, mevrouw?","What's your name, madam?","Como se chama, minha senhora?")]]],
@@ -527,12 +527,12 @@ LESSONS.nl.push(
 
 // 6 ─ The alphabet & tricky sounds
 {id:"nl-alfabet", u:"First steps", t:"Het alfabet", m:["the alphabet & tricky sounds","o alfabeto e sons difíceis"], s:["Letters and sounds","Letras e sons"],
- g:{what:["The Dutch alphabet has the same 26 letters as English, plus *ij*. Here you learn the letters and the trickiest Flemish sounds: *ij, g, ch, h, sch, w*.","O alfabeto neerlandês tem as mesmas 26 letras, mais o *ij*. Aqui aprendes as letras e os sons flamengos mais difíceis: *ij, g, ch, h, sch, w*."],
+ g:{what:["The Dutch alphabet has the same 26 letters as English, plus *ij*. Here you learn the letters and the trickiest Flemish sounds: *ij, g, ch, h, sch, w*.","O alfabeto holandês tem as mesmas 26 letras, mais o *ij*. Aqui aprendes as letras e os sons flamengos mais difíceis: *ij, g, ch, h, sch, w*."],
     key:[["Throat & breath sounds","Sons de garganta e sopro",["g / ch","h","sch"]],
-         ["Special Dutch sounds","Sons especiais do neerlandês",["ij / ei","w (softer)","ui / eu / oe / uu"]],
+         ["Special Dutch sounds","Sons especiais do holandês",["ij / ei","w (softer)","ui / eu / oe / uu"]],
          ["To describe spelling","Para descrever a escrita",["met twee l'en","met een hoofdletter","met een lange ij"]]],
     when:[["To spell names letter by letter.","Para soletrar nomes letra a letra.",[P("Ana: A, N, A.","Ana: A, N, A.","Ana: A, N, A."),P("Pedro: P, E, D, R, O.","Pedro: P, E, D, R, O.","Pedro: P, E, D, R, O.")]],
-      ["To tell the tricky Dutch letters apart.","Para distinguir as letras difíceis do neerlandês.",[P("Gent: G, E, N, T.","Gent: G, E, N, T.","Gent: G, E, N, T."),P("Hasselt: H, A, S, S, E, L, T.","Hasselt: H, A, S, S, E, L, T.","Hasselt: H, A, S, S, E, L, T.")]]],
+      ["To tell the tricky Dutch letters apart.","Para distinguir as letras difíceis do holandês.",[P("Gent: G, E, N, T.","Gent: G, E, N, T.","Gent: G, E, N, T."),P("Hasselt: H, A, S, S, E, L, T.","Hasselt: H, A, S, S, E, L, T.","Hasselt: H, A, S, S, E, L, T.")]]],
     how:[["Spell a name letter by letter.","Soletra um nome letra a letra.",
         [["Ana",P("A, N, A.","A, N, A","A, N, A")],["Silva",P("S, I, L, V, A.","S, I, L, V, A","S, I, L, V, A")]],
         [["Name","Nome"],["Letters","Letras"]]],
@@ -614,7 +614,7 @@ LESSONS.nl.push(
 
 // 8 ─ Numbers 20–1000
 {id:"nl-getallen2", u:"First steps", t:"De getallen (20–1000)", m:["numbers 20 to 1000","os números de 20 a 1000"], s:["Bigger prices and ages","Preços e idades maiores"],
- g:{what:["The tens, the numbers in between, and 100 and 1000. From 21 on, Dutch says the unit before the ten.","As dezenas, os números intermédios e 100 e 1000. A partir do 21, o neerlandês diz a unidade antes da dezena."],
+ g:{what:["The tens, the numbers in between, and 100 and 1000. From 21 on, Dutch says the unit before the ten.","As dezenas, os números intermédios e 100 e 1000. A partir do 21, o holandês diz a unidade antes da dezena."],
     key:[["To give a price","Para dizer um preço",["het kost … euro","dat is … euro"]],
          ["To give an age","Para dizer a idade",["ik ben … jaar"]]],
     when:[["Prices.","Preços.",[P("Het kost vijfentwintig euro.","It costs twenty-five euros.","Custa vinte e cinco euros."),P("Dat is honderd euro.","That's a hundred euros.","São cem euros.")]],

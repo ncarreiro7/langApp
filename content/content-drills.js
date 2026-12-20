@@ -162,7 +162,7 @@ drill([null,'nl-inversie'],[
 ["start:Vanavond",null,null,"Je kookt vanavond.","Vanavond kook je.","Tonight you're cooking.","Hoje à noite cozinhas tu."],
 ["start:Soms",null,null,"Hij drinkt soms thee.","Soms drinkt hij thee.","Sometimes he drinks tea.","Às vezes ele bebe chá."],
 ["start:Vandaag",null,null,"Mijn broer is vandaag ziek.","Vandaag is mijn broer ziek.","Today my brother is ill.","Hoje o meu irmão está doente."],
-["start:In België",null,null,"We spreken in België Nederlands.","In België spreken we Nederlands.","In Belgium we speak Dutch.","Na Bélgica falamos neerlandês."]]);
+["start:In België",null,null,"We spreken in België Nederlands.","In België spreken we Nederlands.","In Belgium we speak Dutch.","Na Bélgica falamos holandês."]]);
 
 drill(['fr-besoin','nl-nodig'],[
 ["gap","J'ai besoin ___ argent.","d'|d’","Ik heb geld ___.","nodig","I need money.","Preciso de dinheiro."],
@@ -373,7 +373,7 @@ drill(['fr-adverbes','nl-omte'],[
 ["join:om … te",null,null,"Ze belt. Ze maakt een afspraak.","Ze belt om een afspraak te maken.","She's phoning to make an appointment.","Ela telefona para marcar uma consulta."],
 ["join:om … te",null,null,"Ik spaar. Ik koop een auto.","Ik spaar om een auto te kopen.","I'm saving to buy a car.","Estou a poupar para comprar um carro."],
 ["gap",null,null,"Ik heb geen tijd om ___ koken.","te","I don't have time to cook.","Não tenho tempo para cozinhar."],
-["gap",null,null,"Ik probeer Nederlands ___ spreken.","te","I'm trying to speak Dutch.","Estou a tentar falar neerlandês."],
+["gap",null,null,"Ik probeer Nederlands ___ spreken.","te","I'm trying to speak Dutch.","Estou a tentar falar holandês."],
 ["gap",null,null,"We gaan naar de zee ___ te zwemmen.","om","We're going to the sea to swim.","Vamos à praia para nadar."]]);
 
 drill([null,'nl-verkleinwoorden'],[
