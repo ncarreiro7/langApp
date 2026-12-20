@@ -29,7 +29,7 @@ Check every new lesson and feature against these.
 7. **Progress needs proof.** A lesson is mastered only by passing it (section 4). Never lower a pass mark to make a lesson easier: fix the lesson.
 8. **Nothing is learned once.** Practice mixes the new rule with older ones. Everything mastered enters spaced review, and new lessons reuse earlier words.
 9. **All four skills** in every lesson: reading, writing, listening, speaking. A missing microphone or voice never blocks progress.
-10. **Useful in Belgium this week:** shop, commune / gemeente, doctor, work, train, neighbours. No artificial sentences.
+10. **Useful in Belgium this week:** focus vocabulary and examples on **groceries**, **restaurant**, **services** (municipality / commune / gemeente, doctor, house maintenance, police, car, house cleaning), and **office** (rooms, meetings, chit-chat, duties, obligations, must-dos, dailies). No artificial sentences.
 
 **Why it works this way** (research behind the design; keep these when you change something):
 - *Spaced retrieval* beats re-reading: reviews at growing intervals, answers typed or said from memory.
@@ -40,7 +40,7 @@ Check every new lesson and feature against these.
 - *Correction at once, with the reason*, then another try.
 
 ## 3. Language rules
-- **Portuguese is pt-PT, never Brazilian:** comboio, autocarro, elétrico, ementa, casa de banho, telemóvel, pequeno-almoço, "tenho de", enclitic pronouns ("ajudar-me", "levanto-me"), **"estar a + infinitivo"** ("estou a aprender", never "estou aprendendo").
+- **Portuguese is pt-PT, never Brazilian:** comboio, autocarro, elétrico, ementa, casa de banho, telemóvel, pequeno-almoço, **"holandês"** (never "neerlandês"), "tenho de", enclitic pronouns ("ajudar-me", "levanto-me"), **"estar a + infinitivo"** ("estou a aprender", never "estou aprendendo").
 - **French is Belgian:** septante, nonante (but quatre-vingts), déjeuner = breakfast, dîner = lunch, souper = dinner, GSM, kot, une farde.
 - **Dutch is Flemish:** goeiedag, gsm, frietjes, dagschotel, hebt u, ginder, goesting, job.
 - **English explanations never refer to Portuguese** (no "= não falo", no "unlike Portuguese"). Comparisons go only in the pt strings and in `cmp`. Translating a sentence about a Portuguese person ("I'm Portuguese") is fine.
