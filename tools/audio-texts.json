@@ -11859,6 +11859,20 @@
  },
  {
   "lang": "fr",
+  "id": "29831523aus",
+  "text": "le nom",
+  "say": "le nom",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "21ghzdjevi3",
+  "text": "le prénom",
+  "say": "le prénom",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "186xsev8nvy",
   "text": "et vous ?",
   "say": "et vous ?",
@@ -12328,9 +12342,30 @@
  },
  {
   "lang": "fr",
+  "id": "21n1r5rpljd",
+  "text": "j'habite",
+  "say": "j'habite",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "ehel9g1q3r",
   "text": "d'où",
   "say": "d'où",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "cbuu0rm8xh",
+  "text": "où",
+  "say": "où",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1oigepp7f52",
+  "text": "à",
+  "say": "à",
   "voice": ""
  },
  {
@@ -12384,181 +12419,6 @@
  },
  {
   "lang": "fr",
-  "id": "cm38qoswmt",
-  "text": "Je suis belge.",
-  "say": "Je suis belge.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "krrqy1060b",
-  "text": "Moi, je viens de France.",
-  "say": "Moi, je viens de France.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "26zzbr7im0y",
-  "text": "Tu viens d'où ?",
-  "say": "Tu viens d'où ?",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1ef8hq98vb2",
-  "text": "Je viens de Belgique.",
-  "say": "Je viens de Belgique.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "17f2l5444rm",
-  "text": "Ana est portugaise.",
-  "say": "Ana est portugaise.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "8sfizk7cqe",
-  "text": "Bonjour ! Vous venez d'où ?",
-  "say": "Bonjour ! Vous venez d'où ?",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1jybuvr7t9u",
-  "text": "Je viens du Portugal, de Porto. Et vous ?",
-  "say": "Je viens du Portugal, de Porto. Et vous ?",
-  "voice": "m"
- },
- {
-  "lang": "fr",
-  "id": "iqj2ft7rha",
-  "text": "Moi, je suis belge. Je viens de Liège.",
-  "say": "Moi, je suis belge. Je viens de Liège.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "bhqn6hz2yl",
-  "text": "Je viens de Lisbonne.",
-  "say": "Je viens de Lisbonne.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1mmbilbxerf",
-  "text": "Je viens de Porto.",
-  "say": "Je viens de Porto.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "2ads2fb6sxp",
-  "text": "Vous venez d'où, madame ?",
-  "say": "Vous venez d'où, madame ?",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "7g0gajcrt8",
-  "text": "Tu viens d'où, Paul ?",
-  "say": "Tu viens d'où, Paul ?",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "pzq27n7jok",
-  "text": "Je suis portugaise.",
-  "say": "Je suis portugaise.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1ijycd3lmb2",
-  "text": "Je viens d'Anvers.",
-  "say": "Je viens d'Anvers.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1tbwuoq2e4c",
-  "text": "Marie est belge.",
-  "say": "Marie est belge.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1jwgm88eiee",
-  "text": "Je viens de Braga.",
-  "say": "Je viens de Braga.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "g9hwq6n2l1",
-  "text": "Je viens de Faro.",
-  "say": "Je viens de Faro.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "16ybsdfvlid",
-  "text": "Je viens de Liège.",
-  "say": "Je viens de Liège.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1tievgk3x9l",
-  "text": "Je viens de France.",
-  "say": "Je viens de France.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "2fda33d8nsr",
-  "text": "Je suis française.",
-  "say": "Je suis française.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "21n1r5rpljd",
-  "text": "j'habite",
-  "say": "j'habite",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "2edc9nrh3js",
-  "text": "vous habitez",
-  "say": "vous habitez",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1rehy0llhnh",
-  "text": "tu habites",
-  "say": "tu habites",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "cbuu0rm8xh",
-  "text": "où",
-  "say": "où",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1oigepp7f52",
-  "text": "à",
-  "say": "à",
-  "voice": ""
- },
- {
-  "lang": "fr",
   "id": "29geo1s6c8i",
   "text": "J'habite à Charleroi.",
   "say": "J'habite à Charleroi.",
@@ -12587,44 +12447,44 @@
  },
  {
   "lang": "fr",
-  "id": "xxzcxr7qx",
-  "text": "J'habite au Portugal.",
-  "say": "J'habite au Portugal.",
+  "id": "8sfizk7cqe",
+  "text": "Bonjour ! Vous venez d'où ?",
+  "say": "Bonjour ! Vous venez d'où ?",
   "voice": ""
  },
  {
   "lang": "fr",
-  "id": "a5pxg7vbrz",
-  "text": "Bonsoir ! Tu habites où ?",
-  "say": "Bonsoir ! Tu habites où ?",
+  "id": "2a5jonwl001",
+  "text": "Je viens du Portugal, de Porto. J'habite ici, à Bruxelles. Et vous ?",
+  "say": "Je viens du Portugal, de Porto. J'habite ici, à Bruxelles. Et vous ?",
   "voice": "m"
  },
  {
   "lang": "fr",
-  "id": "1nrw0w8rxn8",
-  "text": "J'habite à Gand. Et toi ?",
-  "say": "J'habite à Gand. Et toi ?",
+  "id": "2bh4reasp0y",
+  "text": "Moi, je suis belge. Je viens de Liège et j'habite à Gand.",
+  "say": "Moi, je suis belge. Je viens de Liège et j'habite à Gand.",
   "voice": ""
  },
  {
   "lang": "fr",
-  "id": "2c43xvnla1a",
-  "text": "Moi, j'habite ici, à Bruxelles.",
-  "say": "Moi, j'habite ici, à Bruxelles.",
-  "voice": "m"
- },
- {
-  "lang": "fr",
-  "id": "2dmereehqmu",
-  "text": "J'habite à Namur.",
-  "say": "J'habite à Namur.",
+  "id": "bhqn6hz2yl",
+  "text": "Je viens de Lisbonne.",
+  "say": "Je viens de Lisbonne.",
   "voice": ""
  },
  {
   "lang": "fr",
-  "id": "m43qdbbjxa",
-  "text": "Vous habitez où, monsieur ?",
-  "say": "Vous habitez où, monsieur ?",
+  "id": "1mmbilbxerf",
+  "text": "Je viens de Porto.",
+  "say": "Je viens de Porto.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2ads2fb6sxp",
+  "text": "Vous venez d'où, madame ?",
+  "say": "Vous venez d'où, madame ?",
   "voice": ""
  },
  {
@@ -12636,6 +12496,13 @@
  },
  {
   "lang": "fr",
+  "id": "1ef8hq98vb2",
+  "text": "Je viens de Belgique.",
+  "say": "Je viens de Belgique.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
   "id": "18surcu61qg",
   "text": "J'habite à Gand.",
   "say": "J'habite à Gand.",
@@ -12643,9 +12510,9 @@
  },
  {
   "lang": "fr",
-  "id": "225y8tqfyr6",
-  "text": "Je viens de Porto et j'habite à Liège.",
-  "say": "Je viens de Porto et j'habite à Liège.",
+  "id": "xxzcxr7qx",
+  "text": "J'habite au Portugal.",
+  "say": "J'habite au Portugal.",
   "voice": ""
  },
  {
@@ -12657,9 +12524,16 @@
  },
  {
   "lang": "fr",
-  "id": "1johl7y3i0l",
-  "text": "J'habite à Louvain.",
-  "say": "J'habite à Louvain.",
+  "id": "225y8tqfyr6",
+  "text": "Je viens de Porto et j'habite à Liège.",
+  "say": "Je viens de Porto et j'habite à Liège.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1ijycd3lmb2",
+  "text": "Je viens d'Anvers.",
+  "say": "Je viens d'Anvers.",
   "voice": ""
  },
  {
@@ -12671,16 +12545,37 @@
  },
  {
   "lang": "fr",
-  "id": "jqi1szco77",
-  "text": "J'habite en France.",
-  "say": "J'habite en France.",
+  "id": "17f2l5444rm",
+  "text": "Ana est portugaise.",
+  "say": "Ana est portugaise.",
   "voice": ""
  },
  {
   "lang": "fr",
-  "id": "x8szuxdhhv",
-  "text": "Moi, j'habite ici.",
-  "say": "Moi, j'habite ici.",
+  "id": "1tbwuoq2e4c",
+  "text": "Marie est belge.",
+  "say": "Marie est belge.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "2ayj33xk486",
+  "text": "Je viens de Braga et j'habite en France.",
+  "say": "Je viens de Braga et j'habite en France.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "g9hwq6n2l1",
+  "text": "Je viens de Faro.",
+  "say": "Je viens de Faro.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "16ybsdfvlid",
+  "text": "Je viens de Liège.",
+  "say": "Je viens de Liège.",
   "voice": ""
  },
  {
@@ -12692,37 +12587,23 @@
  },
  {
   "lang": "fr",
-  "id": "zrqmj6lqjc",
-  "text": "Bonjour ! Vous habitez où ?",
-  "say": "Bonjour ! Vous habitez où ?",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "a2gbnqf2k3",
-  "text": "épeler",
-  "say": "épeler",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "21ghzdjevi3",
-  "text": "le prénom",
-  "say": "le prénom",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "29831523aus",
-  "text": "le nom",
-  "say": "le nom",
-  "voice": ""
- },
- {
-  "lang": "fr",
   "id": "ww480kgtb",
   "text": "l'accent",
   "say": "l'accent",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "qsf8viqfyy",
+  "text": "le son",
+  "say": "le son",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "wj4728q761",
+  "text": "la voyelle",
+  "say": "la voyelle",
   "voice": ""
  },
  {
@@ -12734,37 +12615,9 @@
  },
  {
   "lang": "fr",
-  "id": "1qn3qmlnfyw",
-  "text": "Ça s'écrit comment ?",
-  "say": "Ça s'écrit comment ?",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "c22suj4ntt",
-  "text": "Le prénom, c'est Ana.",
-  "say": "Le prénom, c'est Ana.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1ttal9xe0k8",
-  "text": "Le nom, c'est Silva : S, I, L, V, A.",
-  "say": "Le nom, c'est Silva : S, I, L, V, A.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "3hoxidahs5",
-  "text": "Mathilde, avec un h.",
-  "say": "Mathilde, avec un h.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "1wr43lzhs8v",
-  "text": "Vous pouvez épeler, s'il vous plaît ?",
-  "say": "Vous pouvez épeler, s'il vous plaît ?",
+  "id": "1ua6osm0w8t",
+  "text": "Léa : L, E accent aigu, A.",
+  "say": "Léa : L, E accent aigu, A.",
   "voice": ""
  },
  {
@@ -12776,44 +12629,79 @@
  },
  {
   "lang": "fr",
-  "id": "ip4y6pw96e",
-  "text": "Y, c'est i grec.",
-  "say": "Y, c'est i grec.",
+  "id": "29joridge8c",
+  "text": "Yves : i grec, V, E, S.",
+  "say": "Yves : i grec, V, E, S.",
   "voice": ""
  },
  {
   "lang": "fr",
-  "id": "11md5zz6a8h",
-  "text": "Bonjour, monsieur. Le nom, s'il vous plaît ?",
-  "say": "Bonjour, monsieur. Le nom, s'il vous plaît ?",
+  "id": "3hoxidahs5",
+  "text": "Mathilde, avec un h.",
+  "say": "Mathilde, avec un h.",
   "voice": ""
  },
  {
   "lang": "fr",
-  "id": "hqyucqpkvn",
-  "text": "Pereira.",
-  "say": "Pereira.",
+  "id": "19fbdde1coa",
+  "text": "Léa, avec un e accent aigu.",
+  "say": "Léa, avec un e accent aigu.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "17nusctjt2y",
+  "text": "Y = i grec.",
+  "say": "Y = i grec.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1laqz3d9d0e",
+  "text": "é = accent aigu.",
+  "say": "é = accent aigu.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "yl3eiq9tpu",
+  "text": "P, E, D, R, O.",
+  "say": "P, E, D, R, O.",
   "voice": "m"
  },
  {
   "lang": "fr",
-  "id": "wjb1cueuow",
-  "text": "Vous pouvez épeler ?",
-  "say": "Vous pouvez épeler ?",
+  "id": "u9hciehfbn",
+  "text": "L, E accent aigu, A.",
+  "say": "L, E accent aigu, A.",
   "voice": ""
  },
  {
   "lang": "fr",
-  "id": "c00gghe37y",
-  "text": "P, E, R, E, I, R, A.",
-  "say": "P, E, R, E, I, R, A.",
-  "voice": "m"
+  "id": "vtdmqjgibi",
+  "text": "Ana : A, N, A.",
+  "say": "Ana : A, N, A.",
+  "voice": ""
  },
  {
   "lang": "fr",
-  "id": "23pv0vk30jd",
-  "text": "S, I, L, V, A.",
-  "say": "S, I, L, V, A.",
+  "id": "146mhai1y2r",
+  "text": "Pedro : P, E, D, R, O.",
+  "say": "Pedro : P, E, D, R, O.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "kgqs8p66bu",
+  "text": "u / ou / eu",
+  "say": "u, ou, eu",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "113unxol8gz",
+  "text": "an / on / in",
+  "say": "an, on, in",
   "voice": ""
  },
  {
@@ -12867,13 +12755,6 @@
  },
  {
   "lang": "fr",
-  "id": "29joridge8c",
-  "text": "Yves : i grec, V, E, S.",
-  "say": "Yves : i grec, V, E, S.",
-  "voice": ""
- },
- {
-  "lang": "fr",
   "id": "10gb33dz6zw",
   "text": "José : J, O, S, E accent aigu.",
   "say": "José : J, O, S, E accent aigu.",
@@ -12919,13 +12800,6 @@
   "id": "2tdq4bcoms",
   "text": "y",
   "say": "y",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "19fbdde1coa",
-  "text": "Léa, avec un e accent aigu.",
-  "say": "Léa, avec un e accent aigu.",
   "voice": ""
  },
  {
@@ -46502,6 +46376,13 @@
  },
  {
   "lang": "nl",
+  "id": "1xu5rc2qj9b",
+  "text": "de achternaam",
+  "say": "de achternaam",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "1hjkjvddt37",
   "text": "en u?",
   "say": "en u?",
@@ -46950,9 +46831,23 @@
  },
  {
   "lang": "nl",
+  "id": "zbxuiv2bbb",
+  "text": "komen",
+  "say": "komen",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "2febeawibhv",
   "text": "ik kom uit",
   "say": "ik kom uit",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1kgpmmrcb4x",
+  "text": "ik woon",
+  "say": "ik woon",
   "voice": ""
  },
  {
@@ -46967,6 +46862,20 @@
   "id": "1tuz4pdk7uj",
   "text": "vandaan",
   "say": "vandaan",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "4ie9wue0o3",
+  "text": "in",
+  "say": "in",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "vkn2xziuy2",
+  "text": "de stad",
+  "say": "de stad",
   "voice": ""
  },
  {
@@ -46999,153 +46908,6 @@
  },
  {
   "lang": "nl",
-  "id": "7lcmwzchhr",
-  "text": "Ik ben Belg, ik kom uit Antwerpen.",
-  "say": "Ik ben Belg, ik kom uit Antwerpen.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1bj6kzztdlz",
-  "text": "Ana is Portugese, ze komt uit Porto.",
-  "say": "Ana is Portugese, ze komt uit Porto.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "114brcecpt9",
-  "text": "Ana is Portugese.",
-  "say": "Ana is Portugese.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1ynrmjnz674",
-  "text": "Goeiedag! Waar komt u vandaan?",
-  "say": "Goeiedag! Waar komt u vandaan?",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "e2ymxj6li2",
-  "text": "Ik kom uit Portugal, uit Porto. En u?",
-  "say": "Ik kom uit Portugal, uit Porto. En u?",
-  "voice": "m"
- },
- {
-  "lang": "nl",
-  "id": "17bwcw2iho3",
-  "text": "Ik ben Belgische. Ik kom uit Gent.",
-  "say": "Ik ben Belgische. Ik kom uit Gent.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "109wi1m36s8",
-  "text": "Waar komt u vandaan, mevrouw?",
-  "say": "Waar komt u vandaan, mevrouw?",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1j5484vc94t",
-  "text": "Waar kom je vandaan, Tom?",
-  "say": "Waar kom je vandaan, Tom?",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "12j1iic3amd",
-  "text": "Ik kom uit Porto.",
-  "say": "Ik kom uit Porto.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "2bcg6k9fejl",
-  "text": "Ik kom uit België.",
-  "say": "Ik kom uit België.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "28uj2yykgzi",
-  "text": "Ik ben Portugese.",
-  "say": "Ik ben Portugese.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1tloin3g1i1",
-  "text": "Ik ben Belg.",
-  "say": "Ik ben Belg.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "ktu4j9vp93",
-  "text": "Jan is Belg.",
-  "say": "Jan is Belg.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "2aam84gowsb",
-  "text": "Lies is Belgische.",
-  "say": "Lies is Belgische.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "u4pyn44cvp",
-  "text": "Ik kom uit Frankrijk.",
-  "say": "Ik kom uit Frankrijk.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1wstrv1eprs",
-  "text": "Ik kom uit Braga.",
-  "say": "Ik kom uit Braga.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "tlv54xvqfv",
-  "text": "Ik kom uit Gent.",
-  "say": "Ik kom uit Gent.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1kgpmmrcb4x",
-  "text": "ik woon",
-  "say": "ik woon",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "s2vcuzk8se",
-  "text": "u woont",
-  "say": "u woont",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "4ie9wue0o3",
-  "text": "in",
-  "say": "in",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "vkn2xziuy2",
-  "text": "de stad",
-  "say": "de stad",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "22senvtgu99",
   "text": "Ik woon in Brugge.",
   "say": "Ik woon in Brugge.",
@@ -47174,31 +46936,24 @@
  },
  {
   "lang": "nl",
-  "id": "jgonxj0gfm",
-  "text": "Ik woon in Antwerpen.",
-  "say": "Ik woon in Antwerpen.",
+  "id": "1ynrmjnz674",
+  "text": "Goeiedag! Waar komt u vandaan?",
+  "say": "Goeiedag! Waar komt u vandaan?",
   "voice": ""
  },
  {
   "lang": "nl",
-  "id": "uer6oqzhvz",
-  "text": "Goeieavond! Waar woon je?",
-  "say": "Goeieavond! Waar woon je?",
+  "id": "1vkap1r6131",
+  "text": "Ik kom uit Portugal, uit Porto. Ik woon hier, in Brussel. En u?",
+  "say": "Ik kom uit Portugal, uit Porto. Ik woon hier, in Brussel. En u?",
   "voice": "m"
  },
  {
   "lang": "nl",
-  "id": "g4fue5v73k",
-  "text": "Ik woon in Gent. En jij?",
-  "say": "Ik woon in Gent. En jij?",
+  "id": "5limdc7cnp",
+  "text": "Ik ben Belgische. Ik kom uit Gent en ik woon in Antwerpen.",
+  "say": "Ik ben Belgische. Ik kom uit Gent en ik woon in Antwerpen.",
   "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "18052qim2oy",
-  "text": "Ik woon hier, in Brussel.",
-  "say": "Ik woon hier, in Brussel.",
-  "voice": "m"
  },
  {
   "lang": "nl",
@@ -47209,9 +46964,9 @@
  },
  {
   "lang": "nl",
-  "id": "12mqvjraukk",
-  "text": "Waar woont u, meneer?",
-  "say": "Waar woont u, meneer?",
+  "id": "109wi1m36s8",
+  "text": "Waar komt u vandaan, mevrouw?",
+  "say": "Waar komt u vandaan, mevrouw?",
   "voice": ""
  },
  {
@@ -47223,16 +46978,23 @@
  },
  {
   "lang": "nl",
-  "id": "1x39ie9fgf3",
-  "text": "Ik woon in de Kerkstraat.",
-  "say": "Ik woon in de Kerkstraat.",
+  "id": "12j1iic3amd",
+  "text": "Ik kom uit Porto.",
+  "say": "Ik kom uit Porto.",
   "voice": ""
  },
  {
   "lang": "nl",
-  "id": "bxrfmg87we",
-  "text": "Ik kom uit Porto en ik woon in Leuven.",
-  "say": "Ik kom uit Porto en ik woon in Leuven.",
+  "id": "2bcg6k9fejl",
+  "text": "Ik kom uit België.",
+  "say": "Ik kom uit België.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1x39ie9fgf3",
+  "text": "Ik woon in de Kerkstraat.",
+  "say": "Ik woon in de Kerkstraat.",
   "voice": ""
  },
  {
@@ -47244,6 +47006,13 @@
  },
  {
   "lang": "nl",
+  "id": "bxrfmg87we",
+  "text": "Ik kom uit Porto en ik woon in Leuven.",
+  "say": "Ik kom uit Porto en ik woon in Leuven.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "ltbnuzy84i",
   "text": "Ik woon in Mechelen.",
   "say": "Ik woon in Mechelen.",
@@ -47251,9 +47020,37 @@
  },
  {
   "lang": "nl",
-  "id": "2z301wrqdk",
-  "text": "Ik woon in Hasselt.",
-  "say": "Ik woon in Hasselt.",
+  "id": "ktu4j9vp93",
+  "text": "Jan is Belg.",
+  "say": "Jan is Belg.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "114brcecpt9",
+  "text": "Ana is Portugese.",
+  "say": "Ana is Portugese.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ctgtu5dtk6",
+  "text": "Ik kom uit Braga en ik woon in Hasselt.",
+  "say": "Ik kom uit Braga en ik woon in Hasselt.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "28uj2yykgzi",
+  "text": "Ik ben Portugese.",
+  "say": "Ik ben Portugese.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "tlv54xvqfv",
+  "text": "Ik kom uit Gent.",
+  "say": "Ik kom uit Gent.",
   "voice": ""
  },
  {
@@ -47265,9 +47062,9 @@
  },
  {
   "lang": "nl",
-  "id": "jjo9jg5kz",
-  "text": "spellen",
-  "say": "spellen",
+  "id": "18juvcjnf9h",
+  "text": "het geluid",
+  "say": "het geluid",
   "voice": ""
  },
  {
@@ -47286,13 +47083,6 @@
  },
  {
   "lang": "nl",
-  "id": "1xu5rc2qj9b",
-  "text": "de achternaam",
-  "say": "de achternaam",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "dfoua6qme1",
   "text": "twee",
   "say": "twee",
@@ -47300,44 +47090,9 @@
  },
  {
   "lang": "nl",
-  "id": "19w46ri5rwn",
-  "text": "Hoe schrijf je dat?",
-  "say": "Hoe schrijf je dat?",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "uv0r5pqi7v",
-  "text": "Mijn achternaam is Silva.",
-  "say": "Mijn achternaam is Silva.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "2gm080j3bbd",
-  "text": "Mijn naam is Lies: L, I, E, S.",
-  "say": "Mijn naam is Lies: L, I, E, S.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "143m80ld0a7",
-  "text": "Annelies, met twee n's.",
-  "say": "Annelies, met twee n's.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "15kbmlv5hjq",
-  "text": "Kunt u dat spellen?",
-  "say": "Kunt u dat spellen?",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1b2epxy6iz0",
-  "text": "Mijn achternaam is Pereira.",
-  "say": "Mijn achternaam is Pereira.",
+  "id": "sg0nua4z2d",
+  "text": "Gent, met een hoofdletter.",
+  "say": "Gent, met een hoofdletter.",
   "voice": ""
  },
  {
@@ -47356,51 +47111,51 @@
  },
  {
   "lang": "nl",
-  "id": "215yv1feg8r",
-  "text": "Goeiedag. Hoe heet u?",
-  "say": "Goeiedag. Hoe heet u?",
-  "voice": "m"
- },
- {
-  "lang": "nl",
-  "id": "2dendwfi8u0",
-  "text": "Pedro Pereira.",
-  "say": "Pedro Pereira.",
-  "voice": "m2"
- },
- {
-  "lang": "nl",
-  "id": "hrr3qapyww",
-  "text": "Kunt u dat spellen, alstublieft?",
-  "say": "Kunt u dat spellen, alstublieft?",
-  "voice": "m"
- },
- {
-  "lang": "nl",
-  "id": "3l9b213r1n",
-  "text": "P, E, R, E, I, R, A.",
-  "say": "P, E, R, E, I, R, A.",
-  "voice": "m2"
- },
- {
-  "lang": "nl",
-  "id": "4kp7j11jb9",
-  "text": "Dank u wel.",
-  "say": "Dank u wel.",
-  "voice": "m"
- },
- {
-  "lang": "nl",
-  "id": "ltixi6ql41",
-  "text": "Kunt u dat spellen, alstublieft?",
-  "say": "Kunt u dat spellen, alstublieft?",
+  "id": "70has2kebo",
+  "text": "Lies: L, I, E, S.",
+  "say": "Lies: L, I, E, S.",
   "voice": ""
  },
  {
   "lang": "nl",
-  "id": "2975y3wqn7u",
-  "text": "P, E, D, R, O.",
-  "say": "P, E, D, R, O.",
+  "id": "2df9olx4trv",
+  "text": "G, E, N, T.",
+  "say": "G, E, N, T.",
+  "voice": "m"
+ },
+ {
+  "lang": "nl",
+  "id": "o0jr30gj53",
+  "text": "H, A, S, S, E, L, T.",
+  "say": "H, A, S, S, E, L, T.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1f250xo9eah",
+  "text": "Ana: A, N, A.",
+  "say": "Ana: A, N, A.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "24yn53ua8td",
+  "text": "Pedro: P, E, D, R, O.",
+  "say": "Pedro: P, E, D, R, O.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "16vwr40u9wr",
+  "text": "Gent: G, E, N, T.",
+  "say": "Gent: G, E, N, T.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1dbwkt5smz4",
+  "text": "Hasselt: H, A, S, S, E, L, T.",
+  "say": "Hasselt: H, A, S, S, E, L, T.",
   "voice": ""
  },
  {
@@ -47440,20 +47195,6 @@
  },
  {
   "lang": "nl",
-  "id": "16vwr40u9wr",
-  "text": "Gent: G, E, N, T.",
-  "say": "Gent: G, E, N, T.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "1dbwkt5smz4",
-  "text": "Hasselt: H, A, S, S, E, L, T.",
-  "say": "Hasselt: H, A, S, S, E, L, T.",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "1650t9gromg",
   "text": "Heidi, met een korte ei.",
   "say": "Heidi, met een korte ei.",
@@ -47471,13 +47212,6 @@
   "id": "jjp39xja1a",
   "text": "Goeiedag!",
   "say": "Goeiedag!",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "7smfi4by7b",
-  "text": "Mijn naam, met een lange ij.",
-  "say": "Mijn naam, met een lange ij.",
   "voice": ""
  },
  {
@@ -47517,9 +47251,16 @@
  },
  {
   "lang": "nl",
-  "id": "sg0nua4z2d",
-  "text": "Gent, met een hoofdletter.",
-  "say": "Gent, met een hoofdletter.",
+  "id": "11ewo1o9suv",
+  "text": "ij / ei",
+  "say": "ij, ei",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "ph1zqyimp1",
+  "text": "g, ch, h",
+  "say": "g, ch, h",
   "voice": ""
  },
  {
@@ -65692,6 +65433,13 @@
   "id": "4hpzvxw5zb",
   "text": "betaald",
   "say": "betaald",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "29alilc73yt",
+  "text": "zijn",
+  "say": "zijn",
   "voice": ""
  },
  {
