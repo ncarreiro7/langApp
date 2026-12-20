@@ -600,9 +600,9 @@ const numStep = (kind, L) => { const list = NUMS[lang][kind]; return {k:'num', n
 function doNum(s, el){
   const [text, want] = s.num, time = s.kind === 'time', eur = s.kind === 'eur';
   el.innerHTML = `<div class="kind">${ui('Numbers by ear', 'Números de ouvido')}</div><div class="prompt">${time ? ui('What time do you hear?', 'Que horas ouves?') : eur ? ui('What price do you hear?', 'Que preço ouves?') : ui('What number do you hear?', 'Que número ouves?')}</div>
-    <div class="sub">${ui('Type it in digits', 'Escreve em algarismos')}${time ? ': 8:30' : eur ? ': 12,50' : ''}</div>
+    <div class="sub">${ui('Type digits only, not words', 'Escreve só algarismos, não por extenso')}${time ? ' (e.g. 8:30)' : eur ? ' (e.g. 12,50)' : ' (e.g. 42)'}</div>
     <div class="row2"><button type="button" class="spk big" id="pl" aria-label="Play">${SPK}</button><button type="button" id="pls">${ui('Slower', 'Mais devagar')}</button></div>
-    <form id="wf"><input class="winp" id="win" inputmode="decimal" placeholder="${ui('Digits', 'Algarismos')}"><div style="margin-top:16px"><button class="pri" id="chk">${ui('Check', 'Verificar')}</button></div></form>`;
+    <form id="wf"><input class="winp" id="win" inputmode="decimal" placeholder="${time ? '8:30' : eur ? '12,50' : ui('e.g. 42', 'ex.: 42')}"><div style="margin-top:16px"><button class="pri" id="chk">${ui('Check', 'Verificar')}</button></div></form>`;
   $('pl').onclick = () => playBtn($('pl'), text); $('pls').onclick = () => say(text, .6);
   autoSay(text, $('pl'));
   $('wf').onsubmit = e => {
