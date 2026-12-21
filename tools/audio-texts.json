@@ -50002,6 +50002,13 @@
  },
  {
   "lang": "nl",
+  "id": "10zy1pkchif",
+  "text": "Ik had graag een koffie.",
+  "say": "Ik had graag een koffie.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "2270ufs0dot",
   "text": "Ik wil graag een broodje.",
   "say": "Ik wil graag een broodje.",
@@ -50012,13 +50019,6 @@
   "id": "hvyfqr90hm",
   "text": "Ik wil graag hier bestellen.",
   "say": "Ik wil graag hier bestellen.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "10zy1pkchif",
-  "text": "Ik had graag een koffie.",
-  "say": "Ik had graag een koffie.",
   "voice": ""
  },
  {
