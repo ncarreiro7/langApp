@@ -73,7 +73,7 @@ function checkWords(L, lang){
   L.v.forEach((v, k) => { if(v.length !== 3 || !v.every(isStr)) bad(L, `word ${k+1}: must be [word, en, pt]`); });
   L.x.forEach((x, k) => { if(x.length !== 3 || !x.every(isStr)) bad(L, `sentence ${k+1} (${L.v[k][0]}): must be [sentence, en, pt]`); else if(BR.test(x[2])) bad(L, `Brazilian Portuguese? "${x[2]}"`); else if(EN_PT.test(x[1].replace(/\bPortug\w+/g, ''))) bad(L, `English text refers to Portuguese: "${x[1]}"`); });
   const seen = new Set(); L.v.forEach(v => { const k = v[0].toLowerCase(); if(seen.has(k)) bad(L, `"${v[0]}" is listed twice`); seen.add(k); });
-  if(!(L.r && isStr(L.r.t) && isStr(L.r.en) && isStr(L.r.pt) && Array.isArray(L.r.q) && L.r.q.length >= 2 && L.r.q.every(q => q.length === 4))) bad(L, 'reading needs t, en, pt and at least 2 questions of 4 fields');
+  if(!(L.r && isStr(L.r.t) && isStr(L.r.en) && isStr(L.r.pt) && Array.isArray(L.r.q) && L.r.q.length >= 2 && L.r.q.every(q => (q.length === 4 || (q.length === 5 && isStr(q[4])))))) bad(L, 'reading needs t, en, pt and at least 2 questions of 4 or 5 fields');
 }
 for(const lang of ['fr', 'nl']){
   for(const L of LESSONS[lang]){
@@ -108,7 +108,7 @@ for(const lang of ['fr', 'nl']){
     n('b', Array.isArray(L.b) && L.b.length === 2, 'b needs exactly 2 sentences');
     n('f', Array.isArray(L.f) && L.f.length === 3 && L.f.every(f => f[0].includes('___') && Array.isArray(f[1]) && f.length === 4), 'f needs exactly 3 items with ___');
     n('tf', Array.isArray(L.tf) && L.tf.length === 3 && L.tf.every(t => t.length === 4), 'tf needs exactly 3 items of 4 fields');
-    n('r', L.r && isStr(L.r.t) && isStr(L.r.en) && isStr(L.r.pt) && Array.isArray(L.r.q) && L.r.q.every(q => q.length === 4), 'reading needs t, en, pt and questions of 4 fields');
+    n('r', L.r && isStr(L.r.t) && isStr(L.r.en) && isStr(L.r.pt) && Array.isArray(L.r.q) && L.r.q.every(q => q.length === 4 || (q.length === 5 && isStr(q[4]))), 'reading needs t, en, pt and questions of 4 or 5 fields');
     (L.cs || []).forEach(t => { if(t.f.length !== SUBJ[lang].length) bad(L, `verb table ${t.v}: ${t.f.length} forms, needs ${SUBJ[lang].length}`); });
     [...(L.x || []), ...(L.b || [])].forEach(x => { if(BR.test(x[2] || '')) bad(L, `Brazilian Portuguese? "${x[2]}"`); });
   }

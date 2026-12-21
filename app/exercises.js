@@ -516,7 +516,7 @@ function doConjW(s, el){
 }
 function doRead(s, el){
   const r = s.it, ear = hasAudio() && (pathOf(s.L)?.si ?? 0) > 0;
-  el.innerHTML = `<div class="kind">${ui('Final test · listening and reading','Teste final · ouvir e ler')}</div><div class="prompt">${ear ? ui(`Listen, read, then answer in ${langName()} (a word or two)`,`Ouve, lê e responde em ${langName()} (uma ou duas palavras)`) : ui(`Read, then answer in ${langName()} (a word or two)`,`Lê e responde em ${langName()} (uma ou duas palavras)`)}</div>
+  el.innerHTML = `<div class="kind">${ui('Final test · listening and reading','Teste final · ouvir e ler')}</div><div class="prompt">${ear ? ui(`Listen, read, then answer in ${langName()} with a short sentence`,`Ouve, lê e responde em ${langName()} com uma frase curta`) : ui(`Read, then answer in ${langName()} with a short sentence`,`Lê e responde em ${langName()} com uma frase curta`)}</div>
    <div class="sub">${ui(`Get ${passMark(r.q.length)} of ${r.q.length} right to master this lesson`,`Acerta ${passMark(r.q.length)} de ${r.q.length} para dominar esta lição`)}</div>
    <div class="text"><div class="thd"><span>${ui('Text','Texto')}</span><button class="spk" id="rs" aria-label="Listen">${SPK}</button></div>${ear ? `<div id="lf"><p>${ui('Listen first, without reading. What is it about?','Ouve primeiro, sem ler. De que se trata?')}</p><button type="button" id="showt">${ui('Show the text','Mostrar o texto')}</button></div>` : ''}<div id="rt" class="${ear?'hide':''}">${dialogueHTML(r.t, lang)}</div></div>
    ${trl!=='off' ? `<button class="trbtn" id="trb">${ui('Show translation','Mostrar tradução')}</button><div class="trtext text hide" id="trt">${dialogueHTML(trl==='pt'?r.pt:r.en, trl, SPEECH.isScript(r.t))}</div>` : ''}
@@ -556,20 +556,21 @@ function doRead(s, el){
       if(ok) got++;
       $('q'+i).disabled = true;
       const accepted = [...new Set(q[3])].join(' / ');
-      const sug = accepted ? ` <span class="spellfix">· ${ui('Suggested','Sugestão')}: <b>${esc(accepted)}</b></span>` : '';
+      const sample = q[4] || accepted;
+      const sug = sample ? ` <span class="spellfix">· ${ui('Suggested','Sugestão')}: <b>${esc(sample)}</b></span>` : '';
       $('r'+i).innerHTML = ok
         ? `<span class="fok">✓ ${ui('Correct','Certo')}</span>${m.fix ? ` <span class="spellfix">· ${ui('spelling','escreve-se')}: <b>${esc(m.fix)}</b></span>` : ''}${sug}`
         : m && m.tooLong
-          ? `<span class="fno">✗ ${ui('Keep it short — answer in a word or two','Responde de forma curta — uma ou duas palavras')}</span>${sug}`
-          : `<span class="fno">✗ ${ui('Expected','Resposta esperada')}: ${esc(accepted)}</span><button type="button" class="trbtn" data-ap="${i}">${ui('My answer means the same','A minha resposta diz o mesmo')}</button>`;
+          ? `<span class="fno">✗ ${ui('Keep it short — one short sentence','Responde de forma curta — uma frase curta')}</span>${sug}`
+          : `<span class="fno">✗ ${ui('Suggested','Sugestão')}: ${esc(sample)}</span><button type="button" class="trbtn" data-ap="${i}">${ui('My answer means the same','A minha resposta diz o mesmo')}</button>`;
     });
     $('showt') && $('showt').onclick();
     run.final = {got, n:r.q.length};
     $('chk').classList.add('hide');
     $('qs').querySelectorAll('button[data-ap]').forEach(b => b.onclick = () => {
       const i = +b.dataset.ap;
-      const accepted = [...new Set(r.q[i][3])].join(' / ');
-      const sug = accepted ? ` <span class="spellfix">· ${ui('Suggested','Sugestão')}: <b>${esc(accepted)}</b></span>` : '';
+      const q = r.q[i], sample = q[4] || [...new Set(q[3])].join(' / ');
+      const sug = sample ? ` <span class="spellfix">· ${ui('Suggested','Sugestão')}: <b>${esc(sample)}</b></span>` : '';
       $('r'+i).innerHTML = `<span class="fok">✓ ${ui('Accepted','Aceite')}</span>${sug}`;
       run.final.got++;
       renderFinal(true);

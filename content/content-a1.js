@@ -220,7 +220,7 @@ LESSONS.nl.push(
  r:{t:"Inês heeft op dinsdag 14 mei om kwart over negen een afspraak bij de dokter. Ze begint om tien uur te werken. 's Avonds heeft ze les Nederlands van zeven tot negen uur. Op woensdag werkt ze niet.",
   en:"Inês has a doctor's appointment on Tuesday 14 May at quarter past nine. She starts work at ten. In the evening she has a Dutch class from seven to nine. On Wednesday she doesn't work.",
   pt:"A Inês tem consulta no médico na terça-feira, 14 de maio, às nove e um quarto. Começa a trabalhar às dez. À noite, tem aula de holandês das sete às nove. Na quarta-feira não trabalha.",
-  q:[["Op welke dag is de afspraak?","Which day is the appointment?","Em que dia é a consulta?",["dinsdag","14"]],["Hoe laat begint ze te werken?","What time does she start work?","A que horas começa a trabalhar?",["tien","10"]],["Op welke dag werkt ze niet?","Which day doesn't she work?","Em que dia não trabalha?",["woensdag"]]]}},
+  q:[["Op welke dag is de afspraak?","Which day is the appointment?","Em que dia é a consulta?",["dinsdag","14"],"De afspraak is op dinsdag 14 mei."],["Hoe laat begint ze te werken?","What time does she start work?","A que horas começa a trabalhar?",["tien","10"],"Ze begint om tien uur te werken."],["Op welke dag werkt ze niet?","Which day doesn't she work?","Em que dia não trabalha?",["woensdag"],"Op woensdag werkt ze niet."]]}},
 
 {id:"nl-lidwoorden",
  u:"Building blocks",
@@ -285,7 +285,7 @@ LESSONS.nl.push(
    ["Het kinderen zijn hier.",false,"Plurals always take de: de kinderen.","Os plurais levam sempre de: de kinderen."],
    ["Het meisje is klein.",true,"‑je words always take het, even for people.","As palavras em ‑je levam sempre het, mesmo pessoas."],
    ["De huis is groot.",false,"Huis is a het-word, learned by heart: het huis.","Huis é uma palavra het que se aprende de cor: het huis."]],
- r:{"t":"Ana: « Is het huis groot? » Tom: « Ja, het huis is groot. » Ana: « En de kinderen? » Tom: « De kinderen zijn hier. Het meisje is vijf jaar. »","en":"Ana: 'Is the house big?' Tom: 'Yes, the house is big.' Ana: 'And the children?' Tom: 'The children are here. The girl is five.'","pt":"Ana: «A casa é grande?» Tom: «Sim, a casa é grande.» Ana: «E as crianças?» Tom: «As crianças estão aqui. A rapariga tem cinco anos.»","q":[["Is het huis groot?","Is the house big?","A casa é grande?",["ja","groot"]],["Hoe oud is het meisje?","How old is the girl?","Que idade tem a rapariga?",["vijf","5"]]]}},
+ r:{"t":"Ana: « Is het huis groot? » Tom: « Ja, het huis is groot. » Ana: « En de kinderen? » Tom: « De kinderen zijn hier. Het meisje is vijf jaar. »","en":"Ana: 'Is the house big?' Tom: 'Yes, the house is big.' Ana: 'And the children?' Tom: 'The children are here. The girl is five.'","pt":"Ana: «A casa é grande?» Tom: «Sim, a casa é grande.» Ana: «E as crianças?» Tom: «As crianças estão aqui. A rapariga tem cinco anos.»","q":[["Is het huis groot?","Is the house big?","A casa é grande?",["ja","groot"],"Ja, het huis is groot."],["Hoe oud is het meisje?","How old is the girl?","Que idade tem a rapariga?",["vijf","5"],"Het meisje is vijf jaar."]]}},
 
 {id:"nl-bezit", u:"Building blocks", t:"Mijn, jouw, zijn…", m:["my, your, his…","meu, teu, seu…"], s:["Family","Família"],
  g:{what:["Possessives (my, your, his…) say who something belongs to. In Dutch they follow the owner and almost never change.","Os possessivos (meu, teu, seu…) dizem a quem pertence uma coisa. Em holandês seguem o dono e quase nunca mudam."],

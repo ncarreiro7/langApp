@@ -50,7 +50,7 @@ LESSONS.fr.push(
  r:{t:"Ana : « Bonjour ! Je voudrais un thé, s'il vous plaît. » Le serveur : « Voilà, madame. » Ana : « Merci ! Je voudrais payer. » Le serveur : « Ça fait trois euros. »",
   en:"Ana: 'Hello! I'd like a tea, please.' The waiter: 'Here you are, madam.' Ana: 'Thanks! I'd like to pay.' The waiter: 'That's three euros.'",
   pt:"Ana: «Bom dia! Queria um chá, por favor.» O empregado: «Aqui tem, minha senhora.» Ana: «Obrigada! Queria pagar.» O empregado: «São três euros.»",
-  q:[["Ana voudrait quoi ?","What would Ana like?","O que quer a Ana?",["thé","the"]],["Ça fait combien ?","How much is it?","Quanto é?",["trois","3"]]]}}
+  q:[["Ana voudrait quoi ?","What would Ana like?","O que quer a Ana?",["thé","the"],"Ana voudrait un thé."],["Ça fait combien ?","How much is it?","Quanto é?",["trois","3"],"Ça fait trois euros."]]}}
 );
 LESSONS.nl.push(
 {id:"nl-wilgraag", u:"Simple sentences", t:"Ik wil graag…", m:["I'd like… / I need…","queria… / preciso de…"], s:["Asking for what you want","Pedir o que queres"],
@@ -103,7 +103,7 @@ LESSONS.nl.push(
  r:{t:"Ana: « Goeiedag! Ik wil graag een thee, alstublieft. » De ober: « Alstublieft, mevrouw. » Ana: « Dank u! Ik wil graag betalen. » De ober: « Dat is drie euro. »",
   en:"Ana: 'Hello! I'd like a tea, please.' The waiter: 'Here you are, madam.' Ana: 'Thank you! I'd like to pay.' The waiter: 'That's three euros.'",
   pt:"Ana: «Bom dia! Queria um chá, por favor.» O empregado: «Aqui tem, minha senhora.» Ana: «Obrigada! Queria pagar.» O empregado: «São três euros.»",
-  q:[["Wat wil Ana?","What does Ana want?","O que quer a Ana?",["thee"]],["Hoeveel is het?","How much is it?","Quanto é?",["drie","3"]]]}}
+  q:[["Wat wil Ana?","What does Ana want?","O que quer a Ana?",["thee"],"Ana wil graag een thee."],["Hoeveel is het?","How much is it?","Quanto é?",["drie","3"],"Het is drie euro."]]}}
 );
 Object.assign(WEX.fr, {
  "je voudrais":[P("Je voudrais la carte, s'il vous plaît.","I'd like the menu, please.","Queria a ementa, por favor.")],

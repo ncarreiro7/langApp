@@ -391,7 +391,7 @@ LESSONS.nl.push(
    ["Tot ziens, fijne avond!",true,"Leaving in the evening: tot ziens, fijne avond.","Ao sair à noite: tot ziens, fijne avond."],
    ["Slaapwel, fijne dag!",false,"Slaapwel is for bedtime and fijne dag for the daytime: they never go together.","Slaapwel é para a hora de dormir e fijne dag para o dia: nunca vão juntos."],
    ["Dag, Jan, tot straks!",true,"Dag is also goodbye in Flanders; tot straks means see you later today.","Na Flandres, dag também é adeus; tot straks quer dizer até logo."]],
- r:{"t":"Tom: « Goeiemorgen, mevrouw Peeters! » Mevrouw Peeters: « Dag, Tom! » Tom: « Tot ziens, mevrouw, fijne dag! » Mevrouw Peeters: « Dag, tot morgen! »","en":"Tom: 'Good morning, Mrs Peeters!' Mrs Peeters: 'Hi, Tom!' Tom: 'Goodbye, madam, have a nice day!' Mrs Peeters: 'Bye, see you tomorrow!'","pt":"Tom: «Bom dia, senhora Peeters!» Senhora Peeters: «Olá, Tom!» Tom: «Adeus, minha senhora, bom dia!» Senhora Peeters: «Adeus, até amanhã!»","q":[["Is het 's morgens of 's avonds?","Is it morning or evening?","É de manhã ou à noite?",["morgens","morgen","ochtend","'s morgens"]]]},
+ r:{"t":"Tom: « Goeiemorgen, mevrouw Peeters! » Mevrouw Peeters: « Dag, Tom! » Tom: « Tot ziens, mevrouw, fijne dag! » Mevrouw Peeters: « Dag, tot morgen! »","en":"Tom: 'Good morning, Mrs Peeters!' Mrs Peeters: 'Hi, Tom!' Tom: 'Goodbye, madam, have a nice day!' Mrs Peeters: 'Bye, see you tomorrow!'","pt":"Tom: «Bom dia, senhora Peeters!» Senhora Peeters: «Olá, Tom!» Tom: «Adeus, minha senhora, bom dia!» Senhora Peeters: «Adeus, até amanhã!»","q":[["Is het 's morgens of 's avonds?","Is it morning or evening?","É de manhã ou à noite?",["morgens","morgen","ochtend","'s morgens"],"Het is 's morgens."]]},
  teach:["'s morgens","overdag","'s avonds","'s nachts","altijd"]},
 
 // 2 ─ My name is
@@ -433,7 +433,7 @@ LESSONS.nl.push(
  r:{t:"Lies: « Goeiedag! Hoe heet u? » Pedro: « Ik heet Pedro. En u? » Lies: « Ik ben Lies. Aangenaam! » Pedro: « Aangenaam, Lies! »",
   en:"Lies: 'Hello! What's your name?' Pedro: 'My name is Pedro. And you?' Lies: 'I'm Lies. Nice to meet you!' Pedro: 'Nice to meet you, Lies!'",
   pt:"Lies: «Bom dia! Como se chama?» Pedro: «Chamo-me Pedro. E a senhora?» Lies: «Sou a Lies. Muito prazer!» Pedro: «Muito prazer, Lies!»",
-  q:[["Hoe heet de man?","What is the man's name?","Como se chama o homem?",["pedro"]],["Hoe heet de vrouw?","What is the woman's name?","Como se chama a mulher?",["lies"]]]}},
+  q:[["Hoe heet de man?","What is the man's name?","Como se chama o homem?",["pedro"],"De man heet Pedro."],["Hoe heet de vrouw?","What is the woman's name?","Como se chama a mulher?",["lies"],"De vrouw heet Lies."]]}},
 
 // 3 ─ Please & thank you
 {id:"nl-bedankt", u:"First steps", t:"Dank u wel!", m:["please & thank you","por favor e obrigado"], s:["Being polite","Ser educado"],
@@ -472,7 +472,7 @@ LESSONS.nl.push(
  r:{t:"Pedro: « Goeiedag! Een koffie, alstublieft. » De ober: « Alstublieft, meneer. » Pedro: « Dank u wel! » De ober: « Graag gedaan! »",
   en:"Pedro: 'Hello! A coffee, please.' The waiter: 'Here you are, sir.' Pedro: 'Thank you!' The waiter: 'You're welcome!'",
   pt:"Pedro: «Bom dia! Um café, por favor.» O empregado: «Aqui tem, senhor.» Pedro: «Obrigado!» O empregado: «De nada!»",
-  q:[["Wat vraagt Pedro?","What does Pedro ask for?","O que pede o Pedro?",["koffie"]],["Wat zegt de ober op het einde?","What does the waiter say at the end?","O que diz o empregado no fim?",["graag gedaan"]]]}},
+  q:[["Wat vraagt Pedro?","What does Pedro ask for?","O que pede o Pedro?",["koffie"],"Pedro vraagt een koffie."],["Wat zegt de ober op het einde?","What does the waiter say at the end?","O que diz o empregado no fim?",["graag gedaan"],"De ober zegt: graag gedaan."]]}},
 
 // 4 ─ Where I'm from & where I live (combined)
 {id:"nl-afkomst", u:"Simple sentences", t:"Ik kom uit… / Ik woon in…", m:["where you're from & where you live","de onde és e onde moras"], s:["Talking about your country & home","Falar do teu país e da tua casa"],
@@ -520,7 +520,7 @@ LESSONS.nl.push(
  r:{t:"Lies: « Goeiedag! Waar komt u vandaan? » Pedro: « Ik kom uit Portugal, uit Porto. Ik woon hier, in Brussel. En u? » Lies: « Ik ben Belgische. Ik kom uit Gent en ik woon in Antwerpen. »",
   en:"Lies: 'Hello! Where are you from?' Pedro: 'I come from Portugal, from Porto. I live here, in Brussels. And you?' Lies: 'I'm Belgian. I come from Ghent and I live in Antwerp.'",
   pt:"Lies: «Bom dia! De onde é?» Pedro: «Sou de Portugal, do Porto. Moro aqui, em Bruxelas. E a senhora?» Lies: «Sou belga. Sou de Gante e moro em Antuérpia.»",
-  q:[["Waar komt Pedro vandaan?","Where does Pedro come from?","De onde vem o Pedro?",["portugal","porto"]],["Waar woont Lies?","Where does Lies live?","Onde mora a Lies?",["antwerpen"]]]}},
+  q:[["Waar komt Pedro vandaan?","Where does Pedro come from?","De onde vem o Pedro?",["portugal","porto"],"Hij komt uit Portugal, uit Porto."],["Waar woont Lies?","Where does Lies live?","Onde mora a Lies?",["antwerpen"],"Ze woont in Antwerpen."]]}},
 
 // 6 ─ The alphabet & tricky sounds
 {id:"nl-alfabet", u:"First steps", t:"Het alfabet", m:["the alphabet & tricky sounds","o alfabeto e sons difíceis"], s:["Letters and sounds","Letras e sons"],
@@ -566,7 +566,7 @@ LESSONS.nl.push(
  r:{t:"Mevrouw Peeters: « Goeiedag, Tom! Hoe schrijf je Gent? » Tom: « Gent, met een hoofdletter: G, E, N, T. » Mevrouw Peeters: « En Hasselt? » Tom: « H, A, S, S, E, L, T. Hasselt, met twee s'en. » Mevrouw Peeters: « Dag, Tom, tot morgen! »",
   en:"Mrs Peeters: 'Hello, Tom! How do you write Gent?' Tom: 'Gent, with a capital letter: G, E, N, T.' Mrs Peeters: 'And Hasselt?' Tom: 'H, A, S, S, E, L, T. Hasselt, with two s's.' Mrs Peeters: 'Bye, Tom, see you tomorrow!'",
   pt:"Senhora Peeters: «Bom dia, Tom! Como se escreve Gent?» Tom: «Gent, com maiúscula: G, E, N, T.» Senhora Peeters: «E Hasselt?» Tom: «H, A, S, S, E, L, T. Hasselt, com dois s.» Senhora Peeters: «Adeus, Tom, até amanhã!»",
-  q:[["Welke stad heeft twee s'en?","Which city has two s's?","Que cidade tem dois s?",["hasselt"]],["Welke stad begint met een G?","Which city starts with a G?","Que cidade começa com G?",["gent"]]]}},
+  q:[["Welke stad heeft twee s'en?","Which city has two s's?","Que cidade tem dois s?",["hasselt"],"Hasselt heeft twee s'en."],["Welke stad begint met een G?","Which city starts with a G?","Que cidade começa com G?",["gent"],"Gent begint met een G."]]}},
 
 // 7 ─ Numbers 0–20
 {id:"nl-getallen", u:"First steps", t:"De getallen (0–20)", m:["numbers 0 to 20","os números de 0 a 20"], s:["Prices and age","Preços e idade"],
@@ -607,7 +607,7 @@ LESSONS.nl.push(
  r:{t:"Pedro: « Goeiedag! Een koffie, alstublieft. Hoeveel is het? » De ober: « Het is drie euro. » Pedro: « Alstublieft. Dank u wel! »",
   en:"Pedro: 'Hello! A coffee, please. How much is it?' The waiter: 'It's three euros.' Pedro: 'Here you are. Thank you!'",
   pt:"Pedro: «Bom dia! Um café, por favor. Quanto é?» O empregado: «São três euros.» Pedro: «Aqui tem. Obrigado!»",
-  q:[["Hoeveel is de koffie?","How much is the coffee?","Quanto custa o café?",["drie","3"]],["Wat vraagt Pedro?","What does Pedro ask for?","O que pede o Pedro?",["koffie"]]]}},
+  q:[["Hoeveel is de koffie?","How much is the coffee?","Quanto custa o café?",["drie","3"],"De koffie is drie euro."],["Wat vraagt Pedro?","What does Pedro ask for?","O que pede o Pedro?",["koffie"],"Pedro vraagt een koffie."]]}},
 
 // 8 ─ Numbers 20–1000
 {id:"nl-getallen2", u:"First steps", t:"De getallen (20–1000)", m:["numbers 20 to 1000","os números de 20 a 1000"], s:["Bigger prices and ages","Preços e idades maiores"],
@@ -647,7 +647,7 @@ LESSONS.nl.push(
  r:{t:"Ana: « Goeiedag! Hoeveel kost het? » De verkoper: « Het kost veertig euro. » Ana: « En dat? » De verkoper: « Dat kost zeventig euro. » Ana: « Dank u wel, tot ziens! »",
   en:"Ana: 'Hello! How much does it cost?' The shop assistant: 'It costs forty euros.' Ana: 'And that?' The shop assistant: 'That costs seventy euros.' Ana: 'Thank you, goodbye!'",
   pt:"Ana: «Bom dia! Quanto custa?» O vendedor: «Custa quarenta euros.» Ana: «E isso?» O vendedor: «Isso custa setenta euros.» Ana: «Obrigada, adeus!»",
-  q:[["Hoeveel kost het eerste?","How much does the first one cost?","Quanto custa o primeiro?",["veertig","40"]],["Hoeveel kost het tweede?","How much does the second one cost?","Quanto custa o segundo?",["zeventig","70"]]]}}
+  q:[["Hoeveel kost het eerste?","How much does the first one cost?","Quanto custa o primeiro?",["veertig","40"],"Het eerste kost veertig euro."],["Hoeveel kost het tweede?","How much does the second one cost?","Quanto custa o segundo?",["zeventig","70"],"Het tweede kost zeventig euro."]]}}
 );
 
 Object.assign(OPP.fr, {
