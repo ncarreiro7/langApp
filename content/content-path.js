@@ -5,11 +5,11 @@ const PATH = {
 fr:[
  ["First words","Primeiras palavras",["fr-salutations","fr-alphabet","fr-nom","fr-merci","fr-pardon","fr-articles","fr-etre"]],
  ["Simple sentences","Frases simples",["fr-er","fr-questions","fr-origine","fr-voudrais","fr-avoir","fr-pouvoir","fr-nombres","fr-nombres2","fr-jours"]],
- ["Asking and answering","Perguntar e responder",["fr-negation","fr-parler"]],
+ ["Asking and answering","Perguntar e responder",["fr-negation","fr-parler","fr-ir","fr-re"]],
  ["People and things","Pessoas e coisas",["fr-possessifs","fr-tuvous","fr-adjectifs","fr-pluriel","fr-decrire","fr-ce","fr-cest"]],
  ["Daily life","Dia a dia",["fr-aller","fr-faire","fr-heure","fr-pronominaux","fr-manger","fr-aimer","fr-prendre","fr-vouloir","fr-devoir","fr-ilfaut","fr-besoin","fr-hier","fr-futur"]],
  ["Home and town","Casa e cidade",["fr-maison","fr-prepositions","fr-mettre","fr-imperatif","fr-directions","fr-meteo"]],
- ["More verbs","Mais verbos",["fr-ir","fr-re","fr-partir","fr-voir","fr-lire","fr-ecrire"]],
+ ["More verbs","Mais verbos",["fr-partir","fr-voir","fr-lire","fr-ecrire"]],
  ["Past and future","Passado e futuro",["fr-passe","fr-imparfait","fr-passe-imp","fr-venir","fr-savoir","fr-dire"]],
  ["Going further","Ir mais longe",["fr-comparaison","fr-pronoms","fr-toniques","fr-y","fr-en","fr-si"]],
  ["At the counter and on the phone","No balcão e ao telefone",["fr-depuis","fr-futur2"]],
