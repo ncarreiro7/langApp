@@ -13238,9 +13238,9 @@
  },
  {
   "lang": "fr",
-  "id": "1ua6osm0w8t",
-  "text": "Léa : L, E accent aigu, A.",
-  "say": "Léa : L, E accent aigu, A.",
+  "id": "19fbdde1coa",
+  "text": "Léa, avec un e accent aigu.",
+  "say": "Léa, avec un e accent aigu.",
   "voice": ""
  },
  {
@@ -13252,9 +13252,9 @@
  },
  {
   "lang": "fr",
-  "id": "29joridge8c",
-  "text": "Yves : i grec, V, E, S.",
-  "say": "Yves : i grec, V, E, S.",
+  "id": "23c7yfeuwse",
+  "text": "Yves, avec un i grec.",
+  "say": "Yves, avec un i grec.",
   "voice": ""
  },
  {
@@ -13262,13 +13262,6 @@
   "id": "3hoxidahs5",
   "text": "Mathilde, avec un h.",
   "say": "Mathilde, avec un h.",
-  "voice": ""
- },
- {
-  "lang": "fr",
-  "id": "19fbdde1coa",
-  "text": "Léa, avec un e accent aigu.",
-  "say": "Léa, avec un e accent aigu.",
   "voice": ""
  },
  {
@@ -13535,6 +13528,13 @@
   "id": "14oijq7myk7",
   "text": "Jorge : J, O, R, G, E.",
   "say": "Jorge : J, O, R, G, E.",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "29joridge8c",
+  "text": "Yves : i grec, V, E, S.",
+  "say": "Yves : i grec, V, E, S.",
   "voice": ""
  },
  {
@@ -48791,9 +48791,9 @@
  },
  {
   "lang": "nl",
-  "id": "70has2kebo",
-  "text": "Lies: L, I, E, S.",
-  "say": "Lies: L, I, E, S.",
+  "id": "2fcx60fqoqv",
+  "text": "Tom, met een hoofdletter.",
+  "say": "Tom, met een hoofdletter.",
   "voice": ""
  },
  {
