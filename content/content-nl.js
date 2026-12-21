@@ -124,7 +124,7 @@ LESSONS.nl = [
  r:{t:"'s Morgens gaat Paulo met de trein naar het werk. Zijn vrouw gaat te voet naar kantoor. Op zaterdag gaan ze samen naar de markt. Vanavond gaan ze met vrienden naar de film.",
   en:"In the morning Paulo goes to work by train. His wife walks to the office. On Saturdays they go to the market together. Tonight they're going to the cinema with friends.",
   pt:"De manhã, o Paulo vai de comboio para o trabalho. A mulher dele vai a pé para o escritório. Ao sábado, vão juntos ao mercado. Esta noite, vão ao cinema com amigos.",
-  q:[["Hoe gaat Paulo naar het werk?","How does Paulo get to work?","Como vai o Paulo para o trabalho?",["trein"]],["Wanneer gaan ze naar de markt?","When do they go to the market?","Quando vão ao mercado?",["zaterdag"]],["Waar gaan ze vanavond naartoe?","Where are they going tonight?","Aonde vão esta noite?",["film","cinema"]]]}},
+  q:[["Hoe gaat Paulo naar het werk?","How does Paulo get to work?","Como vai o Paulo para o trabalho?",["trein"],"Paulo gaat met de trein naar het werk."],["Wanneer gaan ze naar de markt?","When do they go to the market?","Quando vão ao mercado?",["zaterdag"],"Ze gaan op zaterdag naar de markt."],["Waar gaan ze vanavond naartoe?","Where are they going tonight?","Aonde vão esta noite?",["film","cinema"],"Ze gaan vanavond naar de film."]]}},
 
 {id:"nl-kunnen", u:"Irregular verbs", t:"Kunnen", m:["can / to be able to","poder"], s:["Asking for help","Pedir ajuda"],
  teach:["dat","zwemmen","alles"],
@@ -202,7 +202,7 @@ LESSONS.nl = [
  r:{t:"Ana wil een nieuwe identiteitskaart. Ze moet naar het gemeentehuis. Eerst moet ze online een afspraak maken. Daar moet ze een formulier invullen en vijftien minuten wachten. Op het einde moet ze twintig euro betalen.",
   en:"Ana wants a new identity card. She has to go to the town hall. First she has to book an appointment online. There she has to fill in a form and wait fifteen minutes. At the end she has to pay twenty euros.",
   pt:"A Ana quer um novo cartão de identidade. Tem de ir à câmara municipal. Primeiro, tem de fazer a marcação online. Lá, tem de preencher um formulário e esperar quinze minutos. No fim, tem de pagar vinte euros.",
-  q:[["Waar moet Ana naartoe?","Where does Ana have to go?","Aonde tem a Ana de ir?",["gemeente"]],["Hoeveel minuten moet ze wachten?","How many minutes does she have to wait?","Quantos minutos tem de esperar?",["vijftien","15"]],["Hoeveel moet ze betalen?","How much does she have to pay?","Quanto tem de pagar?",["twintig","20"]]]}},
+  q:[["Waar moet Ana naartoe?","Where does Ana have to go?","Aonde tem a Ana de ir?",["gemeente"],"Ana moet naar het gemeentehuis."],["Hoeveel minuten moet ze wachten?","How many minutes does she have to wait?","Quantos minutos tem de esperar?",["vijftien","15"],"Ze moet vijftien minuten wachten."],["Hoeveel moet ze betalen?","How much does she have to pay?","Quanto tem de pagar?",["twintig","20"],"Ze moet twintig euro betalen."]]}},
 
 {id:"nl-willen", u:"Irregular verbs", t:"Willen", m:["to want","querer"], s:["Ordering & shopping","Pedidos e compras"],
  g:{what:["*Willen* means \"to want\". With *graag* it becomes the polite way to order and to say what you would like.","*Willen* significa \"querer\". Com *graag*, torna-se a forma educada de pedir e de dizer o que se queria."],
@@ -278,7 +278,7 @@ LESSONS.nl = [
  r:{t:"Sara is met een collega in een café in Brugge. Binnen mag je niet roken, dus haar collega gaat even buiten. De ober vraagt: 'Wat mag het zijn?' Sara neemt een thee. Na een uur vraagt ze: 'Mag ik de rekening?'",
   en:"Sara is with a colleague in a café in Bruges. You can't smoke inside, so her colleague goes outside for a moment. The waiter asks: 'What would you like?' Sara has a tea. After an hour she asks: 'May I have the bill?'",
   pt:"A Sara está com um colega num café em Bruges. Lá dentro não se pode fumar, por isso o colega vai lá fora um momento. O empregado pergunta: «O que deseja?» A Sara pede um chá. Passada uma hora, pergunta: «Pode trazer a conta?»",
-  q:[["In welke stad is het café?","Which city is the café in?","Em que cidade fica o café?",["brugge"]],["Wat drinkt Sara?","What does Sara drink?","O que bebe a Sara?",["thee"]],["Wat vraagt Sara op het einde?","What does Sara ask for at the end?","O que pede a Sara no fim?",["rekening"]]]}},
+  q:[["In welke stad is het café?","Which city is the café in?","Em que cidade fica o café?",["brugge"],"Het café is in Brugge."],["Wat drinkt Sara?","What does Sara drink?","O que bebe a Sara?",["thee"],"Sara drinkt een thee."],["Wat vraagt Sara op het einde?","What does Sara ask for at the end?","O que pede a Sara no fim?",["rekening"],"Sara vraagt de rekening."]]}},
 
 {id:"nl-regel", u:"Regular verbs", t:"Regelmatige werkwoorden", m:["regular verbs","verbos regulares"], s:["Work & home","Trabalho e casa"],
  teach:[["waar","where","onde"]],
@@ -511,5 +511,5 @@ LESSONS.nl = [
  r:{t:"Maandagochtend op kantoor vraagt Karim aan Inês: 'Heb je een leuk weekend gehad?' Inês antwoordt: 'Ja! Op zaterdag ben ik met mijn zus naar Brugge gegaan. We hebben de stad bezocht en we hebben wafels gegeten. Op zondag ben ik thuis gebleven en heb ik een boek gelezen.' Karim zegt: 'Ik heb het hele weekend gewerkt!'",
   en:"Monday morning at the office, Karim asks Inês: 'Did you have a nice weekend?' Inês answers: 'Yes! On Saturday I went to Bruges with my sister. We visited the city and ate waffles. On Sunday I stayed at home and read a book.' Karim says: 'I worked all weekend!'",
   pt:"Segunda de manhã, no escritório, o Karim pergunta à Inês: «Tiveste um bom fim de semana?» A Inês responde: «Sim! No sábado fui a Bruges com a minha irmã. Visitámos a cidade e comemos waffles. No domingo fiquei em casa e li um livro.» O Karim diz: «Eu trabalhei o fim de semana todo!»",
-  q:[["Waar is Inês op zaterdag naartoe gegaan?","Where did Inês go on Saturday?","Aonde foi a Inês no sábado?",["brugge"]],["Met wie?","With whom?","Com quem?",["zus"]],["Wat hebben ze gegeten?","What did they eat?","O que comeram?",["wafel"]],["Wat heeft Inês op zondag gedaan?","What did Inês do on Sunday?","O que fez a Inês no domingo?",["boek","gelezen","thuis"]]]}}
+  q:[["Waar is Inês op zaterdag naartoe gegaan?","Where did Inês go on Saturday?","Aonde foi a Inês no sábado?",["brugge"],"Inês is op zaterdag naar Brugge gegaan."],["Met wie?","With whom?","Com quem?",["zus"],"Ze is met haar zus gegaan."],["Wat hebben ze gegeten?","What did they eat?","O que comeram?",["wafel"],"Ze hebben wafels gegeten."],["Wat heeft Inês op zondag gedaan?","What did Inês do on Sunday?","O que fez a Inês no domingo?",["boek","gelezen","thuis"],"Ze is thuis gebleven en ze heeft een boek gelezen."]]}}
 ];

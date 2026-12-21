@@ -25,7 +25,7 @@ W('fr','fr-w-mots',"Petits mots",["little words that join sentences","palavrinha
 {t:"Ana : « Vous êtes en Belgique depuis deux ans ? » Paulo : « Oui. Maintenant, j'habite à Gand, chez Rita. » Ana : « Vous êtes content ? » Paulo : « Oui, très content, mais un peu fatigué aujourd'hui. »",
 en:"Ana: 'Have you been in Belgium for two years?' Paulo: 'Yes. Now I live in Ghent, at Rita's place.' Ana: 'Are you happy?' Paulo: 'Yes, very happy, but a little tired today.'",
 pt:"Ana: «Está na Bélgica há dois anos?» Paulo: «Sim. Agora moro em Gante, em casa da Rita.» Ana: «Está contente?» Paulo: «Sim, muito contente, mas um pouco cansado hoje.»",
-q:[["Chez qui habite Paulo ?","At whose place does Paulo live?","Em casa de quem mora o Paulo?",["Rita"]],["Comment est Paulo aujourd'hui ?","How is Paulo today?","Como está o Paulo hoje?",["fatigué","content"]]]});
+q:[["Chez qui habite Paulo ?","At whose place does Paulo live?","Em casa de quem mora o Paulo?",["Rita"],"Paulo habite chez Rita."],["Comment est Paulo aujourd'hui ?","How is Paulo today?","Como está o Paulo hoje?",["fatigué","content"],"Paulo est très content, mais un peu fatigué."]]});
 
 W('fr','fr-w-gens',"La famille et les gens",["family and people","a família e as pessoas"],[
 ["la famille","the family","a família","La famille est ici.","The family is here.","A família está aqui."],
@@ -49,7 +49,7 @@ W('fr','fr-w-gens',"La famille et les gens",["family and people","a família e a
 {t:"Rita est infirmière. Elle est à Liège avec la famille. Le père est professeur et la mère est médecin. Le voisin est un copain de Rita. Il est serveur.",
 en:"Rita is a nurse. She is in Liège with her family. The father is a teacher and the mother is a doctor. The neighbour is a friend of Rita's. He's a waiter.",
 pt:"A Rita é enfermeira. Está em Liège com a família. O pai é professor e a mãe é médica. O vizinho é um amigo da Rita. É empregado de mesa.",
-q:[["Qui est professeur ?","Who is a teacher?","Quem é professor?",["père"]],["Qui est serveur ?","Who is a waiter?","Quem é empregado de mesa?",["voisin","copain"]]]});
+q:[["Qui est professeur ?","Who is a teacher?","Quem é professor?",["père"],"Le père est professeur."],["Qui est serveur ?","Who is a waiter?","Quem é empregado de mesa?",["voisin","copain"],"Le voisin est serveur."]]});
 
 W('fr','fr-w-aliments',"À manger et à boire",["food and drink","comida e bebida"],[
 ["bon","good","bom","Le café est bon ici.","The coffee is good here.","O café é bom aqui."],
@@ -74,7 +74,7 @@ W('fr','fr-w-aliments',"À manger et à boire",["food and drink","comida e bebid
 {t:"Le serveur : « Bonjour ! » Rita : « Bonjour. Une soupe et du pain, s'il vous plaît. Pour l'enfant, du poulet avec des frites. » Le serveur : « Voilà, madame. » Rita : « Merci. C'est très bon ! »",
 en:"The waiter: 'Hello!' Rita: 'Hello. A soup and some bread, please. For the child, chicken with fries.' The waiter: 'Here you are, madam.' Rita: 'Thank you. It's very good!'",
 pt:"O empregado: «Bom dia!» Rita: «Bom dia. Uma sopa e pão, por favor. Para a criança, frango com batatas fritas.» O empregado: «Aqui está, minha senhora.» Rita: «Obrigada. É muito bom!»",
-q:[["Qu'est-ce qui est pour l'enfant ?","What is for the child?","O que é para a criança?",["poulet","frites"]],["Pour Rita, une salade ou une soupe ?","For Rita, a salad or a soup?","Para a Rita, uma salada ou uma sopa?",["soupe"]]]});
+q:[["Qu'est-ce qui est pour l'enfant ?","What is for the child?","O que é para a criança?",["poulet","frites"],"Le poulet avec des frites est pour l'enfant."],["Pour Rita, une salade ou une soupe ?","For Rita, a salad or a soup?","Para a Rita, uma salada ou uma sopa?",["soupe"],"Pour Rita, c'est une soupe."]]});
 
 W('fr','fr-w-ville',"En ville",["places in town","lugares na cidade"],[
 ["la ville","the town, the city","a cidade","Bruges est une ville belge.","Bruges is a Belgian city.","Bruges é uma cidade belga."],
@@ -100,7 +100,7 @@ W('fr','fr-w-ville',"En ville",["places in town","lugares na cidade"],[
 {t:"Paulo est à Namur avec la famille. L'appartement est dans la rue Haute. La boulangerie et la pharmacie sont aussi dans la rue Haute. L'école des enfants est dans le parc. Aujourd'hui, Paulo est à la banque.",
 en:"Paulo is in Namur with his family. The flat is in Rue Haute. The bakery and the chemist's are in Rue Haute too. The children's school is in the park. Today Paulo is at the bank.",
 pt:"O Paulo está em Namur com a família. O apartamento fica na rue Haute. A padaria e a farmácia também ficam na rue Haute. A escola das crianças fica no parque. Hoje o Paulo está no banco.",
-q:[["Où est l'école ?","Where is the school?","Onde fica a escola?",["parc"]],["Où est Paulo aujourd'hui ?","Where is Paulo today?","Onde está o Paulo hoje?",["banque"]]]});
+q:[["Où est l'école ?","Where is the school?","Onde fica a escola?",["parc"],"L'école est dans le parc."],["Où est Paulo aujourd'hui ?","Where is Paulo today?","Onde está o Paulo hoje?",["banque"],"Aujourd'hui, Paulo est à la banque."]]});
 
 W('fr','fr-w-verbes',"Verbes de tous les jours",["everyday regular verbs","verbos regulares do dia a dia"],[
 ["acheter","to buy","comprar","J'achète du pain à la boulangerie.","I buy bread at the bakery.","Compro pão na padaria."],
@@ -126,7 +126,7 @@ W('fr','fr-w-verbes',"Verbes de tous les jours",["everyday regular verbs","verbo
 {t:"Aujourd'hui, Ana et Paulo visitent Bruges avec les enfants. Ils marchent dans la ville et achètent des gaufres. Les enfants jouent dans le parc. Ana regarde les enfants et Paulo écoute un professeur. Ils rentrent très contents.",
 en:"Today Ana and Paulo are visiting Bruges with the children. They walk around the city and buy waffles. The children play in the park. Ana watches the children and Paulo listens to a teacher. They go home very happy.",
 pt:"Hoje a Ana e o Paulo visitam Bruges com as crianças. Andam a pé pela cidade e compram waffles. As crianças brincam no parque. A Ana olha para as crianças e o Paulo ouve um professor. Voltam para casa muito contentes.",
-q:[["Qu'est-ce qu'ils achètent ?","What do they buy?","O que compram?",["gaufres"]],["Où jouent les enfants ?","Where do the children play?","Onde brincam as crianças?",["parc"]]]});
+q:[["Qu'est-ce qu'ils achètent ?","What do they buy?","O que compram?",["gaufres"],"Ils achètent des gaufres."],["Où jouent les enfants ?","Where do the children play?","Onde brincam as crianças?",["parc"],"Les enfants jouent dans le parc."]]});
 
 W('fr','fr-w-formes',"Je vais, je prends, je fais",["very common verb forms to use straight away","formas verbais muito comuns, para usar já"],[
 ["je vais","I go, I'm going","eu vou","Je vais chez le médecin.","I'm going to the doctor's.","Vou ao médico."],
@@ -152,7 +152,7 @@ W('fr','fr-w-formes',"Je vais, je prends, je fais",["very common verb forms to u
 {t:"Paulo : « Bonjour, Ana ! Vous allez où ? » Ana : « Je vais au supermarché, et vous ? » Paulo : « Je vais à la gare. Je prends le tram. » Ana : « Je vois le tram ! Il est dans la rue. » Paulo : « Merci, Ana. Bonne journée ! »",
 en:"Paulo: 'Hello, Ana! Where are you going?' Ana: 'I'm going to the supermarket, and you?' Paulo: 'I'm going to the station. I'm taking the tram.' Ana: 'I can see the tram! It's in the street.' Paulo: 'Thank you, Ana. Have a nice day!'",
 pt:"Paulo: «Olá, Ana! Onde vai?» Ana: «Vou ao supermercado, e o Paulo?» Paulo: «Vou à estação. Apanho o elétrico.» Ana: «Estou a ver o elétrico! Está na rua.» Paulo: «Obrigado, Ana. Tenha um bom dia!»",
-q:[["Où va Ana ?","Where is Ana going?","Onde vai a Ana?",["supermarché"]],["Qu'est-ce que Paulo prend ?","What does Paulo take?","O que apanha o Paulo?",["tram"]]]});
+q:[["Où va Ana ?","Where is Ana going?","Onde vai a Ana?",["supermarché"],"Ana va au supermarché."],["Qu'est-ce que Paulo prend ?","What does Paulo take?","O que apanha o Paulo?",["tram"],"Paulo prend le tram."]]});
 
 W('fr','fr-w-maison',"Les choses de la maison",["things at home","as coisas de casa"],[
 ["la cuisine","the kitchen","a cozinha","Je prépare la soupe dans la cuisine.","I prepare the soup in the kitchen.","Preparo a sopa na cozinha."],
@@ -178,7 +178,7 @@ W('fr','fr-w-maison',"Les choses de la maison",["things at home","as coisas de c
 {t:"Paulo cherche la clé de la maison. Il regarde dans la cuisine, sur la table et sur la chaise. Ana demande : « Tu cherches le gsm ? » Paulo : « Non, la clé ! » Alors, Ana regarde la porte. La clé est sur la porte !",
 en:"Paulo is looking for the house key. He looks in the kitchen, on the table and on the chair. Ana asks: 'Are you looking for the mobile?' Paulo: 'No, the key!' So Ana looks at the door. The key is in the door!",
 pt:"O Paulo procura a chave de casa. Procura na cozinha, em cima da mesa e na cadeira. A Ana pergunta: «Estás à procura do telemóvel?» Paulo: «Não, da chave!» Então a Ana olha para a porta. A chave está na porta!",
-q:[["Qu'est-ce que Paulo cherche ?","What is Paulo looking for?","O que procura o Paulo?",["clé"]],["Où est la clé ?","Where is the key?","Onde está a chave?",["porte"]]]});
+q:[["Qu'est-ce que Paulo cherche ?","What is Paulo looking for?","O que procura o Paulo?",["clé"],"Paulo cherche la clé."],["Où est la clé ?","Where is the key?","Onde está a chave?",["porte"],"La clé est sur la porte."]]});
 
 W('fr','fr-w-magasin',"Vêtements et achats",["clothes and shopping","roupa e compras"],[
 ["les vêtements","the clothes","a roupa","J'achète des vêtements pour le bébé.","I'm buying clothes for the baby.","Compro roupa para o bebé."],
@@ -200,7 +200,7 @@ W('fr','fr-w-magasin',"Vêtements et achats",["clothes and shopping","roupa e co
 {t:"Rita cherche une robe. La vendeuse demande : « Quelle taille, madame ? » Rita : « Quarante. Quel est le prix de la robe ? » La vendeuse regarde : « Nonante euros. » C'est trop pour Rita. Alors, elle achète un pull.",
 en:"Rita is looking for a dress. The shop assistant asks: 'What size, madam?' Rita: 'Forty. What is the price of the dress?' The assistant looks: 'Ninety euros.' That's too much for Rita. So she buys a jumper.",
 pt:"A Rita procura um vestido. A empregada pergunta: «Que tamanho, minha senhora?» Rita: «Quarenta. Qual é o preço do vestido?» A empregada vê: «Noventa euros.» É demasiado para a Rita. Então, compra uma camisola.",
-q:[["Combien coûte la robe ?","How much is the dress?","Quanto custa o vestido?",["nonante","90"]],["Qu'est-ce que Rita achète ?","What does Rita buy?","O que compra a Rita?",["pull"]]]});
+q:[["Combien coûte la robe ?","How much is the dress?","Quanto custa o vestido?",["nonante","90"],"La robe coûte nonante euros."],["Qu'est-ce que Rita achète ?","What does Rita buy?","O que compra a Rita?",["pull"],"Rita achète un pull."]]});
 
 W('fr','fr-w-couleurs',"Couleurs et qualités",["colours and describing words","cores e qualidades"],[
 ["rouge","red","vermelho","Elle porte une robe rouge.","She's wearing a red dress.","Ela usa um vestido vermelho."],
@@ -225,7 +225,7 @@ W('fr','fr-w-couleurs',"Couleurs et qualités",["colours and describing words","
 {t:"La voisine de Paulo est jeune, grande et blonde. La maison de la voisine est jaune, avec une porte bleue. Elle est professeur. Le travail est parfois difficile, mais très intéressant.",
 en:"Paulo's neighbour is young, tall and blonde. The neighbour's house is yellow, with a blue door. She's a teacher. The work is sometimes difficult, but very interesting.",
 pt:"A vizinha do Paulo é jovem, alta e loura. A casa da vizinha é amarela, com uma porta azul. É professora. O trabalho às vezes é difícil, mas muito interessante.",
-q:[["De quelle couleur est la porte ?","What colour is the door?","De que cor é a porta?",["bleu"]],["Comment est le travail ?","What is the work like?","Como é o trabalho?",["intéressant","difficile"]]]});
+q:[["De quelle couleur est la porte ?","What colour is the door?","De que cor é a porta?",["bleu"],"La porte est bleue."],["Comment est le travail ?","What is the work like?","Como é o trabalho?",["intéressant","difficile"],"Le travail est parfois difficile, mais très intéressant."]]});
 
 W('fr','fr-w-jours',"Les jours et les moments",["days and parts of the day","os dias e as partes do dia"],[
 ["lundi","Monday","segunda-feira","Je travaille lundi.","I work on Monday.","Trabalho na segunda-feira."],
@@ -251,7 +251,7 @@ W('fr','fr-w-jours',"Les jours et les moments",["days and parts of the day","os 
 {t:"Ana travaille dans une boulangerie, du mardi au samedi. Elle arrive le matin à six heures et elle rentre à midi. L'après-midi, elle joue avec les enfants. Le dimanche, elle reste à la maison. Le lundi, le magasin est fermé.",
 en:"Ana works in a bakery, from Tuesday to Saturday. She arrives at six in the morning and goes home at noon. In the afternoon she plays with the children. On Sundays she stays at home. On Mondays the shop is closed.",
 pt:"A Ana trabalha numa padaria, de terça a sábado. Chega às seis da manhã e volta para casa ao meio-dia. À tarde brinca com as crianças. Ao domingo fica em casa. À segunda-feira a loja está fechada.",
-q:[["À quelle heure est-ce qu'Ana rentre ?","What time does Ana go home?","A que horas volta a Ana para casa?",["midi"]],["Quel jour le magasin est-il fermé ?","On which day is the shop closed?","Em que dia está fechada a loja?",["lundi"]]]});
+q:[["À quelle heure est-ce qu'Ana rentre ?","What time does Ana go home?","A que horas volta a Ana para casa?",["midi"],"Ana rentre à midi."],["Quel jour le magasin est-il fermé ?","On which day is the shop closed?","Em que dia está fechada a loja?",["lundi"],"Le magasin est fermé le lundi."]]});
 
 W('fr','fr-w-loisirs',"Les loisirs",["leisure and going out","lazer e saídas"],[
 ["la musique","the music","a música","J'écoute de la musique le soir.","I listen to music in the evening.","Ouço música à noite."],
@@ -275,7 +275,7 @@ W('fr','fr-w-loisirs',"Les loisirs",["leisure and going out","lazer e saídas"],
 {t:"Samedi, c'est l'anniversaire de Rita. Le matin, elle va à la piscine. L'après-midi, Rita et Paulo vont ensemble au cinéma, à vélo. Le soir, la fête est chez Ana, avec de la musique et des gaufres au chocolat.",
 en:"Saturday is Rita's birthday. In the morning she goes to the swimming pool. In the afternoon Rita and Paulo cycle to the cinema together. In the evening the party is at Ana's place, with music and chocolate waffles.",
 pt:"No sábado é o aniversário da Rita. De manhã ela vai à piscina. À tarde a Rita e o Paulo vão juntos ao cinema, de bicicleta. À noite a festa é em casa da Ana, com música e waffles de chocolate.",
-q:[["Où va Rita le matin ?","Where does Rita go in the morning?","Onde vai a Rita de manhã?",["piscine"]],["Chez qui est la fête ?","At whose place is the party?","Em casa de quem é a festa?",["Ana"]]]});
+q:[["Où va Rita le matin ?","Where does Rita go in the morning?","Onde vai a Rita de manhã?",["piscine"],"Le matin, Rita va à la piscine."],["Chez qui est la fête ?","At whose place is the party?","Em casa de quem é a festa?",["Ana"],"La fête est chez Ana."]]});
 
 W('fr','fr-w-mois',"Les mois et les saisons",["months and seasons","os meses e as estações do ano"],[
 ["janvier","January","janeiro","En janvier, je reste à la maison.","In January I stay at home.","Em janeiro fico em casa."],
@@ -298,7 +298,7 @@ W('fr','fr-w-mois',"Les mois et les saisons",["months and seasons","os meses e a
 {t:"L'été, Paulo va au Portugal. En juillet, il reste trois semaines près de la mer. Rita reste à Namur, mais en octobre, elle visite les musées de Bruxelles. L'anniversaire de Rita est le premier octobre.",
 en:"In summer Paulo goes to Portugal. In July he stays near the sea for three weeks. Rita stays in Namur, but in October she visits the museums in Brussels. Rita's birthday is on the first of October.",
 pt:"No verão o Paulo vai a Portugal. Em julho fica três semanas perto do mar. A Rita fica em Namur, mas em outubro visita os museus de Bruxelas. O aniversário da Rita é no dia um de outubro.",
-q:[["Quand est-ce que Paulo va au Portugal ?","When does Paulo go to Portugal?","Quando é que o Paulo vai a Portugal?",["juillet","été"]],["Quand est l'anniversaire de Rita ?","When is Rita's birthday?","Quando é o aniversário da Rita?",["octobre"]]]});
+q:[["Quand est-ce que Paulo va au Portugal ?","When does Paulo go to Portugal?","Quando é que o Paulo vai a Portugal?",["juillet","été"],"Paulo va au Portugal en été, en juillet."],["Quand est l'anniversaire de Rita ?","When is Rita's birthday?","Quando é o aniversário da Rita?",["octobre"],"L'anniversaire de Rita est le premier octobre."]]});
 
 W('fr','fr-w-sante',"Le corps et la santé",["the body and health","o corpo e a saúde"],[
 ["avoir mal à","to have a pain in","doer (alguma coisa)","Tu as mal à la main ?","Does your hand hurt?","Dói-te a mão?"],
@@ -318,7 +318,7 @@ W('fr','fr-w-sante',"Le corps et la santé",["the body and health","o corpo e a 
 {t:"Le médecin : « Bonjour, madame. Où avez-vous mal ? » Rita : « J'ai mal à la gorge et j'ai de la fièvre. » Le médecin : « Depuis quel jour ? » Rita : « Depuis lundi. » Le médecin : « Voilà un médicament. Vous restez trois jours à la maison. »",
 en:"The doctor: 'Hello, madam. Where does it hurt?' Rita: 'I have a sore throat and a fever.' The doctor: 'Since which day?' Rita: 'Since Monday.' The doctor: 'Here is a medicine. You stay at home for three days.'",
 pt:"O médico: «Bom dia, minha senhora. O que lhe dói?» Rita: «Dói-me a garganta e tenho febre.» O médico: «Desde que dia?» Rita: «Desde segunda-feira.» O médico: «Aqui tem um medicamento. Fica três dias em casa.»",
-q:[["Où est-ce que Rita a mal ?","Where does it hurt?","O que dói à Rita?",["gorge"]],["Combien de jours est-ce qu'elle reste à la maison ?","How many days does she stay at home?","Quantos dias fica em casa?",["trois","3"]]]});
+q:[["Où est-ce que Rita a mal ?","Where does it hurt?","O que dói à Rita?",["gorge"],"Rita a mal à la gorge."],["Combien de jours est-ce qu'elle reste à la maison ?","How many days does she stay at home?","Quantos dias fica em casa?",["trois","3"],"Elle reste trois jours à la maison."]]});
 
 W('fr','fr-w-meteo',"Le ciel et la pluie",["weather words","palavras do tempo"],[
 ["le soleil","the sun","o sol","Le bébé ne reste pas au soleil.","The baby doesn't stay in the sun.","O bebé não fica ao sol."],
@@ -336,7 +336,7 @@ W('fr','fr-w-meteo',"Le ciel et la pluie",["weather words","palavras do tempo"],
 {t:"En Belgique, le ciel est souvent gris. Aujourd'hui, Paulo va au travail à vélo, sans parapluie. Alors, la drache arrive ! Une collègue demande : « Tu ne regardes pas la météo ? » Paulo : « Non, mais samedi, je cherche un parapluie ! »",
 en:"In Belgium the sky is often grey. Today Paulo cycles to work without an umbrella. Then the downpour comes! A colleague asks: 'Don't you watch the weather forecast?' Paulo: 'No, but on Saturday I'm looking for an umbrella!'",
 pt:"Na Bélgica o céu está muitas vezes cinzento. Hoje o Paulo vai para o trabalho de bicicleta, sem guarda-chuva. Então chega a carga de água! Uma colega pergunta: «Não vês a meteorologia?» Paulo: «Não, mas no sábado vou procurar um guarda-chuva!»",
-q:[["Comment est-ce que Paulo va au travail ?","How does Paulo go to work?","Como vai o Paulo para o trabalho?",["vélo"]],["Qu'est-ce qu'il cherche samedi ?","What is he looking for on Saturday?","O que vai procurar no sábado?",["parapluie"]]]});
+q:[["Comment est-ce que Paulo va au travail ?","How does Paulo go to work?","Como vai o Paulo para o trabalho?",["vélo"],"Paulo va au travail à vélo."],["Qu'est-ce qu'il cherche samedi ?","What is he looking for on Saturday?","O que vai procurar no sábado?",["parapluie"],"Samedi, il cherche un parapluie."]]});
 
 W('fr','fr-w-bureau',"Au travail",["at work and official papers","no trabalho e papéis oficiais"],[
 ["ouvert","open","aberto","La banque est ouverte le matin.","The bank is open in the morning.","O banco está aberto de manhã."],
@@ -354,4 +354,4 @@ W('fr','fr-w-bureau',"Au travail",["at work and official papers","no trabalho e 
 {t:"Paulo commence le travail dans un bureau. Le premier jour, il regarde le contrat avec le chef. L'équipe est jeune. Une collègue demande : « Tu as une carte d'identité belge ? » Paulo : « Non, mais je vais à la commune mercredi. »",
 en:"Paulo is starting work in an office. On the first day he looks at the contract with the boss. The team is young. A colleague asks: 'Do you have a Belgian identity card?' Paulo: 'No, but I'm going to the town hall on Wednesday.'",
 pt:"O Paulo começa a trabalhar num escritório. No primeiro dia vê o contrato com o chefe. A equipa é jovem. Uma colega pergunta: «Tens um cartão de identidade belga?» Paulo: «Não, mas vou à câmara municipal na quarta-feira.»",
-q:[["Comment est l'équipe ?","What is the team like?","Como é a equipa?",["jeune"]],["Quand est-ce que Paulo va à la commune ?","When is Paulo going to the town hall?","Quando é que o Paulo vai à câmara?",["mercredi"]]]});
+q:[["Comment est l'équipe ?","What is the team like?","Como é a equipa?",["jeune"],"L'équipe est jeune."],["Quand est-ce que Paulo va à la commune ?","When is Paulo going to the town hall?","Quando é que o Paulo vai à câmara?",["mercredi"],"Paulo va à la commune mercredi."]]});

@@ -55,7 +55,7 @@ LESSONS.fr.push(
  r:{t:"Ana travaille dans un bureau à Bruxelles. Elle dit à son chef : « Bonjour, monsieur, vous allez bien ? » Il répond : « Très bien, merci. Ici, on se tutoie. Moi, c'est Marc. » Ana est contente. Elle demande à sa collègue Julie : « Tu habites où ? » Julie répond : « J'habite à Louvain-la-Neuve, et toi ? »",
   en:"Ana works in an office in Brussels. She says to her boss: 'Hello, sir, are you well?' He answers: 'Very well, thank you. Here we say tu. I'm Marc.' Ana is happy. She asks her colleague Julie: 'Where do you live?' Julie answers: 'I live in Louvain-la-Neuve, and you?'",
   pt:"A Ana trabalha num escritório em Bruxelas. Diz ao chefe: «Bom dia, senhor, está bem?» Ele responde: «Muito bem, obrigado. Aqui tratamo-nos por tu. Eu sou o Marc.» A Ana fica contente. Pergunta à colega Julie: «Onde moras?» A Julie responde: «Moro em Louvain-la-Neuve, e tu?»",
-  q:[["Où travaille Ana ?","Where does Ana work?","Onde trabalha a Ana?",["bureau","bruxelles"]],["Comment s'appelle le chef ?","What is the boss's name?","Como se chama o chefe?",["marc"]],["Où habite Julie ?","Where does Julie live?","Onde mora a Julie?",["louvain la neuve","louvain"]]]}}
+  q:[["Où travaille Ana ?","Where does Ana work?","Onde trabalha a Ana?",["bureau","bruxelles"],"Elle travaille dans un bureau à Bruxelles."],["Comment s'appelle le chef ?","What is the boss's name?","Como se chama o chefe?",["marc"],"Le chef s'appelle Marc."],["Où habite Julie ?","Where does Julie live?","Onde mora a Julie?",["louvain la neuve","louvain"],"Julie habite à Louvain-la-Neuve."]]}}
 
 );
 
@@ -117,7 +117,7 @@ LESSONS.nl.push(
  r:{t:"Lucas komt uit Porto en woont in Antwerpen. 's Ochtends gaat hij naar de bakker. De bakker zegt: 'Goeiedag, meneer. Wat wenst u?' Lucas antwoordt: 'Een brood, alstublieft.' Daarna gaat hij naar het werk. Zijn collega Lies zegt: 'Hallo Lucas! Heb je goesting in een koffie?'",
   en:"Lucas is from Porto and lives in Antwerp. In the morning he goes to the baker's. The baker says: 'Hello, sir. What would you like?' Lucas answers: 'A loaf of bread, please.' Then he goes to work. His colleague Lies says: 'Hi Lucas! Do you fancy a coffee?'",
   pt:"O Lucas é do Porto e mora em Antuérpia. De manhã vai à padaria. O padeiro diz: «Bom dia, senhor. O que deseja?» O Lucas responde: «Um pão, por favor.» Depois vai para o trabalho. A colega Lies diz: «Olá, Lucas! Apetece-te um café?»",
-  q:[["Waar woont Lucas?","Where does Lucas live?","Onde mora o Lucas?",["antwerpen"]],["Wat koopt Lucas bij de bakker?","What does Lucas buy at the baker's?","O que compra o Lucas na padaria?",["brood"]],["Zegt Lies jij of u tegen Lucas?","Does Lies say jij or u to Lucas?","A Lies trata o Lucas por jij ou por u?",["jij","je"]]]}}
+  q:[["Waar woont Lucas?","Where does Lucas live?","Onde mora o Lucas?",["antwerpen"],"Lucas woont in Antwerpen."],["Wat koopt Lucas bij de bakker?","What does Lucas buy at the baker's?","O que compra o Lucas na padaria?",["brood"],"Hij koopt een brood."],["Zegt Lies jij of u tegen Lucas?","Does Lies say jij or u to Lucas?","A Lies trata o Lucas por jij ou por u?",["jij","je"],"Ze zegt jij tegen Lucas."]]}}
 
 );
 

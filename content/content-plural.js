@@ -47,7 +47,7 @@ LESSONS.fr.push(
  r:{t:"Nuno va à la boulangerie. Il achète deux pains et quatre gâteaux pour les enfants. Au magasin, il prend deux journaux : un en français et un en néerlandais. Dans la rue, il y a beaucoup de bus et de vélos. Les enfants attendent les gâteaux à la maison.",
   en:"Nuno goes to the bakery. He buys two loaves of bread and four cakes for the children. At the shop he takes two newspapers: one in French and one in Dutch. In the street there are lots of buses and bikes. The children are waiting for the cakes at home.",
   pt:"O Nuno vai à padaria. Compra dois pães e quatro bolos para as crianças. Na loja, leva dois jornais: um em francês e outro em holandês. Na rua há muitos autocarros e bicicletas. As crianças estão à espera dos bolos em casa.",
-  q:[["Combien de gâteaux Nuno achète-t-il ?","How many cakes does Nuno buy?","Quantos bolos compra o Nuno?",["quatre","4"]],["Combien de journaux prend-il ?","How many newspapers does he take?","Quantos jornais leva?",["deux","2"]],["Qui attend à la maison ?","Who is waiting at home?","Quem está à espera em casa?",["enfant"]]]}}
+  q:[["Combien de gâteaux Nuno achète-t-il ?","How many cakes does Nuno buy?","Quantos bolos compra o Nuno?",["quatre","4"],"Il achète quatre gâteaux."],["Combien de journaux prend-il ?","How many newspapers does he take?","Quantos jornais leva?",["deux","2"],"Il prend deux journaux."],["Qui attend à la maison ?","Who is waiting at home?","Quem está à espera em casa?",["enfant"],"Les enfants attendent à la maison."]]}}
 );
 
 LESSONS.nl.push(
@@ -100,5 +100,5 @@ LESSONS.nl.push(
  r:{t:"Nuno gaat naar de bakker. Hij koopt twee broden en vier taarten voor de kinderen. In de winkel neemt hij twee kranten: één in het Nederlands en één in het Frans. Op straat rijden veel bussen en fietsen. De kinderen wachten thuis op de taarten.",
   en:"Nuno goes to the bakery. He buys two loaves of bread and four cakes for the children. At the shop he takes two newspapers: one in Dutch and one in French. There are lots of buses and bikes in the street. The children are waiting for the cakes at home.",
   pt:"O Nuno vai à padaria. Compra dois pães e quatro bolos para as crianças. Na loja, leva dois jornais: um em holandês e outro em francês. Na rua há muitos autocarros e bicicletas. As crianças estão à espera dos bolos em casa.",
-  q:[["Hoeveel taarten koopt Nuno?","How many cakes does Nuno buy?","Quantos bolos compra o Nuno?",["vier","4"]],["Hoeveel kranten neemt hij?","How many newspapers does he take?","Quantos jornais leva?",["twee","2"]],["Wie wacht er thuis?","Who is waiting at home?","Quem está à espera em casa?",["kind"]]]}}
+  q:[["Hoeveel taarten koopt Nuno?","How many cakes does Nuno buy?","Quantos bolos compra o Nuno?",["vier","4"],"Hij koopt vier taarten."],["Hoeveel kranten neemt hij?","How many newspapers does he take?","Quantos jornais leva?",["twee","2"],"Hij neemt twee kranten."],["Wie wacht er thuis?","Who is waiting at home?","Quem está à espera em casa?",["kind"],"De kinderen wachten thuis."]]}}
 );

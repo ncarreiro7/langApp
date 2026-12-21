@@ -20,7 +20,7 @@ W('nl','nl-w-woordjes',"Kleine woorden",["little words that join sentences","pal
 {t:"Ana: « Bent u al twee jaar in België? » Paulo: « Ja. Ik woon nu in Gent, bij Rita. » Ana: « Bent u blij? » Paulo: « Ja, heel blij, maar vandaag ben ik een beetje moe. »",
 en:"Ana: 'Have you been in Belgium for two years?' Paulo: 'Yes. Now I live in Ghent, at Rita's place.' Ana: 'Are you happy?' Paulo: 'Yes, very happy, but today I'm a little tired.'",
 pt:"Ana: «Já está na Bélgica há dois anos?» Paulo: «Sim. Agora moro em Gante, em casa da Rita.» Ana: «Está contente?» Paulo: «Sim, muito contente, mas hoje estou um pouco cansado.»",
-q:[["Bij wie woont Paulo?","At whose place does Paulo live?","Em casa de quem mora o Paulo?",["Rita"]],["Hoe is Paulo vandaag?","How is Paulo today?","Como está o Paulo hoje?",["moe","blij"]]]});
+q:[["Bij wie woont Paulo?","At whose place does Paulo live?","Em casa de quem mora o Paulo?",["Rita"],"Paulo woont bij Rita."],["Hoe is Paulo vandaag?","How is Paulo today?","Como está o Paulo hoje?",["moe","blij"],"Paulo is heel blij, maar een beetje moe."]]});
 
 W('nl','nl-w-mensen',"Familie en mensen",["family and people","a família e as pessoas"],[
 ["de familie","the family","a família","De familie is hier.","The family is here.","A família está aqui."],
@@ -44,7 +44,7 @@ W('nl','nl-w-mensen',"Familie en mensen",["family and people","a família e as p
 {t:"Rita is dokter. Zij is in Gent met de familie. De vader is leraar en de moeder is ook dokter. De buurman is een vriend van Rita. Hij is ober in een café.",
 en:"Rita is a doctor. She is in Ghent with her family. The father is a teacher and the mother is also a doctor. The neighbour is a friend of Rita's. He's a waiter in a café.",
 pt:"A Rita é médica. Está em Gante com a família. O pai é professor e a mãe também é médica. O vizinho é um amigo da Rita. É empregado de mesa num café.",
-q:[["Wie is leraar?","Who is a teacher?","Quem é professor?",["vader"]],["Wie is ober?","Who is a waiter?","Quem é empregado de mesa?",["buurman","vriend"]]]});
+q:[["Wie is leraar?","Who is a teacher?","Quem é professor?",["vader"],"De vader is leraar."],["Wie is ober?","Who is a waiter?","Quem é empregado de mesa?",["buurman","vriend"],"De buurman is ober."]]});
 
 W('nl','nl-w-eten',"Eten en drinken",["food and drink","comida e bebida"],[
 ["het brood","the bread","o pão","Het brood is voor de buurman.","The bread is for the neighbour.","O pão é para o vizinho."],
@@ -68,7 +68,7 @@ W('nl','nl-w-eten',"Eten en drinken",["food and drink","comida e bebida"],[
 {t:"De ober: « Goeiedag! » Rita: « Goeiedag. Soep met brood, alstublieft. En voor het kind, kip met frietjes. » De ober: « Alstublieft, mevrouw. » Rita: « Dank u wel. De soep is heel lekker! »",
 en:"The waiter: 'Hello!' Rita: 'Hello. Soup with bread, please. And for the child, chicken with fries.' The waiter: 'Here you are, madam.' Rita: 'Thank you. The soup is very tasty!'",
 pt:"O empregado: «Bom dia!» Rita: «Bom dia. Sopa com pão, por favor. E para a criança, frango com batatas fritas.» O empregado: «Aqui está, minha senhora.» Rita: «Obrigada. A sopa é muito boa!»",
-q:[["Wat is voor het kind?","What is for the child?","O que é para a criança?",["kip","frietjes"]],["Voor Rita: een salade of soep?","For Rita: a salad or soup?","Para a Rita: uma salada ou sopa?",["soep"]]]});
+q:[["Wat is voor het kind?","What is for the child?","O que é para a criança?",["kip","frietjes"],"Kip met frietjes is voor het kind."],["Voor Rita: een salade of soep?","For Rita: a salad or soup?","Para a Rita: uma salada ou sopa?",["soep"],"Voor Rita is het soep."]]});
 
 W('nl','nl-w-stad',"In de stad",["places in town","lugares na cidade"],[
 ["thuis","at home","em casa","Ik ben vandaag thuis.","I'm at home today.","Hoje estou em casa."],
@@ -93,7 +93,7 @@ W('nl','nl-w-stad',"In de stad",["places in town","lugares na cidade"],[
 {t:"Paulo is in Mechelen met de familie. Het appartement is in de Kerkstraat. De bakker en de apotheek zijn ook in de Kerkstraat. De school van de jongen is in het park. Vandaag is Paulo in de bank.",
 en:"Paulo is in Mechelen with his family. The flat is in Kerkstraat. The bakery and the chemist's are in Kerkstraat too. The boy's school is in the park. Today Paulo is at the bank.",
 pt:"O Paulo está em Mechelen com a família. O apartamento fica na Kerkstraat. A padaria e a farmácia também ficam na Kerkstraat. A escola do rapaz fica no parque. Hoje o Paulo está no banco.",
-q:[["Waar is de school?","Where is the school?","Onde fica a escola?",["park"]],["Waar is Paulo vandaag?","Where is Paulo today?","Onde está o Paulo hoje?",["bank"]]]});
+q:[["Waar is de school?","Where is the school?","Onde fica a escola?",["park"],"De school is in het park."],["Waar is Paulo vandaag?","Where is Paulo today?","Onde está o Paulo hoje?",["bank"],"Vandaag is Paulo in de bank."]]});
 
 W('nl','nl-w-werkwoorden',"Werkwoorden voor elke dag",["everyday regular verbs","verbos regulares do dia a dia"],[
 ["kopen","to buy","comprar","Ik koop brood bij de bakker.","I buy bread at the baker's.","Compro pão no padeiro."],
@@ -115,7 +115,7 @@ W('nl','nl-w-werkwoorden',"Werkwoorden voor elke dag",["everyday regular verbs",
 {t:"Vandaag fietsen Ana en Paulo naar Brugge. Zij kopen een wafel bij de bakker en eten in het park. De jongen speelt en Ana kijkt. Paulo belt naar de moeder van Ana. Nu wachten zij op de trein naar Gent.",
 en:"Today Ana and Paulo are cycling to Bruges. They buy a waffle at the baker's and eat in the park. The boy plays and Ana watches. Paulo calls Ana's mother. Now they're waiting for the train to Ghent.",
 pt:"Hoje a Ana e o Paulo vão de bicicleta para Bruges. Compram um waffle no padeiro e comem no parque. O rapaz brinca e a Ana fica a ver. O Paulo telefona à mãe da Ana. Agora esperam o comboio para Gante.",
-q:[["Wat kopen Ana en Paulo?","What do Ana and Paulo buy?","O que compram a Ana e o Paulo?",["wafel"]],["Naar wie belt Paulo?","Who does Paulo call?","A quem telefona o Paulo?",["moeder"]]]});
+q:[["Wat kopen Ana en Paulo?","What do Ana and Paulo buy?","O que compram a Ana e o Paulo?",["wafel"],"Zij kopen een wafel."],["Naar wie belt Paulo?","Who does Paulo call?","A quem telefona o Paulo?",["moeder"],"Paulo belt naar de moeder van Ana."]]});
 
 W('nl','nl-w-vormen',"Ik ga, ik neem, ik doe",["very common verb forms to use straight away","formas verbais muito comuns, para usar já"],[
 ["ik ga","I go, I'm going","eu vou","Ik ga naar de dokter.","I'm going to the doctor's.","Vou ao médico."],
@@ -141,7 +141,7 @@ W('nl','nl-w-vormen',"Ik ga, ik neem, ik doe",["very common verb forms to use st
 {t:"Paulo: « Dag, Ana! Waar ga jij naartoe? » Ana: « Ik ga naar de supermarkt, en jij? » Paulo: « Ik moet naar het station. Ik neem de bus. » Ana: « Ik zie de bus! » Paulo: « Dank je wel, Ana. Fijne dag! »",
 en:"Paulo: 'Hi, Ana! Where are you going?' Ana: 'I'm going to the supermarket, and you?' Paulo: 'I have to go to the station. I'm taking the bus.' Ana: 'I can see the bus!' Paulo: 'Thank you, Ana. Have a nice day!'",
 pt:"Paulo: «Olá, Ana! Onde vais?» Ana: «Vou ao supermercado, e tu?» Paulo: «Tenho de ir à estação. Apanho o autocarro.» Ana: «Estou a ver o autocarro!» Paulo: «Obrigado, Ana. Tem um bom dia!»",
-q:[["Waar gaat Ana naartoe?","Where is Ana going?","Onde vai a Ana?",["supermarkt"]],["Wat neemt Paulo?","What does Paulo take?","O que apanha o Paulo?",["bus"]]]});
+q:[["Waar gaat Ana naartoe?","Where is Ana going?","Onde vai a Ana?",["supermarkt"],"Ana gaat naar de supermarkt."],["Wat neemt Paulo?","What does Paulo take?","O que apanha o Paulo?",["bus"],"Paulo neemt de bus."]]});
 
 W('nl','nl-w-huis',"Dingen in huis",["things at home","as coisas de casa"],[
 ["de keuken","the kitchen","a cozinha","Ik maak soep in de keuken.","I'm making soup in the kitchen.","Faço sopa na cozinha."],
@@ -166,7 +166,7 @@ W('nl','nl-w-huis',"Dingen in huis",["things at home","as coisas de casa"],[
 {t:"Paulo zoekt de sleutel van het huis. Hij kijkt in de keuken, op de tafel en op de stoel. Ana: « Zoek jij de gsm? » Paulo: « Nee, de sleutel! » Ana kijkt naar de muur. De sleutel hangt aan de muur!",
 en:"Paulo is looking for the house key. He looks in the kitchen, on the table and on the chair. Ana: 'Are you looking for the mobile?' Paulo: 'No, the key!' Ana looks at the wall. The key is hanging on the wall!",
 pt:"O Paulo procura a chave de casa. Procura na cozinha, em cima da mesa e na cadeira. Ana: «Estás à procura do telemóvel?» Paulo: «Não, da chave!» A Ana olha para a parede. A chave está pendurada na parede!",
-q:[["Wat zoekt Paulo?","What is Paulo looking for?","O que procura o Paulo?",["sleutel"]],["Waar hangt de sleutel?","Where is the key hanging?","Onde está pendurada a chave?",["muur"]]]});
+q:[["Wat zoekt Paulo?","What is Paulo looking for?","O que procura o Paulo?",["sleutel"],"Paulo zoekt de sleutel."],["Waar hangt de sleutel?","Where is the key hanging?","Onde está pendurada a chave?",["muur"],"De sleutel hangt aan de muur."]]});
 
 W('nl','nl-w-kleren',"Kleren en winkelen",["clothes and shopping","roupa e compras"],[
 ["de kleren","the clothes","a roupa","Ik koop kleren voor de baby.","I'm buying clothes for the baby.","Compro roupa para o bebé."],
@@ -191,7 +191,7 @@ W('nl','nl-w-kleren',"Kleren en winkelen",["clothes and shopping","roupa e compr
 {t:"Rita zoekt een jurk. De verkoopster: « Welke maat, mevrouw? » Rita: « Veertig. Wat is de prijs van de jurk? » De verkoopster: « Negentig euro. » Dat is te veel voor Rita. Zij koopt een trui en betaalt aan de kassa.",
 en:"Rita is looking for a dress. The shop assistant: 'What size, madam?' Rita: 'Forty. What is the price of the dress?' The assistant: 'Ninety euros.' That's too much for Rita. She buys a jumper and pays at the till.",
 pt:"A Rita procura um vestido. A empregada: «Que tamanho, minha senhora?» Rita: «Quarenta. Qual é o preço do vestido?» A empregada: «Noventa euros.» É demasiado para a Rita. Compra uma camisola e paga na caixa.",
-q:[["Hoeveel kost de jurk?","How much is the dress?","Quanto custa o vestido?",["negentig","90"]],["Wat koopt Rita?","What does Rita buy?","O que compra a Rita?",["trui"]]]});
+q:[["Hoeveel kost de jurk?","How much is the dress?","Quanto custa o vestido?",["negentig","90"],"De jurk kost negentig euro."],["Wat koopt Rita?","What does Rita buy?","O que compra a Rita?",["trui"],"Rita koopt een trui."]]});
 
 W('nl','nl-w-kleuren',"Kleuren en eigenschappen",["colours and describing words","cores e qualidades"],[
 ["rood","red","vermelho","De deur is rood.","The door is red.","A porta é vermelha."],
@@ -217,7 +217,7 @@ W('nl','nl-w-kleuren',"Kleuren en eigenschappen",["colours and describing words"
 {t:"De buurvrouw van Paulo is jong, lang en blond. De deur van het huis is blauw en de tuin is heel groen. Zij is dokter. Het werk is soms moeilijk, maar ook heel interessant.",
 en:"Paulo's neighbour is young, tall and blonde. The door of the house is blue and the garden is very green. She's a doctor. The work is sometimes difficult, but also very interesting.",
 pt:"A vizinha do Paulo é jovem, alta e loura. A porta da casa é azul e o jardim é muito verde. É médica. O trabalho às vezes é difícil, mas também muito interessante.",
-q:[["Welke kleur heeft de deur?","What colour is the door?","De que cor é a porta?",["blauw"]],["Hoe is het werk?","What is the work like?","Como é o trabalho?",["interessant","moeilijk"]]]});
+q:[["Welke kleur heeft de deur?","What colour is the door?","De que cor é a porta?",["blauw"],"De deur is blauw."],["Hoe is het werk?","What is the work like?","Como é o trabalho?",["interessant","moeilijk"],"Het werk is soms moeilijk, maar heel interessant."]]});
 
 W('nl','nl-w-dagen',"Dagen en momenten",["days and parts of the day","os dias e as partes do dia"],[
 ["maandag","Monday","segunda-feira","Ik werk maandag.","I work on Monday.","Trabalho na segunda-feira."],
@@ -243,7 +243,7 @@ W('nl','nl-w-dagen',"Dagen en momenten",["days and parts of the day","os dias e 
 {t:"Ana werkt bij een bakker. Zij werkt vijf dagen in de week. Het werk begint om zes uur. In de middag speelt zij met de kinderen. Zondag is Ana thuis. Maandag is de winkel dicht.",
 en:"Ana works at a baker's. She works five days a week. Work starts at six. In the afternoon she plays with the children. On Sunday Ana is at home. On Monday the shop is closed.",
 pt:"A Ana trabalha num padeiro. Trabalha cinco dias por semana. O trabalho começa às seis. À tarde brinca com as crianças. No domingo a Ana está em casa. Na segunda-feira a loja está fechada.",
-q:[["Hoe laat begint het werk?","What time does work start?","A que horas começa o trabalho?",["zes","6"]],["Welke dag is de winkel dicht?","On which day is the shop closed?","Em que dia está fechada a loja?",["maandag"]]]});
+q:[["Hoe laat begint het werk?","What time does work start?","A que horas começa o trabalho?",["zes","6"],"Het werk begint om zes uur."],["Welke dag is de winkel dicht?","On which day is the shop closed?","Em que dia está fechada a loja?",["maandag"],"Maandag is de winkel dicht."]]});
 
 W('nl','nl-w-vrijetijd',"Vrije tijd",["leisure and going out","lazer e saídas"],[
 ["de muziek","the music","a música","In de avond speelt hij muziek.","In the evening he plays music.","À noite ele toca música."],
@@ -267,7 +267,7 @@ W('nl','nl-w-vrijetijd',"Vrije tijd",["leisure and going out","lazer e saídas"]
 {t:"Zaterdag is de verjaardag van Rita. In de ochtend gaat zij naar het zwembad. In de middag gaan Rita en Paulo samen naar de cinema, met de fiets. In de avond is het feest bij Ana, met muziek en wafels.",
 en:"Saturday is Rita's birthday. In the morning she goes to the swimming pool. In the afternoon Rita and Paulo cycle to the cinema together. In the evening the party is at Ana's place, with music and waffles.",
 pt:"No sábado é o aniversário da Rita. De manhã ela vai à piscina. À tarde a Rita e o Paulo vão juntos ao cinema, de bicicleta. À noite a festa é em casa da Ana, com música e waffles.",
-q:[["Waar gaat Rita in de ochtend naartoe?","Where does Rita go in the morning?","Onde vai a Rita de manhã?",["zwembad"]],["Bij wie is het feest?","At whose place is the party?","Em casa de quem é a festa?",["Ana"]]]});
+q:[["Waar gaat Rita in de ochtend naartoe?","Where does Rita go in the morning?","Onde vai a Rita de manhã?",["zwembad"],"In de ochtend gaat Rita naar het zwembad."],["Bij wie is het feest?","At whose place is the party?","Em casa de quem é a festa?",["Ana"],"Het feest is bij Ana."]]});
 
 W('nl','nl-w-maanden',"Maanden en seizoenen",["months and seasons","os meses e as estações do ano"],[
 ["januari","January","janeiro","In januari ben ik thuis.","In January I'm at home.","Em janeiro estou em casa."],
@@ -291,7 +291,7 @@ W('nl','nl-w-maanden',"Maanden en seizoenen",["months and seasons","os meses e a
 {t:"In de zomer gaat Paulo naar Portugal. In juli woont hij drie weken bij zijn moeder aan zee. Rita gaat in oktober naar een museum in Brussel. De verjaardag van Rita is op één oktober.",
 en:"In summer Paulo goes to Portugal. In July he lives at his mother's by the sea for three weeks. Rita goes to a museum in Brussels in October. Rita's birthday is on the first of October.",
 pt:"No verão o Paulo vai a Portugal. Em julho fica três semanas em casa da mãe, junto ao mar. A Rita vai em outubro a um museu em Bruxelas. O aniversário da Rita é no dia um de outubro.",
-q:[["Wanneer gaat Paulo naar Portugal?","When does Paulo go to Portugal?","Quando vai o Paulo a Portugal?",["juli","zomer"]],["Wanneer is de verjaardag van Rita?","When is Rita's birthday?","Quando é o aniversário da Rita?",["oktober"]]]});
+q:[["Wanneer gaat Paulo naar Portugal?","When does Paulo go to Portugal?","Quando vai o Paulo a Portugal?",["juli","zomer"],"Paulo gaat in de zomer, in juli, naar Portugal."],["Wanneer is de verjaardag van Rita?","When is Rita's birthday?","Quando é o aniversário da Rita?",["oktober"],"De verjaardag van Rita is op één oktober."]]});
 
 W('nl','nl-w-gezondheid',"Lichaam en gezondheid",["the body and health","o corpo e a saúde"],[
 ["het hoofd","the head","a cabeça","Het hoofd van de baby is klein.","The baby's head is small.","A cabeça do bebé é pequena."],
@@ -312,7 +312,7 @@ W('nl','nl-w-gezondheid',"Lichaam en gezondheid",["the body and health","o corpo
 {t:"De dokter: « Goeiedag, mevrouw. Wat is het probleem? » Rita: « Ik heb keelpijn en koorts. » De dokter: « Hoeveel dagen al? » Rita: « Drie dagen. » De dokter: « U moet dit medicijn nemen en drie dagen in bed blijven. »",
 en:"The doctor: 'Hello, madam. What is the problem?' Rita: 'I have a sore throat and a fever.' The doctor: 'For how many days?' Rita: 'Three days.' The doctor: 'You must take this medicine and stay in bed for three days.'",
 pt:"O médico: «Bom dia, minha senhora. Qual é o problema?» Rita: «Dói-me a garganta e tenho febre.» O médico: «Há quantos dias?» Rita: «Há três dias.» O médico: «Tem de tomar este medicamento e ficar três dias na cama.»",
-q:[["Wat heeft Rita?","What does Rita have?","O que tem a Rita?",["keelpijn","koorts"]],["Hoeveel dagen moet Rita in bed blijven?","How many days must Rita stay in bed?","Quantos dias tem a Rita de ficar na cama?",["drie","3"]]]});
+q:[["Wat heeft Rita?","What does Rita have?","O que tem a Rita?",["keelpijn","koorts"],"Rita heeft keelpijn en koorts."],["Hoeveel dagen moet Rita in bed blijven?","How many days must Rita stay in bed?","Quantos dias tem a Rita de ficar na cama?",["drie","3"],"Rita moet drie dagen in bed blijven."]]});
 
 W('nl','nl-w-weer',"De lucht en de regen",["weather words","palavras do tempo"],[
 ["de zon","the sun","o sol","De kat ligt in de zon.","The cat is lying in the sun.","O gato está deitado ao sol."],
@@ -330,7 +330,7 @@ W('nl','nl-w-weer',"De lucht en de regen",["weather words","palavras do tempo"],
 {t:"In België regent het veel. Vandaag gaat Paulo met de fiets naar het werk, zonder paraplu. Het giet! Een collega: « Kijk jij niet naar het weerbericht? » Paulo: « Nee, maar zaterdag koop ik een paraplu! »",
 en:"It rains a lot in Belgium. Today Paulo cycles to work without an umbrella. It's pouring! A colleague: 'Don't you watch the weather forecast?' Paulo: 'No, but on Saturday I'm buying an umbrella!'",
 pt:"Na Bélgica chove muito. Hoje o Paulo vai de bicicleta para o trabalho, sem guarda-chuva. Chove a cântaros! Uma colega: «Não vês a meteorologia?» Paulo: «Não, mas no sábado compro um guarda-chuva!»",
-q:[["Hoe gaat Paulo naar het werk?","How does Paulo go to work?","Como vai o Paulo para o trabalho?",["fiets"]],["Wat koopt hij zaterdag?","What is he buying on Saturday?","O que compra no sábado?",["paraplu"]]]});
+q:[["Hoe gaat Paulo naar het werk?","How does Paulo go to work?","Como vai o Paulo para o trabalho?",["fiets"],"Paulo gaat met de fiets naar het werk."],["Wat koopt hij zaterdag?","What is he buying on Saturday?","O que compra no sábado?",["paraplu"],"Zaterdag koopt hij een paraplu."]]});
 
 W('nl','nl-w-werk',"Op het werk",["at work and official papers","no trabalho e papéis oficiais"],[
 ["per","per, a","por","Het kost tien euro per maand.","It costs ten euros a month.","Custa dez euros por mês."],
@@ -351,4 +351,4 @@ W('nl','nl-w-werk',"Op het werk",["at work and official papers","no trabalho e p
 {t:"Paulo begint op een kantoor. De eerste dag leest hij het contract met de baas. Het team is jong. Een collega: « Heb jij een Belgische identiteitskaart? » Paulo: « Nee, maar ik ga woensdag naar het gemeentehuis. »",
 en:"Paulo is starting at an office. On the first day he reads the contract with the boss. The team is young. A colleague: 'Do you have a Belgian identity card?' Paulo: 'No, but I'm going to the town hall on Wednesday.'",
 pt:"O Paulo começa num escritório. No primeiro dia lê o contrato com o chefe. A equipa é jovem. Uma colega: «Tens um cartão de identidade belga?» Paulo: «Não, mas vou à câmara municipal na quarta-feira.»",
-q:[["Hoe is het team?","What is the team like?","Como é a equipa?",["jong"]],["Wanneer gaat Paulo naar het gemeentehuis?","When is Paulo going to the town hall?","Quando vai o Paulo à câmara?",["woensdag"]]]});
+q:[["Hoe is het team?","What is the team like?","Como é a equipa?",["jong"],"Het team is jong."],["Wanneer gaat Paulo naar het gemeentehuis?","When is Paulo going to the town hall?","Quando vai o Paulo à câmara?",["woensdag"],"Paulo gaat woensdag naar het gemeentehuis."]]});

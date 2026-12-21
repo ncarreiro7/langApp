@@ -62,7 +62,7 @@ LESSONS.fr.push(
    ["Salut, monsieur !",false,"To a stranger, say bonjour or bonsoir; salut is for friends.","A um desconhecido diz-se bonjour ou bonsoir; salut é para amigos."],
    ["Au revoir, bonne soirée !",true,"Leaving in the evening: au revoir, bonne soirée.","Ao sair à noite: au revoir, bonne soirée."],
    ["Bonne nuit, bonne journée !",false,"Bonne nuit is for bedtime and bonne journée for the daytime: they never go together.","Bonne nuit é para a hora de dormir e bonne journée para o dia: nunca vão juntos."]],
- r:{"t":"Paul : « Bonjour, madame ! » Madame Dubois : « Bonjour, Paul ! » Paul : « Au revoir, madame, bonne journée ! » Madame Dubois : « Au revoir, Paul, à demain ! »","en":"Paul: 'Hello, madam!' Mrs Dubois: 'Hello, Paul!' Paul: 'Goodbye, madam, have a nice day!' Mrs Dubois: 'Goodbye, Paul, see you tomorrow!'","pt":"Paul: «Bom dia, minha senhora!» Senhora Dubois: «Bom dia, Paul!» Paul: «Adeus, minha senhora, bom dia!» Senhora Dubois: «Adeus, Paul, até amanhã!»","q":[["C'est le jour ou le soir ?","Is it daytime or evening?","É de dia ou à noite?",["jour"]],["Ils se revoient quand ?","When do they meet again?","Quando se voltam a ver?",["demain"]]]},
+ r:{"t":"Paul : « Bonjour, madame ! » Madame Dubois : « Bonjour, Paul ! » Paul : « Au revoir, madame, bonne journée ! » Madame Dubois : « Au revoir, Paul, à demain ! »","en":"Paul: 'Hello, madam!' Mrs Dubois: 'Hello, Paul!' Paul: 'Goodbye, madam, have a nice day!' Mrs Dubois: 'Goodbye, Paul, see you tomorrow!'","pt":"Paul: «Bom dia, minha senhora!» Senhora Dubois: «Bom dia, Paul!» Paul: «Adeus, minha senhora, bom dia!» Senhora Dubois: «Adeus, Paul, até amanhã!»","q":[["C'est le jour ou le soir ?","Is it daytime or evening?","É de dia ou à noite?",["jour"],"C'est le jour."],["Ils se revoient quand ?","When do they meet again?","Quando se voltam a ver?",["demain"],"C'est demain."]]},
  teach:["le jour","le soir","la nuit","entre amis"]},
 
 // 2 ─ My name is
@@ -104,7 +104,7 @@ LESSONS.fr.push(
  r:{t:"Léa : « Bonjour ! Comment vous appelez-vous ? » Pedro : « Je m'appelle Pedro. Et vous ? » Léa : « Moi, c'est Léa. Enchantée ! » Pedro : « Enchanté, Léa ! »",
   en:"Léa: 'Hello! What's your name?' Pedro: 'My name is Pedro. And you?' Léa: 'I'm Léa. Nice to meet you!' Pedro: 'Nice to meet you, Léa!'",
   pt:"Léa: «Olá! Como se chama?» Pedro: «Chamo-me Pedro. E a senhora?» Léa: «Eu sou a Léa. Muito prazer!» Pedro: «Muito prazer, Léa!»",
-  q:[["Comment s'appelle l'homme ?","What is the man's name?","Como se chama o homem?",["pedro"]],["Comment s'appelle la femme ?","What is the woman's name?","Como se chama a mulher?",["léa","lea"]]]}},
+  q:[["Comment s'appelle l'homme ?","What is the man's name?","Como se chama o homem?",["pedro"],"Il s'appelle Pedro."],["Comment s'appelle la femme ?","What is the woman's name?","Como se chama a mulher?",["léa","lea"],"Elle s'appelle Léa."]]}},
 
 // 3 ─ Please & thank you
 {id:"fr-merci", u:"First steps", t:"Merci !", m:["please & thank you","por favor e obrigado"], s:["Being polite","Ser educado"],
@@ -144,7 +144,7 @@ LESSONS.fr.push(
  r:{t:"Pedro : « Bonjour ! Un café, s'il vous plaît. » La serveuse : « Voilà, monsieur. » Pedro : « Merci beaucoup ! » La serveuse : « Avec plaisir ! »",
   en:"Pedro: 'Hello! A coffee, please.' The waitress: 'Here you are, sir.' Pedro: 'Thanks a lot!' The waitress: 'My pleasure!'",
   pt:"Pedro: «Bom dia! Um café, por favor.» A empregada: «Aqui tem, senhor.» Pedro: «Muito obrigado!» A empregada: «Com todo o gosto!»",
-  q:[["Pedro demande quoi ?","What does Pedro ask for?","O que pede o Pedro?",["café","cafe"]],["Que dit la serveuse à la fin ?","What does the waitress say at the end?","O que diz a empregada no fim?",["avec plaisir","plaisir"]]]}},
+  q:[["Pedro demande quoi ?","What does Pedro ask for?","O que pede o Pedro?",["café","cafe"],"Pedro demande un café."],["Que dit la serveuse à la fin ?","What does the waitress say at the end?","O que diz a empregada no fim?",["avec plaisir","plaisir"],"La serveuse dit : avec plaisir."]]}},
 
 // 4 ─ Where I'm from & where I live (combined)
 {id:"fr-origine", u:"Simple sentences", t:"Je viens de… / J'habite à…", m:["where you're from & where you live","de onde és e onde moras"], s:["Talking about your country & home","Falar do teu país e da tua casa"],
@@ -195,7 +195,7 @@ LESSONS.fr.push(
  r:{t:"Léa : « Bonjour ! Vous venez d'où ? » Pedro : « Je viens du Portugal, de Porto. J'habite ici, à Bruxelles. Et vous ? » Léa : « Moi, je suis belge. Je viens de Liège et j'habite à Gand. »",
   en:"Léa: 'Hello! Where are you from?' Pedro: 'I come from Portugal, from Porto. I live here, in Brussels. And you?' Léa: 'Me, I'm Belgian. I come from Liège and I live in Ghent.'",
   pt:"Léa: «Olá! De onde é?» Pedro: «Sou de Portugal, do Porto. Moro aqui, em Bruxelas. E a senhora?» Léa: «Eu sou belga. Sou de Liège e moro em Gante.»",
-  q:[["Pedro vient d'où ?","Where does Pedro come from?","De onde vem o Pedro?",["portugal","porto"]],["Léa habite où ?","Where does Léa live?","Onde mora a Léa?",["gand"]]]}},
+  q:[["Pedro vient d'où ?","Where does Pedro come from?","De onde vem o Pedro?",["portugal","porto"],"Pedro vient du Portugal, de Porto."],["Léa habite où ?","Where does Léa live?","Onde mora a Léa?",["gand"],"Léa habite à Gand."]]}},
 
 // 6 ─ The alphabet & tricky sounds
 {id:"fr-alphabet", u:"First steps", t:"L'alphabet", m:["the alphabet & tricky sounds","o alfabeto e sons difíceis"], s:["Letters and sounds","Letras e sons"],
@@ -244,7 +244,7 @@ LESSONS.fr.push(
  r:{t:"Madame Dubois : « Bonjour, Léa ! » Léa : « Bonjour, madame ! » Madame Dubois : « Léa, ça s'écrit comment ? » Léa : « L, E accent aigu, A. » Madame Dubois : « Et Isabelle ? » Léa : « Isabelle, avec deux l : I, S, A, B, E, L, L, E. » Madame Dubois : « Au revoir, bonne journée ! »",
   en:"Mrs Dubois: 'Hello, Léa!' Léa: 'Hello, madam!' Mrs Dubois: 'How do you spell Léa?' Léa: 'L, E acute, A.' Mrs Dubois: 'And Isabelle?' Léa: 'Isabelle, with two l's: I, S, A, B, E, L, L, E.' Mrs Dubois: 'Goodbye, have a nice day!'",
   pt:"Senhora Dubois: «Bom dia, Léa!» Léa: «Bom dia, minha senhora!» Senhora Dubois: «Como se escreve Léa?» Léa: «L, E com acento agudo, A.» Senhora Dubois: «E Isabelle?» Léa: «Isabelle, com dois l: I, S, A, B, E, L, L, E.» Senhora Dubois: «Adeus, bom dia!»",
-  q:[["Quel nom a un accent aigu ?","Which name has an acute accent?","Que nome tem acento agudo?",["léa","lea"]],["Quel nom a deux l ?","Which name has two l's?","Que nome tem dois l?",["isabelle"]]]}},
+  q:[["Quel nom a un accent aigu ?","Which name has an acute accent?","Que nome tem acento agudo?",["léa","lea"],"Léa a un accent aigu."],["Quel nom a deux l ?","Which name has two l's?","Que nome tem dois l?",["isabelle"],"Isabelle a deux l."]]}},
 
 // 7 ─ Numbers 0–20
 {id:"fr-nombres", u:"First steps", t:"Les nombres (0–20)", m:["numbers 0 to 20","os números de 0 a 20"], s:["Prices and age","Preços e idade"],
@@ -285,7 +285,7 @@ LESSONS.fr.push(
  r:{t:"Pedro : « Bonjour ! Un café, s'il vous plaît. C'est combien ? » Le serveur : « C'est trois euros. » Pedro : « Voilà. Merci ! » Le serveur : « Merci, monsieur ! »",
   en:"Pedro: 'Hello! A coffee, please. How much is it?' The waiter: 'It's three euros.' Pedro: 'Here you are. Thanks!' The waiter: 'Thank you, sir!'",
   pt:"Pedro: «Bom dia! Um café, por favor. Quanto é?» O empregado: «São três euros.» Pedro: «Aqui tem. Obrigado!» O empregado: «Obrigado, senhor!»",
-  q:[["Le café, c'est combien ?","How much is the coffee?","Quanto custa o café?",["trois","3"]],["Pedro demande quoi ?","What does Pedro ask for?","O que pede o Pedro?",["café","cafe"]]]}},
+  q:[["Le café, c'est combien ?","How much is the coffee?","Quanto custa o café?",["trois","3"],"C'est trois euros."],["Pedro demande quoi ?","What does Pedro ask for?","O que pede o Pedro?",["café","cafe"],"Pedro demande un café."]]}},
 
 // 8 ─ Numbers 20–1000
 {id:"fr-nombres2", u:"First steps", t:"Les nombres (20–1000)", m:["numbers 20 to 1000","os números de 20 a 1000"], s:["Bigger prices and ages","Preços e idades maiores"],
@@ -325,7 +325,7 @@ LESSONS.fr.push(
  r:{t:"Ana : « Bonjour ! C'est combien ? » Le vendeur : « C'est quarante euros. » Ana : « Et ça ? » Le vendeur : « Ça, c'est septante euros. » Ana : « Merci, au revoir ! »",
   en:"Ana: 'Hello! How much is it?' The shop assistant: 'It's forty euros.' Ana: 'And that?' The shop assistant: 'That's seventy euros.' Ana: 'Thanks, goodbye!'",
   pt:"Ana: «Bom dia! Quanto é?» O vendedor: «São quarenta euros.» Ana: «E isso?» O vendedor: «Isso são setenta euros.» Ana: «Obrigada, adeus!»",
-  q:[["La première chose, c'est combien ?","How much is the first thing?","Quanto custa a primeira coisa?",["quarante","40"]],["La deuxième chose, c'est combien ?","How much is the second thing?","Quanto custa a segunda coisa?",["septante","70"]]]}}
+  q:[["La première chose, c'est combien ?","How much is the first thing?","Quanto custa a primeira coisa?",["quarante","40"],"C'est quarante euros."],["La deuxième chose, c'est combien ?","How much is the second thing?","Quanto custa a segunda coisa?",["septante","70"],"C'est septante euros."]]}}
 );
 
 LESSONS.nl.push(

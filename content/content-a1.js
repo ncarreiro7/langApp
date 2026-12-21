@@ -52,7 +52,7 @@ LESSONS.fr.push(
  r:{t:"Inês a un rendez-vous chez le médecin le mardi 14 mai à neuf heures et quart. Elle commence le travail à dix heures. Le soir, elle a un cours de français de dix-neuf heures à vingt et une heures. Mercredi, elle ne travaille pas.",
   en:"Inês has a doctor's appointment on Tuesday 14 May at quarter past nine. She starts work at ten. In the evening she has a French class from 7 to 9 pm. On Wednesday she doesn't work.",
   pt:"A Inês tem consulta no médico na terça-feira, 14 de maio, às nove e um quarto. Começa a trabalhar às dez. À noite, tem aula de francês das dezanove às vinte e uma horas. Na quarta-feira não trabalha.",
-  q:[["Quel jour est le rendez-vous ?","Which day is the appointment?","Em que dia é a consulta?",["mardi","14"]],["À quelle heure commence-t-elle le travail ?","What time does she start work?","A que horas começa a trabalhar?",["dix","10"]],["Quel jour ne travaille-t-elle pas ?","Which day doesn't she work?","Em que dia não trabalha?",["mercredi"]]]}},
+  q:[["Quel jour est le rendez-vous ?","Which day is the appointment?","Em que dia é a consulta?",["mardi","14"],"Le rendez-vous est le mardi 14 mai."],["À quelle heure commence-t-elle le travail ?","What time does she start work?","A que horas começa a trabalhar?",["dix","10"],"Elle commence le travail à dix heures."],["Quel jour ne travaille-t-elle pas ?","Which day doesn't she work?","Em que dia não trabalha?",["mercredi"],"Elle ne travaille pas mercredi."]]}},
 
 {id:"fr-articles", u:"Building blocks", t:"Les articles et le genre", m:["articles & gender","artigos e género"], s:["Shopping","Compras"],
  teach:[["j'aime","I like","gosto de"],["je voudrais","I'd like","queria"],["je veux","I want","quero"],["manger","to eat","comer"],["belge","Belgian","belga"],["ici","here","aqui"],"ai","sont","habite"],
@@ -93,7 +93,7 @@ LESSONS.fr.push(
  r:{t:"Pedro est au supermarché. Il prend du pain, du lait et des œufs. Il achète aussi de la viande pour la famille et une bouteille de vin. Pedro met la viande et le pain dans la voiture.",
   en:"Pedro is at the supermarket. He takes bread, milk and eggs. He also buys meat for the family and a bottle of wine. Pedro puts the meat and the bread in the car.",
   pt:"O Pedro está no supermercado. Leva pão, leite e ovos. Também compra carne para a família e uma garrafa de vinho. O Pedro põe a carne e o pão no carro.",
-  q:[["Qu'est-ce que Pedro achète pour la famille ?","What does Pedro buy for dinner?","O que compra o Pedro para o jantar?",["viande"]],["Combien de bouteilles de vin ?","How many bottles of wine?","Quantas garrafas de vinho?",["une","un","1"]],["Où met-il la viande ?","Where does he put the bags?","Onde põe os sacos?",["voiture"]]]}},
+  q:[["Qu'est-ce que Pedro achète pour la famille ?","What does Pedro buy for dinner?","O que compra o Pedro para o jantar?",["viande"],"Il achète de la viande."],["Combien de bouteilles de vin ?","How many bottles of wine?","Quantas garrafas de vinho?",["une","un","1"],"Il achète une bouteille de vin."],["Où met-il la viande ?","Where does he put the bags?","Onde põe os sacos?",["voiture"],"Il met la viande dans la voiture."]]}},
 
 {id:"fr-possessifs", u:"Building blocks", t:"Les possessifs", m:["my, your, his…","meu, teu, seu…"], s:["Family","Família"],
  g:{what:["Possessives (my, your, his…) say who something belongs to. In French they agree with the thing owned, not with the owner.","Os possessivos (meu, teu, seu…) dizem a quem pertence uma coisa. Em francês concordam com a coisa possuída, não com o dono."],
@@ -134,7 +134,7 @@ LESSONS.fr.push(
  r:{t:"Je m'appelle Tiago. Ma femme s'appelle Lena, elle est belge. Nos enfants, Mia et Rafael, vont à l'école à Bruxelles. Mes parents habitent à Braga. Leur maison est grande, avec un jardin. Mes parents aiment beaucoup les enfants.",
   en:"My name is Tiago. My wife is called Lena, she's Belgian. Our children, Mia and Rafael, go to school in Brussels. My parents live in Braga. Their house is big, with a garden. My parents love the children very much.",
   pt:"Chamo-me Tiago. A minha mulher chama-se Lena, é belga. Os nossos filhos, a Mia e o Rafael, andam na escola em Bruxelas. Os meus pais moram em Braga. A casa deles é grande, com jardim. Os meus pais gostam muito das crianças.",
-  q:[["Comment s'appelle la femme de Tiago ?","What's Tiago's wife called?","Como se chama a mulher do Tiago?",["lena"]],["Où habitent ses parents ?","Where do his parents live?","Onde moram os pais dele?",["braga"]],["Comment est leur maison ?","What is their house like?","Como é a casa deles?",["grande","jardin"]]]}},
+  q:[["Comment s'appelle la femme de Tiago ?","What's Tiago's wife called?","Como se chama a mulher do Tiago?",["lena"],"Sa femme s'appelle Lena."],["Où habitent ses parents ?","Where do his parents live?","Onde moram os pais dele?",["braga"],"Ses parents habitent à Braga."],["Comment est leur maison ?","What is their house like?","Como é a casa deles?",["grande","jardin"],"Leur maison est grande, avec un jardin."]]}},
 
 {id:"fr-pronominaux", u:"Grammar", t:"Les verbes pronominaux", m:["reflexive verbs","verbos reflexos"], s:["Daily routine","Rotina diária"],
  g:{what:["Pronominal (reflexive) verbs come with an extra pronoun that refers back to the subject, as in \"I wash myself\". Many daily-routine verbs work this way.","Os verbos pronominais (reflexos) levam um pronome extra que se refere ao próprio sujeito, como *lavar-se*. Muitos verbos da rotina diária funcionam assim."],
@@ -174,7 +174,7 @@ LESSONS.fr.push(
  r:{t:"Rui se lève tous les jours à six heures et demie. Il se lave et il s'habille. À sept heures, il prend le train. Le soir, il se repose devant la télé. Il se couche à onze heures. Le week-end, il se lève plus tard.",
   en:"Rui gets up every day at half past six. He washes and gets dressed. At seven he takes the train. In the evening he rests in front of the TV. He goes to bed at eleven. At the weekend he gets up later.",
   pt:"O Rui levanta-se todos os dias às seis e meia. Lava-se e veste-se. Às sete, apanha o comboio. À noite, descansa em frente à televisão. Deita-se às onze. Ao fim de semana, levanta-se mais tarde.",
-  q:[["À quelle heure Rui se lève-t-il ?","What time does Rui get up?","A que horas se levanta o Rui?",["six","6"]],["Où se repose-t-il le soir ?","Where does he rest in the evening?","Onde descansa à noite?",["tele"]],["À quelle heure se couche-t-il ?","What time does he go to bed?","A que horas se deita?",["onze","11"]]]}}
+  q:[["À quelle heure Rui se lève-t-il ?","What time does Rui get up?","A que horas se levanta o Rui?",["six","6"],"Il se lève à six heures et demie."],["Où se repose-t-il le soir ?","Where does he rest in the evening?","Onde descansa à noite?",["tele"],"Il se repose devant la télé."],["À quelle heure se couche-t-il ?","What time does he go to bed?","A que horas se deita?",["onze","11"],"Il se couche à onze heures."]]}}
 );
 
 LESSONS.nl.push(
@@ -328,7 +328,7 @@ LESSONS.nl.push(
  r:{t:"Ik heet Tiago. Mijn vrouw heet Lena, ze is Belgische. Onze kinderen, Mia en Rafael, gaan naar school in Brussel. Mijn ouders wonen in Braga. Hun huis is groot, met een tuin. Mijn ouders zijn heel lief.",
   en:"My name is Tiago. My wife is called Lena, she's Belgian. Our children, Mia and Rafael, go to school in Brussels. My parents live in Braga. Their house is big, with a garden. My parents are very sweet.",
   pt:"Chamo-me Tiago. A minha mulher chama-se Lena, é belga. Os nossos filhos, a Mia e o Rafael, andam na escola em Bruxelas. Os meus pais moram em Braga. A casa deles é grande, com jardim. Os meus pais são muito queridos.",
-  q:[["Hoe heet de vrouw van Tiago?","What's Tiago's wife called?","Como se chama a mulher do Tiago?",["lena"]],["Waar wonen zijn ouders?","Where do his parents live?","Onde moram os pais dele?",["braga"]],["Hoe is hun huis?","What is their house like?","Como é a casa deles?",["groot","tuin"]]]}},
+  q:[["Hoe heet de vrouw van Tiago?","What's Tiago's wife called?","Como se chama a mulher do Tiago?",["lena"],"Zijn vrouw heet Lena."],["Waar wonen zijn ouders?","Where do his parents live?","Onde moram os pais dele?",["braga"],"Zijn ouders wonen in Braga."],["Hoe is hun huis?","What is their house like?","Como é a casa deles?",["groot","tuin"],"Hun huis is groot, met een tuin."]]}},
 
 {id:"nl-wederkerend", u:"Grammar", t:"Wederkerende werkwoorden", m:["reflexive verbs","verbos reflexos"], s:["Daily routine","Rotina diária"],
  g:{what:["Reflexive verbs use an extra pronoun that refers back to the subject, as in \"I wash myself\". In the dictionary they appear with *zich*.","Os verbos reflexos usam um pronome extra que se refere ao próprio sujeito, como *lavar-se*. No dicionário aparecem com *zich*."],
@@ -369,5 +369,5 @@ LESSONS.nl.push(
  r:{t:"Rui staat elke dag om half zeven op. Hij wast zich en kleedt zich aan. Om zeven uur neemt hij de trein. Vandaag voelt hij zich niet goed: hij is moe. 's Avonds rust hij uit voor de tv en om elf uur gaat hij slapen.",
   en:"Rui gets up every day at half past six. He washes and gets dressed. At seven he takes the train. Today he doesn't feel well: he's tired. In the evening he rests in front of the TV and at eleven he goes to sleep.",
   pt:"O Rui levanta-se todos os dias às seis e meia. Lava-se e veste-se. Às sete, apanha o comboio. Hoje não se sente bem: está cansado. À noite, descansa em frente à televisão e às onze vai dormir.",
-  q:[["Hoe laat staat Rui op?","What time does Rui get up?","A que horas se levanta o Rui?",["half zeven","6"]],["Hoe voelt hij zich vandaag?","How does he feel today?","Como se sente hoje?",["moe","niet goed"]],["Hoe laat gaat hij slapen?","What time does he go to sleep?","A que horas vai dormir?",["elf","11"]]]}}
+  q:[["Hoe laat staat Rui op?","What time does Rui get up?","A que horas se levanta o Rui?",["half zeven","6"],"Hij staat om half zeven op."],["Hoe voelt hij zich vandaag?","How does he feel today?","Como se sente hoje?",["moe","niet goed"],"Hij voelt zich niet goed, hij is moe."],["Hoe laat gaat hij slapen?","What time does he go to sleep?","A que horas vai dormir?",["elf","11"],"Hij gaat om elf uur slapen."]]}}
 );
