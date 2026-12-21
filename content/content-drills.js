@@ -27,7 +27,7 @@ drill(['fr-articles','nl-lidwoorden'],[
 ["gap",null,null,"Ik ben ___ man.","een","I'm a man.","Sou um homem."],
 ["gap",null,null,"___ kind is ziek.","Het","The child is ill.","A criança está doente."],
 ["gap",null,null,"___ straat is klein.","De","The street is small.","A rua é pequena."],
-["gap",null,null,"Een koffie met ___ broodje, alstublieft.","een","A coffee with a roll, please.","Um café com um pãozinho, por favor."],
+["gap",null,null,"Een koffie met ___ broodje, alstublieft.","een","A coffee with a small bread (sandwich), please.","Um café com um pãozinho, por favor."],
 ["gap",null,null,"___ stad is groot.","De","The city is big.","A cidade é grande."]]);
 
 drill(['fr-voudrais','nl-wilgraag'],[

@@ -235,7 +235,7 @@ LESSONS.nl.push(
       ["A, an","Um, uma",["een huis","een man"]]],
     when:[
       ["*De* or *het*: a specific thing, one you both know about.","*De* ou *het*: uma coisa concreta, que os dois conhecem.",[["Het huis is groot.","The house is big.","A casa é grande."],["De man is hier.","The man is here.","O homem está aqui."]]],
-      ["*Een*: one thing, not a specific one.","*Een*: uma coisa, não uma em concreto.",[["Een broodje, alstublieft.","A roll, please.","Uma sandes, por favor."]]],
+      ["*Een*: one thing, not a specific one.","*Een*: uma coisa, não uma em concreto.",[["Een broodje, alstublieft.","A sandwich (small bread), please.","Uma sandes, por favor."]]],
       ["No article: plurals and things you don't count, when you mean them in general.","Sem artigo: plurais e coisas que não se contam, quando se fala em geral.",[["Water, alstublieft.","Water, please.","Água, por favor."]]]],
     how:[
       ["Article, noun, rest of the sentence.","Artigo, nome e o resto da frase.",[[["De","the","a"],["vrouw","woman","mulher"],["is Belgische.","is Belgian","é belga"]],[["Het","the","a"],["huis","house","casa"],["is groot.","is big","é grande"]],[["Het","the","a"],["kind","child","criança"],["is klein.","is small","é pequena"]]],[["Article","Artigo"],["Noun","Nome"],["Rest","Resto"]]],
@@ -254,11 +254,11 @@ LESSONS.nl.push(
    ["*De* for every plural.","*De* para todos os plurais.",[["de huizen","the houses","as casas"],["de kinderen","the children","as crianças"],["de mannen","the men","os homens"]]],
    ["*De* for people and jobs (except *het kind* and *het meisje*).","*De* para pessoas e profissões (exceto *het kind* e *het meisje*).",[["de man","the man","o homem"],["de vrouw","the woman","a mulher"],["de collega","the colleague","o colega"],["de bakker","the baker","o padeiro"]]],
    ["*De* for nouns ending in *‑ing*, *‑heid*, *‑tie*, *‑teit* and *‑ij*.","*De* para nomes acabados em *‑ing*, *‑heid*, *‑tie*, *‑teit* e *‑ij*.",[["de woning","the home","a habitação"],["de vrijheid","freedom","a liberdade"],["de informatie","information","a informação"],["de universiteit","the university","a universidade"],["de bakkerij","the bakery","a padaria"]]],
-   ["*Het* for every ‑je word (small things), even people.","*Het* para todas as palavras em ‑je (diminutivos), mesmo pessoas.",[["het meisje","the girl","a rapariga"],["het broodje","the roll","a sandes"],["het huisje","the little house","a casinha"]]],
+   ["*Het* for every ‑je word (small things), even people.","*Het* para todas as palavras em ‑je (diminutivos), mesmo pessoas.",[["het meisje","the girl","a rapariga"],["het broodje","the small bread / sandwich","a sandes / o pãozinho"],["het huisje","the little house","a casinha"]]],
    ["*Het* for a verb used as a noun, and for languages.","*Het* para um verbo usado como nome e para as línguas.",[["het eten","the food","a comida"],["het leven","life","a vida"],["het Nederlands","Dutch","o holandês"],["het Frans","French","o francês"]]],
    ["*Het* for most words starting with *ge‑*, *be‑*, *ver‑*, *ont‑*, and ending in *‑ment* or *‑um*.","*Het* para a maioria das palavras começadas por *ge‑*, *be‑*, *ver‑*, *ont‑* e acabadas em *‑ment* ou *‑um*.",[["het gesprek","the conversation","a conversa"],["het bezoek","the visit","a visita"],["het ontbijt","breakfast","o pequeno-almoço"],["het moment","the moment","o momento"],["het museum","the museum","o museu"]]],
    ["No rule: these common *het*-words are learned by heart.","Sem regra: estas palavras *het* comuns aprendem-se de cor.",[["het huis","the house","a casa"],["het kind","the child","a criança"],["het water","water","a água"],["het brood","bread","o pão"],["het boek","the book","o livro"],["het jaar","the year","o ano"]]],
-   ["*Een* (a) for both. With accents, *één* is the number one, said with stress. In the negative, \"not a\" is *geen* (never *niet een*).","*Een* (um / uma) para os dois. Com acentos, *één* é o número um, dito com força. Na negativa, «não… um» diz-se *geen* (nunca *niet een*).",[["Een broodje, alstublieft.","A roll, please.","Uma sandes, por favor."],["Eén broodje, alstublieft.","One roll, please.","Só uma sandes, por favor."],["Ik heb geen auto.","I don't have a car.","Não tenho carro."]]]],
+   ["*Een* (a) for both. With accents, *één* is the number one, said with stress. In the negative, \"not a\" is *geen* (never *niet een*).","*Een* (um / uma) para os dois. Com acentos, *één* é o número um, dito com força. Na negativa, «não… um» diz-se *geen* (nunca *niet een*).",[["Een broodje, alstublieft.","A sandwich (small bread), please.","Uma sandes, por favor."],["Eén broodje, alstublieft.","One sandwich (small bread), please.","Só uma sandes, por favor."],["Ik heb geen auto.","I don't have a car.","Não tenho carro."]]]],
  tb:{"h":[["de","de"],["het","het"]],"r":[[["de huizen","every plural","todos os plurais"],["het meisje","‑je words","palavras em ‑je"]],[["de vrouw","people and jobs","pessoas e profissões"],["het eten","verbs used as nouns","verbos usados como nomes"]],[["de woning","‑ing, ‑heid, ‑tie, ‑teit","‑ing, ‑heid, ‑tie, ‑teit"],["het Nederlands","languages","línguas"]],[["de bakkerij","‑ij","‑ij"],["het gesprek","ge‑, be‑, ver‑, ont‑","ge‑, be‑, ver‑, ont‑"]],[["de stad","when in doubt (2 in 3 nouns)","na dúvida (2 em cada 3 nomes)"],["het museum","‑um, ‑ment","‑um, ‑ment"]]]},
  v:[
    ["de man","man","o homem"],
@@ -266,16 +266,16 @@ LESSONS.nl.push(
    ["het kind","child","a criança"],
    ["het meisje","girl","a rapariga"],
    ["het huis","house","a casa"],
-   ["het broodje","roll, sandwich","a sandes"],
+   ["het broodje","small bread, sandwich","a sandes / o pãozinho"],
    ["het water","water","a água"],
    ["groot","big","grande"],
    ["klein","small","pequeno"]],
  x:[
    ["Het kind is klein.","The child is small.","A criança é pequena."],
    ["De vrouw is hier.","The woman is here.","A mulher está aqui."],
-   ["Een koffie en een broodje, alstublieft.","A coffee and a roll, please.","Um café e uma sandes, por favor."],
+   ["Een koffie en een broodje, alstublieft.","A coffee and a sandwich (small bread), please.","Um café e uma sandes, por favor."],
    ["De huizen zijn groot.","The houses are big.","As casas são grandes."],
-   ["Het broodje is klein.","The roll is small.","A sandes é pequena."]],
+   ["Het broodje is klein.","The sandwich is small.","A sandes é pequena."]],
  b:[["Het meisje is hier.","The girl is here.","A rapariga está aqui."],["De kinderen zijn groot.","The children are big.","As crianças são grandes."]],
  f:[
    ["___ huis is groot.",["Het","De","Een het"],"The house is big.","A casa é grande."],
