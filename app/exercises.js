@@ -36,13 +36,18 @@ function pools(L){
         if(lang==='nl' && ['je','jij'].includes(nb[1])) return;   // inversion: -t drops, explained in the lesson itself
         const isCap = c[0] !== c[0].toLowerCase(), fx = x => isCap ? cap(x) : x;
         const okSet = new Set(t.f.filter(f => variants(f[0]).some(v => v.toLowerCase()===c.toLowerCase())).flatMap(f => variants(f[0])).map(x => x.toLowerCase()));
+        const ambigZij = lang==='nl' && nb.some(x => x==='zij' || x==='ze');
+        const zijOk = ambigZij ? new Set(t.f.filter((_, fi) => fi===3 || fi>=4).flatMap(f => variants(f[0])).map(x => x.toLowerCase())) : okSet;
         const wrongs = shuffle(forms.filter(x => !okSet.has(x.toLowerCase())));
         if(!wrongs.length) return;
         const blanked = toks.map((x,j) => j===k ? x.replace(c,'___') : x).join(' ');
         P.fill.push({k:'fill', it:[blanked, [fx(c), ...wrongs.slice(0,2).map(fx)], it[1], it[2]], id:`g${si}_${k}_${ti}`});
-        const w = wrongs[0], bad = toks.map((x,j) => j===k ? x.replace(c, fx(w)) : x).join(' ');
-        const ws = subjFor(t, w).join(', ');
-        P.tf.push({k:'tf', it:[bad, false, `«${fx(w)}» is the form for ${ws}. Correct: ${it[0]}`, `«${fx(w)}» é a forma de ${ws}. Correto: ${it[0]}`], id:`x${si}_${k}_${ti}`, tr:it});
+        const tfWrongs = ambigZij ? wrongs.filter(x => !zijOk.has(x.toLowerCase())) : wrongs;
+        if(tfWrongs.length){
+          const w = tfWrongs[0], bad = toks.map((x,j) => j===k ? x.replace(c, fx(w)) : x).join(' ');
+          const ws = subjFor(t, w).join(', ');
+          P.tf.push({k:'tf', it:[bad, false, `«${fx(w)}» is the form for ${ws}. Correct: ${it[0]}`, `«${fx(w)}» é a forma de ${ws}. Correto: ${it[0]}`], id:`x${si}_${k}_${ti}`, tr:it});
+        }
         P.tf.push({k:'tf', it:[it[0], true, `«${c}» is the right form here.`, `«${c}» é a forma certa aqui.`], id:`y${si}_${k}_${ti}`, tr:it});
       });
     });
@@ -404,7 +409,8 @@ function doSay(s, el){
 }
 function doTF(s, el){
   const [st, a, wen, wpt] = s.it, why = trl==='pt' ? wpt : wen;
-  el.innerHTML = `<div class="kind">${ui('Correct or not?','Correta ou errada?')}</div><div class="prompt">${esc(st)}</div><div class="sub">${ui('Is this sentence correct?','Esta frase está correta?')}</div>
+  const sub = s.tr && trl !== 'off' && tr(s.tr) ? `${esc(tr(s.tr))} · ${ui('Is this sentence correct?','Esta frase está correta?')}` : ui('Is this sentence correct?','Esta frase está correta?');
+  el.innerHTML = `<div class="kind">${ui('Correct or not?','Correta ou errada?')}</div><div class="prompt">${esc(st)}</div><div class="sub">${sub}</div>
    <div class="tfb"><button data-v="1">${ui('Correct','Correta')}</button><button data-v="0">${ui('Incorrect','Errada')}</button></div>`;
   el.querySelectorAll('.tfb button').forEach(b => b.onclick = () => {
     if($('fb').innerHTML) return;
