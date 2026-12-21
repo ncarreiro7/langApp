@@ -556,10 +556,11 @@ function doRead(s, el){
       if(ok) got++;
       $('q'+i).disabled = true;
       const accepted = [...new Set(q[3])].join(' / ');
+      const sug = accepted ? ` <span class="spellfix">· ${ui('Suggested','Sugestão')}: <b>${esc(accepted)}</b></span>` : '';
       $('r'+i).innerHTML = ok
-        ? `<span class="fok">✓ ${ui('Correct','Certo')}</span>${m.fix ? ` <span class="spellfix">· ${ui('spelling','escreve-se')}: <b>${esc(m.fix)}</b></span>` : ''}`
+        ? `<span class="fok">✓ ${ui('Correct','Certo')}</span>${m.fix ? ` <span class="spellfix">· ${ui('spelling','escreve-se')}: <b>${esc(m.fix)}</b></span>` : ''}${sug}`
         : m && m.tooLong
-          ? `<span class="fno">✗ ${ui('Keep it short — answer in a word or two','Responde de forma curta — uma ou duas palavras')}</span>`
+          ? `<span class="fno">✗ ${ui('Keep it short — answer in a word or two','Responde de forma curta — uma ou duas palavras')}</span>${sug}`
           : `<span class="fno">✗ ${ui('Expected','Resposta esperada')}: ${esc(accepted)}</span><button type="button" class="trbtn" data-ap="${i}">${ui('My answer means the same','A minha resposta diz o mesmo')}</button>`;
     });
     $('showt') && $('showt').onclick();
@@ -567,7 +568,9 @@ function doRead(s, el){
     $('chk').classList.add('hide');
     $('qs').querySelectorAll('button[data-ap]').forEach(b => b.onclick = () => {
       const i = +b.dataset.ap;
-      $('r'+i).innerHTML = `<span class="fok">✓ ${ui('Accepted','Aceite')}</span>`;
+      const accepted = [...new Set(r.q[i][3])].join(' / ');
+      const sug = accepted ? ` <span class="spellfix">· ${ui('Suggested','Sugestão')}: <b>${esc(accepted)}</b></span>` : '';
+      $('r'+i).innerHTML = `<span class="fok">✓ ${ui('Accepted','Aceite')}</span>${sug}`;
       run.final.got++;
       renderFinal(true);
     });
