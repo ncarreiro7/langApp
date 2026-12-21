@@ -231,7 +231,7 @@ LESSONS.fr.push(
    ["W",["double vé","doo-bluh vay","duble vê"]],["X",["ixe","eeks","iks"]],["Y",["i grec","ee grek","i grec"]],["Z",["zède","zed","zéde"]]]},
   {h:[["Sign","Sinal"],["Name","Nome"]],r:[
    ["é",["accent aigu","acute accent","acento agudo"]],["è",["accent grave","grave accent","acento grave"]],["ç",["c cédille","c cedilla","c cedilhado"]]]}],
- teach:["in","est","enfant","matin","café","mère","rue"],
+ teach:["in","est","enfant","matin","café","mère","rue","comment","écrit"],
  v:[P("la lettre","letter","a letra"),P("l'accent","accent","o acento"),P("le son","sound","o som"),P("la voyelle","vowel","a vogal"),P("deux","two","dois")],
  x:[P("Léa : L, E accent aigu, A.","Léa: L, E acute, A.","Léa: L, E com acento agudo, A."),P("Isabelle, avec deux l.","Isabelle, with two l's.","Isabelle, com dois l."),P("Yves : i grec, V, E, S.","Yves: Y, V, E, S.","Yves: Y, V, E, S."),P("Mathilde, avec un h.","Mathilde, with an h.","Mathilde, com h.")],
  b:[P("Isabelle, avec deux l.","Isabelle, with two l's.","Isabelle, com dois l."),P("Léa, avec un e accent aigu.","Léa, with an e acute.","Léa, com e com acento agudo.")],
@@ -241,10 +241,10 @@ LESSONS.fr.push(
  tf:[["W, c'est i grec.",false,"W is double vé; i grec is the letter Y.","W é double vé; i grec é a letra Y."],
      ["Léa : L, E accent aigu, A.",true,"Léa has an é, an e with an acute accent.","Léa tem um é, um e com acento agudo."],
      ["Isabelle, avec un l.",false,"Isabelle has two l's: avec deux l.","Isabelle tem dois l: avec deux l."]],
- r:{t:"Pedro : « P, E, D, R, O. » Léa : « L, E accent aigu, A. »",
-  en:"Pedro: 'P, E, D, R, O.' Léa: 'L, E acute, A.'",
-  pt:"Pedro: «P, E, D, R, O.» Léa: «L, E com acento agudo, A.»",
-  q:[["Quel nom a un accent aigu ?","Which name has an acute accent?","Que nome tem acento agudo?",["léa","lea"]],["Combien de lettres dans Pedro ?","How many letters in Pedro?","Quantas letras tem Pedro?",["5","cinq"]]]}},
+ r:{t:"Madame Dubois : « Bonjour, Léa ! » Léa : « Bonjour, madame ! » Madame Dubois : « Léa, ça s'écrit comment ? » Léa : « L, E accent aigu, A. » Madame Dubois : « Et Isabelle ? » Léa : « Isabelle, avec deux l : I, S, A, B, E, L, L, E. » Madame Dubois : « Au revoir, bonne journée ! »",
+  en:"Mrs Dubois: 'Hello, Léa!' Léa: 'Hello, madam!' Mrs Dubois: 'How do you spell Léa?' Léa: 'L, E acute, A.' Mrs Dubois: 'And Isabelle?' Léa: 'Isabelle, with two l's: I, S, A, B, E, L, L, E.' Mrs Dubois: 'Goodbye, have a nice day!'",
+  pt:"Senhora Dubois: «Bom dia, Léa!» Léa: «Bom dia, minha senhora!» Senhora Dubois: «Como se escreve Léa?» Léa: «L, E com acento agudo, A.» Senhora Dubois: «E Isabelle?» Léa: «Isabelle, com dois l: I, S, A, B, E, L, L, E.» Senhora Dubois: «Adeus, bom dia!»",
+  q:[["Quel nom a un accent aigu ?","Which name has an acute accent?","Que nome tem acento agudo?",["léa","lea"]],["Quel nom a deux l ?","Which name has two l's?","Que nome tem dois l?",["isabelle"]]]}},
 
 // 7 ─ Numbers 0–20
 {id:"fr-nombres", u:"First steps", t:"Les nombres (0–20)", m:["numbers 0 to 20","os números de 0 a 20"], s:["Prices and age","Preços e idade"],
@@ -563,9 +563,9 @@ LESSONS.nl.push(
  tf:[["Gent, met een hoofdletter.",true,"Names of places start with a capital.","Os nomes de lugares começam com maiúscula."],
      ["Heidi, met een lange ij.",false,"Heidi is written with a short ei (korte ei).","Heidi escreve-se com ei curto (korte ei)."],
      ["G en H klinken gelijk.",false,"G comes from the throat; H is just a breath of air.","G vem da garganta; H é só um sopro de ar."]],
- r:{t:"Tom: « G, E, N, T. » Lies: « H, A, S, S, E, L, T. »",
-  en:"Tom: 'G, E, N, T.' Lies: 'H, A, S, S, E, L, T.'",
-  pt:"Tom: «G, E, N, T.» Lies: «H, A, S, S, E, L, T.»",
+ r:{t:"Mevrouw Peeters: « Goeiedag, Tom! Hoe schrijf je Gent? » Tom: « Gent, met een hoofdletter: G, E, N, T. » Mevrouw Peeters: « En Hasselt? » Tom: « H, A, S, S, E, L, T. Hasselt, met twee s'en. » Mevrouw Peeters: « Dag, Tom, tot morgen! »",
+  en:"Mrs Peeters: 'Hello, Tom! How do you write Gent?' Tom: 'Gent, with a capital letter: G, E, N, T.' Mrs Peeters: 'And Hasselt?' Tom: 'H, A, S, S, E, L, T. Hasselt, with two s's.' Mrs Peeters: 'Bye, Tom, see you tomorrow!'",
+  pt:"Senhora Peeters: «Bom dia, Tom! Como se escreve Gent?» Tom: «Gent, com maiúscula: G, E, N, T.» Senhora Peeters: «E Hasselt?» Tom: «H, A, S, S, E, L, T. Hasselt, com dois s.» Senhora Peeters: «Adeus, Tom, até amanhã!»",
   q:[["Welke stad heeft twee s'en?","Which city has two s's?","Que cidade tem dois s?",["hasselt"]],["Welke stad begint met een G?","Which city starts with a G?","Que cidade começa com G?",["gent"]]]}},
 
 // 7 ─ Numbers 0–20

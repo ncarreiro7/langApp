@@ -334,7 +334,7 @@ function checkSteps(si){
   const dr = shuffle(Ls.flatMap(drillsOf)), cj = shuffle(Ls.flatMap(L => pools(L).conj.map(c => ({...c, k:'conjw', L}))));
   const gram = [...dr.slice(0, 3 * x), ...cj.slice(0, dr.length ? x : 3 * x)];
   const kinds = [...(hasAudio() ? ['dict', 'dict'] : []), 'write', 'write'], mix = Array.from({length:x}, () => kinds).flat().map((k, i) => sents[i] && {...sents[i], k});
-  const sp = sents[mix.length], num = si >= 0 && hasAudio() ? numStep(shuffle(si ? ['n100', 'eur', 'time'].slice(0, si >= 4 ? 3 : 2) : ['n20', 'n100'])[0]) : null;
+  const sp = sents[mix.length], num = si >= 1 && hasAudio() ? numStep(shuffle(si === 1 ? ['n20', 'n100'] : ['n100', 'eur', 'time'].slice(0, si >= 4 ? 3 : 2))[0]) : null;
   const qa = shuffle(qaAll().filter(q => from.includes(q.st))).slice(0, 3 * x).map(q => ({k:'qa', qa:q})), w = cando(si)?.write;
   return [...shuffle([...voc, ...gram, ...mix, num].filter(Boolean)), ...qa, sp && {...sp, k:'say'}, w && {k:'free', w0:w[lang]}].filter(Boolean);
 }

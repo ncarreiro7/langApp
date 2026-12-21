@@ -519,7 +519,7 @@ function doRead(s, el){
   el.innerHTML = `<div class="kind">${ui('Final test · listening and reading','Teste final · ouvir e ler')}</div><div class="prompt">${ear ? ui(`Listen, read, then answer in ${langName()} (a word or two)`,`Ouve, lê e responde em ${langName()} (uma ou duas palavras)`) : ui(`Read, then answer in ${langName()} (a word or two)`,`Lê e responde em ${langName()} (uma ou duas palavras)`)}</div>
    <div class="sub">${ui(`Get ${passMark(r.q.length)} of ${r.q.length} right to master this lesson`,`Acerta ${passMark(r.q.length)} de ${r.q.length} para dominar esta lição`)}</div>
    <div class="text"><div class="thd"><span>${ui('Text','Texto')}</span><button class="spk" id="rs" aria-label="Listen">${SPK}</button></div>${ear ? `<div id="lf"><p>${ui('Listen first, without reading. What is it about?','Ouve primeiro, sem ler. De que se trata?')}</p><button type="button" id="showt">${ui('Show the text','Mostrar o texto')}</button></div>` : ''}<div id="rt" class="${ear?'hide':''}">${dialogueHTML(r.t, lang)}</div></div>
-   ${trl!=='off' ? `<button class="trbtn hide" id="trb">${ui('Show translation','Mostrar tradução')}</button><div class="trtext text hide" id="trt">${dialogueHTML(trl==='pt'?r.pt:r.en, trl, SPEECH.isScript(r.t))}</div>` : ''}
+   ${trl!=='off' ? `<button class="trbtn" id="trb">${ui('Show translation','Mostrar tradução')}</button><div class="trtext text hide" id="trt">${dialogueHTML(trl==='pt'?r.pt:r.en, trl, SPEECH.isScript(r.t))}</div>` : ''}
    <form class="qs" id="qs">${r.q.map((q,i)=>`<div><label for="q${i}">${esc(q[0])}${trl!=='off'?`<small>${esc(trl==='pt'?q[2]:q[1])}</small>`:''}</label><input id="q${i}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ui('Answer in ','Responde em ')+langName()}"><div class="r" id="r${i}"></div></div>`).join('')}
    <button class="pri" id="chk" disabled>${ui('Check answers','Verificar respostas')}</button></form>`;
   PLAN = new Map([[r.t, SPEECH.parts(r.t)]]);                      // a dialogue is read by its people, not by one voice
@@ -540,7 +540,7 @@ function doRead(s, el){
   const renderFinal = (playSfx) => {
     const got = run.final.got, pass = got >= passMark(r.q.length), fb = $('fb');
     if(playSfx) sfx(pass ? 'ok' : 'bad');
-    if($('trb')){ $('trb').classList.toggle('hide', !pass); if(!pass) $('trt').classList.remove('hide'); }
+    if($('trb')){ $('trb').classList.remove('hide'); if(!pass) $('trt').classList.remove('hide'); }
     fb.className = 'fb ' + (pass?'good':'bad');
     fb.innerHTML = `<div class="msg">${got}/${r.q.length} ${ui('on the reading test','no teste de leitura')}</div>${pass?'':`<div class="why">${ui('The translation is now shown under the text: compare it with each question to see where the answer was.','A tradução aparece agora por baixo do texto: compara-a com cada pergunta para ver onde estava a resposta.')}</div>`}<div class="fbb"><button class="pri" id="cont">${ui('See result','Ver resultado')}</button></div>`;
     $('cont').onclick = result;

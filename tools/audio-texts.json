@@ -13490,17 +13490,38 @@
  },
  {
   "lang": "fr",
-  "id": "yl3eiq9tpu",
-  "text": "P, E, D, R, O.",
-  "say": "P, E, D, R, O.",
-  "voice": "m"
+  "id": "1zktdpn9dx4",
+  "text": "Bonjour, madame !",
+  "say": "Bonjour, madame !",
+  "voice": "f2"
  },
  {
   "lang": "fr",
-  "id": "u9hciehfbn",
+  "id": "2fpnwo97j41",
+  "text": "Léa, ça s'écrit comment ?",
+  "say": "Léa, ça s'écrit comment ?",
+  "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "295y00zfyr9",
   "text": "L, E accent aigu, A.",
   "say": "L, E accent aigu, A.",
+  "voice": "f2"
+ },
+ {
+  "lang": "fr",
+  "id": "1j0zpd8gvhc",
+  "text": "Et Isabelle ?",
+  "say": "Et Isabelle ?",
   "voice": ""
+ },
+ {
+  "lang": "fr",
+  "id": "1soieeeksn1",
+  "text": "Isabelle, avec deux l : I, S, A, B, E, L, L, E.",
+  "say": "Isabelle, avec deux l : I, S, A, B, E, L, L, E.",
+  "voice": "f2"
  },
  {
   "lang": "fr",
@@ -38907,6 +38928,13 @@
  },
  {
   "lang": "nl",
+  "id": "296nprsqvgx",
+  "text": "aanraden",
+  "say": "aanraden",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "2f5jqgf7wc9",
   "text": "de laptop",
   "say": "de laptop",
@@ -38931,6 +38959,13 @@
   "id": "mb8jxlyfps",
   "text": "De trein komt om tien uur aan.",
   "say": "De trein komt om tien uur aan.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "n8xtg3yzc8",
+  "text": "Wat raadt u aan?",
+  "say": "Wat raadt u aan?",
   "voice": ""
  },
  {
@@ -39089,6 +39124,20 @@
  },
  {
   "lang": "nl",
+  "id": "thu64kldxq",
+  "text": "Wat raadt u aan?, Wat kunt u aanraden?",
+  "say": "Wat raadt u aan?, Wat kunt u aanraden?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1ocfzbb32qj",
+  "text": "Wat kunt u aanraden?",
+  "say": "Wat kunt u aanraden?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
   "id": "1cnv8dflkv3",
   "text": "Lotte staat om zes uur op. Ze neemt haar laptop en een paraplu mee. Haar trein vertrekt om zeven uur en komt om acht uur in Mechelen aan. Op kantoor belt ze een klant op. 's Middags eet ze met een collega in een café. Haar collega rekent af.",
   "say": "Lotte staat om zes uur op. Ze neemt haar laptop en een paraplu mee. Haar trein vertrekt om zeven uur en komt om acht uur in Mechelen aan. Op kantoor belt ze een klant op. 's Middags eet ze met een collega in een café. Haar collega rekent af.",
@@ -39120,13 +39169,6 @@
   "id": "14m27ocrdu7",
   "text": "Ik moet de klant opbellen.",
   "say": "Ik moet de klant opbellen.",
-  "voice": ""
- },
- {
-  "lang": "nl",
-  "id": "m49u78cjrn",
-  "text": "Komt de trein om tien uur aan?",
-  "say": "Komt de trein om tien uur aan?",
   "voice": ""
  },
  {
@@ -39215,13 +39257,6 @@
  },
  {
   "lang": "nl",
-  "id": "296nprsqvgx",
-  "text": "aanraden",
-  "say": "aanraden",
-  "voice": ""
- },
- {
-  "lang": "nl",
   "id": "1iirw19mda0",
   "text": "het menu",
   "say": "het menu",
@@ -39243,9 +39278,9 @@
  },
  {
   "lang": "nl",
-  "id": "n8xtg3yzc8",
-  "text": "Wat raadt u aan?",
-  "say": "Wat raadt u aan?",
+  "id": "20li02ol6pj",
+  "text": "Mag ik betalen, alstublieft?",
+  "say": "Mag ik betalen, alstublieft?",
   "voice": ""
  },
  {
@@ -48952,17 +48987,31 @@
  },
  {
   "lang": "nl",
-  "id": "2df9olx4trv",
-  "text": "G, E, N, T.",
-  "say": "G, E, N, T.",
+  "id": "1gdin9hx7fi",
+  "text": "Goeiedag, Tom! Hoe schrijf je Gent?",
+  "say": "Goeiedag, Tom! Hoe schrijf je Gent?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2bgqafuzbdh",
+  "text": "Gent, met een hoofdletter: G, E, N, T.",
+  "say": "Gent, met een hoofdletter: G, E, N, T.",
   "voice": "m"
  },
  {
   "lang": "nl",
-  "id": "o0jr30gj53",
-  "text": "H, A, S, S, E, L, T.",
-  "say": "H, A, S, S, E, L, T.",
+  "id": "1ywxbqpmome",
+  "text": "En Hasselt?",
+  "say": "En Hasselt?",
   "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "13m6l5bbx74",
+  "text": "H, A, S, S, E, L, T. Hasselt, met twee s'en.",
+  "say": "H, A, S, S, E, L, T. Hasselt, met twee s'en.",
+  "voice": "m"
  },
  {
   "lang": "nl",
@@ -69612,6 +69661,27 @@
   "id": "1yjhh5qil2p",
   "text": "Neem je de paraplu mee?",
   "say": "Neem je de paraplu mee?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1xfm0atsqx4",
+  "text": "Je belt de klant op.",
+  "say": "Je belt de klant op.",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "1pxbm0fi9qf",
+  "text": "Bel je de klant op?",
+  "say": "Bel je de klant op?",
+  "voice": ""
+ },
+ {
+  "lang": "nl",
+  "id": "2c2fq0h0kb0",
+  "text": "Wanneer komt de trein aan? (aankomen)",
+  "say": "Wanneer komt de trein aan? (aankomen)",
   "voice": ""
  },
  {

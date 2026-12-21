@@ -52,7 +52,8 @@ function vocabCards(list){
 }
 
 function verbTable(t){
-  return `<div class="vhero"><table class="tbl vtbl"><thead><tr><th>${esc(t.v)}</th><th>${esc(trl==='pt'?t.pt:t.en)}</th></tr></thead>
+  const mean = trl==='pt' ? t.pt : t.en;
+  return `<div class="vhero"><table class="tbl vtbl"><thead><tr><th>${ui('Subject','Sujeito')}</th><th>${esc(t.v)}${mean ? `<small>${esc(mean)}</small>` : ''}</th></tr></thead>
   <tbody>${t.f.map((f,i) => `<tr><td class="vsj">${cell(subjAt(i, f[0]))}</td><td><span class="vf">${esc(f[0])}</span>${tr(f)?`<small>${esc(tr(f))}</small>`:''}</td></tr>`).join('')}</tbody></table>${elisionNote(t)}</div>`;
 }
 function genTable(t){

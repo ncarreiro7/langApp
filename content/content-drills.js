@@ -260,7 +260,9 @@ drill([null,'nl-scheidbaar'],[
 ["say",null,null,"hij / vroeg / opstaan","Hij staat vroeg op.","He gets up early.","Ele levanta-se cedo."],
 ["start:Morgen",null,null,"Ik sta morgen laat op.","Morgen sta ik laat op.","Tomorrow I'm getting up late.","Amanhã levanto-me tarde."],
 ["gap",null,null,"Ik moet vroeg ___. (opstaan)","opstaan","I have to get up early.","Tenho de me levantar cedo."],
-["q",null,null,"Je neemt de paraplu mee.","Neem je de paraplu mee?|Neem jij de paraplu mee?","Are you taking the umbrella?","Levas o guarda-chuva?"]]);
+["q",null,null,"Je neemt de paraplu mee.","Neem je de paraplu mee?|Neem jij de paraplu mee?","Are you taking the umbrella?","Levas o guarda-chuva?"],
+["q",null,null,"Je belt de klant op.","Bel je de klant op?|Bel jij de klant op?","Are you calling the client?","Ligas ao cliente?"],
+["gap",null,null,"Wanneer komt de trein ___? (aankomen)","aan","When does the train arrive?","Quando chega o comboio?"]]);
 
 /* ───── A2 ───── */
 drill(['fr-comparaison','nl-vergelijken'],[
